@@ -1,0 +1,211 @@
+#,framework,Category,case,Qwen3.5-27B Independent,Qwen3.5-27B Combined,Qwen3.5-27B Chain,DeepSeek-7B Independent,Gemini-2.5-Flash Independent,Gemini-3.1-Pro Independent,body_loc,input_loc,assertions,calls
+1,cucumber,BDD,Login_1,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,7,8,2,6
+2,cucumber,BDD,Login_2,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,7,1,5
+3,cucumber,BDD,Login_3,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,4,5,1,3
+4,cucumber,BDD,US06_1,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Partially Aligned,Fully Aligned,10,11,1,3
+5,cucumber,BDD,US06_2,Fully Aligned,Partially Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,9,10,1,3
+6,cucumber,BDD,US10_1,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,10,11,1,3
+7,cucumber,BDD,US10_2,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,13,14,1,3
+8,cucumber,BDD,US13_1,Partially Aligned,Partially Aligned,Misaligned,Misaligned,Partially Aligned,Partially Aligned,10,11,1,3
+9,cucumber,BDD,US13_2,Fully Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,10,11,1,3
+10,cucumber,BDD,boot,Fully Aligned,Misaligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,11,15,4,6
+11,cucumber,BDD,curl_1,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,6,16,1,2
+12,cucumber,BDD,curl_2,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,6,16,1,2
+13,cucumber,BDD,curl_3,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,7,17,1,2
+14,cucumber,BDD,demo_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,4,10,1,3
+15,cucumber,BDD,demo_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,14,1,3
+16,cucumber,BDD,main_1,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Partially Aligned,Partially Aligned,5,6,2,4
+17,cucumber,BDD,main_2,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Partially Aligned,Partially Aligned,6,7,2,5
+18,cucumber,BDD,main_3,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,6,7,2,5
+19,cucumber,BDD,main_4,Partially Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,6,7,2,5
+20,cypress,Browser Automation,Amazon.cy_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,9,12,0,13
+21,cypress,Browser Automation,Amazon.cy_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,11,0,12
+22,cypress,Browser Automation,Frames.cy_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,9,11,1,8
+23,cypress,Browser Automation,Frames.cy_2,Partially Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Partially Aligned,Fully Aligned,5,7,0,5
+24,cypress,Browser Automation,Frames.cy_3,Partially Aligned,Partially Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,6,8,0,6
+25,cypress,Browser Automation,Game.cy,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,21,29,2,23
+26,cypress,Browser Automation,kalkulator.cy_1,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,7,12,1,10
+27,cypress,Browser Automation,kalkulator.cy_2,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,7,12,1,10
+28,cypress,Browser Automation,kalkulator.cy_3,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,11,2,8
+29,cypress,Browser Automation,nav.cy,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,13,18,3,13
+30,cypress,Browser Automation,spec.cy_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,12,1,8
+31,cypress,Browser Automation,spec.cy_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,12,1,8
+32,cypress,Browser Automation,spec.cy_3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,10,1,4
+33,cypress,Browser Automation,teste2e.cy_1,Fully Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,7,9,3,9
+34,cypress,Browser Automation,teste2e.cy_2,Fully Aligned,Misaligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,8,10,1,11
+35,cypress,Browser Automation,teste2e.cy_3,Fully Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,19,21,0,30
+36,cypress,Browser Automation,xhr.cy_1,Fully Aligned,Misaligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,8,10,4,10
+37,cypress,Browser Automation,xhr.cy_2,Fully Aligned,Misaligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,11,13,4,10
+38,cypress,Browser Automation,xhr.cy_3,Fully Aligned,Misaligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,9,11,2,7
+39,jest_spec,Unit,App.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,11,1,4
+40,jest_spec,Unit,App.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,13,3,10
+41,jest_spec,Unit,cli.spec_1,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,4,7,1,3
+42,jest_spec,Unit,cli.spec_2,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,4,7,1,3
+43,jest_spec,Unit,cli.spec_3,Fully Aligned,Partially Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,7,1,3
+44,jest_spec,Unit,cli.spec_4,Fully Aligned,Partially Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,8,11,1,3
+45,jest_spec,Unit,cssCode.directive.spec,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,6,15,1,7
+46,jest_spec,Unit,grid.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,8,1,3
+47,jest_spec,Unit,grid.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,10,15,7,22
+48,jest_spec,Unit,opts.spec_1,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,Partially Aligned,Fully Aligned,4,7,2,6
+49,jest_spec,Unit,opts.spec_2,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,3,6,1,3
+50,jest_spec,Unit,opts.spec_3,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,3,6,1,3
+51,jest_spec,Unit,opts.spec_4,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,3,6,1,3
+52,jest_spec,Unit,opts.spec_5,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,3,6,1,3
+53,jest_spec,Unit,opts.spec_6,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,3,6,1,3
+54,jest_spec,Unit,opts.spec_7,Partially Aligned,Misaligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,5,8,3,9
+55,jest_spec,Unit,player.spec,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,10,15,1,3
+56,jest_spec,Unit,server.spec_1_1,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,4,8,1,4
+57,jest_spec,Unit,server.spec_1_2,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,4,8,1,4
+58,jest_spec,Unit,server.spec_1_3,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,5,9,1,4
+59,jest_spec,Unit,utils.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,10,1,3
+60,jest_spec,Unit,utils.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,10,1,3
+61,jest_spec,Unit,utils.spec_3,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,10,1,3
+62,jest_spec,Unit,utils.spec_4,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,10,1,3
+63,jest_spec,Unit,utils.spec_5,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,3,10,1,3
+64,jest_test,Unit,SilderMenu.test_1,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,3,7,1,3
+65,jest_test,Unit,SilderMenu.test_2,Fully Aligned,Misaligned,Fully Aligned,Misaligned,Misaligned,Fully Aligned,3,7,1,3
+66,jest_test,Unit,SilderMenu.test_3,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,3,7,1,3
+67,jest_test,Unit,SilderMenu.test_4,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,3,7,1,3
+68,jest_test,Unit,SilderMenu.test_5,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,3,7,1,3
+69,jest_test,Unit,configurationeditor.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,3,19,1,3
+70,jest_test,Unit,configurationeditor.test_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,20,1,2
+71,jest_test,Unit,get_output.test_1,Fully Aligned,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,5,16,2,5
+72,jest_test,Unit,get_output.test_2,Fully Aligned,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,11,22,2,6
+73,jest_test,Unit,jsx.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,19,1,3
+74,jest_test,Unit,jsx.test_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,20,1,4
+75,jest_test,Unit,lyraexport.test,Fully Aligned,Misaligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,5,20,1,6
+76,jest_test,Unit,paths.test_1,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,3,11,1,3
+77,jest_test,Unit,paths.test_2,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,3,11,1,3
+78,jest_test,Unit,paths.test_3,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,5,13,1,3
+79,jest_test,Unit,paths.test_4,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,5,13,1,3
+80,jest_test,Unit,sample.test_3_1,Misaligned,Misaligned,Misaligned,Misaligned,Misaligned,Misaligned,3,10,1,2
+81,jest_test,Unit,sample.test_3_2,Fully Aligned,Misaligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,4,11,1,2
+82,jest_test,Unit,sample.test_3_3,Fully Aligned,Misaligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,4,11,1,2
+83,jest_test,Unit,sample.test_3_4,Fully Aligned,Misaligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,5,12,1,4
+84,jest_test,Unit,vgSpecEditor.test,Fully Aligned,Misaligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,6,27,1,8
+85,jest_test,Unit,vlSpecEditor.test,Fully Aligned,Misaligned,Misaligned,Partially Aligned,Fully Aligned,Partially Aligned,7,27,2,12
+86,junit_spring,Integration,ContinentRepositoryTest,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,20,44,14,42
+87,junit_spring,Integration,CountryResourceTest,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,6,21,2,5
+88,junit_spring,Integration,DemoApplicationIntegrationTest,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,5,20,1,3
+89,junit_spring,Integration,ESClientTest_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,31,1,2
+90,junit_spring,Integration,ESClientTest_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,4,31,1,3
+91,junit_spring,Integration,ESClientTest_3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,4,31,1,3
+92,junit_spring,Integration,ESClientTest_4,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,7,34,1,8
+93,junit_spring,Integration,MapperTest_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,9,37,0,8
+94,junit_spring,Integration,MapperTest_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,14,42,2,15
+95,junit_spring,Integration,SampleSmokeTest,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,11,37,2,12
+96,junit_spring,Integration,TestMapperTest,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,22,1,3
+97,junit_unit,Unit,AssertTest,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,7,23,3,11
+98,junit_unit,Unit,ConcurrencyTest_1,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,5,16,1,4
+99,junit_unit,Unit,ConcurrencyTest_2,Fully Aligned,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,5,16,1,4
+100,junit_unit,Unit,EstadistiquesTest_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,23,44,4,39
+101,junit_unit,Unit,ExampleJMockTest,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,8,31,1,9
+102,junit_unit,Unit,FirstTest_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,5,25,1,2
+103,junit_unit,Unit,FirstTest_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,5,25,1,2
+104,junit_unit,Unit,GraphTest,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,13,27,1,3
+105,junit_unit,Unit,StubHandlerTest,Fully Aligned,Misaligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,18,43,8,31
+106,junit_unit,Unit,UserServiceTest_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,25,1,2
+107,junit_unit,Unit,UserServiceTest_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,25,1,3
+108,k6,Performance,Auth,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,22,22,1,5
+109,k6,Performance,delete,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Partially Aligned,Fully Aligned,28,28,1,13
+110,k6,Performance,nextload,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,30,30,2,7
+111,k6,Performance,script,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,38,38,2,11
+112,k6,Performance,simian,Fully Aligned,Partially Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,29,29,1,5
+113,k6,Performance,soak,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,17,17,1,3
+114,locust,Performance,locustfile,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,14,28,0,5
+115,locust,Performance,locustfile_1,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,31,31,0,6
+116,locust,Performance,locustfile_2,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,20,20,2,8
+117,locust,Performance,locustfile_3,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,22,22,0,3
+118,locust,Performance,locustfile_6,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,21,21,0,11
+119,locust,Performance,locustfile_8,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,21,21,0,13
+120,playwright,Browser Automation,api.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,3,7,1,3
+121,playwright,Browser Automation,api.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,23,27,3,21
+122,playwright,Browser Automation,csp.spec_1,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,14,17,9,20
+123,playwright,Browser Automation,csp.spec_2,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,9,12,5,12
+124,playwright,Browser Automation,csp.spec_3,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,15,18,1,14
+125,playwright,Browser Automation,csp.spec_4,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,11,1,6
+126,playwright,Browser Automation,e2e.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,24,25,10,33
+127,playwright,Browser Automation,e2e.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,8,9,4,14
+128,playwright,Browser Automation,module.spec_1,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,3,9,1,3
+129,playwright,Browser Automation,module.spec_2,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,3,9,1,3
+130,playwright,Browser Automation,module.spec_3,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Fully Aligned,11,17,1,8
+131,playwright,Browser Automation,module.spec_4,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,6,14,2,7
+132,playwright,Browser Automation,module.spec_5,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,4,12,1,3
+133,playwright,Browser Automation,module.spec_6,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Fully Aligned,7,15,1,6
+134,playwright,Browser Automation,qa.spec_1,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,4,13,2,5
+135,playwright,Browser Automation,qa.spec_2,Fully Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,7,16,1,4
+136,playwright,Browser Automation,qa.spec_3,Fully Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,7,16,1,4
+137,playwright,Browser Automation,qa.spec_4,Fully Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,7,16,1,4
+138,playwright,Browser Automation,rss.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,7,1,4
+139,playwright,Browser Automation,rss.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,9,11,1,7
+140,playwright,Browser Automation,rss.spec_3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,6,8,1,5
+141,playwright,Browser Automation,top.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,8,2,7
+142,playwright,Browser Automation,top.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,8,1,4
+143,playwright,Browser Automation,top.spec_3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,14,17,5,19
+144,playwright,Browser Automation,umd.spec_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,15,16,12,36
+145,playwright,Browser Automation,umd.spec_2,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,12,13,6,18
+146,pytest_api,API,REMOTE_FILE_test__1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,16,20,1,3
+147,pytest_api,API,REMOTE_FILE_test__2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,13,17,1,3
+148,pytest_api,API,REMOTE_FILE_test__3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,8,12,1,3
+149,pytest_api,API,test__11,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,28,40,6,15
+150,pytest_api,API,test__2,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,7,39,2,5
+151,pytest_api,API,test__3,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,20,32,6,14
+152,pytest_api,API,test__6,Partially Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,23,35,6,16
+153,pytest_api,API,test__9,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,30,43,6,21
+154,pytest_api,API,unit_test_,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,12,28,2,6
+155,pytest_unit,Unit,ABS_test__1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,5,7,2,2
+156,pytest_unit,Unit,ABS_test__2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,8,2,6
+157,pytest_unit,Unit,ABS_test__3,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,7,9,2,7
+158,pytest_unit,Unit,ADD_test__1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,6,8,1,6
+159,pytest_unit,Unit,ADD_test__2,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,5,7,1,6
+160,pytest_unit,Unit,ADD_test__3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,8,10,2,8
+161,pytest_unit,Unit,BUTTER_test_,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,10,12,2,8
+162,pytest_unit,Unit,DET_test_,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,12,14,1,7
+163,pytest_unit,Unit,LOG_test__1,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,8,10,1,8
+164,pytest_unit,Unit,LOG_test__2,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,7,9,1,7
+165,pytest_unit,Unit,LOG_test__3,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,10,12,2,10
+166,pytest_unit,Unit,POPULATE_test__1,Fully Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Fully Aligned,Fully Aligned,9,11,3,6
+167,pytest_unit,Unit,POPULATE_test__2,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,10,12,4,8
+168,pytest_unit,Unit,POPULATE_test__3,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,7,9,3,6
+169,pytest_unit,Unit,test__1,Fully Aligned,Partially Aligned,Partially Aligned,Misaligned,Fully Aligned,Fully Aligned,7,8,4,3
+170,pytest_unit,Unit,test__1_1,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,5,6,1,2
+171,pytest_unit,Unit,test__1_2,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,9,1,2
+172,pytest_unit,Unit,test__1_3,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,9,1,2
+173,pytest_unit,Unit,test__2,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,7,8,3,3
+174,pytest_unit,Unit,test__3,Fully Aligned,Partially Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,10,11,4,1
+175,pytest_unit,Unit,test__3_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,7,20,2,1
+176,pytest_unit,Unit,test__3_2,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,6,19,1,1
+177,pytest_unit,Unit,test__5,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,8,28,5,2
+178,rtl,Unit,A.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,4,8,1,4
+179,rtl,Unit,A.test_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,8,12,1,3
+180,rtl,Unit,A.test_3,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,16,20,1,5
+181,rtl,Unit,Drawer.test,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,11,41,3,12
+182,rtl,Unit,Row.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,7,14,1,6
+183,rtl,Unit,Row.test_2,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,10,17,2,13
+184,rtl,Unit,Row.test_3,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,10,17,2,13
+185,rtl,Unit,Row.test_4,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,6,13,1,6
+186,rtl,Unit,basic.test,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,13,18,5,21
+187,rtl,Unit,index.test,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,Fully Aligned,8,35,1,7
+188,supertest,API,send_message.test_1,Fully Aligned,Fully Aligned,Misaligned,Partially Aligned,Fully Aligned,Fully Aligned,8,13,2,6
+189,supertest,API,send_message.test_2,Fully Aligned,Fully Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,11,16,2,6
+190,supertest,API,api.test_1_1,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,5,9,2,7
+191,supertest,API,api.test_1_2,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,Partially Aligned,5,9,2,6
+192,supertest,API,api.test_1_3,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,4,8,1,4
+193,supertest,API,api.test_1_4,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,13,17,2,7
+194,supertest,API,api.test_1_5,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,7,11,2,7
+195,supertest,API,api.test_1_6,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,6,10,1,5
+196,supertest,API,api.test_1_7,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,4,8,1,4
+197,supertest,API,api.test_1_8,Partially Aligned,Partially Aligned,Partially Aligned,Misaligned,Partially Aligned,Partially Aligned,4,8,1,4
+198,supertest,API,app.test_1,Fully Aligned,Partially Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,6,10,2,4
+199,supertest,API,app.test_2,Fully Aligned,Partially Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,6,10,2,4
+200,supertest,API,app.test_3,Partially Aligned,Partially Aligned,Misaligned,Misaligned,Partially Aligned,Partially Aligned,6,10,2,4
+201,supertest,API,auth.test,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,9,23,2,7
+202,supertest,API,dog.test_1,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,Fully Aligned,12,48,4,11
+203,supertest,API,dog.test_2,Fully Aligned,Partially Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,10,46,3,9
+204,supertest,API,dog.test_3,Fully Aligned,Partially Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,11,47,3,9
+205,supertest,API,dog.test_4,Fully Aligned,Partially Aligned,Misaligned,Misaligned,Fully Aligned,Fully Aligned,11,47,3,9
+206,supertest,API,index.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,7,13,3,5
+207,supertest,API,index.test_2,Fully Aligned,Partially Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,11,17,1,8
+208,supertest,API,posts.test,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,5,25,2,6
+209,supertest,API,put.test_1,Fully Aligned,Fully Aligned,Fully Aligned,Partially Aligned,Fully Aligned,Fully Aligned,9,49,3,13
+210,supertest,API,put.test_2,Fully Aligned,Fully Aligned,Fully Aligned,Misaligned,Fully Aligned,Fully Aligned,6,46,1,6
