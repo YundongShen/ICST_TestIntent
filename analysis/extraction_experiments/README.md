@@ -1,0 +1,59 @@
+# Extraction experiments
+
+New extraction runs for RQ1. Every run extracts one test case per prompt (210 test cases from the 98 suites in
+`code/slurm/test_suite_manifest.json`) with the current framework code, and records for every model call the raw
+response, input and output tokens (output includes thinking tokens), and generation time.
+
+| Part | What | Runs | Calls per run |
+|---|---|---|---|
+| A | Repeated runs: Qwen 3.5-27B, Independent Extraction | runs 1–5 | 630 |
+| B | Free-text summary baseline: Qwen 3.5-27B, one summary per test case | runs 1–5 | 210 |
+| C | Workflow × model: Gemini 2.5 Flash, Combined and Chained Extraction | run 1 each | 210 + 630 |
+
+## Setup
+
+- GPU: Qwen 3.5-27B runs in BF16 with Hugging Face Transformers, as in the paper (about 60 GB of GPU memory;
+  one 80 GB GPU). Settings: temperature 0.5, top_p 0.95, top_k 50, chat-template default thinking,
+  8000 output tokens per call. Local runs use the run number as the random seed.
+- Weights: `Qwen/Qwen3.5-27B` in `code/model/models/Qwen3.5-27B`, or set `MODEL_PATH`.
+- Gemini: set `GOOGLE_API_KEY` (or `VERTEX_API_KEY`).
+- Python: `pip install -r code/requirements.txt`.
+
+## Commands (from the repository root)
+
+Pilot first (2 suites), then check the JSON files under `results/`:
+
+```bash
+python analysis/extraction_experiments/run_extraction.py intent  --model qwen --mode independent --run 1 --limit 2
+python analysis/extraction_experiments/run_extraction.py summary --model qwen --run 1 --limit 2
+python analysis/extraction_experiments/run_extraction.py intent  --model gemini-2.5-flash --mode combined --run 1 --limit 2
+```
+
+Full runs:
+
+```bash
+# A: repeated runs
+for k in 1 2 3 4 5; do
+  python analysis/extraction_experiments/run_extraction.py intent --model qwen --mode independent --run $k
+done
+# B: summary baseline
+for k in 1 2 3 4 5; do
+  python analysis/extraction_experiments/run_extraction.py summary --model qwen --run $k
+done
+# C: Gemini 2.5 Flash workflows
+python analysis/extraction_experiments/run_extraction.py intent --model gemini-2.5-flash --mode combined --run 1
+python analysis/extraction_experiments/run_extraction.py intent --model gemini-2.5-flash --mode chain --run 1
+```
+
+Each command ends with `... N of 98 present in ...`. If a suite failed, run the same command again: finished
+suites are skipped. A run is complete when it reports 98 of 98.
+
+## Output
+
+`analysis/extraction_experiments/results/<Model>/<Independent|Combined|Chain|Summary>/run<k>/<framework>/<suite>Intent.json`
+
+Same layout as `Data/LLM_Extraction`, plus per test case `raw_responses` and `usage` (one entry per call:
+`input_tokens`, `output_tokens`, `thinking_tokens` for Gemini, `seconds` of generation, `wall_seconds`), and per
+suite `run`, `seed`, `task`. Summary files hold `summary` instead of `objects`, `goals`, `activities`.
+
+When all runs are done, commit `analysis/extraction_experiments/results/` to a new branch (not `main`) and push it.

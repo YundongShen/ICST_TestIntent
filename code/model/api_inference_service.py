@@ -26,6 +26,7 @@ class GeminiInferenceService:
 
         self.model_name = os.getenv("GEMINI_MODEL", "gemini-3-pro-preview")
         self.client = None
+        self.last_call = None
         self._initialize_client()
         mode = "Vertex AI" if self.use_vertex else "Gemini API"
         print(f"[GeminiInference] Service initialized with {mode}")
@@ -57,11 +58,13 @@ class GeminiInferenceService:
 
         wait_times = [15, 30, 60]
         last_exc = None
+        self.last_call = None
         for attempt, wait in enumerate([0] + wait_times):
             if wait:
                 print(f"[GeminiInference] 429 rate limit, waiting {wait}s (attempt {attempt+1}/{len(wait_times)+1})...")
                 time.sleep(wait)
             try:
+                started = time.perf_counter()
                 response = self.client.models.generate_content(
                     model=self.model_name,
                     contents=prompt,
@@ -71,6 +74,14 @@ class GeminiInferenceService:
                         top_p=0.95,
                     )
                 )
+                usage = getattr(response, "usage_metadata", None)
+                self.last_call = {
+                    "input_tokens": getattr(usage, "prompt_token_count", None),
+                    "output_tokens": getattr(usage, "candidates_token_count", None),
+                    "thinking_tokens": getattr(usage, "thoughts_token_count", None),
+                    "seconds": round(time.perf_counter() - started, 3),
+                    "attempts": attempt + 1,
+                }
                 if not response.text:
                     print("[GeminiInference] Warning: Empty response from Gemini")
                     return ""

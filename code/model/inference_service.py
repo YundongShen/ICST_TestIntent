@@ -1,6 +1,7 @@
 "Local model inference."
 
 import os
+import time
 from typing import Tuple
 
 
@@ -14,6 +15,7 @@ class InferenceService:
         self.tokenizer = None
         self.device = None
         self.model_config = model_config or _model_config
+        self.last_call = None
 
         print(f"[InferenceService] Initialized in '{mode}' mode")
         if self.model_config:
@@ -147,6 +149,7 @@ class InferenceService:
 
 
         import torch
+        self.last_call = None
 
         model, tokenizer, device = self._load_local_model()
 
@@ -211,10 +214,14 @@ class InferenceService:
                     generate_kwargs['top_k'] = 50
                     generate_kwargs['eos_token_id'] = tokenizer.eos_token_id
 
+                started = time.perf_counter()
                 outputs = model.generate(**generate_kwargs)
+                seconds = time.perf_counter() - started
 
 
             generated_token_ids = outputs[0][input_length:]
+            self.last_call = {"input_tokens": int(input_length), "output_tokens": int(len(generated_token_ids)),
+                              "seconds": round(seconds, 3)}
             response = tokenizer.decode(
                 generated_token_ids,
                 skip_special_tokens=True
