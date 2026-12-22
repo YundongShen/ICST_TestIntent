@@ -19,7 +19,7 @@ Sample per category: Unit 11, Browser Automation 6, API 6, BDD 3, Integration 2,
 
 ## Instructions for the second author
 
-1. Do not open `Data/Groundtruth`, `Data/LLM_Extraction`, `Data/Comparison_Results`, or `Data/RQ2_Samples`
+1. Do not open `Data/Groundtruth`, `Data/LLM_Extraction`, `Data/Comparison_Results`, `Data/RQ2_Samples`, or `analysis/label_reliability`
    for the sampled test cases before you finish: they hold the existing ground truth or model extractions of the same tests.
 2. Read each test in [tests.md](tests.md) and fill in Test Objects, Test Goals, and Test Activities in
    [annotation_sheet.xlsx](annotation_sheet.xlsx). Use only the test code shown.
