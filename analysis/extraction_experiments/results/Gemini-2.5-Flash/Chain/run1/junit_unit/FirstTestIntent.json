@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_FirstTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/FirstTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:10:00.919866+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "FirstTest_1",
+      "objects": [
+        "com.ruoran.tosu.dao.TaskDaoImpl",
+        "com.ruoran.tosu.model.Task"
+      ],
+      "goals": [
+        "Verify that the `create` method of `com.ruoran.tosu.dao.TaskDaoImpl` returns a predefined key ('a_key') when invoked with any string and integer arguments, as configured by the mock setup."
+      ],
+      "activities": [
+        "Initialize Mockito mocks for the current test instance.",
+        "Configure `mockDao` to return \"a_key\" when its `create` method is invoked with any String and any int.",
+        "Configure `mockDao` to return the `task` object when its `get` method is invoked with \"a_key\".",
+        "Invoke the `create` method of `mockDao` with arguments \"hi\" and 12, and store the result in `key`.",
+        "Assert that the value of `key` is equal to \"a_key\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"com.ruoran.tosu.dao.TaskDaoImpl\", \"com.ruoran.tosu.model.Task\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `create` method of `com.ruoran.tosu.dao.TaskDaoImpl` returns a predefined key ('a_key') when invoked with any string and integer arguments, as configured by the mock setup.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize Mockito mocks for the current test instance.\", \"Configure `mockDao` to return \\\"a_key\\\" when its `create` method is invoked with any String and any int.\", \"Configure `mockDao` to return the `task` object when its `get` method is invoked with \\\"a_key\\\".\", \"Invoke the `create` method of `mockDao` with arguments \\\"hi\\\" and 12, and store the result in `key`.\", \"Assert that the value of `key` is equal to \\\"a_key\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 514,
+          "output_tokens": 31,
+          "thinking_tokens": 2154,
+          "seconds": 11.777,
+          "attempts": 1,
+          "wall_seconds": 16.777
+        },
+        {
+          "input_tokens": 512,
+          "output_tokens": 53,
+          "thinking_tokens": 1048,
+          "seconds": 7.016,
+          "attempts": 1,
+          "wall_seconds": 12.017
+        },
+        {
+          "input_tokens": 561,
+          "output_tokens": 120,
+          "thinking_tokens": 400,
+          "seconds": 3.924,
+          "attempts": 1,
+          "wall_seconds": 8.924
+        }
+      ]
+    },
+    {
+      "test_case": "FirstTest_2",
+      "objects": [
+        "com.ruoran.tosu.dao.TaskDaoImpl",
+        "com.ruoran.tosu.model.Task"
+      ],
+      "goals": [
+        "Verify that `com.ruoran.tosu.dao.TaskDaoImpl.get()` method, when called with the argument \"a_key\", returns the `com.ruoran.tosu.model.Task` object (`task`) that was configured in the mock setup."
+      ],
+      "activities": [
+        "Initialize mock objects for the test class.",
+        "Configure `mockDao` to return \"a_key\" when its `create` method is called with any string and any integer.",
+        "Configure `mockDao` to return `task` when its `get` method is called with the argument \"a_key\".",
+        "Call the `get` method of `mockDao` with the argument \"a_key\" and store the returned `Task` object in variable `a`.",
+        "Assert that the `Task` object `a` is equal to the `task` object."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"com.ruoran.tosu.dao.TaskDaoImpl\", \"com.ruoran.tosu.model.Task\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `com.ruoran.tosu.dao.TaskDaoImpl.get()` method, when called with the argument \\\"a_key\\\", returns the `com.ruoran.tosu.model.Task` object (`task`) that was configured in the mock setup.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize mock objects for the test class.\", \"Configure `mockDao` to return \\\"a_key\\\" when its `create` method is called with any string and any integer.\", \"Configure `mockDao` to return `task` when its `get` method is called with the argument \\\"a_key\\\".\", \"Call the `get` method of `mockDao` with the argument \\\"a_key\\\" and store the returned `Task` object in variable `a`.\", \"Assert that the `Task` object `a` is equal to the `task` object.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 507,
+          "output_tokens": 31,
+          "thinking_tokens": 919,
+          "seconds": 5.743,
+          "attempts": 1,
+          "wall_seconds": 10.743
+        },
+        {
+          "input_tokens": 505,
+          "output_tokens": 63,
+          "thinking_tokens": 1609,
+          "seconds": 9.23,
+          "attempts": 1,
+          "wall_seconds": 14.23
+        },
+        {
+          "input_tokens": 564,
+          "output_tokens": 123,
+          "thinking_tokens": 677,
+          "seconds": 4.52,
+          "attempts": 1,
+          "wall_seconds": 9.52
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

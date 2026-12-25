@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_delete",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/delete.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:01:53.687052+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "delete",
+      "objects": [
+        "item",
+        "item.title",
+        "item.author",
+        "BASE_URL",
+        "lookup",
+        "lookup.json",
+        "isbn"
+      ],
+      "goals": [
+        "verify the functionality of deleting a book by its ISBN"
+      ],
+      "activities": [
+        "Execute HTTP GET request",
+        "Parse JSON response",
+        "Check DELETE status",
+        "Execute HTTP DELETE request",
+        "Sleep"
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact and definitions, the output should be:\n\n{\"objects\": [\"item\", \"item.title\", \"item.author\", \"BASE_URL\", \"lookup\", \"lookup.json\", \"isbn\"]}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following test goal is extracted:\n\n```json\n{\n  \"goals\": [\"verify the functionality of deleting a book by its ISBN\"]\n}\n```\n\nExplanation:\n\n1. The test artifact involves an HTTP client sending DELETE requests to the server, with the request URL containing the book title.\n2. The test artifact checks if the DELETE request was successful or not.\n3. The test artifact also attempts to lookup the book by its title, and if successful, it retrieves the book's ISBN.\n4. If the ISBN is retrieved, the test artifact then sends a DELETE request to the server with the book's ISBN as the URL parameter.\n5. The test artifact checks if the DELETE request was successful or not.\n\nBased on the above steps, the primary goal of the test is to verify the functionality of deleting a book by its ISBN."
+        },
+        {
+          "response": "Based on the provided test artifact, the following is the extracted test intent:\n\n```json\n{\n  \"activities\": [\"Execute HTTP GET request\", \"Parse JSON response\", \"Check DELETE status\", \"Execute HTTP DELETE request\", \"Sleep\"]\n}\n```\n\nThis extract represents the five discrete actions identified in the test artifact, preserving their execution order and relevant inputs."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 646,
+          "output_tokens": 51,
+          "seconds": 1.317,
+          "wall_seconds": 1.322
+        },
+        {
+          "input_tokens": 608,
+          "output_tokens": 191,
+          "seconds": 4.829,
+          "wall_seconds": 4.833
+        },
+        {
+          "input_tokens": 599,
+          "output_tokens": 79,
+          "seconds": 2.007,
+          "wall_seconds": 2.011
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

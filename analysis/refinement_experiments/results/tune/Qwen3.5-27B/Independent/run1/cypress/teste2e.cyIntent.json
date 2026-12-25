@@ -1,0 +1,79 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/teste2e.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "http://localhost:3000",
+          ".ml-auto.items-center > .flex",
+          "#user",
+          "#password",
+          ".z-0"
+        ],
+        "goals": [
+          "Verify the home page loads at http://localhost:3000",
+          "Verify the element with ID 'user' exists after clicking the element matching '.ml-auto.items-center > .flex'",
+          "Verify the element with ID 'password' exists after clicking the element matching '.ml-auto.items-center > .flex'",
+          "Verify the element with class '.z-0' is visible after clicking the element matching '.ml-auto.items-center > .flex'"
+        ],
+        "activities": [
+          "Navigate to http://localhost:3000",
+          "Click element with selector .ml-auto.items-center > .flex",
+          "Verify element #user exists",
+          "Verify element #password exists",
+          "Verify element .z-0 is visible"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "the application URL",
+          "the navigation element",
+          "the user input field",
+          "the password input field",
+          "the overlay element"
+        ],
+        "goals": [
+          "Verify the application loads correctly",
+          "Verify the user input field appears after interacting with navigation",
+          "Verify the password input field appears after interacting with navigation",
+          "Verify the overlay element becomes visible after interacting with navigation"
+        ],
+        "activities": [
+          "Navigate to the application",
+          "Interact with the navigation element",
+          "Confirm the user input field is present",
+          "Confirm the password input field is present",
+          "Confirm the overlay element is visible"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"the application URL\", \"the navigation element\", \"the user input field\", \"the password input field\", \"the overlay element\"],\n  \"goals\": [\"Verify the application loads correctly\", \"Verify the user input field appears after interacting with navigation\", \"Verify the password input field appears after interacting with navigation\", \"Verify the overlay element becomes visible after interacting with navigation\"],\n  \"activities\": [\"Navigate to the application\", \"Interact with the navigation element\", \"Confirm the user input field is present\", \"Confirm the password input field is present\", \"Confirm the overlay element is visible\"]\n}",
+          "input_tokens": 369,
+          "output_tokens": 129,
+          "seconds": 14.253,
+          "wall_seconds": 44.198
+        },
+        {
+          "response": "{\n\"preserved\": true,\n\"issues\": []\n}",
+          "input_tokens": 506,
+          "output_tokens": 16,
+          "seconds": 2.18,
+          "wall_seconds": 2.188
+        }
+      ]
+    }
+  ]
+}

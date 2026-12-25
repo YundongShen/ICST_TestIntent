@@ -1,0 +1,116 @@
+{
+  "test_case_id": "tc_xhr.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/xhr.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:18:32.932935+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "objects": [
+        "API endpoint: https://jsonplaceholder.cypress.io/comments"
+      ],
+      "goals": [
+        "Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns an HTTP status code of 200.",
+        "Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a response body with 500 items.",
+        "Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a response containing HTTP headers.",
+        "Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a 'content-type' header with value 'application/json; charset=utf-8'."
+      ],
+      "activities": [
+        "Send an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response body has a length of 500.",
+        "Assert that the HTTP response contains headers.",
+        "Assert that the 'content-type' header in the HTTP response is 'application/json; charset=utf-8'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"API endpoint: https://jsonplaceholder.cypress.io/comments\"], \"goals\": [\"Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns an HTTP status code of 200.\", \"Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a response body with 500 items.\", \"Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a response containing HTTP headers.\", \"Verify that the API endpoint 'https://jsonplaceholder.cypress.io/comments' returns a 'content-type' header with value 'application/json; charset=utf-8'.\"], \"activities\": [\"Send an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response body has a length of 500.\", \"Assert that the HTTP response contains headers.\", \"Assert that the 'content-type' header in the HTTP response is 'application/json; charset=utf-8'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 726,
+          "output_tokens": 227,
+          "thinking_tokens": 1823,
+          "seconds": 8.83,
+          "attempts": 1,
+          "wall_seconds": 13.83
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "objects": [
+        "https://jsonplaceholder.cypress.io/comments"
+      ],
+      "goals": [
+        "Verify that the API endpoint responds with an HTTP status code of 200.",
+        "Verify that the API endpoint responds with a body containing 500 items.",
+        "Verify that the API endpoint response includes headers.",
+        "Verify that the API endpoint responds with a 'content-type' header of 'application/json; charset=utf-8'."
+      ],
+      "activities": [
+        "Make a GET request to 'https://jsonplaceholder.cypress.io/comments'.",
+        "Assert that the response status code is 200.",
+        "Assert that the response body has a length of 500.",
+        "Assert that the response has a 'headers' property.",
+        "Assert that the 'content-type' header in the response is 'application/json; charset=utf-8'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://jsonplaceholder.cypress.io/comments\"], \"goals\": [\"Verify that the API endpoint responds with an HTTP status code of 200.\", \"Verify that the API endpoint responds with a body containing 500 items.\", \"Verify that the API endpoint response includes headers.\", \"Verify that the API endpoint responds with a 'content-type' header of 'application/json; charset=utf-8'.\"], \"activities\": [\"Make a GET request to 'https://jsonplaceholder.cypress.io/comments'.\", \"Assert that the response status code is 200.\", \"Assert that the response body has a length of 500.\", \"Assert that the response has a 'headers' property.\", \"Assert that the 'content-type' header in the response is 'application/json; charset=utf-8'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 741,
+          "output_tokens": 177,
+          "thinking_tokens": 1251,
+          "seconds": 8.033,
+          "attempts": 1,
+          "wall_seconds": 13.033
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "objects": [
+        "HTTP response from https://jsonplaceholder.cypress.io/comments"
+      ],
+      "goals": [
+        "Verify that the HTTP response from https://jsonplaceholder.cypress.io/comments has a content-type header that includes 'application/json'.",
+        "Verify that the HTTP response from https://jsonplaceholder.cypress.io/comments has a status code of 200."
+      ],
+      "activities": [
+        "Initiate an HTTP GET request to https://jsonplaceholder.cypress.io/comments.",
+        "Access the 'headers' property of the response.",
+        "Access the 'content-type' property within the headers.",
+        "Assert that the 'content-type' includes 'application/json'.",
+        "Initiate an HTTP GET request to https://jsonplaceholder.cypress.io/comments.",
+        "Access the 'status' property of the response.",
+        "Assert that the 'status' is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"HTTP response from https://jsonplaceholder.cypress.io/comments\"], \"goals\": [\"Verify that the HTTP response from https://jsonplaceholder.cypress.io/comments has a content-type header that includes 'application/json'.\", \"Verify that the HTTP response from https://jsonplaceholder.cypress.io/comments has a status code of 200.\"], \"activities\": [\"Initiate an HTTP GET request to https://jsonplaceholder.cypress.io/comments.\", \"Access the 'headers' property of the response.\", \"Access the 'content-type' property within the headers.\", \"Assert that the 'content-type' includes 'application/json'.\", \"Initiate an HTTP GET request to https://jsonplaceholder.cypress.io/comments.\", \"Access the 'status' property of the response.\", \"Assert that the 'status' is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 180,
+          "thinking_tokens": 1501,
+          "seconds": 7.582,
+          "attempts": 1,
+          "wall_seconds": 12.582
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

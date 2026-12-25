@@ -1,0 +1,35 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that a GET request to the application's base URL returns a 200 status code and a response body starting with 'Welcome'"
+        ],
+        "activities": [
+          "Set the RestAssured base URI to the configured test URL and enable relaxed HTTPS validation",
+          "Send a GET request with JSON content type and extract the response",
+          "Assert that the response status code is equal to 200",
+          "Assert that the response string starts with 'Welcome'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "Data/Test_Suite/supertest/index.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T20:12:18.549646+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "summary": "This test case verifies that the index route works correctly. It configures an Express application to use the index module at the root path and sends a GET request to the root URL. The test asserts that the response has a status code of 200, a Content-Type header matching JSON, and a response body equal to the object `{ name: \"frodo\" }`.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies that the index route works correctly. It configures an Express application to use the index module at the root path and sends a GET request to the root URL. The test asserts that the response has a status code of 200, a Content-Type header matching JSON, and a response body equal to the object `{ name: \"frodo\" }`."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 181,
+          "output_tokens": 1096,
+          "seconds": 106.434,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case file (`index.test.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Imports:**\n        *   `index` from `../index` (the module being tested).\n        *   `supertest` for HTTP testing.\n        *   `express` for creating a test server.\n    *   **Setup:**\n        *   Creates an Express app (`app`).\n        *   Configures URL encoded body parsing (`app.use(express.urlencoded({ extended: false }))`).\n        *   Mounts the `index` module at the root path (`/`) of the app (`app.use(\"/\", index)`).\n    *   **Test Case:**\n        *   Name: \"index route works\".\n        *   Method: `request(app).get(\"/\")` (HTTP GET request to the root path).\n        *   Assertions:\n            *   `expect(\"Content-Type\", /json/)`: Response Content-Type header should match a regex for JSON.\n            *   `expect({ name: \"frodo\" })`: Response body should equal the object `{ name: \"frodo\" }`.\n            *   `expect(200, done)`: HTTP status code should be 200 (OK).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does and what it expects.\n    *   *Draft 1:* This test checks if the index route works. It sets up an Express app and uses the index module at the root. It makes a GET request to /. It expects the content type to be JSON, the body to be { name: \"frodo\" }, and the status code to be 200.\n    *   *Refining for constraints:* Ensure no invented behavior (e.g., don't say \"it tests the API\" if it's just a route, though \"route\" is safe). Keep it concise and natural.\n    *   *Draft 2:* The test verifies that the index route functions correctly. It configures an Express application to use the index module at the root path. It sends a GET request to the root URL and asserts that the response has a JSON content type, a status code of 200, and a body containing the object with the property name set to \"frodo\".\n\n4.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes (GET /, JSON content-type, body {name: \"frodo\"}, status 200).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test verifies that the index route works by sending a GET request to the root path of an Express application configured with the index module. It asserts that the response returns a 200 status code, a JSON content type, and a body matching the object `{ name: \"frodo\" }`.\n\n    *Self-Correction:* The prompt asks for a summary of the *test case*.\n    Let's make it flow better.\n\n    \"This test case verifies the functionality of the index route. It sets up an Express application that mounts the index module at the root path. The test sends a GET request to the root URL and expects a successful response with a 200 status code, a JSON content type, and a response body equal to `{ name: \"frodo\" }`.\"\n\n    Looks good.\n\n6.  **Final Output Generation** (matching the thought process).\n\n    *Wait, one detail:* `expect({ name: \"frodo\" })` in supertest usually checks the JSON body.\n    *Wait, another detail:* `expect(200, done)` is the callback pattern.\n    *Wait, setup:* `app.use(\"/\", index)` implies the index module is middleware or a router.\n    *Wait, constraint:* \"Use only what the test shows.\"\n\n    Revised Draft:\n    This test case verifies that the index route works correctly. It configures an Express application to use the index module at the root path and sends a GET request to the root URL. The test asserts that the response has a status code of 200, a Content-Type header matching JSON, and a response body equal to the object `{ name: \"frodo\" }`.\n\n    This is accurate and adheres to constraints.cw",
+          "thinking_finished": true,
+          "wall_seconds": 106.442
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "summary": "This test case verifies the functionality of a route within an Express application configured with the `index` module. It begins by sending a POST request to the `/test` endpoint with form data containing an `item` key set to \"hey\". After the POST request completes, the test sends a GET request to the `/test` endpoint. It asserts that the response body matches a JSON object with an `array` property containing the string \"hey\".",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the functionality of a route within an Express application configured with the `index` module. It begins by sending a POST request to the `/test` endpoint with form data containing an `item` key set to \"hey\". After the POST request completes, the test sends a GET request to the `/test` endpoint. It asserts that the response body matches a JSON object with an `array` property containing the string \"hey\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 932,
+          "seconds": 90.383,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`index.test.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, no emoji.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `index` (from \"../index\"), `supertest` (as `request`), `express`.\n    *   **Setup:** Creates an Express app (`app`), uses `express.urlencoded` middleware, mounts the `index` module at the root path (`/`).\n    *   **Test Name:** \"testing route works\".\n    *   **Test Logic:**\n        1.  Sends a POST request to `/test` with form data `{ item: \"hey\" }`.\n        2.  Waits for that request to complete (`.then()`).\n        3.  Sends a GET request to `/test`.\n        4.  Expects the response body to match `{ array: [\"hey\"] }`.\n        5.  Calls `done` to finish the test.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does without assuming internal implementation details (like database storage, session management, etc., though the behavior implies state persistence between requests).\n    *   *Step 1:* The test sets up an Express application that uses the `index` module as middleware.\n    *   *Step 2:* It performs a POST request to the `/test` endpoint with form data containing an item field set to \"hey\".\n    *   *Step 3:* After the POST request completes, it performs a GET request to the same `/test` endpoint.\n    *   *Step 4:* It verifies that the GET response returns a JSON object with an `array` property containing the string \"hey\".\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* \"Use only what the test shows.\" -> I should mention the POST sends `{ item: \"hey\" }` and the GET expects `{ array: [\"hey\"] }`. I shouldn't say \"it saves to a database\" because that's not in the code.\n    *   *Constraint Check:* \"Write in English and use no emoji.\" -> Standard text.\n    *   *Constraint Check:* \"Natural language summary.\" -> Flowing sentences.\n\n    *Draft:*\n    This test verifies that a specific route works within an Express application configured with the `index` module. It first sends a POST request to the `/test` path with form data specifying an item value of \"hey\". Once that request completes, it sends a GET request to the same `/test` path. The test asserts that the response from the GET request contains a JSON object where the `array` property is an array containing the string \"hey\".\n\n5.  **Final Polish:**\n    Make it concise and accurate.\n\n    *Revised:*\n    This test case verifies the functionality of a route within an Express application configured with the `index` module. It begins by sending a POST request to the `/test` endpoint with form data containing an `item` key set to \"hey\". After the POST request completes, the test sends a GET request to the `/test` endpoint. It asserts that the response body matches a JSON object with an `array` property containing the string \"hey\".\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (POST /test, GET /test, specific payloads).\n    *   No invented behavior? Yes (didn't mention storage mechanism).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (Selecting the revised version).",
+          "thinking_finished": true,
+          "wall_seconds": 90.39
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

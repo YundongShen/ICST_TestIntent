@@ -1,0 +1,171 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/sample.test_3.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "intent": {
+        "objects": [
+          "config"
+        ],
+        "goals": [
+          "Verify that the global config object, loaded from authConfig.js, is defined."
+        ],
+        "activities": [
+          "Load the 'authConfig.js' module.",
+          "Assign the loaded module to the global 'config' variable.",
+          "Assert that the 'config' object is defined."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 269,
+          "output_tokens": 11,
+          "seconds": 1.555,
+          "wall_seconds": 1.561
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.524
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "intent": {
+        "objects": [
+          "config.credentials.clientID"
+        ],
+        "goals": [
+          "Verify that the `config.credentials.clientID` property does not match the GUID format."
+        ],
+        "activities": [
+          "Load authentication configuration.",
+          "Define a GUID format regular expression.",
+          "Verify that the client ID in the loaded configuration does not match the GUID format."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 338,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.169
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.527,
+          "wall_seconds": 1.532
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "intent": {
+        "objects": [
+          "config.credentials.tenantId"
+        ],
+        "goals": [
+          "Verify that config.credentials.tenantId does not match the GUID regular expression /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i."
+        ],
+        "activities": [
+          "Load the authentication configuration from `authConfig.js` and assign it to the global `config` object.",
+          "Define a regular expression `regexGuid` for GUID format matching.",
+          "Check if the `tenantId` property of the `config.credentials` object matches the `regexGuid` pattern.",
+          "Assert that the `tenantId` property of the `config.credentials` object does not match the GUID pattern."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 446,
+          "output_tokens": 17,
+          "seconds": 2.19,
+          "wall_seconds": 2.195
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 290,
+          "output_tokens": 11,
+          "seconds": 1.553,
+          "wall_seconds": 1.559
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "intent": {
+        "objects": [
+          "app",
+          "/api"
+        ],
+        "goals": [
+          "Verify that an unauthenticated GET request to the `/api` endpoint returns a 401 Unauthorized status code."
+        ],
+        "activities": [
+          "Set the Node environment variable NODE_ENV to 'test'.",
+          "Send a GET request to the '/api' endpoint.",
+          "Assert that the response status code is 401."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 303,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.557
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 197,
+          "output_tokens": 11,
+          "seconds": 1.586,
+          "wall_seconds": 1.591
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "test_case_id": "tc_put.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/put.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:04:07.391028+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "put.test_1",
+      "objects": [
+        "webapp",
+        "webapp's POST /comment endpoint",
+        "webapp's PUT /comment/:commentId endpoint",
+        "db.collection('users')",
+        "db.collection('comments')"
+      ],
+      "goals": [
+        "Verify that the webapp's PUT /comment/:commentId endpoint returns a 200 status code.",
+        "Verify that the webapp's PUT /comment/:commentId endpoint returns an 'application/json' content type.",
+        "Verify that the db.collection('comments') reflects the updated content ('music is my life') for the specified comment ID after a PUT request to /comment/:commentId."
+      ],
+      "activities": [
+        "Connect to MongoDB.",
+        "Insert a user with username 'testUser' into the 'users' collection.",
+        "Send a POST request to webapp's /comment endpoint with authorization and comment data ('name=testuser&userId=123&postId=456&content=how are you').",
+        "Extract the '_id' of the created comment from the POST response.",
+        "Send a PUT request to webapp's /comment/${testCommentID} endpoint with authorization and updated content ('commentId=${testCommentID}&content=music is my life').",
+        "Assert that the PUT response status is 200.",
+        "Assert that the PUT response content type is 'application/json'.",
+        "Query the 'comments' collection for the comment with '_id: ObjectId(testCommentID)'.",
+        "Assert that the 'content' field of the retrieved comment is 'music is my life'.",
+        "Delete the user with username 'testUser' from the 'users' collection.",
+        "Delete the comment with name 'testuser' from the 'comments' collection.",
+        "Close MongoDB connections."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"webapp\", \"webapp's POST /comment endpoint\", \"webapp's PUT /comment/:commentId endpoint\", \"db.collection('users')\", \"db.collection('comments')\"], \"goals\": [\"Verify that the webapp's PUT /comment/:commentId endpoint returns a 200 status code.\", \"Verify that the webapp's PUT /comment/:commentId endpoint returns an 'application/json' content type.\", \"Verify that the db.collection('comments') reflects the updated content ('music is my life') for the specified comment ID after a PUT request to /comment/:commentId.\"], \"activities\": [\"Connect to MongoDB.\", \"Insert a user with username 'testUser' into the 'users' collection.\", \"Send a POST request to webapp's /comment endpoint with authorization and comment data ('name=testuser&userId=123&postId=456&content=how are you').\", \"Extract the '_id' of the created comment from the POST response.\", \"Send a PUT request to webapp's /comment/${testCommentID} endpoint with authorization and updated content ('commentId=${testCommentID}&content=music is my life').\", \"Assert that the PUT response status is 200.\", \"Assert that the PUT response content type is 'application/json'.\", \"Query the 'comments' collection for the comment with '_id: ObjectId(testCommentID)'.\", \"Assert that the 'content' field of the retrieved comment is 'music is my life'.\", \"Delete the user with username 'testUser' from the 'users' collection.\", \"Delete the comment with name 'testuser' from the 'comments' collection.\", \"Close MongoDB connections.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1309,
+          "output_tokens": 362,
+          "thinking_tokens": 2176,
+          "seconds": 11.431,
+          "attempts": 1,
+          "wall_seconds": 16.431
+        }
+      ]
+    },
+    {
+      "test_case": "put.test_2",
+      "objects": [
+        "webapp",
+        "webapp.PUT /comment/{id} endpoint",
+        "db.collection('users')",
+        "db.collection('comments')"
+      ],
+      "goals": [
+        "Verify that the webapp.PUT /comment/{id} endpoint responds with a 404 status code when the request body is missing the 'content' field."
+      ],
+      "activities": [
+        "Connect to the MongoDB database.",
+        "Insert a 'testUser' document into the 'users' collection.",
+        "Generate a JSON Web Token for 'testUser'.",
+        "Send an authenticated POST request to the `/comment` endpoint with comment data to create a new comment.",
+        "Extract the ID of the created comment from the response.",
+        "Send an authenticated PUT request to the `/comment/{id}` endpoint, targeting the created comment, with the request body containing only `commentId` (missing `content`).",
+        "Assert that the response status code is 404.",
+        "Delete the 'testUser' document from the 'users' collection.",
+        "Delete the test comment document from the 'comments' collection.",
+        "Close the MongoDB database connections."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"webapp\",\n    \"webapp.PUT /comment/{id} endpoint\",\n    \"db.collection('users')\",\n    \"db.collection('comments')\"\n  ],\n  \"goals\": [\n    \"Verify that the webapp.PUT /comment/{id} endpoint responds with a 404 status code when the request body is missing the 'content' field.\"\n  ],\n  \"activities\": [\n    \"Connect to the MongoDB database.\",\n    \"Insert a 'testUser' document into the 'users' collection.\",\n    \"Generate a JSON Web Token for 'testUser'.\",\n    \"Send an authenticated POST request to the `/comment` endpoint with comment data to create a new comment.\",\n    \"Extract the ID of the created comment from the response.\",\n    \"Send an authenticated PUT request to the `/comment/{id}` endpoint, targeting the created comment, with the request body containing only `commentId` (missing `content`).\",\n    \"Assert that the response status code is 404.\",\n    \"Delete the 'testUser' document from the 'users' collection.\",\n    \"Delete the test comment document from the 'comments' collection.\",\n    \"Close the MongoDB database connections.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1238,
+          "output_tokens": 279,
+          "thinking_tokens": 2879,
+          "seconds": 15.024,
+          "attempts": 1,
+          "wall_seconds": 20.024
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

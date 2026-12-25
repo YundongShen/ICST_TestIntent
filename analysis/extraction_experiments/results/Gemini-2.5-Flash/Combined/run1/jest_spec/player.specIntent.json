@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_player.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/player.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:22:24.770237+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "objects": [
+        "player",
+        "player.bet_request"
+      ],
+      "goals": [
+        "Verify that `player.bet_request` returns '0' when called with the provided state."
+      ],
+      "activities": [
+        "Load the 'player' module.",
+        "Load the 'state.json' data.",
+        "Define a mock `responseMock` object with a `send` method that stores its `message` argument into `responseMessage`.",
+        "Invoke `player.bet_request` with `state` and `responseMock`.",
+        "Assert that `responseMessage` is '0'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"player\", \"player.bet_request\"], \"goals\": [\"Verify that `player.bet_request` returns '0' when called with the provided state.\"], \"activities\": [\"Load the 'player' module.\", \"Load the 'state.json' data.\", \"Define a mock `responseMock` object with a `send` method that stores its `message` argument into `responseMessage`.\", \"Invoke `player.bet_request` with `state` and `responseMock`.\", \"Assert that `responseMessage` is '0'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 742,
+          "output_tokens": 117,
+          "thinking_tokens": 1968,
+          "seconds": 11.677,
+          "attempts": 1,
+          "wall_seconds": 16.677
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

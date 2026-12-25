@@ -1,0 +1,187 @@
+{
+  "test_case_id": "tc_xhr.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/xhr.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:32:36.925272+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "objects": [
+        "https://jsonplaceholder.cypress.io/comments",
+        "response",
+        "response.status",
+        "response.body",
+        "response.headers",
+        "response.headers['content-type']"
+      ],
+      "goals": [
+        "Verify that the HTTP GET request to 'https://jsonplaceholder.cypress.io/comments' returns a status code of 200.",
+        "Verify that the response body from 'https://jsonplaceholder.cypress.io/comments' has a length of 500.",
+        "Verify that the response from 'https://jsonplaceholder.cypress.io/comments' includes a 'headers' property.",
+        "Verify that the 'content-type' header of the response from 'https://jsonplaceholder.cypress.io/comments' is 'application/json; charset=utf-8'."
+      ],
+      "activities": [
+        "Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'",
+        "Verify that the response status code is 200",
+        "Verify that the response body has a length of 500",
+        "Verify that the response object has a 'headers' property",
+        "Verify that the 'content-type' header in the response is 'application/json; charset=utf-8'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://jsonplaceholder.cypress.io/comments\", \"response\", \"response.status\", \"response.body\", \"response.headers\", \"response.headers['content-type']\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the HTTP GET request to 'https://jsonplaceholder.cypress.io/comments' returns a status code of 200.\", \"Verify that the response body from 'https://jsonplaceholder.cypress.io/comments' has a length of 500.\", \"Verify that the response from 'https://jsonplaceholder.cypress.io/comments' includes a 'headers' property.\", \"Verify that the 'content-type' header of the response from 'https://jsonplaceholder.cypress.io/comments' is 'application/json; charset=utf-8'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'\", \"Verify that the response status code is 200\", \"Verify that the response body has a length of 500\", \"Verify that the response object has a 'headers' property\", \"Verify that the 'content-type' header in the response is 'application/json; charset=utf-8'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 420,
+          "output_tokens": 42,
+          "thinking_tokens": 1933,
+          "seconds": 9.58,
+          "attempts": 1,
+          "wall_seconds": 14.58
+        },
+        {
+          "input_tokens": 429,
+          "output_tokens": 121,
+          "thinking_tokens": 622,
+          "seconds": 4.729,
+          "attempts": 1,
+          "wall_seconds": 9.729
+        },
+        {
+          "input_tokens": 547,
+          "output_tokens": 88,
+          "thinking_tokens": 412,
+          "seconds": 3.529,
+          "attempts": 1,
+          "wall_seconds": 8.529
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "objects": [
+        "https://jsonplaceholder.cypress.io/comments"
+      ],
+      "goals": [
+        "Verify that a GET request to 'https://jsonplaceholder.cypress.io/comments' returns an HTTP status code of 200.",
+        "Verify that the response body from 'https://jsonplaceholder.cypress.io/comments' has a length of 500.",
+        "Verify that the response from 'https://jsonplaceholder.cypress.io/comments' contains a 'headers' property.",
+        "Verify that the 'content-type' header of the response from 'https://jsonplaceholder.cypress.io/comments' is 'application/json; charset=utf-8'."
+      ],
+      "activities": [
+        "Make a GET request to 'https://jsonplaceholder.cypress.io/comments'.",
+        "Assert that the response status code is 200.",
+        "Assert that the response body has a length of 500.",
+        "Assert that the response has a 'headers' property.",
+        "Assert that the 'content-type' header of the response is 'application/json; charset=utf-8'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://jsonplaceholder.cypress.io/comments\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to 'https://jsonplaceholder.cypress.io/comments' returns an HTTP status code of 200.\", \"Verify that the response body from 'https://jsonplaceholder.cypress.io/comments' has a length of 500.\", \"Verify that the response from 'https://jsonplaceholder.cypress.io/comments' contains a 'headers' property.\", \"Verify that the 'content-type' header of the response from 'https://jsonplaceholder.cypress.io/comments' is 'application/json; charset=utf-8'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Make a GET request to 'https://jsonplaceholder.cypress.io/comments'.\", \"Assert that the response status code is 200.\", \"Assert that the response body has a length of 500.\", \"Assert that the response has a 'headers' property.\", \"Assert that the 'content-type' header of the response is 'application/json; charset=utf-8'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 435,
+          "output_tokens": 14,
+          "thinking_tokens": 734,
+          "seconds": 4.939,
+          "attempts": 1,
+          "wall_seconds": 9.939
+        },
+        {
+          "input_tokens": 416,
+          "output_tokens": 121,
+          "thinking_tokens": 737,
+          "seconds": 5.019,
+          "attempts": 1,
+          "wall_seconds": 10.019
+        },
+        {
+          "input_tokens": 534,
+          "output_tokens": 87,
+          "thinking_tokens": 536,
+          "seconds": 4.232,
+          "attempts": 1,
+          "wall_seconds": 9.232
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "objects": [
+        "https://jsonplaceholder.cypress.io/comments"
+      ],
+      "goals": [
+        "Verify that the response from the API endpoint 'https://jsonplaceholder.cypress.io/comments' has a 'content-type' header that includes 'application/json'.",
+        "Verify that the response from the API endpoint 'https://jsonplaceholder.cypress.io/comments' has a status code of '200'."
+      ],
+      "activities": [
+        "Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.",
+        "Extract the 'headers' property from the response.",
+        "Extract the 'content-type' property from the headers.",
+        "Assert that the 'content-type' includes 'application/json'.",
+        "Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.",
+        "Extract the 'status' property from the response.",
+        "Assert that the 'status' is equal to 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://jsonplaceholder.cypress.io/comments\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the response from the API endpoint 'https://jsonplaceholder.cypress.io/comments' has a 'content-type' header that includes 'application/json'.\", \"Verify that the response from the API endpoint 'https://jsonplaceholder.cypress.io/comments' has a status code of '200'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.\", \"Extract the 'headers' property from the response.\", \"Extract the 'content-type' property from the headers.\", \"Assert that the 'content-type' includes 'application/json'.\", \"Make an HTTP GET request to 'https://jsonplaceholder.cypress.io/comments'.\", \"Extract the 'status' property from the response.\", \"Assert that the 'status' is equal to 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 400,
+          "output_tokens": 14,
+          "thinking_tokens": 772,
+          "seconds": 5.103,
+          "attempts": 1,
+          "wall_seconds": 10.103
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 70,
+          "thinking_tokens": 560,
+          "seconds": 3.972,
+          "attempts": 1,
+          "wall_seconds": 8.972
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 108,
+          "thinking_tokens": 636,
+          "seconds": 4.464,
+          "attempts": 1,
+          "wall_seconds": 9.464
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

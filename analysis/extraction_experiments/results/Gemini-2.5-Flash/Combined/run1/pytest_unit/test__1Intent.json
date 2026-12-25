@@ -1,0 +1,104 @@
+{
+  "test_case_id": "tc_test__1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__1.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:54:07.712669+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "objects": [
+        "myCode.BASE_URL",
+        "myCode.build_url"
+      ],
+      "goals": [
+        "Verify myCode.build_url constructs a URL with query parameters from given inputs and a base URL"
+      ],
+      "activities": [
+        "Patch myCode.BASE_URL to 'http://localhost/products'",
+        "Call myCode.build_url with minPrice=100, maxPrice=500, order='desc'",
+        "Assert that the returned URL matches 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"myCode.BASE_URL\", \"myCode.build_url\"], \"goals\": [\"Verify myCode.build_url constructs a URL with query parameters from given inputs and a base URL\"], \"activities\": [\"Patch myCode.BASE_URL to 'http://localhost/products'\", \"Call myCode.build_url with minPrice=100, maxPrice=500, order='desc'\", \"Assert that the returned URL matches 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 698,
+          "output_tokens": 123,
+          "thinking_tokens": 1165,
+          "seconds": 6.59,
+          "attempts": 1,
+          "wall_seconds": 11.59
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "objects": [
+        "mockdemo.myCode.calculate_meaning_of_life",
+        "mockdemo.myCode.get_meaning_of_life"
+      ],
+      "goals": [
+        "Verify that mockdemo.myCode.get_meaning_of_life returns a formatted string incorporating the result of mockdemo.myCode.calculate_meaning_of_life."
+      ],
+      "activities": [
+        "Patch mockdemo.myCode.calculate_meaning_of_life to return 'wibble'.",
+        "Invoke mockdemo.myCode.get_meaning_of_life.",
+        "Assert that the returned value is 'The meaning of life is wibble'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"mockdemo.myCode.calculate_meaning_of_life\", \"mockdemo.myCode.get_meaning_of_life\"], \"goals\": [\"Verify that mockdemo.myCode.get_meaning_of_life returns a formatted string incorporating the result of mockdemo.myCode.calculate_meaning_of_life.\"], \"activities\": [\"Patch mockdemo.myCode.calculate_meaning_of_life to return 'wibble'.\", \"Invoke mockdemo.myCode.get_meaning_of_life.\", \"Assert that the returned value is 'The meaning of life is wibble'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 685,
+          "output_tokens": 134,
+          "thinking_tokens": 1238,
+          "seconds": 6.943,
+          "attempts": 1,
+          "wall_seconds": 11.943
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "objects": [
+        "myCode.get_product",
+        "mockdemo.myCode.DataLoader.load_product"
+      ],
+      "goals": [
+        "Verify that myCode.get_product returns 'Product is wibble' when mockdemo.myCode.DataLoader.load_product returns 'wibble'"
+      ],
+      "activities": [
+        "Mock mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+        "Call myCode.get_product",
+        "Assert that the result of myCode.get_product is 'Product is wibble'"
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"myCode.get_product\", \"mockdemo.myCode.DataLoader.load_product\"], \"goals\": [\"Verify that myCode.get_product returns 'Product is wibble' when mockdemo.myCode.DataLoader.load_product returns 'wibble'\"], \"activities\": [\"Mock mockdemo.myCode.DataLoader.load_product to return 'wibble'\", \"Call myCode.get_product\", \"Assert that the result of myCode.get_product is 'Product is wibble'\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 673,
+          "output_tokens": 121,
+          "thinking_tokens": 899,
+          "seconds": 6.229,
+          "attempts": 1,
+          "wall_seconds": 11.229
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

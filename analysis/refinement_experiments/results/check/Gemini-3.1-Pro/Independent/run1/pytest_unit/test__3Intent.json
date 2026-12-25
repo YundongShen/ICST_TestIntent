@@ -1,0 +1,90 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "Verify that find_data successfully locates and returns the matching record from the sheet when provided with an existing search value"
+        ],
+        "activities": [
+          "Set up a mock Google Sheets client and sheet that returns a predefined list of records",
+          "Call find_data with the mocked sheet and the search value 'Иванов Иван Иванович'",
+          "Assert that the result is not None",
+          "Assert that the 'name' field in the result equals the search value"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 433,
+          "output_tokens": 15,
+          "seconds": 1.94,
+          "wall_seconds": 1.946
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.506,
+          "wall_seconds": 1.511
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "Verify that find_data returns None when the search value is not found in the provided sheet"
+        ],
+        "activities": [
+          "Set up a mock Google Sheets client and sheet returning predefined records",
+          "Call find_data with the mock sheet and a search value ('Николай Николаев') that does not exist in the records",
+          "Assert that the returned result is None"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 412,
+          "output_tokens": 17,
+          "seconds": 2.14,
+          "wall_seconds": 2.146
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 200,
+          "output_tokens": 11,
+          "seconds": 1.506,
+          "wall_seconds": 1.511
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "test_case_id": "tc_test__11",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__11.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:40:44.762532+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "objects": [
+        "WorkshopTest",
+        "UpdateWorkshop",
+        "WorkshopCategories",
+        "UpdateWorkshopRepBody"
+      ],
+      "goals": [
+        "Verify that the UpdateWorkshop API endpoint successfully updates an existing workshop with valid parameters (name, description, categories).",
+        "Verify that the UpdateWorkshop API endpoint returns an HTTP 200 status code for a successful update.",
+        "Verify that the UpdateWorkshop API endpoint returns a JSON response with a successful status (200) and a success message.",
+        "Verify that the `data` field in the UpdateWorkshop API endpoint's response body contains the correctly updated workshop information.",
+        "Verify that the workshop data in the underlying data store (database) is updated to reflect the changes made via the UpdateWorkshop API endpoint.",
+        "Verify that the UpdateWorkshop API endpoint ignores extraneous or invalid fields in the request body and does not return an error or prevent the update of valid fields."
+      ],
+      "activities": [
+        "Clean up existing workshop data.",
+        "Insert a new workshop into the system.",
+        "Extract the ID of the newly inserted workshop.",
+        "Define a request body for updating the workshop, including a new name, description, categories, an invalid ID field, an invalid files field, and an invalid generic field.",
+        "Construct the API endpoint URL for updating the workshop using its ID.",
+        "Send a PUT request to the constructed URL with the defined JSON body.",
+        "Simulate updating the workshop object locally based on the request body for comparison.",
+        "Parse the JSON response from the API into a structured object.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the 'Content-Type' header in the response is 'application/json'.",
+        "Assert that the 'status' field in the response body is 200.",
+        "Assert that the 'msg' field in the response body matches the expected success message.",
+        "Assert that the 'data' field in the response body contains the expected updated workshop information.",
+        "Assert that the 'detail' field is not present in the response body.",
+        "Check the workshop data in the underlying data store by its ID to verify updates.",
+        "Clean up workshop data after all tests in the class."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"WorkshopTest\", \"UpdateWorkshop\", \"WorkshopCategories\", \"UpdateWorkshopRepBody\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the UpdateWorkshop API endpoint successfully updates an existing workshop with valid parameters (name, description, categories).\", \"Verify that the UpdateWorkshop API endpoint returns an HTTP 200 status code for a successful update.\", \"Verify that the UpdateWorkshop API endpoint returns a JSON response with a successful status (200) and a success message.\", \"Verify that the `data` field in the UpdateWorkshop API endpoint's response body contains the correctly updated workshop information.\", \"Verify that the workshop data in the underlying data store (database) is updated to reflect the changes made via the UpdateWorkshop API endpoint.\", \"Verify that the UpdateWorkshop API endpoint ignores extraneous or invalid fields in the request body and does not return an error or prevent the update of valid fields.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Clean up existing workshop data.\", \"Insert a new workshop into the system.\", \"Extract the ID of the newly inserted workshop.\", \"Define a request body for updating the workshop, including a new name, description, categories, an invalid ID field, an invalid files field, and an invalid generic field.\", \"Construct the API endpoint URL for updating the workshop using its ID.\", \"Send a PUT request to the constructed URL with the defined JSON body.\", \"Simulate updating the workshop object locally based on the request body for comparison.\", \"Parse the JSON response from the API into a structured object.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the 'Content-Type' header in the response is 'application/json'.\", \"Assert that the 'status' field in the response body is 200.\", \"Assert that the 'msg' field in the response body matches the expected success message.\", \"Assert that the 'data' field in the response body contains the expected updated workshop information.\", \"Assert that the 'detail' field is not present in the response body.\", \"Check the workshop data in the underlying data store by its ID to verify updates.\", \"Clean up workshop data after all tests in the class.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 754,
+          "output_tokens": 21,
+          "thinking_tokens": 1736,
+          "seconds": 9.803,
+          "attempts": 1,
+          "wall_seconds": 14.803
+        },
+        {
+          "input_tokens": 742,
+          "output_tokens": 160,
+          "thinking_tokens": 1499,
+          "seconds": 9.026,
+          "attempts": 1,
+          "wall_seconds": 14.026
+        },
+        {
+          "input_tokens": 898,
+          "output_tokens": 257,
+          "thinking_tokens": 829,
+          "seconds": 6.144,
+          "attempts": 1,
+          "wall_seconds": 11.144
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

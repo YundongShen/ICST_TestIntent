@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_CountryResourceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:30:09.523114+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "objects": [
+        "CountryResource",
+        "/countries endpoint",
+        "HTTP response body"
+      ],
+      "goals": [
+        "Verify that the /countries endpoint returns a response containing \"Brasil\"",
+        "Verify that the /countries endpoint returns a response containing \"Brazil\""
+      ],
+      "activities": [
+        "Perform an HTTP GET request to the /countries endpoint",
+        "Assert that the HTTP response body contains \"Brasil\"",
+        "Assert that the HTTP response body contains \"Brazil\""
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"CountryResource\", \"/countries endpoint\", \"HTTP response body\"], \"goals\": [\"Verify that the /countries endpoint returns a response containing \\\"Brasil\\\"\", \"Verify that the /countries endpoint returns a response containing \\\"Brazil\\\"\"], \"activities\": [\"Perform an HTTP GET request to the /countries endpoint\", \"Assert that the HTTP response body contains \\\"Brasil\\\"\", \"Assert that the HTTP response body contains \\\"Brazil\\\"\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 818,
+          "output_tokens": 86,
+          "thinking_tokens": 2426,
+          "seconds": 12.597,
+          "attempts": 1,
+          "wall_seconds": 17.597
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

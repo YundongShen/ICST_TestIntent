@@ -1,0 +1,44 @@
+{
+  "test_case_id": "tc_soak",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/soak.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T20:36:44.460425+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "objects": [
+        "HTTP endpoint 'http://localhost:5249/urls/test'"
+      ],
+      "goals": [
+        "Verify that the HTTP endpoint 'http://localhost:5249/urls/test' returns HTTP status 301 for a GET request."
+      ],
+      "activities": [
+        "Define target URL 'http://localhost:5249/urls/test'.",
+        "Perform HTTP GET request to 'http://localhost:5249/urls/test'.",
+        "Check if the HTTP response status is 301.",
+        "Pause for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"HTTP endpoint 'http://localhost:5249/urls/test'\"], \"goals\": [\"Verify that the HTTP endpoint 'http://localhost:5249/urls/test' returns HTTP status 301 for a GET request.\"], \"activities\": [\"Define target URL 'http://localhost:5249/urls/test'.\", \"Perform HTTP GET request to 'http://localhost:5249/urls/test'.\", \"Check if the HTTP response status is 301.\", \"Pause for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 749,
+          "output_tokens": 120,
+          "thinking_tokens": 2179,
+          "seconds": 11.558,
+          "attempts": 1,
+          "wall_seconds": 16.558
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

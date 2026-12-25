@@ -1,0 +1,237 @@
+{
+  "test_case_id": "tc_Row.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Row.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:07:17.191792+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify that the `Row` component correctly calculates and displays '232.0 g' when the spinbutton input is changed to '2'."
+      ],
+      "activities": [
+        "Render the Row component with scale set to 1.",
+        "Identify the input element by its 'spinbutton' role.",
+        "Simulate a user typing '2' into the input element.",
+        "Find a text element containing '232.0 g' (case-insensitive).",
+        "Assert that the found text element is not null."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `Row` component correctly calculates and displays '232.0 g' when the spinbutton input is changed to '2'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with scale set to 1.\", \"Identify the input element by its 'spinbutton' role.\", \"Simulate a user typing '2' into the input element.\", \"Find a text element containing '232.0 g' (case-insensitive).\", \"Assert that the found text element is not null.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 443,
+          "output_tokens": 6,
+          "thinking_tokens": 489,
+          "seconds": 4.112,
+          "attempts": 1,
+          "wall_seconds": 9.112
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 35,
+          "thinking_tokens": 876,
+          "seconds": 5.929,
+          "attempts": 1,
+          "wall_seconds": 10.929
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 74,
+          "thinking_tokens": 579,
+          "seconds": 4.216,
+          "attempts": 1,
+          "wall_seconds": 9.217
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "objects": [
+        "Row component",
+        "Row component's scale prop",
+        "Row component's spinbutton input",
+        "Row component's combobox unit selector",
+        "Row component's displayed calculation result"
+      ],
+      "goals": [
+        "Verify that the Row component initially calculates and displays \"116.0 g\" when the input is \"1\".",
+        "Verify that the Row component re-calculates and displays \"14.5 g\" after the unit is changed to \"Ounce\" while the input remains \"1\"."
+      ],
+      "activities": [
+        "Render the Row component with a scale of 1.",
+        "Locate the spinbutton input field.",
+        "Type '1' into the spinbutton input.",
+        "Verify that '116.0 g' is displayed on the screen.",
+        "Locate the unit selection combobox.",
+        "Click the unit selection combobox.",
+        "Click the 'Ounce' option in the unit selection.",
+        "Verify that '14.5 g' is displayed on the screen."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row component\", \"Row component's scale prop\", \"Row component's spinbutton input\", \"Row component's combobox unit selector\", \"Row component's displayed calculation result\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component initially calculates and displays \\\"116.0 g\\\" when the input is \\\"1\\\".\", \"Verify that the Row component re-calculates and displays \\\"14.5 g\\\" after the unit is changed to \\\"Ounce\\\" while the input remains \\\"1\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with a scale of 1.\", \"Locate the spinbutton input field.\", \"Type '1' into the spinbutton input.\", \"Verify that '116.0 g' is displayed on the screen.\", \"Locate the unit selection combobox.\", \"Click the unit selection combobox.\", \"Click the 'Ounce' option in the unit selection.\", \"Verify that '14.5 g' is displayed on the screen.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 569,
+          "output_tokens": 43,
+          "thinking_tokens": 2095,
+          "seconds": 11.742,
+          "attempts": 1,
+          "wall_seconds": 16.742
+        },
+        {
+          "input_tokens": 531,
+          "output_tokens": 67,
+          "thinking_tokens": 1427,
+          "seconds": 7.628,
+          "attempts": 1,
+          "wall_seconds": 12.629
+        },
+        {
+          "input_tokens": 523,
+          "output_tokens": 99,
+          "thinking_tokens": 837,
+          "seconds": 4.986,
+          "attempts": 1,
+          "wall_seconds": 9.986
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify that the Row component correctly calculates and displays the initial weight based on user input and the default ingredient.",
+        "Verify that the Row component correctly re-calculates and displays the updated weight when the ingredient selection is changed."
+      ],
+      "activities": [
+        "Render the Row component with scale 1.",
+        "Get the spinbutton input element.",
+        "Type '1' into the spinbutton input.",
+        "Verify that '116.0 g' is displayed on the screen.",
+        "Get the second combobox element.",
+        "Click the ingredient select combobox.",
+        "Click the 'Agave syrup' option.",
+        "Verify that '336.0 g' is displayed on the screen."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component correctly calculates and displays the initial weight based on user input and the default ingredient.\", \"Verify that the Row component correctly re-calculates and displays the updated weight when the ingredient selection is changed.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with scale 1.\", \"Get the spinbutton input element.\", \"Type '1' into the spinbutton input.\", \"Verify that '116.0 g' is displayed on the screen.\", \"Get the second combobox element.\", \"Click the ingredient select combobox.\", \"Click the 'Agave syrup' option.\", \"Verify that '336.0 g' is displayed on the screen.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 564,
+          "output_tokens": 6,
+          "thinking_tokens": 1813,
+          "seconds": 10.115,
+          "attempts": 1,
+          "wall_seconds": 15.116
+        },
+        {
+          "input_tokens": 526,
+          "output_tokens": 49,
+          "thinking_tokens": 1365,
+          "seconds": 8.098,
+          "attempts": 1,
+          "wall_seconds": 13.098
+        },
+        {
+          "input_tokens": 518,
+          "output_tokens": 93,
+          "thinking_tokens": 699,
+          "seconds": 4.385,
+          "attempts": 1,
+          "wall_seconds": 9.385
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify that the Row component correctly applies the 'scale' prop by ensuring that when rendered with 'scale={2}' and an input of '1' is typed into the spinbutton, the component displays '232.0 g'."
+      ],
+      "activities": [
+        "Render the Row component with scale prop set to 2.",
+        "Locate the spinbutton input element.",
+        "Type '1' into the spinbutton input.",
+        "Assert that the text '232.0 g' is displayed on the screen."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component correctly applies the 'scale' prop by ensuring that when rendered with 'scale={2}' and an input of '1' is typed into the spinbutton, the component displays '232.0 g'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with scale prop set to 2.\", \"Locate the spinbutton input element.\", \"Type '1' into the spinbutton input.\", \"Assert that the text '232.0 g' is displayed on the screen.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 461,
+          "output_tokens": 6,
+          "thinking_tokens": 1200,
+          "seconds": 7.746,
+          "attempts": 1,
+          "wall_seconds": 12.746
+        },
+        {
+          "input_tokens": 423,
+          "output_tokens": 53,
+          "thinking_tokens": 1331,
+          "seconds": 7.437,
+          "attempts": 1,
+          "wall_seconds": 12.437
+        },
+        {
+          "input_tokens": 415,
+          "output_tokens": 56,
+          "thinking_tokens": 920,
+          "seconds": 6.456,
+          "attempts": 1,
+          "wall_seconds": 11.456
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

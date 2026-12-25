@@ -1,0 +1,120 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/umd.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "intent": {
+        "objects": [
+          "window.globus",
+          "window.globus.logger",
+          "window.globus.authorization",
+          "window.globus.auth",
+          "window.globus.transfer",
+          "window.globus.search",
+          "window.globus.flows",
+          "window.globus.gcs",
+          "window.globus.timers",
+          "window.globus.compute",
+          "window.globus.webapp"
+        ],
+        "goals": [
+          "Verify that the SDK is exported globally as window.globus in the UMD build and that its expected modules are defined."
+        ],
+        "activities": [
+          "Navigate to 'umd'",
+          "Assert that the page title is '@globus/sdk'",
+          "Assert that window.globus.logger is defined",
+          "Assert that window.globus.authorization is defined",
+          "Assert that window.globus is defined",
+          "Assert that window.globus.auth is defined",
+          "Assert that window.globus.transfer is defined",
+          "Assert that window.globus.search is defined",
+          "Assert that window.globus.flows is defined",
+          "Assert that window.globus.gcs is defined",
+          "Assert that window.globus.timers is defined",
+          "Assert that window.globus.compute is defined",
+          "Assert that window.globus.webapp is defined"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 613,
+          "output_tokens": 11,
+          "seconds": 1.612,
+          "wall_seconds": 1.619
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 353,
+          "output_tokens": 15,
+          "seconds": 1.933,
+          "wall_seconds": 1.938
+        }
+      ]
+    },
+    {
+      "test_case": "umd.spec_2",
+      "intent": {
+        "objects": [
+          "AuthorizationManager",
+          "OAuth flow",
+          "Sign In button",
+          "umd-authorization",
+          "url"
+        ],
+        "goals": [
+          "Verify that clicking the Sign In button initiates the OAuth flow by redirecting to the Globus login URL with the correct query parameters including response_type, client_id, scope, and redirect_uri."
+        ],
+        "activities": [
+          "Navigate to the 'umd-authorization' page",
+          "Assert that the page title is '@globus/sdk'",
+          "Assert that the button has the text 'Sign In'",
+          "Click the button",
+          "Wait for the URL to match the Globus auth login pattern",
+          "Get the current URL",
+          "Assert that the URL contains 'response_type=code'",
+          "Assert that the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'",
+          "Assert that the URL contains 'scope=openid+profile+email+offline_access'",
+          "Assert that the URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 617,
+          "output_tokens": 17,
+          "seconds": 2.196,
+          "wall_seconds": 2.202
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 360,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.547
+        }
+      ]
+    }
+  ]
+}

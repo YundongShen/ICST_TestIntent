@@ -1,0 +1,191 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/main.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "indicator light"
+        ],
+        "goals": [
+          "Verify that the wood processing machine turns on when the power button is pressed while it is turned off.",
+          "Verify that the indicator light turns green when the wood processing machine turns on."
+        ],
+        "activities": [
+          "Set up the wood processing machine to be turned off.",
+          "Press the power button of the machine.",
+          "Verify that the machine turns on.",
+          "Verify that the indicator light is green."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 275,
+          "output_tokens": 11,
+          "seconds": 1.561,
+          "wall_seconds": 1.567
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 213,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.55
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "machine display",
+          "blade"
+        ],
+        "goals": [
+          "Verify that the machine display shows \"2 inches\" when the user sets the cutting thickness to 2 inches.",
+          "Verify that the blade adjusts to 2 inches when the user sets the cutting thickness to 2 inches."
+        ],
+        "activities": [
+          "Ensure the wood processing machine is on.",
+          "Verify the machine display shows the default thickness.",
+          "Set the cutting thickness to 2 inches.",
+          "Verify the machine display shows '2 inches'.",
+          "Verify the blade adjusts to 2 inches."
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact is a Gherkin scenario description (specification) and contains no executable code, assertions, or implementation details to verify that the machine display actually updates or that the blade physically adjusts. The artifact states the expected behavior ('Then...') but does not provide the evidence (code or assertions) required to establish that the checks are implemented."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": false, \"unsupported\": [\"The test artifact is a Gherkin scenario description (specification) and contains no executable code, assertions, or implementation details to verify that the machine display actually updates or that the blade physically adjusts. The artifact states the expected behavior ('Then...') but does not provide the evidence (code or assertions) required to establish that the checks are implemented.\"]}",
+          "input_tokens": 320,
+          "output_tokens": 81,
+          "seconds": 8.577,
+          "wall_seconds": 8.583
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 236,
+          "output_tokens": 11,
+          "seconds": 1.537,
+          "wall_seconds": 1.543
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "intent": {
+        "objects": [
+          "machine",
+          "wood",
+          "screen"
+        ],
+        "goals": [
+          "Verify that the machine detects a wood piece when a user loads it onto the machine feeder.",
+          "Verify that the machine displays \"Wood detected\" on the screen when a user loads a wood piece onto the machine feeder."
+        ],
+        "activities": [
+          "Ensure the machine is on and ready.",
+          "Ensure the user has selected the processing mode.",
+          "Load a wood piece onto the machine feeder.",
+          "Verify the machine detects the wood.",
+          "Verify the machine displays 'Wood detected' on the screen."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 312,
+          "output_tokens": 11,
+          "seconds": 1.552,
+          "wall_seconds": 1.558
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 232,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.551
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "intent": {
+        "objects": [
+          "machine",
+          "wood",
+          "thickness"
+        ],
+        "goals": [
+          "Verify that the machine processes the wood.",
+          "Verify that the processed wood comes out at the specified thickness."
+        ],
+        "activities": [
+          "Load wood onto the machine",
+          "Set desired thickness",
+          "Press 'Start Processing' button",
+          "Verify the machine processes the wood",
+          "Verify the wood comes out at the specified thickness"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact is a high-level Gherkin scenario description lacking executable code, assertions, or specific implementation details to verify that the machine actually processes the wood or that the output thickness matches the input. The artifact states expected outcomes ('Then the machine should...') but provides no evidence of checks that establish these conditions."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": false, \"unsupported\": [\"The test artifact is a high-level Gherkin scenario description lacking executable code, assertions, or specific implementation details to verify that the machine actually processes the wood or that the output thickness matches the input. The artifact states expected outcomes ('Then the machine should...') but provides no evidence of checks that establish these conditions.\"]}",
+          "input_tokens": 275,
+          "output_tokens": 74,
+          "seconds": 7.861,
+          "wall_seconds": 7.866
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.537,
+          "wall_seconds": 1.542
+        }
+      ]
+    }
+  ]
+}

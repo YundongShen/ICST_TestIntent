@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T20:13:35.689849+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "summary": "This test case mocks the Prisma database module, specifically configuring the `post.findMany` method to resolve to an empty array. It initializes an Express application with JSON middleware and loads the main router. The test sends a GET request to the `/posts` endpoint and asserts that the response status code is 200 and the response body is an empty array.",
+      "raw_responses": [
+        {
+          "response": "This test case mocks the Prisma database module, specifically configuring the `post.findMany` method to resolve to an empty array. It initializes an Express application with JSON middleware and loads the main router. The test sends a GET request to the `/posts` endpoint and asserts that the response status code is 200 and the response body is an empty array."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 337,
+          "output_tokens": 1154,
+          "seconds": 118.264,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`posts.test.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Imports/Setup:**\n        *   Uses `jest` for mocking.\n        *   Mocks `../db/prisma.js` specifically the `post` and `user` models.\n        *   `post.findMany` is mocked to resolve to an empty array `[]`.\n        *   `post.findUnique` and `user.findUnique` are mocked but not explicitly configured with return values in the setup (though `findMany` is key here).\n        *   Imports `supertest`, `express`, and `../routes/indexRouter.js`.\n        *   Sets up an Express app with JSON middleware and the router.\n    *   **Test Suite:**\n        *   `describe(\"GET /posts\", ...)`\n    *   **Test Case:**\n        *   `it(\"should return an empty array when no posts exist\", async () => { ... })`\n        *   Action: Sends a GET request to `/posts` using `request(app)`.\n        *   Assertions:\n            *   `res.statusCode` should be `200`.\n            *   `res.body` should be `[]` (empty array).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does based *only* on the provided code.\n    *   *Key components:* Mocking Prisma, setting up Express, making a GET request to `/posts`, checking status code and response body.\n    *   *Draft 1:* This test mocks the Prisma database module. It sets up an Express app with a router. It tests the GET /posts endpoint. It expects the status code to be 200 and the body to be an empty array because the mock returns an empty array for findMany.\n    *   *Refining for constraints:* Ensure no invented behavior. The mock explicitly sets `findMany` to return `[]`. The test expects `[]`.\n    *   *Draft 2:* The test case mocks the Prisma database module, specifically configuring `post.findMany` to resolve to an empty array. It initializes an Express application with JSON middleware and loads the main router. It then performs a GET request to the `/posts` endpoint. The test asserts that the response status code is 200 and the response body is an empty array.\n\n4.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what the test shows? Yes (mocking, setup, request, assertions).\n    *   No invented behavior? Yes (didn't say *why* it returns empty, just that the mock does and the test expects it).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test case verifies the behavior of the GET /posts endpoint. It begins by mocking the Prisma database module, specifically setting the `post.findMany` method to resolve to an empty array. An Express application is configured with JSON middleware and the project's router. The test sends a GET request to the `/posts` path and asserts that the response status code is 200 and the response body equals an empty array.\n\n    *Self-Correction:* Keep it concise.\n    \"This test mocks the Prisma database module, configuring `post.findMany` to return an empty array. It sets up an Express application with the main router and sends a GET request to the `/posts` endpoint. The test asserts that the response returns a status code of 200 and a body containing an empty array.\"\n\n    *Check:* Does it mention `user.findUnique`? It's in the mock setup but not used in the specific test logic (GET /posts usually relies on `post.findMany`). I should mention the mock setup generally or specifically the relevant part. The prompt asks for a summary of the *test case*. The setup is part of the test file. I will mention the mock setup briefly as context for the expected result.\n\n    *Revised:* This test case mocks the Prisma database module, specifically configuring `post.findMany` to resolve to an empty array. It initializes an Express application with JSON middleware and imports the main router. The test sends a GET request to the `/posts` endpoint and verifies that the response status code is 200 and the response body is an empty array.\n\n    *Final check:* \"Do not invent behavior\". The code shows `findMany` mocked to `[]`. The test expects `[]`. This is accurate.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 118.273
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

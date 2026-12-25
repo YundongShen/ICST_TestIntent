@@ -1,0 +1,187 @@
+{
+  "test_case_id": "tc_POPULATE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:52:56.596698+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "objects": [
+        "POPULATE.POPULATE",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the POPULATE.POPULATE function copies the input Vector's 'v' values to the output Vector's 'x' component.",
+        "Verify that the POPULATE.POPULATE function generates 'y' values strictly between the 'lower_bound' (0) and 'upper_bound' (1) when 'distribution' is 'uniform'."
+      ],
+      "activities": [
+        "Create an input Vector object 'x' with its 'v' component initialized to a NumPy array containing even numbers from 0 to 98.",
+        "Call the POPULATE.POPULATE function with 'default' set to the input Vector 'x', 'distribution' set to 'uniform', 'lower_bound' set to 0, and 'upper_bound' set to 1.",
+        "Assert that all values in the 'x' component of the result Vector are equal to all values in the 'v' component of the input Vector 'x'.",
+        "Assert that all values in the 'y' component of the result Vector are strictly less than 1.",
+        "Assert that all values in the 'y' component of the result Vector are strictly greater than 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"POPULATE.POPULATE\", \"Vector\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"goals\": [\n    \"Verify that the POPULATE.POPULATE function copies the input Vector's 'v' values to the output Vector's 'x' component.\",\n    \"Verify that the POPULATE.POPULATE function generates 'y' values strictly between the 'lower_bound' (0) and 'upper_bound' (1) when 'distribution' is 'uniform'.\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\"activities\": [\"Create an input Vector object 'x' with its 'v' component initialized to a NumPy array containing even numbers from 0 to 98.\", \"Call the POPULATE.POPULATE function with 'default' set to the input Vector 'x', 'distribution' set to 'uniform', 'lower_bound' set to 0, and 'upper_bound' set to 1.\", \"Assert that all values in the 'x' component of the result Vector are equal to all values in the 'v' component of the input Vector 'x'.\", \"Assert that all values in the 'y' component of the result Vector are strictly less than 1.\", \"Assert that all values in the 'y' component of the result Vector are strictly greater than 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 15,
+          "thinking_tokens": 1160,
+          "seconds": 6.688,
+          "attempts": 1,
+          "wall_seconds": 11.688
+        },
+        {
+          "input_tokens": 403,
+          "output_tokens": 99,
+          "thinking_tokens": 962,
+          "seconds": 6.129,
+          "attempts": 1,
+          "wall_seconds": 11.129
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 164,
+          "thinking_tokens": 1110,
+          "seconds": 6.243,
+          "attempts": 1,
+          "wall_seconds": 11.243
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "objects": [
+        "POPULATE.POPULATE",
+        "Vector",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that POPULATE.POPULATE returns the input vector's v component unchanged as res.x.",
+        "Verify that POPULATE.POPULATE generates a res.y component with the same shape as the input vector's v component.",
+        "Verify that POPULATE.POPULATE generates a res.y component whose mean is approximately 0 when normal_mean is set to 0.",
+        "Verify that POPULATE.POPULATE generates a res.y component whose standard deviation is approximately 1 when normal_standard_deviation is set to 1."
+      ],
+      "activities": [
+        "Create an input Vector object 'x' with a NumPy array containing integers from 0 to 99999.",
+        "Call the POPULATE.POPULATE function with 'x' as the 'default' input, 'distribution' set to 'normal', 'normal_mean' set to 0, and 'normal_standard_deviation' set to 1.",
+        "Verify that all elements of the 'res.x' component are equal to all elements of the input vector 'x.v'.",
+        "Verify that the shape of the 'res.y' component is equal to the shape of the input vector 'x.v'.",
+        "Verify that the absolute mean of the 'res.y' component is less than 0.01.",
+        "Verify that the absolute difference between the standard deviation of the 'res.y' component and 1 is less than 0.01."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"POPULATE.POPULATE\", \"Vector\", \"res.x\", \"res.y\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that POPULATE.POPULATE returns the input vector's v component unchanged as res.x.\", \"Verify that POPULATE.POPULATE generates a res.y component with the same shape as the input vector's v component.\", \"Verify that POPULATE.POPULATE generates a res.y component whose mean is approximately 0 when normal_mean is set to 0.\", \"Verify that POPULATE.POPULATE generates a res.y component whose standard deviation is approximately 1 when normal_standard_deviation is set to 1.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create an input Vector object 'x' with a NumPy array containing integers from 0 to 99999.\", \"Call the POPULATE.POPULATE function with 'x' as the 'default' input, 'distribution' set to 'normal', 'normal_mean' set to 0, and 'normal_standard_deviation' set to 1.\", \"Verify that all elements of the 'res.x' component are equal to all elements of the input vector 'x.v'.\", \"Verify that the shape of the 'res.y' component is equal to the shape of the input vector 'x.v'.\", \"Verify that the absolute mean of the 'res.y' component is less than 0.01.\", \"Verify that the absolute difference between the standard deviation of the 'res.y' component and 1 is less than 0.01.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 469,
+          "output_tokens": 30,
+          "thinking_tokens": 2126,
+          "seconds": 11.048,
+          "attempts": 1,
+          "wall_seconds": 16.048
+        },
+        {
+          "input_tokens": 461,
+          "output_tokens": 124,
+          "thinking_tokens": 915,
+          "seconds": 5.309,
+          "attempts": 1,
+          "wall_seconds": 10.31
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 192,
+          "thinking_tokens": 863,
+          "seconds": 5.444,
+          "attempts": 1,
+          "wall_seconds": 10.444
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "objects": [
+        "POPULATE.POPULATE",
+        "Vector",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "POPULATE.POPULATE preserves the input `x` values in `res.x` when `default` is provided.",
+        "POPULATE.POPULATE produces `res.y` with the same shape as the input `x.v` when `default` is provided.",
+        "POPULATE.POPULATE generates Poisson-distributed data for `res.y` with a mean of approximately 1 when `distribution` is 'poisson' and `poisson_events` is 1."
+      ],
+      "activities": [
+        "Initialize a Vector object `x` with a NumPy array from 0 to 99999.",
+        "Execute the `POPULATE.POPULATE` function with `default=x`, `distribution='poisson'`, and `poisson_events=1`.",
+        "Assert that `res.x` is equal to `x.v`.",
+        "Assert that the shape of `res.y` is equal to the shape of `x.v`.",
+        "Assert that the absolute difference between the mean of `res.y` and 1 is less than 0.015."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"POPULATE.POPULATE\", \"Vector\", \"res.x\", \"res.y\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"POPULATE.POPULATE preserves the input `x` values in `res.x` when `default` is provided.\", \"POPULATE.POPULATE produces `res.y` with the same shape as the input `x.v` when `default` is provided.\", \"POPULATE.POPULATE generates Poisson-distributed data for `res.y` with a mean of approximately 1 when `distribution` is 'poisson' and `poisson_events` is 1.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a Vector object `x` with a NumPy array from 0 to 99999.\", \"Execute the `POPULATE.POPULATE` function with `default=x`, `distribution='poisson'`, and `poisson_events=1`.\", \"Assert that `res.x` is equal to `x.v`.\", \"Assert that the shape of `res.y` is equal to the shape of `x.v`.\", \"Assert that the absolute difference between the mean of `res.y` and 1 is less than 0.015.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 24,
+          "thinking_tokens": 1462,
+          "seconds": 7.783,
+          "attempts": 1,
+          "wall_seconds": 12.783
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 111,
+          "thinking_tokens": 1012,
+          "seconds": 6.376,
+          "attempts": 1,
+          "wall_seconds": 11.376
+        },
+        {
+          "input_tokens": 526,
+          "output_tokens": 130,
+          "thinking_tokens": 1124,
+          "seconds": 6.144,
+          "attempts": 1,
+          "wall_seconds": 11.144
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

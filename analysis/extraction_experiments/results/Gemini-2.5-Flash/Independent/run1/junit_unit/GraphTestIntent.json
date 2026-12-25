@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_GraphTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/GraphTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:14:06.820940+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "objects": [
+        "src.Graph.NumberOfIslands"
+      ],
+      "goals": [
+        "Verify that the `numIslands` method of `NumberOfIslands` returns 3 for a 4x5 grid containing three distinct islands as defined by the input `char[][] grid`."
+      ],
+      "activities": [
+        "Define a 2D character array `grid` with specific values.",
+        "Define an integer `ans` with the expected value `3`.",
+        "Instantiate an object `o1` of `NumberOfIslands` using the mocked `Graph` object.",
+        "Invoke the `numIslands` method on `o1` with the `grid` as input and store the returned integer `result`.",
+        "Assert that the `result` is equal to the expected `ans`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"src.Graph.NumberOfIslands\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `numIslands` method of `NumberOfIslands` returns 3 for a 4x5 grid containing three distinct islands as defined by the input `char[][] grid`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define a 2D character array `grid` with specific values.\", \"Define an integer `ans` with the expected value `3`.\", \"Instantiate an object `o1` of `NumberOfIslands` using the mocked `Graph` object.\", \"Invoke the `numIslands` method on `o1` with the `grid` as input and store the returned integer `result`.\", \"Assert that the `result` is equal to the expected `ans`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 12,
+          "thinking_tokens": 2203,
+          "seconds": 11.333,
+          "attempts": 1,
+          "wall_seconds": 16.333
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 45,
+          "thinking_tokens": 643,
+          "seconds": 4.746,
+          "attempts": 1,
+          "wall_seconds": 9.746
+        },
+        {
+          "input_tokens": 483,
+          "output_tokens": 103,
+          "thinking_tokens": 769,
+          "seconds": 5.363,
+          "attempts": 1,
+          "wall_seconds": 10.363
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

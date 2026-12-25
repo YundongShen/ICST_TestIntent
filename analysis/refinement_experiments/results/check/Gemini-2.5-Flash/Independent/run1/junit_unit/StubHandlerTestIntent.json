@@ -1,0 +1,66 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "intent": {
+        "objects": [
+          "{{ operation }}Handler",
+          "{{ pojo_name }}",
+          "ResourceHandlerRequest",
+          "ProgressEvent"
+        ],
+        "goals": [
+          "Verify that `{{ operation }}Handler.handleRequest` returns a non-null `ProgressEvent` with `OperationStatus.SUCCESS` when invoked with a default `desiredResourceState` and `null` `CallbackContext`.",
+          "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` contains the `desiredResourceState` from the request as its `resourceModel`.",
+          "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` indicates no pending callback by having a `null` `callbackContext` and `0` `callbackDelaySeconds`.",
+          "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` has `null` `resourceModels`, `null` `message`, and `null` `errorCode`."
+        ],
+        "activities": [
+          "Mock AmazonWebServicesClientProxy",
+          "Mock Logger",
+          "Instantiate the {{ operation }}Handler",
+          "Create an empty {{ pojo_name }} resource model",
+          "Build a ResourceHandlerRequest with the desired resource state set to the created model",
+          "Invoke the handler's handleRequest method with the mocked proxy, the request, null callback context, and the mocked logger",
+          "Assert that the response is not null",
+          "Assert that the response status is SUCCESS",
+          "Assert that the response's callback context is null",
+          "Assert that the response's callback delay is 0",
+          "Assert that the response's resource model matches the desired resource state from the request",
+          "Assert that the response's resource models list is null",
+          "Assert that the response's message is null",
+          "Assert that the response's error code is null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 893,
+          "output_tokens": 17,
+          "seconds": 2.301,
+          "wall_seconds": 2.308
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 475,
+          "output_tokens": 17,
+          "seconds": 2.23,
+          "wall_seconds": 2.236
+        }
+      ]
+    }
+  ]
+}

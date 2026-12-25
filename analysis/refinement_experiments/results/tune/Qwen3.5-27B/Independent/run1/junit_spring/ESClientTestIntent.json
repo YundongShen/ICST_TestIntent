@@ -1,0 +1,59 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/ESClientTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "QueryDAO.matchAllQuery"
+        ],
+        "goals": [
+          "Verify that the QueryDAO matchAllQuery method returns a non-empty collection"
+        ],
+        "activities": [
+          "Invoke matchAllQuery on the QueryDAO instance",
+          "Assert that the returned list is not empty"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "The query data access component"
+        ],
+        "goals": [
+          "Verify that the matching operation returns results"
+        ],
+        "activities": [
+          "Execute the matching operation",
+          "Confirm that results are present"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"objects\": [\"The query data access component\"], \"goals\": [\"Verify that the matching operation returns results\"], \"activities\": [\"Execute the matching operation\", \"Confirm that results are present\"]}",
+          "input_tokens": 241,
+          "output_tokens": 39,
+          "seconds": 4.267,
+          "wall_seconds": 4.273
+        },
+        {
+          "response": "{\"preserved\": true, \"issues\": []}",
+          "input_tokens": 297,
+          "output_tokens": 12,
+          "seconds": 1.631,
+          "wall_seconds": 1.641
+        }
+      ]
+    }
+  ]
+}

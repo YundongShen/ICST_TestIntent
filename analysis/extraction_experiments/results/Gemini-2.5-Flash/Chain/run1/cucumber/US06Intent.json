@@ -1,0 +1,132 @@
+{
+  "test_case_id": "tc_US06",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US06.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:12:20.270138+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US06_1",
+      "objects": [
+        "alerta",
+        "cultivo",
+        "datos de la plaga/enfermedad",
+        "enfermedad",
+        "enfermedad potencial",
+        "estado anormal en el cultivo",
+        "nivel de riesgo",
+        "plaga",
+        "umbral",
+        "usuario"
+      ],
+      "goals": [
+        "Verify that an alert is sent to the user's mobile phone when the system detects a potential disease and its associated risk level exceeds the threshold.",
+        "Verify that the alert sent to the user's mobile phone contains information about the detected pest/disease and advises reviewing the associated data."
+      ],
+      "activities": [
+        "Detectar estado anormal en el cultivo",
+        "Buscar enfermedad o plaga en el cultivo",
+        "Detectar enfermedad o plaga especifica",
+        "Verificar que el nivel de riesgo supera el umbral",
+        "Enviar una alerta al celular del usuario",
+        "Notificar al usuario sobre la plaga o enfermedad"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"alerta\", \"cultivo\", \"datos de la plaga/enfermedad\", \"enfermedad\", \"enfermedad potencial\", \"estado anormal en el cultivo\", \"nivel de riesgo\", \"plaga\", \"umbral\", \"usuario\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that an alert is sent to the user's mobile phone when the system detects a potential disease and its associated risk level exceeds the threshold.\", \"Verify that the alert sent to the user's mobile phone contains information about the detected pest/disease and advises reviewing the associated data.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Detectar estado anormal en el cultivo\", \"Buscar enfermedad o plaga en el cultivo\", \"Detectar enfermedad o plaga especifica\", \"Verificar que el nivel de riesgo supera el umbral\", \"Enviar una alerta al celular del usuario\", \"Notificar al usuario sobre la plaga o enfermedad\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 452,
+          "output_tokens": 59,
+          "thinking_tokens": 4198,
+          "seconds": 18.012,
+          "attempts": 1,
+          "wall_seconds": 23.013
+        },
+        {
+          "input_tokens": 478,
+          "output_tokens": 62,
+          "thinking_tokens": 2420,
+          "seconds": 12.374,
+          "attempts": 1,
+          "wall_seconds": 17.374
+        },
+        {
+          "input_tokens": 536,
+          "output_tokens": 71,
+          "thinking_tokens": 5615,
+          "seconds": 24.307,
+          "attempts": 1,
+          "wall_seconds": 29.307
+        }
+      ]
+    },
+    {
+      "test_case": "US06_2",
+      "objects": [
+        "Pronostico climatico",
+        "helada",
+        "Alerta de notificacion",
+        "Usuario"
+      ],
+      "goals": [
+        "Verificar que se envía una Alerta de notificacion al Usuario sobre un Pronostico climatico de helada cuando el evento se acerca, para prevenir daños."
+      ],
+      "activities": [
+        "Establecer que se pronostica una helada.",
+        "Simular que el evento de helada se acerca.",
+        "Verificar que se envía una notificación para prevenir daños."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Pronostico climatico\", \"helada\", \"Alerta de notificacion\", \"Usuario\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verificar que se envía una Alerta de notificacion al Usuario sobre un Pronostico climatico de helada cuando el evento se acerca, para prevenir daños.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Establecer que se pronostica una helada.\", \"Simular que el evento de helada se acerca.\", \"Verificar que se envía una notificación para prevenir daños.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 24,
+          "thinking_tokens": 2763,
+          "seconds": 12.413,
+          "attempts": 1,
+          "wall_seconds": 17.413
+        },
+        {
+          "input_tokens": 412,
+          "output_tokens": 38,
+          "thinking_tokens": 1197,
+          "seconds": 6.497,
+          "attempts": 1,
+          "wall_seconds": 11.497
+        },
+        {
+          "input_tokens": 446,
+          "output_tokens": 41,
+          "thinking_tokens": 1119,
+          "seconds": 6.478,
+          "attempts": 1,
+          "wall_seconds": 11.478
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

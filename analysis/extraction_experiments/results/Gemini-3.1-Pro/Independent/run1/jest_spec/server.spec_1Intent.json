@@ -1,0 +1,166 @@
+{
+  "test_case_id": "tc_server.spec_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/server.spec_1.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:53:14.733258+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "objects": [
+        "server",
+        "get(\"/\")"
+      ],
+      "goals": [
+        "Verify that a GET request to the server's index route ('/') returns an HTTP 200 status code"
+      ],
+      "activities": [
+        "Send a GET request to the '/' route of the server",
+        "Assert that the response status is equal to 200"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\", \"get(\\\"/\\\")\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the server's index route ('/') returns an HTTP 200 status code\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the '/' route of the server\",\n    \"Assert that the response status is equal to 200\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 362,
+          "output_tokens": 13,
+          "thinking_tokens": 245,
+          "seconds": 3.99,
+          "attempts": 1,
+          "wall_seconds": 8.99
+        },
+        {
+          "input_tokens": 324,
+          "output_tokens": 39,
+          "thinking_tokens": 463,
+          "seconds": 6.599,
+          "attempts": 1,
+          "wall_seconds": 11.6
+        },
+        {
+          "input_tokens": 316,
+          "output_tokens": 43,
+          "thinking_tokens": 785,
+          "seconds": 9.637,
+          "attempts": 1,
+          "wall_seconds": 14.637
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "objects": [
+        "server",
+        "get(\"/\")"
+      ],
+      "goals": [
+        "Verify that a GET request to the index route ('/') returns a response with the 'text/html' content type."
+      ],
+      "activities": [
+        "Send a GET request to the '/' route",
+        "Verify that the response type is 'text/html'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"server\",\n    \"get(\\\"/\\\")\"\n  ]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the index route ('/') returns a response with the 'text/html' content type.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the '/' route\",\n    \"Verify that the response type is 'text/html'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 361,
+          "output_tokens": 26,
+          "thinking_tokens": 387,
+          "seconds": 6.737,
+          "attempts": 1,
+          "wall_seconds": 11.737
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 29,
+          "thinking_tokens": 478,
+          "seconds": 6.325,
+          "attempts": 1,
+          "wall_seconds": 11.326
+        },
+        {
+          "input_tokens": 315,
+          "output_tokens": 38,
+          "thinking_tokens": 590,
+          "seconds": 8.299,
+          "attempts": 1,
+          "wall_seconds": 13.3
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "objects": [
+        "server"
+      ],
+      "goals": [
+        "Verify that the index route (GET '/') returns a response body containing the string 'Hello City'."
+      ],
+      "activities": [
+        "Send a GET request to the '/' route",
+        "Verify that the response text matches 'Hello City'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the index route (GET '/') returns a response body containing the string 'Hello City'.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the '/' route\",\n    \"Verify that the response text matches 'Hello City'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 368,
+          "output_tokens": 6,
+          "thinking_tokens": 566,
+          "seconds": 7.318,
+          "attempts": 1,
+          "wall_seconds": 12.318
+        },
+        {
+          "input_tokens": 330,
+          "output_tokens": 34,
+          "thinking_tokens": 172,
+          "seconds": 3.893,
+          "attempts": 1,
+          "wall_seconds": 8.893
+        },
+        {
+          "input_tokens": 322,
+          "output_tokens": 37,
+          "thinking_tokens": 715,
+          "seconds": 9.12,
+          "attempts": 1,
+          "wall_seconds": 14.12
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_Drawer.test",
+  "source_file": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T21:21:59.702779+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "summary": "This test validates that the Drawer component toggles its visibility based on an external button click. It renders a wrapper component that controls the Drawer's open state via a boolean variable. The test asserts that the drawer element initially has the CSS class -translate-x-full. After a user clicks the toggle button, the test expects the drawer to have the class transform-none. Clicking the button a second time is expected to restore the -translate-x-full class on the drawer element.",
+      "raw_responses": [
+        {
+          "response": "This test validates that the Drawer component toggles its visibility based on an external button click. It renders a wrapper component that controls the Drawer's open state via a boolean variable. The test asserts that the drawer element initially has the CSS class -translate-x-full. After a user clicks the toggle button, the test expects the drawer to have the class transform-none. Clicking the button a second time is expected to restore the -translate-x-full class on the drawer element."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 496,
+          "output_tokens": 1143,
+          "seconds": 112.151,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case file (`Drawer.test.tsx`) including imports, setup, and the test itself.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows (no invented behavior), write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `Drawer.test.tsx`\n    *   **Imports:** `render`, `screen` from `@testing-library/react`, `userEvent` from `@testing-library/user-event`, `useState` from `react`, `describe`, `expect`, `it` from `vitest`. Components: `Drawer`, `DrawerHeader`, `DrawerItems`.\n    *   **Test Suite:** `describe.concurrent(\"Components / Drawer\", ...)`\n    *   **Test Case:** `it(\"should hide/show Drawer when external toggle is clicked\", async () => { ... })`\n    *   **Helper Component:** `DrawerTest` component uses `useState` to manage `isOpen` state. It renders a button (\"Toggle\") and a `Drawer` component. The `Drawer` receives `open={isOpen}` and `onClose={() => setOpen(false)}`. Inside the `Drawer`, there is `DrawerHeader` and `DrawerItems` containing text and a link.\n    *   **Test Steps:**\n        1.  Setup `userEvent`.\n        2.  Render `DrawerTest`.\n        3.  Get the first button (`toggleButton`) and the dialog (`drawer`).\n        4.  Assert `drawer` initially has class `-translate-x-full` (hidden state).\n        5.  User clicks `toggleButton`.\n        6.  Assert `drawer` now has class `transform-none` (visible state).\n        7.  User clicks `toggleButton` again.\n        8.  Assert `drawer` reverts to class `-translate-x-full` (hidden state).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what is being tested without adding external knowledge.\n    *   *Subject:* The `Drawer` component.\n    *   *Action:* Toggling visibility via an external button.\n    *   *Verification:* Checking CSS classes on the drawer element.\n    *   *Setup:* A wrapper component `DrawerTest` manages the open/close state.\n\n    *Draft 1:*\n    This test verifies that the Drawer component hides and shows when an external toggle button is clicked. It renders a test component that manages the drawer's open state. Initially, the drawer has the class \"-translate-x-full\". After clicking the toggle button, it expects the class to change to \"transform-none\". Clicking again reverts it to \"-translate-x-full\".\n\n    *Refining for constraints:*\n    *   Ensure no emoji.\n    *   Ensure natural language.\n    *   Ensure accuracy based *only* on the code.\n\n    *Draft 2:*\n    The test case verifies the visibility behavior of the Drawer component when controlled by an external toggle. It renders a helper component named DrawerTest that manages the open state using React state. The test first asserts that the drawer element initially possesses the class -translate-x-full. It then simulates a user click on the toggle button and expects the drawer to acquire the class transform-none. Finally, it simulates another click on the toggle button and confirms the drawer reverts to the -translate-x-full class.\n\n4.  **Final Review:**\n    *   Does it mention `DrawerHeader` or `DrawerItems`? The test code includes them in the render, but the assertions focus on the `drawer` element and the `toggleButton`. The summary should focus on the test's intent (hiding/showing). Mentioning the content inside is optional but accurate to \"what the test shows\". However, the core behavior is the toggle. I will focus on the toggle behavior as that's the `it` description and the assertions.\n    *   Does it mention `vitest`? Not necessary for the summary of behavior, but good context.\n    *   Does it mention `userEvent`? Yes, simulating clicks.\n    *   Is it natural language? Yes.\n    *   No emoji? Checked.\n\n    *Final Polish:*\n    This test validates that the Drawer component toggles its visibility based on an external button click. It renders a wrapper component that controls the Drawer's open state via a boolean variable. The test asserts that the drawer element initially has the CSS class -translate-x-full. After a user clicks the toggle button, the test expects the drawer to have the class transform-none. Clicking the button a second time is expected to restore the -translate-x-full class on the drawer element.\n\n5.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 112.165
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

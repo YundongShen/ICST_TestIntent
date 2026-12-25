@@ -1,0 +1,81 @@
+{
+  "test_case_id": "tc_Game.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Game.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:25:18.715752+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Game.cy",
+      "objects": [
+        "Game",
+        "SudokuProvider",
+        "WinProvider",
+        ".game__cell",
+        ".status__number",
+        "You solved it",
+        "/times/*"
+      ],
+      "goals": [
+        "The test verifies that the Game component, when initialized with the provided arrays, renders exactly 3 unfilled .game__cell elements.",
+        "The test verifies that after filling the remaining .game__cell elements with the correct numbers via .status__number clicks, the 'You solved it' message becomes visible.",
+        "The test verifies that a GET request to '/times/*' is made after the game is solved and the 'You solved it' message is visible."
+      ],
+      "activities": [
+        "Mount the Game component, wrapped in SudokuProvider and WinProvider, initializing it with the 'starting' and 'solved' arrays.",
+        "Get all '.game__cell' elements that do not have the class '.game__cell--filled' and assert that there are 3 of them.",
+        "Intercept GET requests to the URL pattern '/times/*' and respond with the content of the 'times.json' fixture, aliasing the interception as 'load'.",
+        "Click the first '.game__cell' element.",
+        "Click the '.status__number' element containing the text '1'.",
+        "Click the second '.game__cell' element.",
+        "Click the '.status__number' element containing the text '4'.",
+        "Click the third '.game__cell' element.",
+        "Click the '.status__number' element containing the text '5'.",
+        "Find the element containing the text 'You solved it' and assert that it is visible.",
+        "Wait for the network request aliased as 'load' to complete."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Game\", \"SudokuProvider\", \"WinProvider\", \".game__cell\", \".status__number\", \"You solved it\", \"/times/*\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the Game component, when initialized with the provided arrays, renders exactly 3 unfilled .game__cell elements.\", \"The test verifies that after filling the remaining .game__cell elements with the correct numbers via .status__number clicks, the 'You solved it' message becomes visible.\", \"The test verifies that a GET request to '/times/*' is made after the game is solved and the 'You solved it' message is visible.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mount the Game component, wrapped in SudokuProvider and WinProvider, initializing it with the 'starting' and 'solved' arrays.\", \"Get all '.game__cell' elements that do not have the class '.game__cell--filled' and assert that there are 3 of them.\", \"Intercept GET requests to the URL pattern '/times/*' and respond with the content of the 'times.json' fixture, aliasing the interception as 'load'.\", \"Click the first '.game__cell' element.\", \"Click the '.status__number' element containing the text '1'.\", \"Click the second '.game__cell' element.\", \"Click the '.status__number' element containing the text '4'.\", \"Click the third '.game__cell' element.\", \"Click the '.status__number' element containing the text '5'.\", \"Find the element containing the text 'You solved it' and assert that it is visible.\", \"Wait for the network request aliased as 'load' to complete.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 667,
+          "output_tokens": 34,
+          "thinking_tokens": 1201,
+          "seconds": 7.13,
+          "attempts": 1,
+          "wall_seconds": 12.13
+        },
+        {
+          "input_tokens": 668,
+          "output_tokens": 96,
+          "thinking_tokens": 1144,
+          "seconds": 6.799,
+          "attempts": 1,
+          "wall_seconds": 11.799
+        },
+        {
+          "input_tokens": 760,
+          "output_tokens": 213,
+          "thinking_tokens": 839,
+          "seconds": 5.494,
+          "attempts": 1,
+          "wall_seconds": 10.494
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

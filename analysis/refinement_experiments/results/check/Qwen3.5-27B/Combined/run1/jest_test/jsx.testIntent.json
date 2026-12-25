@@ -1,0 +1,99 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_test/jsx.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "intent": {
+        "objects": [
+          "create",
+          "nano",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that the jsx interface is installed on the nano instance as a function"
+        ],
+        "activities": [
+          "Create nano instance with addons",
+          "Assert that the type of nano.jsx is 'function'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Objects include 'create' which is an action, not a target object to be verified",
+          "inconsistent: Test Goal specifies verifying 'nano.jsx' but the object list includes 'create' and 'nano' which are not the specific interface being tested",
+          "inconsistent: Activities mention 'Create nano instance with addons' but the goal focuses only on verifying the function type, creating a mismatch in scope"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 338,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.552
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Objects include 'create' which is an action, not a target object to be verified\", \"Test Goal specifies verifying 'nano.jsx' but the object list includes 'create' and 'nano' which are not the specific interface being tested\", \"Activities mention 'Create nano instance with addons' but the goal focuses only on verifying the function type, creating a mismatch in scope\"]}",
+          "input_tokens": 173,
+          "output_tokens": 86,
+          "seconds": 8.882,
+          "wall_seconds": 8.887
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "intent": {
+        "objects": [
+          "create",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that nano.jsx returns a function"
+        ],
+        "activities": [
+          "Initialize nano instance using createNano",
+          "Invoke nano.jsx with arguments 'button' and {color: 'red'}",
+          "Assert that the type of Comp is 'function'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Object 'nano.jsx' conflicts with Activity 'createNano' which implies a different function name",
+          "inconsistent: Activity 'Invoke nano.jsx' is syntactically invalid as files cannot be invoked directly, only their exported functions",
+          "inconsistent: Activity 'Assert that the type of Comp is function' references variable 'Comp' which is not defined in the activity description"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 362,
+          "output_tokens": 17,
+          "seconds": 2.135,
+          "wall_seconds": 2.141
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Object 'nano.jsx' conflicts with Activity 'createNano' which implies a different function name\", \"Activity 'Invoke nano.jsx' is syntactically invalid as files cannot be invoked directly, only their exported functions\", \"Activity 'Assert that the type of Comp is function' references variable 'Comp' which is not defined in the activity description\"]}",
+          "input_tokens": 180,
+          "output_tokens": 80,
+          "seconds": 8.298,
+          "wall_seconds": 8.303
+        }
+      ]
+    }
+  ]
+}

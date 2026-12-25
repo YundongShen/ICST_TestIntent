@@ -1,0 +1,53 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T20:38:31.036708+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "objects": [
+        "Application Home Page endpoint (`/`)",
+        "Application Login Page endpoint (`/login/`)",
+        "Application 'Nosotros' Page endpoint (`/nosotros/`)",
+        "Application 'Apunte' Page endpoint (`/apunte/{id}/`)",
+        "Application 'Perfil' Page endpoint (`/perfil/{id}/`)"
+      ],
+      "goals": [
+        "Verify the application's Home Page endpoint responds to HTTP GET requests.",
+        "Verify the application's Login Page endpoint responds to HTTP GET requests.",
+        "Verify the application's 'Nosotros' Page endpoint responds to HTTP GET requests.",
+        "Verify the application's 'Apunte' Page endpoint responds to HTTP GET requests for various IDs.",
+        "Verify the application's 'Perfil' Page endpoint responds to HTTP GET requests for various IDs."
+      ],
+      "activities": [
+        "Perform an HTTP GET request to the '/' endpoint.",
+        "Perform an HTTP GET request to the '/login/' endpoint.",
+        "Perform an HTTP GET request to the '/nosotros/' endpoint.",
+        "Generate a random integer ID, then perform an HTTP GET request to the '/apunte/{id}/' endpoint.",
+        "Generate a random integer ID, then perform an HTTP GET request to the '/perfil/{id}/' endpoint."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Application Home Page endpoint (`/`)\", \"Application Login Page endpoint (`/login/`)\", \"Application 'Nosotros' Page endpoint (`/nosotros/`)\", \"Application 'Apunte' Page endpoint (`/apunte/{id}/`)\", \"Application 'Perfil' Page endpoint (`/perfil/{id}/`)\"], \"goals\": [\"Verify the application's Home Page endpoint responds to HTTP GET requests.\", \"Verify the application's Login Page endpoint responds to HTTP GET requests.\", \"Verify the application's 'Nosotros' Page endpoint responds to HTTP GET requests.\", \"Verify the application's 'Apunte' Page endpoint responds to HTTP GET requests for various IDs.\", \"Verify the application's 'Perfil' Page endpoint responds to HTTP GET requests for various IDs.\"], \"activities\": [\"Perform an HTTP GET request to the '/' endpoint.\", \"Perform an HTTP GET request to the '/login/' endpoint.\", \"Perform an HTTP GET request to the '/nosotros/' endpoint.\", \"Generate a random integer ID, then perform an HTTP GET request to the '/apunte/{id}/' endpoint.\", \"Generate a random integer ID, then perform an HTTP GET request to the '/perfil/{id}/' endpoint.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 837,
+          "output_tokens": 253,
+          "thinking_tokens": 2638,
+          "seconds": 13.489,
+          "attempts": 1,
+          "wall_seconds": 18.489
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

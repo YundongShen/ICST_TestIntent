@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "intent": {
+        "objects": [
+          "HTTP GET endpoint at root path"
+        ],
+        "goals": [
+          "Verify that the HTTP GET request to the root endpoint returns a 200 status code",
+          "Verify that the response body starts with the string 'Welcome'"
+        ],
+        "activities": [
+          "Set RestAssured base URI to testUrl",
+          "Enable relaxed HTTPS validation",
+          "Set request content type to JSON",
+          "Execute HTTP GET request",
+          "Extract HTTP response",
+          "Assert response status code equals 200",
+          "Assert response body starts with Welcome"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 560,
+          "output_tokens": 17,
+          "seconds": 2.748,
+          "wall_seconds": 27.711
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 224,
+          "output_tokens": 11,
+          "seconds": 1.563,
+          "wall_seconds": 1.568
+        }
+      ]
+    }
+  ]
+}

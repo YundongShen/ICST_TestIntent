@@ -1,0 +1,37 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "intent": {
+        "objects": [
+          "lyraExport"
+        ],
+        "goals": [],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Spec' service with an empty vgSpec object",
+          "Create a new scope from the root scope",
+          "Create an angular element with the 'lyra-export' tag",
+          "Compile the element against the scope",
+          "Assert the element text equals 'Export to lyra'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "goals must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

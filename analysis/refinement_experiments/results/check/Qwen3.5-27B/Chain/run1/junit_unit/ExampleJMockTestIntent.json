@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "intent": {
+        "objects": [
+          "UserManagerImpl",
+          "User"
+        ],
+        "goals": [
+          "Verify that UserManagerImpl.getUser invokes UserDao.load with the specified ID and returns the resulting User object"
+        ],
+        "activities": [
+          "Instantiate UserManagerImpl with mocked UserDao and stubbed Logger",
+          "Instantiate a User object",
+          "Configure UserDao mock to expect load method call with argument 500 returning the User object",
+          "Invoke getUser method on UserManagerImpl with argument 500",
+          "Assert that the returned User object is the same instance as the created User object"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 571,
+          "output_tokens": 17,
+          "seconds": 2.17,
+          "wall_seconds": 2.177
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 224,
+          "output_tokens": 11,
+          "seconds": 1.494,
+          "wall_seconds": 1.499
+        }
+      ]
+    }
+  ]
+}

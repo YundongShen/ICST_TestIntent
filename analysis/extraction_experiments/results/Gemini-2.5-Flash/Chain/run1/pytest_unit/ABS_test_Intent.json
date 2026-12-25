@@ -1,0 +1,178 @@
+{
+  "test_case_id": "tc_ABS_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ABS_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:46:37.144020+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ABS_test__1",
+      "objects": [
+        "ABS.ABS",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that the `ABS.ABS` function, when given a `Scalar` input with a value of -1.0, returns an object where the `x` attribute is -1.0 and the `y` attribute is 1.0."
+      ],
+      "activities": [
+        "Import the `ABS` module.",
+        "Execute the `ABS.ABS` function, providing a `Scalar` object with `c=-1.0` as input, and capture the returned object.",
+        "Verify that the `x` attribute of the captured object is -1.0.",
+        "Verify that the `y` attribute of the captured object is 1.0."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ABS.ABS\", \"Scalar\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `ABS.ABS` function, when given a `Scalar` input with a value of -1.0, returns an object where the `x` attribute is -1.0 and the `y` attribute is 1.0.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the `ABS` module.\", \"Execute the `ABS.ABS` function, providing a `Scalar` object with `c=-1.0` as input, and capture the returned object.\", \"Verify that the `x` attribute of the captured object is -1.0.\", \"Verify that the `y` attribute of the captured object is 1.0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 368,
+          "output_tokens": 16,
+          "thinking_tokens": 2150,
+          "seconds": 11.564,
+          "attempts": 1,
+          "wall_seconds": 16.564
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 56,
+          "thinking_tokens": 1235,
+          "seconds": 7.295,
+          "attempts": 1,
+          "wall_seconds": 12.295
+        },
+        {
+          "input_tokens": 399,
+          "output_tokens": 81,
+          "thinking_tokens": 1196,
+          "seconds": 6.695,
+          "attempts": 1,
+          "wall_seconds": 11.695
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__2",
+      "objects": [
+        "ABS.ABS",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that ABS.ABS correctly calculates the absolute value for each element of a Vector input containing negative, zero, and positive numbers, storing these results in the output's y component.",
+        "Verify that ABS.ABS preserves the original Vector input values in the output's x component."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Create a Vector object 'x' containing an array of numbers from -10 to 9.",
+        "Call the ABS.ABS function with the created Vector 'x' as input, storing the result in 'res'.",
+        "Assert that the 'x' component of the result 'res' is approximately equal to the original input vector 'x.v'.",
+        "Assert that the 'y' component of the result 'res' is approximately equal to the absolute values of the original input vector 'x.v'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ABS.ABS\", \"Vector\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that ABS.ABS correctly calculates the absolute value for each element of a Vector input containing negative, zero, and positive numbers, storing these results in the output's y component.\", \"Verify that ABS.ABS preserves the original Vector input values in the output's x component.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ABS module.\", \"Create a Vector object 'x' containing an array of numbers from -10 to 9.\", \"Call the ABS.ABS function with the created Vector 'x' as input, storing the result in 'res'.\", \"Assert that the 'x' component of the result 'res' is approximately equal to the original input vector 'x.v'.\", \"Assert that the 'y' component of the result 'res' is approximately equal to the absolute values of the original input vector 'x.v'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 404,
+          "output_tokens": 16,
+          "thinking_tokens": 1034,
+          "seconds": 6.484,
+          "attempts": 1,
+          "wall_seconds": 11.484
+        },
+        {
+          "input_tokens": 382,
+          "output_tokens": 61,
+          "thinking_tokens": 1342,
+          "seconds": 7.706,
+          "attempts": 1,
+          "wall_seconds": 12.706
+        },
+        {
+          "input_tokens": 440,
+          "output_tokens": 115,
+          "thinking_tokens": 556,
+          "seconds": 4.405,
+          "attempts": 1,
+          "wall_seconds": 9.405
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__3",
+      "objects": [
+        "ABS.ABS",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that ABS.ABS correctly computes the absolute value of the y component of an OrderedPair when the y component is a NumPy array containing negative, zero, and positive numbers, as asserted by np.testing.assert_allclose(res.y, np.abs(y)).",
+        "Verify that ABS.ABS leaves the x component of an OrderedPair unchanged when the x component is a NumPy array containing negative, zero, and positive numbers, as asserted by np.testing.assert_allclose(res.x, x)."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Create a NumPy array `x` containing integers from -10 to 9.",
+        "Create a NumPy array `y` containing integers from -20 to 19.",
+        "Call the `ABS.ABS` function with an `OrderedPair` where its `x` component is `x` and its `y` component is `y`, storing the result in `res`.",
+        "Assert that the `x` component of the result `res` is numerically close to the original `x` array.",
+        "Assert that the `y` component of the result `res` is numerically close to the absolute value of the original `y` array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ABS.ABS\", \"OrderedPair\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that ABS.ABS correctly computes the absolute value of the y component of an OrderedPair when the y component is a NumPy array containing negative, zero, and positive numbers, as asserted by np.testing.assert_allclose(res.y, np.abs(y)).\", \"Verify that ABS.ABS leaves the x component of an OrderedPair unchanged when the x component is a NumPy array containing negative, zero, and positive numbers, as asserted by np.testing.assert_allclose(res.x, x).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ABS module.\", \"Create a NumPy array `x` containing integers from -10 to 9.\", \"Create a NumPy array `y` containing integers from -20 to 19.\", \"Call the `ABS.ABS` function with an `OrderedPair` where its `x` component is `x` and its `y` component is `y`, storing the result in `res`.\", \"Assert that the `x` component of the result `res` is numerically close to the original `x` array.\", \"Assert that the `y` component of the result `res` is numerically close to the absolute value of the original `y` array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 424,
+          "output_tokens": 12,
+          "thinking_tokens": 1203,
+          "seconds": 6.821,
+          "attempts": 1,
+          "wall_seconds": 11.821
+        },
+        {
+          "input_tokens": 403,
+          "output_tokens": 113,
+          "thinking_tokens": 1374,
+          "seconds": 7.067,
+          "attempts": 1,
+          "wall_seconds": 12.067
+        },
+        {
+          "input_tokens": 513,
+          "output_tokens": 144,
+          "thinking_tokens": 925,
+          "seconds": 5.202,
+          "attempts": 1,
+          "wall_seconds": 10.202
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

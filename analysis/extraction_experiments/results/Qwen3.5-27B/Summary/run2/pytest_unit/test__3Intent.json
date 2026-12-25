@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "Data/Test_Suite/pytest_unit/test__3.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T21:50:16.443707+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "summary": "This test case validates the behavior of the `find_data` function from the `certificates_cmd` module. It utilizes a fixture that mocks a Google Sheets client, configuring the sheet's `get_all_records` method to return a list of two records containing names and certificate identifiers. The test invokes `find_data` with the mocked sheet and a specific search string, 'Иванов Иван Иванович'. It asserts that the returned result is not null and verifies that the 'name' field within the result matches the provided search value.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the behavior of the `find_data` function from the `certificates_cmd` module. It utilizes a fixture that mocks a Google Sheets client, configuring the sheet's `get_all_records` method to return a list of two records containing names and certificate identifiers. The test invokes `find_data` with the mocked sheet and a specific search string, 'Иванов Иван Иванович'. It asserts that the returned result is not null and verifies that the 'name' field within the result matches the provided search value."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 281,
+          "output_tokens": 940,
+          "seconds": 95.037,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case (`test__3.py`) including imports and fixtures.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   No emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Imports:** `pytest`, `unittest.mock.MagicMock`, `certificates_cmd.find_data`.\n    *   **Fixture (`mock_google_sheets`):**\n        *   Creates a `MagicMock` for a client.\n        *   Configures `mock_client.open.return_value.sheet1` as `mock_sheet`.\n        *   Configures `mock_sheet.get_all_records.return_value` to return a list of two dictionaries representing people with names and certificate numbers (e.g., 'Иванов Иван Иванович', 'Мария Петрова').\n        *   Returns `mock_client` and `mock_sheet`.\n    *   **Test Function (`test_find_data`):**\n        *   Uses the `mock_google_sheets` fixture.\n        *   Extracts `mock_sheet` from the fixture.\n        *   Defines a `search_value` ('Иванов Иван Иванович').\n        *   Calls `find_data(mock_sheet, search_value)`.\n        *   Asserts that the `result` is not `None`.\n        *   Asserts that `result['name']` matches the `search_value`.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the code provided.\n    *   *Subject:* The test verifies the `find_data` function from `certificates_cmd`.\n    *   *Setup:* It uses a mocked Google Sheets client where `get_all_records` returns specific sample data containing names and certificate IDs.\n    *   *Action:* The test calls `find_data` with the mock sheet and a specific search name ('Иванов Иван Иванович').\n    *   *Verification:* It checks that the function returns a non-null result and that the 'name' field in the result matches the search value.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* English? Yes. No emoji? Yes. No invented behavior? Yes (stick to assertions).\n    *   *Draft:* This test case verifies the `find_data` function. It sets up a mock Google Sheets environment using a fixture that returns predefined records containing names and certificate numbers. The test searches for the name 'Иванов Иван Иванович' within the mock sheet. It asserts that the function returns a valid result object and that the 'name' key in the result matches the searched value.\n\n5.  **Final Polish:**\n    *   Make it concise and clear.\n    *   Ensure the fixture details are mentioned accurately (mocking the sheet records).\n\n    *Revised Draft:*\n    This test case validates the behavior of the `find_data` function from the `certificates_cmd` module. It utilizes a fixture that mocks a Google Sheets client, configuring the sheet's `get_all_records` method to return a list of two records containing names and certificate identifiers. The test invokes `find_data` with the mocked sheet and a specific search string, 'Иванов Иван Иванович'. It asserts that the returned result is not null and verifies that the 'name' field within the result matches the provided search value.\n\n6.  **Final Review against constraints:**\n    *   English? Yes.\n    *   No emoji? Yes.\n    *   Only what test shows? Yes. (Doesn't claim what `find_data` actually does internally, just what is tested).\n\n7.  **Output Generation** (matches the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 95.045
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "summary": "This test case verifies that the `find_data` function returns `None` when a specific search value is not present in the provided data. It utilizes the `mock_google_sheets` fixture to simulate a sheet containing records for 'Иванов Иван Иванович' and 'Мария Петрова'. The test invokes `find_data` with this mock sheet and the search string 'Николай Николаев', asserting that the resulting output is `None`.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies that the `find_data` function returns `None` when a specific search value is not present in the provided data. It utilizes the `mock_google_sheets` fixture to simulate a sheet containing records for 'Иванов Иван Иванович' and 'Мария Петрова'. The test invokes `find_data` with this mock sheet and the search string 'Николай Николаев', asserting that the resulting output is `None`."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 277,
+          "output_tokens": 976,
+          "seconds": 98.598,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case (`test__3.py`) including imports, a fixture, and a test function.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   No emoji.\n        *   Focus on the specific test case provided (`test_find_data_not_found`).\n\n2.  **Analyze the Code:**\n    *   **Imports:** `pytest`, `unittest.mock.MagicMock`, `certificates_cmd.find_data`.\n    *   **Fixture (`mock_google_sheets`):**\n        *   Creates a `MagicMock` client.\n        *   Configures `mock_client.open.return_value.sheet1` as `mock_sheet`.\n        *   Configures `mock_sheet.get_all_records.return_value` to return a list of two dictionaries containing 'name' and 'certificate' keys (one for 'Иванов Иван Иванович', one for 'Мария Петрова').\n        *   Returns `mock_client` and `mock_sheet`.\n    *   **Test Function (`test_find_data_not_found`):**\n        *   Docstring: \"Тестируем отсутствие данных\" (Testing absence of data).\n        *   Unpacks `mock_google_sheets` to get `_` (client) and `mock_sheet`.\n        *   Defines `search_value_not_found` as 'Николай Николаев'.\n        *   Calls `find_data(mock_sheet, search_value_not_found)`.\n        *   Asserts that `result_not_found` is `None`.\n\n3.  **Synthesize the Summary:**\n    *   **Goal:** Describe what the test does.\n    *   **Context:** It tests the `find_data` function from `certificates_cmd`.\n    *   **Setup:** It uses a mocked Google Sheets object (`mock_sheet`) that returns specific records (Ivanov and Petrova).\n    *   **Action:** It calls `find_data` with the mock sheet and a search value ('Николай Николаев') that is not present in the mocked records.\n    *   **Expectation:** It asserts that the function returns `None` when the search value is not found.\n\n4.  **Drafting the Summary (Internal Monologue/Trial):**\n    *   *Draft 1:* This test checks if find_data returns None when data is not found. It uses a mock Google Sheets fixture with two names. It searches for 'Николай Николаев' which isn't there. It expects None.\n    *   *Refinement:* Make it more formal and precise based *only* on the code. Mention the fixture setup briefly to explain the context of the data.\n    *   *Draft 2:* The test case `test_find_data_not_found` verifies the behavior of the `find_data` function when the searched data does not exist. It utilizes the `mock_google_sheets` fixture, which simulates a sheet containing records for 'Иванов Иван Иванович' and 'Мария Петрова'. The test calls `find_data` with the mocked sheet and a search term 'Николай Николаев'. It asserts that the returned result is `None`.\n\n5.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what the test shows? Yes (doesn't assume how `find_data` works internally, just inputs/outputs).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Polish:**\n    This test case verifies that the `find_data` function returns `None` when a specific search value is not present in the provided data. It uses the `mock_google_sheets` fixture to simulate a sheet containing records for 'Иванов Иван Иванович' and 'Мария Петрова'. The test invokes `find_data` with this mock sheet and the search string 'Николай Николаев', asserting that the result is `None`.\n\n7.  **Output Generation** (matching the polished version).",
+          "thinking_finished": true,
+          "wall_seconds": 98.606
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

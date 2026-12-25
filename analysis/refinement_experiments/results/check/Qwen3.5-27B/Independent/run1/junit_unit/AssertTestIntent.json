@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/AssertTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "intent": {
+        "objects": [
+          "mockList"
+        ],
+        "goals": [
+          "Verify that the mocked list size returns 999"
+        ],
+        "activities": [
+          "Stub mockList.size() to return 999",
+          "Assert mockList.size() equals 999 using Hamcrest MatcherAssert",
+          "Assert mockList.size() equals 999 using AssertJ Assertions",
+          "Assert mockList.size() equals 999 using JUnit 5 Assertions"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 465,
+          "output_tokens": 15,
+          "seconds": 2.037,
+          "wall_seconds": 2.043
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.551
+        }
+      ]
+    }
+  ]
+}

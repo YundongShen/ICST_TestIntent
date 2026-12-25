@@ -1,0 +1,112 @@
+{
+  "test_case_id": "tc_REMOTE_FILE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/REMOTE_FILE_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T20:47:04.804092+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "REMOTE_FILE_test__1",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE",
+        "Image",
+        "DataFrame",
+        "Grayscale"
+      ],
+      "goals": [
+        "Verify that REMOTE_FILE.REMOTE_FILE returns an Image object when loading 'astronaut.png' as an 'Image' type.",
+        "Verify that REMOTE_FILE.REMOTE_FILE returns a Grayscale object when loading 'camera.png' as a 'Grayscale' type.",
+        "Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'iris_test.csv' as a 'CSV' type.",
+        "Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'employees.json' as a 'JSON' type.",
+        "Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'menu.xml' as an 'XML' type."
+      ],
+      "activities": [
+        "Prepare parameterized test data including file type, expected output type, and remote file URL.",
+        "Import the REMOTE_FILE module.",
+        "Call the REMOTE_FILE function with the specified remote file URL and file type.",
+        "Assert that the returned output is an instance of the expected output type."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\", \"Image\", \"DataFrame\", \"Grayscale\"], \"goals\": [\"Verify that REMOTE_FILE.REMOTE_FILE returns an Image object when loading 'astronaut.png' as an 'Image' type.\", \"Verify that REMOTE_FILE.REMOTE_FILE returns a Grayscale object when loading 'camera.png' as a 'Grayscale' type.\", \"Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'iris_test.csv' as a 'CSV' type.\", \"Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'employees.json' as a 'JSON' type.\", \"Verify that REMOTE_FILE.REMOTE_FILE returns a DataFrame object when loading 'menu.xml' as an 'XML' type.\"], \"activities\": [\"Prepare parameterized test data including file type, expected output type, and remote file URL.\", \"Import the REMOTE_FILE module.\", \"Call the REMOTE_FILE function with the specified remote file URL and file type.\", \"Assert that the returned output is an instance of the expected output type.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 952,
+          "output_tokens": 237,
+          "thinking_tokens": 1668,
+          "seconds": 9.599,
+          "attempts": 2,
+          "wall_seconds": 32.574
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__2",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "verify that REMOTE_FILE.REMOTE_FILE raises a ValueError when provided with invalid or malformed file URLs"
+      ],
+      "activities": [
+        "import the REMOTE_FILE module",
+        "call REMOTE_FILE.REMOTE_FILE with a parameterized invalid file_url and file_type 'Image'",
+        "assert that calling REMOTE_FILE.REMOTE_FILE raises a ValueError"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"], \"goals\": [\"verify that REMOTE_FILE.REMOTE_FILE raises a ValueError when provided with invalid or malformed file URLs\"], \"activities\": [\"import the REMOTE_FILE module\", \"call REMOTE_FILE.REMOTE_FILE with a parameterized invalid file_url and file_type 'Image'\", \"assert that calling REMOTE_FILE.REMOTE_FILE raises a ValueError\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 823,
+          "output_tokens": 92,
+          "thinking_tokens": 1105,
+          "seconds": 7.3,
+          "attempts": 1,
+          "wall_seconds": 12.3
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__3",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "Verify that REMOTE_FILE.REMOTE_FILE raises a requests.exceptions.InvalidSchema exception when provided with a file_url containing an unsupported schema (e.g., 'gcp://' or 's3://').",
+        "Verify that the exception message raised by REMOTE_FILE.REMOTE_FILE for an unsupported file_url schema matches 'No connection adapters were found for '{file_url}''.\n"
+      ],
+      "activities": [
+        "Import the REMOTE_FILE module.",
+        "Define the expected error message for an unsupported file URL schema.",
+        "Call REMOTE_FILE.REMOTE_FILE with a file_url using an unsupported schema (e.g., 'gcp://not_yet_supported', 's3://not_yet_supported') and file_type set to 'Image'.",
+        "Assert that the call to REMOTE_FILE.REMOTE_FILE raises a requests.exceptions.InvalidSchema exception.",
+        "Assert that the message of the raised requests.exceptions.InvalidSchema exception matches the predefined error message."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"], \"goals\": [\"Verify that REMOTE_FILE.REMOTE_FILE raises a requests.exceptions.InvalidSchema exception when provided with a file_url containing an unsupported schema (e.g., 'gcp://' or 's3://').\", \"Verify that the exception message raised by REMOTE_FILE.REMOTE_FILE for an unsupported file_url schema matches 'No connection adapters were found for '{file_url}''.\\n\"], \"activities\": [\"Import the REMOTE_FILE module.\", \"Define the expected error message for an unsupported file URL schema.\", \"Call REMOTE_FILE.REMOTE_FILE with a file_url using an unsupported schema (e.g., 'gcp://not_yet_supported', 's3://not_yet_supported') and file_type set to 'Image'.\", \"Assert that the call to REMOTE_FILE.REMOTE_FILE raises a requests.exceptions.InvalidSchema exception.\", \"Assert that the message of the raised requests.exceptions.InvalidSchema exception matches the predefined error message.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 829,
+          "output_tokens": 229,
+          "thinking_tokens": 1678,
+          "seconds": 9.135,
+          "attempts": 1,
+          "wall_seconds": 14.135
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

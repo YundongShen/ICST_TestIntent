@@ -1,0 +1,62 @@
+{
+  "test_case_id": "tc_ContinentRepositoryTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:29:51.904179+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "objects": [
+        "ContinentRepository",
+        "Continent"
+      ],
+      "goals": [
+        "Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a list of `Continent` objects with the expected number of entries.",
+        "Verify that `ContinentRepository.findPopulationInContinentFiltered()` correctly calculates and returns the population statistics (continent name, total population, city population, city population percentage, rural population, rural population percentage) for 'Asia' continent.",
+        "Verify that `ContinentRepository.findPopulationInContinentFiltered()` correctly calculates and returns the population statistics (continent name, total population, city population, city population percentage, rural population, rural population percentage) for 'Europe' continent."
+      ],
+      "activities": [
+        "Load test data from `/test-data.sql`.",
+        "Inject `ContinentRepository` instance.",
+        "Invoke `findPopulationInContinentFiltered()` method on `continentRepository`.",
+        "Assert that the returned list of `Continent` objects is not null.",
+        "Assert that the size of the returned list is 3.",
+        "Retrieve the first `Continent` object from the list.",
+        "Assert that the continent name of the first `Continent` object is 'Asia'.",
+        "Assert that the total population of the first `Continent` object is 5,400,000,000.",
+        "Assert that the city population of the first `Continent` object is 93,000,000.",
+        "Assert that the city population percentage of the first `Continent` object is '66.67%'.",
+        "Assert that the rural population of the first `Continent` object is 900,000,000.",
+        "Assert that the rural population percentage of the first `Continent` object is '33.33%'.",
+        "Retrieve the second `Continent` object from the list.",
+        "Assert that the continent name of the second `Continent` object is 'Europe'.",
+        "Assert that the total population of the second `Continent` object is 800,000,000.",
+        "Assert that the city population of the second `Continent` object is 500,000,000.",
+        "Assert that the city population percentage of the second `Continent` object is '62.50%'.",
+        "Assert that the rural population of the second `Continent` object is 300,000,000.",
+        "Assert that the rural population percentage of the second `Continent` object is '37.50%'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ContinentRepository\", \"Continent\"], \"goals\": [\"Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a list of `Continent` objects with the expected number of entries.\", \"Verify that `ContinentRepository.findPopulationInContinentFiltered()` correctly calculates and returns the population statistics (continent name, total population, city population, city population percentage, rural population, rural population percentage) for 'Asia' continent.\", \"Verify that `ContinentRepository.findPopulationInContinentFiltered()` correctly calculates and returns the population statistics (continent name, total population, city population, city population percentage, rural population, rural population percentage) for 'Europe' continent.\"], \"activities\": [\"Load test data from `/test-data.sql`.\", \"Inject `ContinentRepository` instance.\", \"Invoke `findPopulationInContinentFiltered()` method on `continentRepository`.\", \"Assert that the returned list of `Continent` objects is not null.\", \"Assert that the size of the returned list is 3.\", \"Retrieve the first `Continent` object from the list.\", \"Assert that the continent name of the first `Continent` object is 'Asia'.\", \"Assert that the total population of the first `Continent` object is 5,400,000,000.\", \"Assert that the city population of the first `Continent` object is 93,000,000.\", \"Assert that the city population percentage of the first `Continent` object is '66.67%'.\", \"Assert that the rural population of the first `Continent` object is 900,000,000.\", \"Assert that the rural population percentage of the first `Continent` object is '33.33%'.\", \"Retrieve the second `Continent` object from the list.\", \"Assert that the continent name of the second `Continent` object is 'Europe'.\", \"Assert that the total population of the second `Continent` object is 800,000,000.\", \"Assert that the city population of the second `Continent` object is 500,000,000.\", \"Assert that the city population percentage of the second `Continent` object is '62.50%'.\", \"Assert that the rural population of the second `Continent` object is 300,000,000.\", \"Assert that the rural population percentage of the second `Continent` object is '37.50%'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1228,
+          "output_tokens": 522,
+          "thinking_tokens": 3494,
+          "seconds": 16.328,
+          "attempts": 1,
+          "wall_seconds": 21.328
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

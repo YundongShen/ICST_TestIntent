@@ -1,0 +1,165 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/paths.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "paths.test_1",
+      "intent": {
+        "objects": [
+          "treeviewString"
+        ],
+        "goals": [
+          "Verify that treeviewString returns 'foo/bar/tree' when invoked with an object containing owner 'foo' and repo 'bar'"
+        ],
+        "activities": [
+          "Invoke treeviewString with owner foo and repo bar",
+          "Assert the returned value is foo/bar/tree"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 276,
+          "output_tokens": 11,
+          "seconds": 1.583,
+          "wall_seconds": 1.589
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 181,
+          "output_tokens": 11,
+          "seconds": 1.564,
+          "wall_seconds": 1.569
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_2",
+      "intent": {
+        "objects": [
+          "fileviewString"
+        ],
+        "goals": [
+          "Verify that fileviewString returns 'foo/bar/blob' when invoked with an object containing owner 'foo' and repo 'bar'"
+        ],
+        "activities": [
+          "Invoke fileviewString with owner 'foo' and repo 'bar'",
+          "Assert the return value equals 'foo/bar/blob'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 283,
+          "output_tokens": 11,
+          "seconds": 1.571,
+          "wall_seconds": 1.576
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 187,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.562
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_3",
+      "intent": {
+        "objects": [
+          "pullTreeviewString"
+        ],
+        "goals": [
+          "Verify that pullTreeviewString returns 'foo/bar/pull/123/tree' when invoked with owner 'foo', repo 'bar', and pullId '123'"
+        ],
+        "activities": [
+          "Invoke pullTreeviewString with owner 'foo', repo 'bar', and pullId '123'",
+          "Assert the returned value equals 'foo/bar/pull/123/tree'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 331,
+          "output_tokens": 11,
+          "seconds": 1.591,
+          "wall_seconds": 1.597
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 213,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.57
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_4",
+      "intent": {
+        "objects": [
+          "pullFileviewString"
+        ],
+        "goals": [
+          "Verify that pullFileviewString returns 'foo/bar/pull/123/blob' when invoked with { owner: 'foo', repo: 'bar', pullId: '123' }"
+        ],
+        "activities": [
+          "Invoke pullFileviewString with arguments owner foo, repo bar, and pullId 123",
+          "Verify the return value is foo/bar/pull/123/blob"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 332,
+          "output_tokens": 11,
+          "seconds": 1.582,
+          "wall_seconds": 1.588
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.573
+        }
+      ]
+    }
+  ]
+}

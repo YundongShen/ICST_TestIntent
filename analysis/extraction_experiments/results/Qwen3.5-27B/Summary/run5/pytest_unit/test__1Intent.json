@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_test__1",
+  "source_file": "Data/Test_Suite/pytest_unit/test__1.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T21:59:25.061438+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "summary": "This test case verifies the `build_url` function within the `myCode` module. It first patches the `BASE_URL` attribute of the module to `'http://localhost/products'`. It then invokes `build_url` with the arguments `minPrice=100`, `maxPrice=500`, and `order='desc'`. The test asserts that the function returns the expected URL string, which combines the patched base URL with the provided query parameters.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the `build_url` function within the `myCode` module. It first patches the `BASE_URL` attribute of the module to `'http://localhost/products'`. It then invokes `build_url` with the arguments `minPrice=100`, `maxPrice=500`, and `order='desc'`. The test asserts that the function returns the expected URL string, which combines the patched base URL with the provided query parameters."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 171,
+          "output_tokens": 898,
+          "seconds": 87.507,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`test_build_url`) from a file (`test__1.py`), along with its imports (`import mockdemo.myCode as myCode`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   `import mockdemo.myCode as myCode`: Imports a module named `myCode` from `mockdemo`.\n    *   `def test_build_url(mocker):`: Defines a test function named `test_build_url` that uses a `mocker` fixture (likely from `pytest-mock`).\n    *   `mocker.patch.object(myCode, 'BASE_URL', 'http://localhost/products')`: Patches the `BASE_URL` attribute of the `myCode` module to the string `'http://localhost/products'`.\n    *   `actual = myCode.build_url(minPrice=100, maxPrice=500, order='desc')`: Calls the function `build_url` from `myCode` with specific keyword arguments (`minPrice=100`, `maxPrice=500`, `order='desc'`). Stores the result in `actual`.\n    *   `expected = 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'`: Defines the expected output string.\n    *   `assert expected == actual`: Asserts that the actual output matches the expected output.\n\n3.  **Draft the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Key actions:*\n        1.  Patches `BASE_URL` in `myCode`.\n        2.  Calls `build_url` with specific parameters.\n        3.  Checks if the returned URL matches the expected string.\n    *   *Draft 1:* This test patches the BASE_URL in myCode to localhost. Then it calls build_url with minPrice 100, maxPrice 500, and order desc. It asserts that the result is the expected URL string with those query parameters.\n    *   *Refinement:* Make it flow better and ensure accuracy based *only* on the code.\n    *   *Draft 2:* The test verifies the `build_url` function from the `myCode` module. It mocks the `BASE_URL` attribute to `'http://localhost/products'`. It then calls `build_url` with `minPrice` set to 100, `maxPrice` set to 500, and `order` set to 'desc'. Finally, it asserts that the returned string matches the expected URL containing the base URL and the provided query parameters.\n\n4.  **Review against Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test case verifies the `build_url` function within the `myCode` module. It first patches the `BASE_URL` attribute of the module to `'http://localhost/products'`. It then invokes `build_url` with the arguments `minPrice=100`, `maxPrice=500`, and `order='desc'`. The test asserts that the function returns the expected URL string, which combines the patched base URL with the provided query parameters.\n\n6.  **Final Output Generation** (matching the polished version).",
+          "thinking_finished": true,
+          "wall_seconds": 87.52
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "summary": "This test verifies the `get_meaning_of_life` function within the `mockdemo.myCode` module. It patches the `calculate_meaning_of_life` function in the same module to return the string 'wibble'. The test asserts that calling `get_meaning_of_life` returns the string 'The meaning of life is wibble'.",
+      "raw_responses": [
+        {
+          "response": "This test verifies the `get_meaning_of_life` function within the `mockdemo.myCode` module. It patches the `calculate_meaning_of_life` function in the same module to return the string 'wibble'. The test asserts that calling `get_meaning_of_life` returns the string 'The meaning of life is wibble'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 156,
+          "output_tokens": 997,
+          "seconds": 96.909,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`test__1.py`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   Import: `import mockdemo.myCode as myCode`\n    *   Test Function: `test_get_meaning_of_life(mocker)`\n    *   Mocking: `mocker.patch('mockdemo.myCode.calculate_meaning_of_life', lambda: 'wibble')`\n        *   This patches the function `calculate_meaning_of_life` within the `mockdemo.myCode` module.\n        *   It replaces the function with a lambda that returns the string `'wibble'`.\n    *   Execution: `actual = myCode.get_meaning_of_life()`\n        *   Calls `get_meaning_of_life` from the imported module.\n    *   Assertion: `assert expected == actual` where `expected = 'The meaning of life is wibble'`\n        *   Checks if the return value of `get_meaning_of_life` matches the string `'The meaning of life is wibble'`.\n\n3.  **Synthesize the Summary:**\n    *   What is being tested? The function `get_meaning_of_life` in the `mockdemo.myCode` module.\n    *   What is the setup? The function `calculate_meaning_of_life` in the same module is mocked to return `'wibble'`.\n    *   What is the expected outcome? The `get_meaning_of_life` function should return the string `'The meaning of life is wibble'`.\n    *   Combine into a coherent sentence or two.\n\n4.  **Drafting the Summary:**\n    *   *Draft 1:* This test checks `myCode.get_meaning_of_life`. It mocks `calculate_meaning_of_life` to return 'wibble'. It expects `get_meaning_of_life` to return 'The meaning of life is wibble'.\n    *   *Draft 2 (More natural):* The test verifies the behavior of the `get_meaning_of_life` function in the `mockdemo.myCode` module. It patches the `calculate_meaning_of_life` function to return the string 'wibble' and asserts that `get_meaning_of_life` returns the formatted string 'The meaning of life is wibble'.\n    *   *Refining for constraints:* Ensure no invented behavior (e.g., don't say it formats it, just say it returns that string based on the mock). Ensure no emoji.\n\n5.  **Final Polish:**\n    This test case verifies the `get_meaning_of_life` function from the `mockdemo.myCode` module. It mocks the `calculate_meaning_of_life` function within the same module to return the string 'wibble'. The test then asserts that calling `get_meaning_of_life` results in the string 'The meaning of life is wibble'.\n\n6.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what test shows? Yes.\n    *   No invented behavior? Yes (didn't assume how `get_meaning_of_life` works internally, just what it returns given the mock).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (Selecting the polished version).\n\n    *Wait, one small check:* The import is `import mockdemo.myCode as myCode`. The patch target is `'mockdemo.myCode.calculate_meaning_of_life'`. The call is `myCode.get_meaning_of_life()`.\n    So the summary should reflect that `calculate_meaning_of_life` is mocked, and `get_meaning_of_life` is called.\n\n    *Revised Draft:*\n    This test verifies the `get_meaning_of_life` function within the `mockdemo.myCode` module. It patches the `calculate_meaning_of_life` function in the same module to return the string 'wibble'. The test asserts that `get_meaning_of_life` returns the string 'The meaning of life is wibble'.\n\n    Looks good.cw",
+          "thinking_finished": true,
+          "wall_seconds": 96.917
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "summary": "This test case validates the `get_product` function from the `mockdemo.myCode` module. It configures a mock for the `DataLoader.load_product` method to return the string 'wibble'. The test executes `get_product` and asserts that the actual output matches the expected string 'Product is wibble'.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the `get_product` function from the `mockdemo.myCode` module. It configures a mock for the `DataLoader.load_product` method to return the string 'wibble'. The test executes `get_product` and asserts that the actual output matches the expected string 'Product is wibble'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 147,
+          "output_tokens": 993,
+          "seconds": 96.7,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case (`test__1.py`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Import:** `import mockdemo.myCode as myCode` (Imports the module under test).\n    *   **Function Name:** `test_get_product` (Indicates the function being tested is likely `get_product`).\n    *   **Fixture/Dependency:** `mocker` (Likely from `pytest-mock`).\n    *   **Mocking:** `mocker.patch('mockdemo.myCode.DataLoader.load_product', lambda self: 'wibble')`\n        *   It patches the `load_product` method of the `DataLoader` class within `mockdemo.myCode`.\n        *   The mocked method returns the string `'wibble'`.\n    *   **Execution:** `actual = myCode.get_product()`\n        *   Calls the `get_product` function from the `myCode` module.\n    *   **Assertion:** `assert expected == actual` where `expected = 'Product is wibble'`.\n        *   Checks if the result of `get_product()` equals `'Product is wibble'`.\n\n3.  **Synthesize the Summary:**\n    *   *What is being tested?* The `get_product` function in the `mockdemo.myCode` module.\n    *   *What is the setup?* The `DataLoader.load_product` method is mocked to return `'wibble'`.\n    *   *What is the expected outcome?* The `get_product` function should return the string `'Product is wibble'`.\n    *   *What is the verification?* An assertion checks that the actual return value matches the expected string.\n\n4.  **Drafting the Summary (Internal Draft 1):**\n    This test checks the get_product function. It mocks DataLoader.load_product to return 'wibble'. Then it calls myCode.get_product(). It expects the result to be 'Product is wibble'. It asserts they are equal.\n\n5.  **Refining for Natural Language and Constraints (Internal Draft 2):**\n    The test verifies the behavior of the `get_product` function within the `mockdemo.myCode` module. It mocks the `DataLoader.load_product` method to return the string 'wibble'. After calling `get_product`, the test asserts that the returned value matches the expected string 'Product is wibble'.\n\n6.  **Final Polish (Checking constraints):**\n    *   English? Yes.\n    *   No emoji? Yes.\n    *   Only what the test shows? Yes (doesn't assume *why* it returns 'Product is wibble', just that it does).\n    *   Accurate? Yes.\n\n7.  **Final Output Generation:** (Matches Draft 2 closely).\n    \"This test verifies the get_product function in the mockdemo.myCode module. It mocks the DataLoader.load_product method to return the string 'wibble'. The test then calls get_product and asserts that the returned value equals 'Product is wibble'.\"\n\n    *Self-Correction on \"mockdemo.myCode module\":* The import is `import mockdemo.myCode as myCode`. So referring to it as the `myCode` module or `mockdemo.myCode` is accurate.\n    *Self-Correction on \"DataLoader\":* The patch path is `'mockdemo.myCode.DataLoader.load_product'`.\n    *Self-Correction on Logic:* The test confirms that when `load_product` returns 'wibble', `get_product` formats it into 'Product is wibble'.\n\n    *Revised Draft:*\n    This test case validates the `get_product` function from the `mockdemo.myCode` module. It configures a mock for the `DataLoader.load_product` method to return the string 'wibble'. The test executes `get_product` and asserts that the actual output matches the expected string 'Product is wibble'.\n\n8.  **Final Review:** Looks good. Adheres to all constraints.cw",
+          "thinking_finished": true,
+          "wall_seconds": 96.713
+        }
+      ]
+    }
+  ],
+  "run": 5,
+  "seed": 5,
+  "task": "summary"
+}

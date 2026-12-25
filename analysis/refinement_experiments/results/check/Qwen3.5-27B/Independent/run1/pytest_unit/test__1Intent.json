@@ -1,0 +1,129 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "intent": {
+        "objects": [
+          "myCode.build_url"
+        ],
+        "goals": [
+          "Verify that myCode.build_url returns the expected URL string constructed from the patched BASE_URL and input parameters minPrice, maxPrice, and order."
+        ],
+        "activities": [
+          "Patch myCode attribute BASE_URL to 'http://localhost/products'",
+          "Call myCode.build_url with minPrice=100, maxPrice=500, order='desc'",
+          "Assert actual output equals 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 339,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.576
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 233,
+          "output_tokens": 15,
+          "seconds": 1.927,
+          "wall_seconds": 1.932
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "intent": {
+        "objects": [
+          "myCode.get_meaning_of_life"
+        ],
+        "goals": [
+          "Verify that myCode.get_meaning_of_life returns 'The meaning of life is wibble' when calculate_meaning_of_life returns 'wibble'"
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.calculate_meaning_of_life to return 'wibble'",
+          "Call myCode.get_meaning_of_life() and capture the result",
+          "Assert the result equals 'The meaning of life is wibble'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 306,
+          "output_tokens": 11,
+          "seconds": 1.563,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 215,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.552
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "intent": {
+        "objects": [
+          "myCode.get_product"
+        ],
+        "goals": [
+          "Verify that myCode.get_product returns 'Product is wibble' when mockdemo.myCode.DataLoader.load_product returns 'wibble'"
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+          "Call myCode.get_product and assign result to actual",
+          "Assert actual equals 'Product is wibble'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 283,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 201,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.55
+        }
+      ]
+    }
+  ]
+}

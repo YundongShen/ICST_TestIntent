@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_locustfile_2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_2.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:18:19.669752+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_2",
+      "objects": [
+        "/",
+        "random page"
+      ],
+      "goals": [
+        "Verify that the GET request to the \"/\" path returns a response body equal to \"Hello, World!\".",
+        "Verify that the GET request to the \"/\" path completes within 0.5 seconds.",
+        "Verify that a GET request to a random page receives a successful HTTP status code (2xx)."
+      ],
+      "activities": [
+        "Make a GET request to the root path \"/\".",
+        "Observe and record the HTTP status code of the response to \"/\".",
+        "Observe and record the response body of the request to \"/\".",
+        "Inspect if the response body from \"/\" is not equal to \"Hello, World!\".",
+        "Record a failure if the response body from \"/\" is not equal to \"Hello, World!\".",
+        "Inspect if the request duration for \"/\" exceeds 0.5 seconds.",
+        "Record a failure if the request duration for \"/\" exceeds 0.5 seconds.",
+        "Make a GET request to a randomly chosen page path with default headers."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"random page\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the GET request to the \\\"/\\\" path returns a response body equal to \\\"Hello, World!\\\".\", \"Verify that the GET request to the \\\"/\\\" path completes within 0.5 seconds.\", \"Verify that a GET request to a random page receives a successful HTTP status code (2xx).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Make a GET request to the root path \\\"/\\\".\", \"Observe and record the HTTP status code of the response to \\\"/\\\".\", \"Observe and record the response body of the request to \\\"/\\\".\", \"Inspect if the response body from \\\"/\\\" is not equal to \\\"Hello, World!\\\".\", \"Record a failure if the response body from \\\"/\\\" is not equal to \\\"Hello, World!\\\".\", \"Inspect if the request duration for \\\"/\\\" exceeds 0.5 seconds.\", \"Record a failure if the request duration for \\\"/\\\" exceeds 0.5 seconds.\", \"Make a GET request to a randomly chosen page path with default headers.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 560,
+          "output_tokens": 9,
+          "thinking_tokens": 2423,
+          "seconds": 11.272,
+          "attempts": 1,
+          "wall_seconds": 16.272
+        },
+        {
+          "input_tokens": 536,
+          "output_tokens": 69,
+          "thinking_tokens": 3867,
+          "seconds": 19.288,
+          "attempts": 1,
+          "wall_seconds": 24.288
+        },
+        {
+          "input_tokens": 602,
+          "output_tokens": 143,
+          "thinking_tokens": 647,
+          "seconds": 6.024,
+          "attempts": 1,
+          "wall_seconds": 11.024
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

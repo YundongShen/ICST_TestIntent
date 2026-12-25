@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_vlSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:09:52.069584+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "objects": [
+        "vlSpecEditor"
+      ],
+      "goals": [
+        "Verify that the vlSpecEditor directive displays the source code by rendering the cleanSpec and shorthand values from the Spec service in the corresponding elements."
+      ],
+      "activities": [
+        "Load the 'polestar' module",
+        "Provide the 'vl' constant and a mock 'uiZeroclipDirective' factory",
+        "Provide a mock 'Spec' value containing a chart object with an empty 'cleanSpec' and a 'point.' 'shorthand'",
+        "Create a new scope from the root scope",
+        "Create and compile a '<vl-spec-editor></vl-spec-editor>' element with the scope",
+        "Trigger a digest cycle on the scope",
+        "Assert that the value of the '.vlspec' element is '{}'",
+        "Assert that the value of the '.shorthand' element is 'point.'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vlSpecEditor\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the vlSpecEditor directive displays the source code by rendering the cleanSpec and shorthand values from the Spec service in the corresponding elements.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the 'polestar' module\",\n    \"Provide the 'vl' constant and a mock 'uiZeroclipDirective' factory\",\n    \"Provide a mock 'Spec' value containing a chart object with an empty 'cleanSpec' and a 'point.' 'shorthand'\",\n    \"Create a new scope from the root scope\",\n    \"Create and compile a '<vl-spec-editor></vl-spec-editor>' element with the scope\",\n    \"Trigger a digest cycle on the scope\",\n    \"Assert that the value of the '.vlspec' element is '{}'\",\n    \"Assert that the value of the '.shorthand' element is 'point.'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 598,
+          "output_tokens": 8,
+          "thinking_tokens": 516,
+          "seconds": 6.789,
+          "attempts": 1,
+          "wall_seconds": 11.789
+        },
+        {
+          "input_tokens": 560,
+          "output_tokens": 43,
+          "thinking_tokens": 356,
+          "seconds": 5.5,
+          "attempts": 1,
+          "wall_seconds": 10.5
+        },
+        {
+          "input_tokens": 552,
+          "output_tokens": 159,
+          "thinking_tokens": 861,
+          "seconds": 11.689,
+          "attempts": 1,
+          "wall_seconds": 16.689
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

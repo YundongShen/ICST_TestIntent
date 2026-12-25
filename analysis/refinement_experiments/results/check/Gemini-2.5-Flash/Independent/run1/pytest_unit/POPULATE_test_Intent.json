@@ -1,0 +1,151 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE",
+          "Vector",
+          "res.x",
+          "res.y"
+        ],
+        "goals": [
+          "Verify that the 'x' component of the output Vector from POPULATE.POPULATE matches the 'v' component of the input Vector when the distribution is 'uniform', lower_bound is 0, and upper_bound is 1.",
+          "Verify that all values in the 'y' component of the output Vector from POPULATE.POPULATE are strictly less than 1 when the distribution is 'uniform', lower_bound is 0, and upper_bound is 1.",
+          "Verify that all values in the 'y' component of the output Vector from POPULATE.POPULATE are strictly greater than 0 when the distribution is 'uniform', lower_bound is 0, and upper_bound is 1."
+        ],
+        "activities": [
+          "Create a Vector object 'x' with a NumPy array 'v' containing values from 0 to 98 with a step of 2.",
+          "Call the POPULATE function with 'x' as the default input, 'uniform' distribution, a lower bound of 0, and an upper bound of 1.",
+          "Assert that all values in the 'x' component of the result are equal to all values in the 'v' component of the input 'x'.",
+          "Assert that all values in the 'y' component of the result are less than 1.",
+          "Assert that all values in the 'y' component of the result are greater than 0."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 551,
+          "output_tokens": 17,
+          "seconds": 2.216,
+          "wall_seconds": 2.224
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 428,
+          "output_tokens": 15,
+          "seconds": 1.987,
+          "wall_seconds": 1.993
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE",
+          "res.x",
+          "res.y"
+        ],
+        "goals": [
+          "Verify that the POPULATE function preserves the input x vector in the output res.x when generating a normal distribution.",
+          "Verify that the POPULATE function generates a y vector with the same shape as the input x vector when generating a normal distribution.",
+          "Verify that the POPULATE function generates y values from a normal distribution with a mean close to 0 when normal_mean is set to 0.",
+          "Verify that the POPULATE function generates y values from a normal distribution with a standard deviation close to 1 when normal_standard_deviation is set to 1."
+        ],
+        "activities": [
+          "Create a Vector object 'x' containing a sequence of numbers from 0 to 99999.",
+          "Call the POPULATE function with 'x' as the default input, specifying a 'normal' distribution with a mean of 0 and a standard deviation of 1.",
+          "Assert that the 'x' component of the result 'res' is identical to the input vector 'x.v'.",
+          "Assert that the shape of the 'y' component of the result 'res' matches the shape of the input vector 'x.v'.",
+          "Assert that the absolute mean of the 'y' component of the result 'res' is less than 0.01.",
+          "Assert that the absolute difference between the standard deviation of the 'y' component of the result 'res' and 1 is less than 0.01."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 595,
+          "output_tokens": 17,
+          "seconds": 2.254,
+          "wall_seconds": 2.261
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 430,
+          "output_tokens": 11,
+          "seconds": 1.584,
+          "wall_seconds": 1.594
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE",
+          "res.x",
+          "res.y"
+        ],
+        "goals": [
+          "Verify that the POPULATE function, when generating a 'poisson' distribution, preserves the input `x` values in the output `res.x`.",
+          "Verify that the POPULATE function, when generating a 'poisson' distribution, produces an output `res.y` with the same shape as the input `x` vector.",
+          "Verify that the POPULATE function, when generating a 'poisson' distribution with `poisson_events=1`, produces an output `res.y` whose mean is approximately 1."
+        ],
+        "activities": [
+          "Import the POPULATE module.",
+          "Initialize a Vector object 'x' with a NumPy array containing values from 0 to 99999.",
+          "Execute the POPULATE function with the initialized Vector 'x' as default, 'poisson' distribution, and 1 poisson event, storing the result in 'res'.",
+          "Verify that the 'x' component of the result 'res' is identical to the input vector's values 'x.v'.",
+          "Verify that the shape of the 'y' component of the result 'res' matches the shape of the input vector's values 'x.v'.",
+          "Verify that the absolute difference between the mean of the 'y' component of the result 'res' and 1 is less than 0.015."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 539,
+          "output_tokens": 17,
+          "seconds": 2.215,
+          "wall_seconds": 2.221
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 411,
+          "output_tokens": 15,
+          "seconds": 1.986,
+          "wall_seconds": 1.992
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_test__5",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__5.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:58:29.335545+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "objects": [
+        "CustomerManager",
+        "CustomerManager.add_customer"
+      ],
+      "goals": [
+        "Verify that CustomerManager.add_customer returns a dictionary containing the keys 'name', 'email', 'age', 'country', and 'id' when a customer is added."
+      ],
+      "activities": [
+        "Instantiate a CustomerManager object.",
+        "Call the `add_customer` method of the CustomerManager object with name 'John Doe', email 'john@example.com', age 30, and country 'USA', storing the returned dictionary.",
+        "Verify that the dictionary returned by `add_customer` contains the key 'name'.",
+        "Verify that the dictionary returned by `add_customer` contains the key 'email'.",
+        "Verify that the dictionary returned by `add_customer` contains the key 'age'.",
+        "Verify that the dictionary returned by `add_customer` contains the key 'country'.",
+        "Verify that the dictionary returned by `add_customer` contains the key 'id'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"CustomerManager\", \"CustomerManager.add_customer\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that CustomerManager.add_customer returns a dictionary containing the keys 'name', 'email', 'age', 'country', and 'id' when a customer is added.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Instantiate a CustomerManager object.\", \"Call the `add_customer` method of the CustomerManager object with name 'John Doe', email 'john@example.com', age 30, and country 'USA', storing the returned dictionary.\", \"Verify that the dictionary returned by `add_customer` contains the key 'name'.\", \"Verify that the dictionary returned by `add_customer` contains the key 'email'.\", \"Verify that the dictionary returned by `add_customer` contains the key 'age'.\", \"Verify that the dictionary returned by `add_customer` contains the key 'country'.\", \"Verify that the dictionary returned by `add_customer` contains the key 'id'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 14,
+          "thinking_tokens": 707,
+          "seconds": 5.072,
+          "attempts": 1,
+          "wall_seconds": 10.072
+        },
+        {
+          "input_tokens": 601,
+          "output_tokens": 41,
+          "thinking_tokens": 704,
+          "seconds": 4.649,
+          "attempts": 1,
+          "wall_seconds": 9.649
+        },
+        {
+          "input_tokens": 638,
+          "output_tokens": 149,
+          "thinking_tokens": 1007,
+          "seconds": 6.534,
+          "attempts": 1,
+          "wall_seconds": 11.535
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,59 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/boot.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "intent": {
+        "objects": [
+          "Virtual Machine",
+          "bootloader prompt",
+          "kernel",
+          "systemd",
+          "login prompt"
+        ],
+        "goals": [
+          "Verify the bootloader prompt appears in 30 seconds at most",
+          "Verify the kernel is loaded in 60 seconds at most",
+          "Verify systemd is running",
+          "Verify a login prompt appears in 480 seconds at most"
+        ],
+        "activities": [
+          "Download a VM from the specified URL",
+          "Turn on the VM",
+          "Verify the bootloader prompt appears in 30 seconds at most",
+          "Verify the kernel is loaded in 60 seconds at most",
+          "Verify systemd is running",
+          "Verify a login prompt appears in 480 seconds at most"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 508,
+          "output_tokens": 17,
+          "seconds": 2.213,
+          "wall_seconds": 2.22
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 260,
+          "output_tokens": 15,
+          "seconds": 1.926,
+          "wall_seconds": 1.934
+        }
+      ]
+    }
+  ]
+}

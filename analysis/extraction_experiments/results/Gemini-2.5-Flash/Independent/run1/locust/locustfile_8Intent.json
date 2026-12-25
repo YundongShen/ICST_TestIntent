@@ -1,0 +1,77 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:24:09.120302+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "objects": [
+        "/",
+        "/login/",
+        "/nosotros/",
+        "/apunte/{apunte_id}/",
+        "/perfil/{usuario_id}/"
+      ],
+      "goals": [
+        "Verify the accessibility of the web application's home page (`/`).",
+        "Verify the accessibility of the web application's login page (`/login/`).",
+        "Verify the accessibility of the web application's 'About Us' page (`/nosotros/`).",
+        "Verify the accessibility of individual note pages (`/apunte/{id}/`) for a range of IDs (1-10).",
+        "Verify the accessibility of individual user profile pages (`/perfil/{id}/`) for a range of IDs (1-10)."
+      ],
+      "activities": [
+        "Perform a GET request to the root path '/'.",
+        "Perform a GET request to the '/login/' path.",
+        "Perform a GET request to the '/nosotros/' path.",
+        "Generate a random integer ID between 1 and 10 for an apunte.",
+        "Perform a GET request to the '/apunte/{apunte_id}/' path using the generated apunte_id.",
+        "Generate a random integer ID between 1 and 10 for a usuario.",
+        "Perform a GET request to the '/perfil/{usuario_id}/' path using the generated usuario_id."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"/login/\", \"/nosotros/\", \"/apunte/{apunte_id}/\", \"/perfil/{usuario_id}/\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the accessibility of the web application's home page (`/`).\", \"Verify the accessibility of the web application's login page (`/login/`).\", \"Verify the accessibility of the web application's 'About Us' page (`/nosotros/`).\", \"Verify the accessibility of individual note pages (`/apunte/{id}/`) for a range of IDs (1-10).\", \"Verify the accessibility of individual user profile pages (`/perfil/{id}/`) for a range of IDs (1-10).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Perform a GET request to the root path '/'.\", \"Perform a GET request to the '/login/' path.\", \"Perform a GET request to the '/nosotros/' path.\", \"Generate a random integer ID between 1 and 10 for an apunte.\", \"Perform a GET request to the '/apunte/{apunte_id}/' path using the generated apunte_id.\", \"Generate a random integer ID between 1 and 10 for a usuario.\", \"Perform a GET request to the '/perfil/{usuario_id}/' path using the generated usuario_id.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 531,
+          "output_tokens": 31,
+          "thinking_tokens": 870,
+          "seconds": 5.808,
+          "attempts": 1,
+          "wall_seconds": 10.808
+        },
+        {
+          "input_tokens": 493,
+          "output_tokens": 116,
+          "thinking_tokens": 1458,
+          "seconds": 8.326,
+          "attempts": 1,
+          "wall_seconds": 13.326
+        },
+        {
+          "input_tokens": 485,
+          "output_tokens": 125,
+          "thinking_tokens": 1317,
+          "seconds": 6.828,
+          "attempts": 1,
+          "wall_seconds": 11.828
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

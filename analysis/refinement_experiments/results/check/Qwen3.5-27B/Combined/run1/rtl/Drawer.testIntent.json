@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "intent": {
+        "objects": [
+          "Drawer"
+        ],
+        "goals": [
+          "Verify Drawer is hidden initially",
+          "Verify Drawer is visible after clicking toggle button",
+          "Verify Drawer is hidden after clicking toggle button again"
+        ],
+        "activities": [
+          "Render DrawerTest component",
+          "Query toggle button element",
+          "Query Drawer dialog element",
+          "Assert Drawer has class -translate-x-full",
+          "Click toggle button",
+          "Assert Drawer has class transform-none",
+          "Click toggle button",
+          "Assert Drawer has class -translate-x-full"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 645,
+          "output_tokens": 11,
+          "seconds": 1.647,
+          "wall_seconds": 1.654
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.529
+        }
+      ]
+    }
+  ]
+}

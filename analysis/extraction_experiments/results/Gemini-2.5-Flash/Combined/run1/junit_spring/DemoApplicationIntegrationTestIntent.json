@@ -1,0 +1,47 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:30:22.179296+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "objects": [
+        "DemoApplication",
+        "root web endpoint (/)"
+      ],
+      "goals": [
+        "Verify that the DemoApplication (Spring Boot application context) loads successfully.",
+        "Verify that the DemoApplication's root endpoint (/) returns the string \"Hello world\" when accessed via HTTP GET."
+      ],
+      "activities": [
+        "Start the DemoApplication in a random port web environment.",
+        "Obtain the dynamically assigned local server port.",
+        "Make an HTTP GET request to the root endpoint (/) of the running application.",
+        "Store the response body from the GET request.",
+        "Assert that the stored response body is equal to \"Hello world\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DemoApplication\", \"root web endpoint (/)\"], \"goals\": [\"Verify that the DemoApplication (Spring Boot application context) loads successfully.\", \"Verify that the DemoApplication's root endpoint (/) returns the string \\\"Hello world\\\" when accessed via HTTP GET.\"], \"activities\": [\"Start the DemoApplication in a random port web environment.\", \"Obtain the dynamically assigned local server port.\", \"Make an HTTP GET request to the root endpoint (/) of the running application.\", \"Store the response body from the GET request.\", \"Assert that the stored response body is equal to \\\"Hello world\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 807,
+          "output_tokens": 125,
+          "thinking_tokens": 1327,
+          "seconds": 7.634,
+          "attempts": 1,
+          "wall_seconds": 12.634
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

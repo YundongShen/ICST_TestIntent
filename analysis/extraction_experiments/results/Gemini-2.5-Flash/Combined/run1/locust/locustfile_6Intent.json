@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_locustfile_6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_6.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T20:38:12.523341+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_6",
+      "objects": [
+        "Web application homepage endpoint (`/`)",
+        "Web application wallet dashboard endpoint (`/{wallet_address}`)",
+        "System's miner wallet addresses data",
+        "System's miner payment statistics data",
+        "System's latest worker samples data",
+        "System's total hash data"
+      ],
+      "goals": [
+        "Ensure the web application's homepage endpoint (`/`) is accessible.",
+        "Ensure the web application's wallet dashboard endpoint (`/{wallet_address}`) returns an HTTP 200 OK status code.",
+        "Ensure the system can provide miner wallet addresses.",
+        "Ensure the system can provide miner payment statistics.",
+        "Ensure the system can provide latest worker samples.",
+        "Ensure the system can provide total hash data."
+      ],
+      "activities": [
+        "Initialize `SigmaWalletReader` with configuration.",
+        "Retrieve miner wallet addresses using `SigmaWalletReader.get_miner_ls`.",
+        "Send HTTP GET request to the web application's homepage (`/`).",
+        "Randomly select a wallet address.",
+        "Send HTTP GET request to the web application's wallet dashboard for the selected wallet address (`/{wallet_address}`).",
+        "Update `SigmaWalletReader` data using `SigmaWalletReader.update_data`.",
+        "Retrieve miner payment statistics for the selected wallet address using `SigmaWalletReader.get_miner_payment_stats`.",
+        "Retrieve latest worker samples using `SigmaWalletReader.get_latest_worker_samples`.",
+        "Retrieve total hash data using `SigmaWalletReader.get_total_hash_data`.",
+        "Check if the HTTP response status code for the wallet dashboard is not 200.",
+        "Log a failure message if the wallet dashboard response status code is not 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"Web application homepage endpoint (`/`)\", \"Web application wallet dashboard endpoint (`/{wallet_address}`)\", \"System's miner wallet addresses data\", \"System's miner payment statistics data\", \"System's latest worker samples data\", \"System's total hash data\"], \"goals\": [\"Ensure the web application's homepage endpoint (`/`) is accessible.\", \"Ensure the web application's wallet dashboard endpoint (`/{wallet_address}`) returns an HTTP 200 OK status code.\", \"Ensure the system can provide miner wallet addresses.\", \"Ensure the system can provide miner payment statistics.\", \"Ensure the system can provide latest worker samples.\", \"Ensure the system can provide total hash data.\"], \"activities\": [\"Initialize `SigmaWalletReader` with configuration.\", \"Retrieve miner wallet addresses using `SigmaWalletReader.get_miner_ls`.\", \"Send HTTP GET request to the web application's homepage (`/`).\", \"Randomly select a wallet address.\", \"Send HTTP GET request to the web application's wallet dashboard for the selected wallet address (`/{wallet_address}`).\", \"Update `SigmaWalletReader` data using `SigmaWalletReader.update_data`.\", \"Retrieve miner payment statistics for the selected wallet address using `SigmaWalletReader.get_miner_payment_stats`.\", \"Retrieve latest worker samples using `SigmaWalletReader.get_latest_worker_samples`.\", \"Retrieve total hash data using `SigmaWalletReader.get_total_hash_data`.\", \"Check if the HTTP response status code for the wallet dashboard is not 200.\", \"Log a failure message if the wallet dashboard response status code is not 200.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 989,
+          "output_tokens": 353,
+          "thinking_tokens": 3947,
+          "seconds": 17.796,
+          "attempts": 1,
+          "wall_seconds": 22.797
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

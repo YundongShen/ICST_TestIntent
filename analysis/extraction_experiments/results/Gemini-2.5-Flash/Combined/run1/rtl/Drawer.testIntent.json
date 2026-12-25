@@ -1,0 +1,50 @@
+{
+  "test_case_id": "tc_Drawer.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Drawer.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T20:55:58.517779+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "objects": [
+        "Drawer component"
+      ],
+      "goals": [
+        "Verify that the Drawer component is initially hidden.",
+        "Verify that clicking an external toggle button shows the Drawer component.",
+        "Verify that clicking an external toggle button hides the Drawer component."
+      ],
+      "activities": [
+        "Render the DrawerTest component.",
+        "Locate the toggle button element.",
+        "Locate the Drawer dialog element.",
+        "Assert that the Drawer dialog has the '-translate-x-full' CSS class.",
+        "Simulate a click on the toggle button.",
+        "Assert that the Drawer dialog has the 'transform-none' CSS class.",
+        "Simulate another click on the toggle button.",
+        "Assert that the Drawer dialog has the '-translate-x-full' CSS class."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Drawer component\"], \"goals\": [\"Verify that the Drawer component is initially hidden.\", \"Verify that clicking an external toggle button shows the Drawer component.\", \"Verify that clicking an external toggle button hides the Drawer component.\"], \"activities\": [\"Render the DrawerTest component.\", \"Locate the toggle button element.\", \"Locate the Drawer dialog element.\", \"Assert that the Drawer dialog has the '-translate-x-full' CSS class.\", \"Simulate a click on the toggle button.\", \"Assert that the Drawer dialog has the 'transform-none' CSS class.\", \"Simulate another click on the toggle button.\", \"Assert that the Drawer dialog has the '-translate-x-full' CSS class.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1037,
+          "output_tokens": 145,
+          "thinking_tokens": 1948,
+          "seconds": 11.776,
+          "attempts": 1,
+          "wall_seconds": 16.776
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

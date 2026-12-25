@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/basic.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "intent": {
+        "objects": [
+          "App"
+        ],
+        "goals": [
+          "Verify that the App component initially displays no list items and shows a 'no items yet' message.",
+          "Verify that clicking the 'Add Item' button adds a new item to the list and removes the 'no items yet' message."
+        ],
+        "activities": [
+          "Render the App component",
+          "Verify that there are 0 list items",
+          "Verify that the 'no items yet' message is visible",
+          "Click the 'Add Item' button",
+          "Verify that there is 1 list item",
+          "Verify that the text content of the first list item is 'Item 1'",
+          "Verify that the 'no items yet' message is not in the document"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 523,
+          "output_tokens": 11,
+          "seconds": 1.6,
+          "wall_seconds": 1.607
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 260,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.53
+        }
+      ]
+    }
+  ]
+}

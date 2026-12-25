@@ -1,0 +1,137 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/curl.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "curl_1",
+      "intent": {
+        "objects": [
+          "gauntlt"
+        ],
+        "goals": [
+          "Verify that running gauntlt simple.attack passes with 4 steps (4 passed)"
+        ],
+        "activities": [
+          "Verify an attack named \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify attack files simple.attack, cookies.attack, and verbs.attack exist",
+          "Run the command gauntlt simple.attack",
+          "Verify the execution passes with 4 steps (4 passed)"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 338,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.169
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 213,
+          "output_tokens": 11,
+          "seconds": 1.528,
+          "wall_seconds": 1.533
+        }
+      ]
+    },
+    {
+      "test_case": "curl_2",
+      "intent": {
+        "objects": [
+          "gauntlt",
+          "cookies.attack"
+        ],
+        "goals": [
+          "Verify that the gauntlt tool executes the cookies.attack file successfully and reports 4 steps passed"
+        ],
+        "activities": [
+          "Verify an attack named 'curl' exists",
+          "Copy attack files from the 'examples/curl' folder",
+          "Verify attack files simple.attack, cookies.attack, and verbs.attack exist",
+          "Execute gauntlt with the cookies.attack file",
+          "Assert the execution passes with 4 steps passed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 341,
+          "output_tokens": 11,
+          "seconds": 1.575,
+          "wall_seconds": 1.581
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.526,
+          "wall_seconds": 1.532
+        }
+      ]
+    },
+    {
+      "test_case": "curl_3",
+      "intent": {
+        "objects": [
+          "gauntlt",
+          "verbs.attack"
+        ],
+        "goals": [
+          "Verify that running the gauntlt tool with the verbs.attack file completes successfully with 5 passed scenarios"
+        ],
+        "activities": [
+          "Verify an attack \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify attack files simple.attack, cookies.attack, and verbs.attack exist",
+          "Run command `gauntlt verbs.attack`",
+          "Verify execution passes with output \"5 scenarios (5 passed)\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 350,
+          "output_tokens": 17,
+          "seconds": 2.157,
+          "wall_seconds": 2.162
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 221,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.535
+        }
+      ]
+    }
+  ]
+}

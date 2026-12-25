@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_test__5",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__5.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:02:17.925903+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "objects": [
+        "CustomerManager",
+        "CustomerManager.add_customer"
+      ],
+      "goals": [
+        "The test verifies that the CustomerManager.add_customer method, when invoked with valid customer details, returns a dictionary containing 'name', 'email', 'age', 'country', and 'id' fields."
+      ],
+      "activities": [
+        "Add the 'danelfin_demo' directory to the system path.",
+        "Construct a database file path 'dbtest.json' for TinyDB.",
+        "Initialize a TinyDB database at the constructed path.",
+        "Instantiate a CustomerManager object.",
+        "Call the add_customer method of the CustomerManager with name 'John Doe', email 'john@example.com', age 30, and country 'USA', storing the returned customer information.",
+        "Assert that the returned customer information contains a 'name' field.",
+        "Assert that the returned customer information contains an 'email' field.",
+        "Assert that the returned customer information contains an 'age' field.",
+        "Assert that the returned customer information contains a 'country' field.",
+        "Assert that the returned customer information contains an 'id' field."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"CustomerManager\", \"CustomerManager.add_customer\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the CustomerManager.add_customer method, when invoked with valid customer details, returns a dictionary containing 'name', 'email', 'age', 'country', and 'id' fields.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Add the 'danelfin_demo' directory to the system path.\", \"Construct a database file path 'dbtest.json' for TinyDB.\", \"Initialize a TinyDB database at the constructed path.\", \"Instantiate a CustomerManager object.\", \"Call the add_customer method of the CustomerManager with name 'John Doe', email 'john@example.com', age 30, and country 'USA', storing the returned customer information.\", \"Assert that the returned customer information contains a 'name' field.\", \"Assert that the returned customer information contains an 'email' field.\", \"Assert that the returned customer information contains an 'age' field.\", \"Assert that the returned customer information contains a 'country' field.\", \"Assert that the returned customer information contains an 'id' field.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 15,
+          "thinking_tokens": 1235,
+          "seconds": 7.051,
+          "attempts": 1,
+          "wall_seconds": 12.052
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 47,
+          "thinking_tokens": 695,
+          "seconds": 5.013,
+          "attempts": 1,
+          "wall_seconds": 10.013
+        },
+        {
+          "input_tokens": 573,
+          "output_tokens": 171,
+          "thinking_tokens": 1352,
+          "seconds": 7.123,
+          "attempts": 1,
+          "wall_seconds": 12.123
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

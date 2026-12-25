@@ -1,0 +1,106 @@
+{
+  "test_case_id": "tc_A.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/A.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T20:55:41.721511+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "objects": [
+        "the A component"
+      ],
+      "goals": [
+        "The A component renders an element containing the text 'Link'."
+      ],
+      "activities": [
+        "Render the A component with data-testid 'a.link' and children 'Link'.",
+        "Retrieve the element with data-testid 'a.link'.",
+        "Assert that the retrieved element contains the HTML 'Link'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the A component\"], \"goals\": [\"The A component renders an element containing the text 'Link'.\"], \"activities\": [\"Render the A component with data-testid 'a.link' and children 'Link'.\", \"Retrieve the element with data-testid 'a.link'.\", \"Assert that the retrieved element contains the HTML 'Link'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 686,
+          "output_tokens": 75,
+          "thinking_tokens": 1640,
+          "seconds": 9.402,
+          "attempts": 1,
+          "wall_seconds": 14.402
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "objects": [
+        "A component"
+      ],
+      "goals": [
+        "Verify that the A component issues a warning when its href prop is not provided.",
+        "Verify that the warning message issued by the A component for a missing href prop is 'missing href'."
+      ],
+      "activities": [
+        "Define a mock function to intercept calls to console.warn and assert its argument.",
+        "Replace the global console.warn with the defined mock function.",
+        "Render the A component without an href prop."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"A component\"], \"goals\": [\"Verify that the A component issues a warning when its href prop is not provided.\", \"Verify that the warning message issued by the A component for a missing href prop is 'missing href'.\"], \"activities\": [\"Define a mock function to intercept calls to console.warn and assert its argument.\", \"Replace the global console.warn with the defined mock function.\", \"Render the A component without an href prop.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 704,
+          "output_tokens": 98,
+          "thinking_tokens": 1481,
+          "seconds": 9.051,
+          "attempts": 1,
+          "wall_seconds": 14.051
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_3",
+      "objects": [
+        "A",
+        "A.onClick"
+      ],
+      "goals": [
+        "Verify that the `onClick` handler of the `A` component is triggered when the component is clicked."
+      ],
+      "activities": [
+        "Initialize a local variable `io` to 0.",
+        "Define a callback function `onClick` that sets `io` to 1 and asserts `io` is truthy.",
+        "Render the `A` component, passing the `onClick` callback as its `onClick` prop and `data-testid='a.clickme'`.",
+        "Locate the rendered `A` component using `screen.getByTestId('a.clickme')`.",
+        "Simulate a user click event on the located `A` component using `userEvent.click`.",
+        "Assert that the `io` variable is truthy within the `onClick` handler, confirming its execution."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"A\",\n    \"A.onClick\"\n  ],\n  \"goals\": [\n    \"Verify that the `onClick` handler of the `A` component is triggered when the component is clicked.\"\n  ],\n  \"activities\": [\n    \"Initialize a local variable `io` to 0.\",\n    \"Define a callback function `onClick` that sets `io` to 1 and asserts `io` is truthy.\",\n    \"Render the `A` component, passing the `onClick` callback as its `onClick` prop and `data-testid='a.clickme'`.\",\n    \"Locate the rendered `A` component using `screen.getByTestId('a.clickme')`.\",\n    \"Simulate a user click event on the located `A` component using `userEvent.click`.\",\n    \"Assert that the `io` variable is truthy within the `onClick` handler, confirming its execution.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 742,
+          "output_tokens": 220,
+          "thinking_tokens": 2395,
+          "seconds": 12.833,
+          "attempts": 1,
+          "wall_seconds": 17.834
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

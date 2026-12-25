@@ -1,0 +1,76 @@
+{
+  "test_case_id": "tc_test__11",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__11.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:55:47.879661+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "objects": [
+        "PUT {Server.main_url}/{UpdateWorkshop.url}/{tc_id}"
+      ],
+      "goals": [
+        "Verify that the workshop update API successfully updates an existing workshop and returns a 200 status code with the updated data when the request payload contains valid update fields along with extra or invalid fields."
+      ],
+      "activities": [
+        "Clean workshop test data",
+        "Insert a workshop test record and retrieve its ID",
+        "Define an update request body containing valid fields, extra fields, and invalid fields",
+        "Send a PUT request to the update workshop endpoint with the workshop ID and request body",
+        "Update the local workshop object using the request body",
+        "Parse the response body",
+        "Assert that the response status code is 200",
+        "Assert that the response 'Content-Type' header is 'application/json'",
+        "Assert that the response body status is 200",
+        "Assert that the response body message indicates success",
+        "Assert that the response body data matches the expected updated workshop data",
+        "Assert that 'detail' is not present in the response body",
+        "Verify the updated workshop data in the database by its ID",
+        "Clean workshop test data during teardown"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"PUT {Server.main_url}/{UpdateWorkshop.url}/{tc_id}\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the workshop update API successfully updates an existing workshop and returns a 200 status code with the updated data when the request payload contains valid update fields along with extra or invalid fields.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Clean workshop test data\",\n    \"Insert a workshop test record and retrieve its ID\",\n    \"Define an update request body containing valid fields, extra fields, and invalid fields\",\n    \"Send a PUT request to the update workshop endpoint with the workshop ID and request body\",\n    \"Update the local workshop object using the request body\",\n    \"Parse the response body\",\n    \"Assert that the response status code is 200\",\n    \"Assert that the response 'Content-Type' header is 'application/json'\",\n    \"Assert that the response body status is 200\",\n    \"Assert that the response body message indicates success\",\n    \"Assert that the response body data matches the expected updated workshop data\",\n    \"Assert that 'detail' is not present in the response body\",\n    \"Verify the updated workshop data in the database by its ID\",\n    \"Clean workshop test data during teardown\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 754,
+          "output_tokens": 32,
+          "thinking_tokens": 1805,
+          "seconds": 20.538,
+          "attempts": 1,
+          "wall_seconds": 25.539
+        },
+        {
+          "input_tokens": 716,
+          "output_tokens": 54,
+          "thinking_tokens": 535,
+          "seconds": 7.579,
+          "attempts": 1,
+          "wall_seconds": 12.579
+        },
+        {
+          "input_tokens": 708,
+          "output_tokens": 212,
+          "thinking_tokens": 925,
+          "seconds": 13.357,
+          "attempts": 1,
+          "wall_seconds": 18.357
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

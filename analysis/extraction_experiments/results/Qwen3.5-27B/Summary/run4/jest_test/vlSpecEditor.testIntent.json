@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_vlSpecEditor.test",
+  "source_file": "Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T21:01:17.802335+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "summary": "This test case validates the `vlSpecEditor` directive within the `polestar` module. During the setup phase, it mocks the `Spec` service to return a chart object containing an empty `cleanSpec` and a `shorthand` string of 'point.'. The test compiles the `<vl-spec-editor>` element and triggers a digest cycle on the scope. It then asserts that the element with the class `.vlspec` contains the value '{}' and the element with the class `.shorthand` contains the value 'point.'.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the `vlSpecEditor` directive within the `polestar` module. During the setup phase, it mocks the `Spec` service to return a chart object containing an empty `cleanSpec` and a `shorthand` string of 'point.'. The test compiles the `<vl-spec-editor>` element and triggers a digest cycle on the scope. It then asserts that the element with the class `.vlspec` contains the value '{}' and the element with the class `.shorthand` contains the value 'point.'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 362,
+          "output_tokens": 1336,
+          "seconds": 134.742,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A JavaScript test case (`vlSpecEditor.test.js`) using Jasmine/AngularJS testing framework.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `vlSpecEditor.test.js`\n    *   **Framework:** AngularJS (implied by `module`, `inject`, `$compile`, `$rootScope`, `angular.element`).\n    *   **Module:** `polestar`.\n    *   **Subject:** Directive `vlSpecEditor`.\n    *   **Setup (`beforeEach`):**\n        *   Loads the `polestar` module.\n        *   Provides a constant `vl` (loaded by karma).\n        *   Mocks `uiZeroclipDirective` factory.\n        *   Provides a `Spec` value with `chart` property containing `cleanSpec: {}` and `shorthand: 'point.'`.\n        *   Creates a new scope (`$rootScope.$new()`).\n    *   **Test Case (`it`):**\n        *   **Description:** 'should show source code'.\n        *   **Action:**\n            *   Creates an Angular element with tag `<vl-spec-editor>`.\n            *   Compiles the element with the scope.\n            *   Triggers a digest cycle (`scope.$digest()`).\n        *   **Assertions:**\n            *   Expects the value of the element with class `.vlspec` to equal `'{}'`.\n            *   Expects the value of the element with class `.shorthand` to equal `'point.'`.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Subject:* The `vlSpecEditor` directive.\n    *   *Context:* It's tested within the `polestar` module.\n    *   *Mocking:* The `Spec` service is mocked to return a chart object with an empty `cleanSpec` and a `shorthand` of 'point.'.\n    *   *Execution:* The test compiles the `<vl-spec-editor>` element and runs a digest cycle.\n    *   *Verification:* It checks if the input field with class `.vlspec` contains the string `'{}'` and if the input field with class `.shorthand` contains the string `'point.'`.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No emoji? Yes. English? Yes. No invented behavior? Yes (stick to assertions).\n    *   *Draft:* This test case verifies the `vlSpecEditor` directive within the `polestar` module. It sets up a mocked `Spec` service that returns a chart object with an empty `cleanSpec` and a `shorthand` value of 'point.'. The test compiles the `<vl-spec-editor>` element and triggers a digest cycle. It then asserts that the element with the class `.vlspec` has a value of '{}' and the element with the class `.shorthand` has a value of 'point.'.\n\n5.  **Final Polish:** Make it concise and flow well.\n\n    *   \"This test verifies the behavior of the `vlSpecEditor` directive.\"\n    *   \"It mocks the `Spec` service to provide a chart object containing an empty `cleanSpec` and a `shorthand` string of 'point.'.\"\n    *   \"After compiling the `<vl-spec-editor>` element and running a digest cycle, the test checks the values of specific input fields.\"\n    *   \"It expects the field with class `.vlspec` to contain '{}' and the field with class `.shorthand` to contain 'point.'.\"\n\n    *Combine:*\n    This test case verifies the `vlSpecEditor` directive within the `polestar` module. It configures a mock `Spec` service that returns a chart object with an empty `cleanSpec` and a `shorthand` value of 'point.'. The test compiles the `<vl-spec-editor>` element and executes a digest cycle. It then asserts that the input element with the class `.vlspec` holds the value '{}' and the input element with the class `.shorthand` holds the value 'point.'.\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (doesn't claim it *edits* code, just that it *shows* specific values based on the mock).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n    *Self-Correction on \"input element\":* The code uses `.val()`, which implies form inputs (text, textarea, etc.). Calling them \"input element\" or \"element\" is safe. The test description says \"should show source code\", so mentioning the values reflects that.\n\n    *Revised Draft:*\n    This test case validates the `vlSpecEditor` directive in the `polestar` module. During setup, it mocks the `Spec` service to return a chart object where `cleanSpec` is an empty object and `shorthand` is set to 'point.'. The test compiles the `<vl-spec-editor>` element and triggers a scope digest. It then asserts that the DOM element with the class `.vlspec` has a value of '{}' and the DOM element with the class `.shorthand` has a value of 'point.'.\n\n    *Final check:* Looks good.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 134.758
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

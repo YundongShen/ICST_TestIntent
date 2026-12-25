@@ -1,0 +1,118 @@
+{
+  "test_case_id": "tc_api.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/api.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:25:13.631371+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "objects": [
+        "app"
+      ],
+      "goals": [
+        "Verify that the initial page rendered by the application has the title 'Heroic Games Launcher'."
+      ],
+      "activities": [
+        "Verify that the page title is 'Heroic Games Launcher'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the initial page rendered by the application has the title 'Heroic Games Launcher'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Verify that the page title is 'Heroic Games Launcher'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 373,
+          "output_tokens": 6,
+          "thinking_tokens": 2041,
+          "seconds": 11.118,
+          "attempts": 1,
+          "wall_seconds": 16.118
+        },
+        {
+          "input_tokens": 335,
+          "output_tokens": 23,
+          "thinking_tokens": 524,
+          "seconds": 4.121,
+          "attempts": 1,
+          "wall_seconds": 9.121
+        },
+        {
+          "input_tokens": 327,
+          "output_tokens": 17,
+          "thinking_tokens": 451,
+          "seconds": 3.826,
+          "attempts": 1,
+          "wall_seconds": 8.827
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "objects": [
+        "window.api.getHeroicVersion",
+        "window.api.getLegendaryVersion",
+        "window.api.getGogdlVersion"
+      ],
+      "goals": [
+        "Verify that the version returned by `window.api.getHeroicVersion()` is greater than or equal to '2.6.3'.",
+        "Verify that the version returned by `window.api.getLegendaryVersion()`, after trimming and splitting, is greater than or equal to '0.20.32'.",
+        "Verify that the version returned by `window.api.getGogdlVersion()` is greater than or equal to '0.7.1'."
+      ],
+      "activities": [
+        "Get the heroic version using `window.api.getHeroicVersion()` and verify it is greater than or equal to '2.6.3'.",
+        "Get the legendary version using `window.api.getLegendaryVersion()`, process the result by trimming and splitting, and verify it is greater than or equal to '0.20.32'.",
+        "Get the gogdl version using `window.api.getGogdlVersion()` and verify it is greater than or equal to '0.7.1'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"window.api.getHeroicVersion\", \"window.api.getLegendaryVersion\", \"window.api.getGogdlVersion\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the version returned by `window.api.getHeroicVersion()` is greater than or equal to '2.6.3'.\", \"Verify that the version returned by `window.api.getLegendaryVersion()`, after trimming and splitting, is greater than or equal to '0.20.32'.\", \"Verify that the version returned by `window.api.getGogdlVersion()` is greater than or equal to '0.7.1'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Get the heroic version using `window.api.getHeroicVersion()` and verify it is greater than or equal to '2.6.3'.\", \"Get the legendary version using `window.api.getLegendaryVersion()`, process the result by trimming and splitting, and verify it is greater than or equal to '0.20.32'.\", \"Get the gogdl version using `window.api.getGogdlVersion()` and verify it is greater than or equal to '0.7.1'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 622,
+          "output_tokens": 34,
+          "thinking_tokens": 658,
+          "seconds": 4.683,
+          "attempts": 1,
+          "wall_seconds": 9.683
+        },
+        {
+          "input_tokens": 584,
+          "output_tokens": 105,
+          "thinking_tokens": 855,
+          "seconds": 5.117,
+          "attempts": 1,
+          "wall_seconds": 10.117
+        },
+        {
+          "input_tokens": 576,
+          "output_tokens": 116,
+          "thinking_tokens": 1085,
+          "seconds": 5.635,
+          "attempts": 1,
+          "wall_seconds": 10.635
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

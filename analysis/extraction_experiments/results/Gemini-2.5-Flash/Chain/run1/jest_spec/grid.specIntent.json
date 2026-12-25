@@ -1,0 +1,121 @@
+{
+  "test_case_id": "tc_grid.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/grid.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:37:26.864459+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "objects": [
+        "Grid",
+        "Grid.create"
+      ],
+      "goals": [
+        "Verify that `Grid.create` throws an error when provided with a seed whose length is inconsistent with the specified grid dimensions."
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid\", \"Grid.create\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `Grid.create` throws an error when provided with a seed whose length is inconsistent with the specified grid dimensions.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the `Grid` module.\", \"Call `Grid.create` with width `3`, height `3`, and seed `\"1 0 0 1 1 0\"`.\", \"Verify that calling `Grid.create` throws an error matching a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 369,
+          "output_tokens": 11,
+          "thinking_tokens": 462,
+          "seconds": 3.959,
+          "attempts": 1,
+          "wall_seconds": 8.959
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 30,
+          "thinking_tokens": 1292,
+          "seconds": 7.689,
+          "attempts": 1,
+          "wall_seconds": 12.689
+        },
+        {
+          "input_tokens": 373,
+          "output_tokens": 60,
+          "thinking_tokens": 1049,
+          "seconds": 6.838,
+          "attempts": 1,
+          "wall_seconds": 11.838
+        }
+      ]
+    },
+    {
+      "test_case": "grid.spec_2",
+      "objects": [
+        "Grid.create",
+        "grid.neighbors"
+      ],
+      "goals": [
+        "Verify that `grid.neighbors` returns the expected output for a cell located in the center of the grid.",
+        "Verify that `grid.neighbors` returns the expected output for cells located at the edges or corners of the grid.",
+        "Verify that `grid.neighbors` returns the expected output when provided with an index that is out of the grid's valid range."
+      ],
+      "activities": [
+        "Create a Grid object using `Grid.create` with dimensions 3x3 and initial state '1 0 0 1 1 0 0 1 0'.",
+        "Call `grid.neighbors` with index `7` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `-1` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `4` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `0` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `2` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `6` and verify the result against a snapshot.",
+        "Call `grid.neighbors` with index `8` and verify the result against a snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid.create\", \"grid.neighbors\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `grid.neighbors` returns the expected output for a cell located in the center of the grid.\", \"Verify that `grid.neighbors` returns the expected output for cells located at the edges or corners of the grid.\", \"Verify that `grid.neighbors` returns the expected output when provided with an index that is out of the grid's valid range.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a Grid object using `Grid.create` with dimensions 3x3 and initial state '1 0 0 1 1 0 0 1 0'.\", \"Call `grid.neighbors` with index `7` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `-1` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `4` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `0` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `2` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `6` and verify the result against a snapshot.\", \"Call `grid.neighbors` with index `8` and verify the result against a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 477,
+          "output_tokens": 13,
+          "thinking_tokens": 941,
+          "seconds": 5.331,
+          "attempts": 1,
+          "wall_seconds": 10.331
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 79,
+          "thinking_tokens": 1908,
+          "seconds": 10.091,
+          "attempts": 1,
+          "wall_seconds": 15.091
+        },
+        {
+          "input_tokens": 532,
+          "output_tokens": 184,
+          "thinking_tokens": 1110,
+          "seconds": 6.014,
+          "attempts": 1,
+          "wall_seconds": 11.014
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

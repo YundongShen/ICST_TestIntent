@@ -1,0 +1,83 @@
+{
+  "test_case_id": "tc_locustfile",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:20:24.957034+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile",
+      "objects": [
+        "/api/profile",
+        "/api/groups",
+        "/api/group/{id}",
+        "/api/split",
+        "/api/register",
+        "/api/group"
+      ],
+      "goals": [
+        "Verify that the `/api/register` endpoint successfully registers users and provides authentication tokens and user IDs.",
+        "Verify that the `/api/group` endpoint successfully creates a group and provides a group ID.",
+        "Verify that the `/api/profile` endpoint successfully retrieves the authenticated user's profile.",
+        "Verify that the `/api/groups` endpoint successfully retrieves the authenticated user's list of groups.",
+        "Verify that the `/api/group/{id}` endpoint successfully retrieves details for a specific group.",
+        "Verify that the `/api/split` endpoint successfully processes a split payment request."
+      ],
+      "activities": [
+        "Send a POST request to '/api/register' with a random username and 'pass' password.",
+        "Send a POST request to '/api/register' with a random username and 'pass' password.",
+        "Send a POST request to '/api/register' with a random username and 'pass' password, then parse the JSON response.",
+        "Extract and store the 'token' from the registration response, prefixed with 'Bearer '.",
+        "Extract and store the 'id' from the registration response as 'user_id'.",
+        "Send a POST request to '/api/group' with name 'group' and member IDs derived from 'user_id', authorized by the stored token, then parse the JSON response.",
+        "Extract and store the 'id' from the group creation response as 'group_id'.",
+        "Send a GET request to '/api/profile' authorized by the stored token.",
+        "Send a GET request to '/api/groups' authorized by the stored token.",
+        "Send a GET request to '/api/group/{group_id}' authorized by the stored token.",
+        "Send a POST request to '/api/split' with 'group_id', 'amount': 100, 'lander_id' as 'user_id', and 'payer_ids' as 'user_id - 1' and 'user_id - 2', authorized by the stored token."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"/api/profile\", \"/api/groups\", \"/api/group/{id}\", \"/api/split\", \"/api/register\", \"/api/group\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `/api/register` endpoint successfully registers users and provides authentication tokens and user IDs.\", \"Verify that the `/api/group` endpoint successfully creates a group and provides a group ID.\", \"Verify that the `/api/profile` endpoint successfully retrieves the authenticated user's profile.\", \"Verify that the `/api/groups` endpoint successfully retrieves the authenticated user's list of groups.\", \"Verify that the `/api/group/{id}` endpoint successfully retrieves details for a specific group.\", \"Verify that the `/api/split` endpoint successfully processes a split payment request.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Send a POST request to '/api/register' with a random username and 'pass' password.\",\n    \"Send a POST request to '/api/register' with a random username and 'pass' password.\",\n    \"Send a POST request to '/api/register' with a random username and 'pass' password, then parse the JSON response.\",\n    \"Extract and store the 'token' from the registration response, prefixed with 'Bearer '.\",\n    \"Extract and store the 'id' from the registration response as 'user_id'.\",\n    \"Send a POST request to '/api/group' with name 'group' and member IDs derived from 'user_id', authorized by the stored token, then parse the JSON response.\",\n    \"Extract and store the 'id' from the group creation response as 'group_id'.\",\n    \"Send a GET request to '/api/profile' authorized by the stored token.\",\n    \"Send a GET request to '/api/groups' authorized by the stored token.\",\n    \"Send a GET request to '/api/group/{group_id}' authorized by the stored token.\",\n    \"Send a POST request to '/api/split' with 'group_id', 'amount': 100, 'lander_id' as 'user_id', and 'payer_ids' as 'user_id - 1' and 'user_id - 2', authorized by the stored token.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 738,
+          "output_tokens": 41,
+          "thinking_tokens": 1508,
+          "seconds": 7.994,
+          "attempts": 1,
+          "wall_seconds": 12.994
+        },
+        {
+          "input_tokens": 700,
+          "output_tokens": 122,
+          "thinking_tokens": 2483,
+          "seconds": 13.401,
+          "attempts": 1,
+          "wall_seconds": 18.401
+        },
+        {
+          "input_tokens": 692,
+          "output_tokens": 325,
+          "thinking_tokens": 3981,
+          "seconds": 17.377,
+          "attempts": 1,
+          "wall_seconds": 22.378
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

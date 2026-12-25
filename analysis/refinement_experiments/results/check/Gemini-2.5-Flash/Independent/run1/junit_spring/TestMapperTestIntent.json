@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "intent": {
+        "objects": [
+          "TestMapper",
+          "TestMapper.version()"
+        ],
+        "goals": [
+          "Verify that the TestMapper's version() method returns the string \"5.7.21\"."
+        ],
+        "activities": [
+          "Configure the test to run with Spring Boot, loading the TestMapper class.",
+          "Configure the test to run with SpringJUnit4ClassRunner.",
+          "Configure the test for a web application context.",
+          "Inject the TestMapper dependency into the test class.",
+          "Invoke the 'version' method on the 'testMapper' object.",
+          "Print the obtained version string to the console.",
+          "Assert that the obtained version string is equal to '5.7.21'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 429,
+          "output_tokens": 17,
+          "seconds": 2.242,
+          "wall_seconds": 2.249
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 255,
+          "output_tokens": 11,
+          "seconds": 1.578,
+          "wall_seconds": 1.583
+        }
+      ]
+    }
+  ]
+}

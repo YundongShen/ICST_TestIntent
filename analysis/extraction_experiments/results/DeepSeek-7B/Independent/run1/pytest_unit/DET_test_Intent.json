@@ -1,0 +1,74 @@
+{
+  "test_case_id": "tc_DET_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/DET_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:06:46.850426+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DET_test_",
+      "objects": [
+        "Matrix",
+        "Matrix",
+        "np",
+        "flojoy",
+        "DET",
+        "DET.DET",
+        "np.eye",
+        "flojoy.OrderedPair",
+        "flojoy.Matrix",
+        "flojoy.Scalar",
+        "np.linalg.LinAlgError"
+      ],
+      "goals": [
+        "Determinant calculation of a 2x2 matrix",
+        "Determinant calculation of a 3x3 matrix",
+        "Determinant calculation of a 4x4 matrix"
+      ],
+      "activities": [
+        "Test imports numpy and flojoy",
+        "Initialize test input matrices",
+        "Apply DET function to first input matrix",
+        "Handle DET exception and retry with second input matrix",
+        "Apply DET function to second input matrix",
+        "Check output type"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Matrix\", \"Matrix\", \"np\", \"flojoy\", \"DET\", \"DET.DET\", \"np.eye\", \"flojoy.OrderedPair\", \"flojoy.Matrix\", \"flojoy.Scalar\", \"np.linalg.LinAlgError\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal can be extracted as follows:\n\nTest Goal: Verify that the DET function correctly calculates the determinant of a 2x2, 3x3, and 4x4 matrix.\n\nOutput:\n\n{\"goals\": [\"Determinant calculation of a 2x2 matrix\", \"Determinant calculation of a 3x3 matrix\", \"Determinant calculation of a 4x4 matrix\"]}"
+        },
+        {
+          "response": "Here is the output based on the provided definitions and rules:\n\n```json\n{\n  \"activities\": [\"Test imports numpy and flojoy\", \"Initialize test input matrices\", \"Apply DET function to first input matrix\", \"Handle DET exception and retry with second input matrix\", \"Apply DET function to second input matrix\", \"Check output type\"]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 486,
+          "output_tokens": 64,
+          "seconds": 1.62,
+          "wall_seconds": 1.624
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 97,
+          "seconds": 2.441,
+          "wall_seconds": 2.444
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 79,
+          "seconds": 1.995,
+          "wall_seconds": 1.998
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

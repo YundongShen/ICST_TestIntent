@@ -1,0 +1,128 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/Login.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Login_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that the login page displays 'Invalid credentials' when submitting the login form with username 'admin' and password 'wrongpassword'."
+        ],
+        "activities": [
+          "Navigate to /login",
+          "Fill in Username with admin",
+          "Fill in Password with wrongpassword",
+          "Press Login",
+          "Verify Invalid credentials is displayed"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Login page",
+          "User credentials",
+          "Login action",
+          "Error message"
+        ],
+        "goals": [
+          "Verify that an error message is displayed when submitting incorrect login credentials."
+        ],
+        "activities": [
+          "Access the login page",
+          "Enter user credentials",
+          "Submit the login form",
+          "Confirm the error message is displayed"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification conditions: The original intent specifies testing with username 'admin' and password 'wrongpassword', which are removed in the rewritten version.; Missing specific verification claim: The original intent requires verifying the exact error message 'Invalid credentials', whereas the rewritten version only checks for a generic 'error message'.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Login page\", \"User credentials\", \"Login action\", \"Error message\"],\n  \"goals\": [\"Verify that an error message is displayed when submitting incorrect login credentials.\"],\n  \"activities\": [\"Access the login page\", \"Enter user credentials\", \"Submit the login form\", \"Confirm the error message is displayed\"]\n}",
+          "input_tokens": 275,
+          "output_tokens": 75,
+          "seconds": 8.108,
+          "wall_seconds": 8.115
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific verification conditions: The original intent specifies testing with username 'admin' and password 'wrongpassword', which are removed in the rewritten version.\",\n    \"Missing specific verification claim: The original intent requires verifying the exact error message 'Invalid credentials', whereas the rewritten version only checks for a generic 'error message'.\"\n  ]\n}",
+          "input_tokens": 358,
+          "output_tokens": 88,
+          "seconds": 9.473,
+          "wall_seconds": 9.486
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "profile page",
+          "/profile",
+          "logged in",
+          "Please log in to access your profile."
+        ],
+        "goals": [
+          "Verify that visiting the /profile page without being logged in displays the message \"Please log in to access your profile.\""
+        ],
+        "activities": [
+          "Ensure the user is not logged in",
+          "Navigate to the '/profile' page",
+          "Verify the message 'Please log in to access your profile.' is displayed"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "user profile interface",
+          "authentication state",
+          "access restriction message"
+        ],
+        "goals": [
+          "Verify that accessing the profile interface without authentication displays the appropriate restriction message"
+        ],
+        "activities": [
+          "Ensure the user is not authenticated",
+          "Access the profile interface",
+          "Verify the restriction message is displayed"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"user profile interface\", \"authentication state\", \"access restriction message\"],\n  \"goals\": [\"Verify that accessing the profile interface without authentication displays the appropriate restriction message\"],\n  \"activities\": [\"Ensure the user is not authenticated\", \"Access the profile interface\", \"Verify the restriction message is displayed\"]\n}",
+          "input_tokens": 277,
+          "output_tokens": 70,
+          "seconds": 7.635,
+          "wall_seconds": 7.64
+        },
+        {
+          "response": "{\"preserved\": true, \"issues\": []}",
+          "input_tokens": 355,
+          "output_tokens": 12,
+          "seconds": 1.726,
+          "wall_seconds": 1.736
+        }
+      ]
+    }
+  ]
+}

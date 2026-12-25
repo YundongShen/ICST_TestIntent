@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_Login",
+  "source_file": "Data/Test_Suite/cucumber/Login.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-25T00:43:54.826170+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "summary": "This test scenario verifies the login functionality when valid credentials are provided. It starts by navigating to the /login page, then enters \"admin\" into the Username field and \"admin123\" into the Password field. After pressing the Login button, the test expects the application to redirect the user to the /profile page and display the text \"Welcome, admin\".",
+      "raw_responses": [
+        {
+          "response": "This test scenario verifies the login functionality when valid credentials are provided. It starts by navigating to the /login page, then enters \"admin\" into the Username field and \"admin123\" into the Password field. After pressing the Login button, the test expects the application to redirect the user to the /profile page and display the text \"Welcome, admin\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 155,
+          "output_tokens": 786,
+          "seconds": 76.62,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n    *   Input Data:\n        *   Test file: `Login.feature`\n        *   Feature: `Login`\n        *   Scenario: `Logging in with correct credentials`\n        *   Steps:\n            *   Given I am on \"/login\"\n            *   When I fill in \"Username\" with \"admin\"\n            *   And I fill in \"Password\" with \"admin123\"\n            *   And I press \"Login\"\n            *   Then I should be redirected to \"/profile\"\n            *   And I should see \"Welcome, admin\"\n\n2.  **Analyze the Test Case:**\n    *   **Context:** The test is about the login functionality.\n    *   **Scenario Name:** Logging in with correct credentials.\n    *   **Precondition:** The user is on the \"/login\" page.\n    *   **Actions:**\n        *   Enter \"admin\" into the \"Username\" field.\n        *   Enter \"admin123\" into the \"Password\" field.\n        *   Click the \"Login\" button.\n    *   **Expected Outcomes:**\n        *   The user is redirected to the \"/profile\" page.\n        *   The user sees the text \"Welcome, admin\".\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks logging in with correct credentials. It starts on the login page. It fills in admin and admin123. Then it presses login. It expects to go to /profile and see Welcome, admin.\n    *   *Refinement (More natural):* This test scenario verifies the login process using valid credentials. It begins by navigating to the login page. The test enters \"admin\" as the username and \"admin123\" as the password, then submits the form by pressing the Login button. Upon successful submission, the test expects the user to be redirected to the /profile page and to see the message \"Welcome, admin\".\n\n4.  **Check Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test scenario verifies the login functionality when valid credentials are provided. It starts by navigating to the /login page, then enters \"admin\" into the Username field and \"admin123\" into the Password field. After pressing the Login button, the test expects the application to redirect the user to the /profile page and display the text \"Welcome, admin\".\n\n6.  **Final Review against constraints:**\n    *   Natural language summary? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n    Looks good. I will output the polished version.cw",
+          "thinking_finished": true,
+          "wall_seconds": 76.631
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "summary": "This test case verifies the login feature by simulating a user attempting to log in with incorrect credentials. The scenario begins on the \"/login\" page. The user enters \"admin\" for the Username and \"wrongpassword\" for the Password, then presses the \"Login\" button. The expected outcome is that the page displays the message \"Invalid credentials\".",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the login feature by simulating a user attempting to log in with incorrect credentials. The scenario begins on the \"/login\" page. The user enters \"admin\" for the Username and \"wrongpassword\" for the Password, then presses the \"Login\" button. The expected outcome is that the page displays the message \"Invalid credentials\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 140,
+          "output_tokens": 921,
+          "seconds": 89.191,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file snippet).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n    *   Input Data:\n        *   File: `Login.feature`\n        *   Feature: `Login`\n        *   Scenario: `Logging in with incorrect credentials`\n        *   Steps:\n            *   Given I am on \"/login\"\n            *   When I fill in \"Username\" with \"admin\"\n            *   And I fill in \"Password\" with \"wrongpassword\"\n            *   And I press \"Login\"\n            *   Then I should see \"Invalid credentials\"\n\n2.  **Analyze the Test Case:**\n    *   **Context:** The test is about the Login feature.\n    *   **Scenario Name:** Logging in with incorrect credentials.\n    *   **Precondition:** The user navigates to the \"/login\" page.\n    *   **Actions:**\n        *   Enter \"admin\" into the Username field.\n        *   Enter \"wrongpassword\" into the Password field.\n        *   Click the \"Login\" button.\n    *   **Expected Outcome:** The system displays the message \"Invalid credentials\".\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks the login feature. It starts on the login page. The user types admin as username and wrongpassword as password. Then they click login. The test expects to see Invalid credentials.\n    *   *Refinement (More natural):* This test scenario verifies the login process when incorrect credentials are provided. It begins by navigating to the login page. The user enters \"admin\" as the username and \"wrongpassword\" as the password, then submits the form by pressing the Login button. The expected result is that the system displays the message \"Invalid credentials\".\n\n4.  **Check Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test scenario validates the login functionality when incorrect credentials are used. It starts by navigating to the \"/login\" page. The user inputs \"admin\" into the Username field and \"wrongpassword\" into the Password field, then clicks the \"Login\" button. The test expects the system to display the error message \"Invalid credentials\".\n\n6.  **Final Review against constraints:**\n    *   Does it mention imports/setup? The prompt mentions \"with the imports and shared setup it uses\" but the input provided *doesn't actually show any imports or shared setup code*, only the feature file content. I must stick to what is provided in the text block. The text block only contains the Gherkin scenario. I should not mention imports that aren't there.\n    *   The prompt says \"Below is one test case... with the imports and shared setup it uses.\" However, the provided text *only* contains the Feature file content. I must summarize based *only* on the provided text.\n    *   The summary should reflect the actions and assertions defined in the Gherkin steps.\n\n    *Revised Draft:*\n    This test case verifies the login feature by simulating a user attempting to log in with incorrect credentials. The scenario begins on the \"/login\" page. The user enters \"admin\" for the Username and \"wrongpassword\" for the Password, then presses the \"Login\" button. The expected outcome is that the page displays the message \"Invalid credentials\".\n\n    *Final Check:* Looks good. Adheres to all constraints.\n\n7.  **Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 89.205
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "summary": "This test case verifies the behavior of the profile page when accessed by an unauthenticated user. It confirms that if a user is not logged in and navigates to the \"/profile\" path, the system displays the message \"Please log in to access your profile.\"",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the profile page when accessed by an unauthenticated user. It confirms that if a user is not logged in and navigates to the \"/profile\" path, the system displays the message \"Please log in to access your profile.\""
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 122,
+          "output_tokens": 1016,
+          "seconds": 98.661,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file snippet).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Input Data:**\n    *   Test file: `Login.feature`\n    *   Feature: `Login`\n    *   Scenario: `Visiting the profile page without being logged in`\n    *   Steps:\n        *   `Given I am not logged in` (Precondition: User is authenticated as false/guest)\n        *   `When I am on \"/profile\"` (Action: Navigate to the profile URL)\n        *   `Then I should see \"Please log in to access your profile.\"` (Expected Result: Specific message is displayed)\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the provided text.\n    *   *Draft 1:* This test checks the login feature. It says if I am not logged in and go to /profile, I should see a message saying \"Please log in to access your profile.\"\n    *   *Refinement:* Make it more formal and concise. Ensure no assumptions are made about *how* the navigation happens or *where* the message appears (just that it is seen).\n    *   *Draft 2:* This test scenario verifies the behavior of the profile page when a user is not authenticated. It sets the state where the user is not logged in, navigates to the \"/profile\" path, and expects the message \"Please log in to access your profile.\" to be visible.\n\n4.  **Checking Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes (didn't say it redirects, didn't say it shows a form, just says \"see\" the message).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    *   \"This test scenario verifies that when a user is not logged in and navigates to the '/profile' page, the system displays the message 'Please log in to access your profile.'\"\n\n6.  **Final Review against Input:**\n    *   Input: `Given I am not logged in` -> \"when a user is not logged in\"\n    *   Input: `When I am on \"/profile\"` -> \"navigates to the '/profile' page\"\n    *   Input: `Then I should see \"Please log in to access your profile.\"` -> \"displays the message 'Please log in to access your profile.'\"\n    *   Feature/Scenario context included implicitly or explicitly? It's good to mention it's about the Login feature/Profile access.\n\n    *Revised Draft:* This test case verifies the login feature by checking the behavior of the profile page for unauthenticated users. It confirms that if a user is not logged in and visits the \"/profile\" route, they are shown the text \"Please log in to access your profile.\"\n\n    *Simpler version:* This test verifies that an unauthenticated user visiting the \"/profile\" page sees the message \"Please log in to access your profile.\"\n\n    Let's go with a clear, descriptive sentence.\n\n    *Final Selection:* This test scenario verifies that when a user is not logged in and accesses the \"/profile\" page, the message \"Please log in to access your profile.\" is displayed.\n\n7.  **Final Output Generation** (matching the thought process).\n\n    *Wait, one more check:* The prompt asks for a \"natural language summary\".\n    Input:\n    Feature: Login\n    Scenario: Visiting the profile page without being logged in\n    Given I am not logged in\n    When I am on \"/profile\"\n    Then I should see \"Please log in to access your profile.\"\n\n    Summary:\n    This test case verifies the behavior of the profile page when accessed by an unauthenticated user. It confirms that if a user is not logged in and navigates to the \"/profile\" path, the system displays the message \"Please log in to access your profile.\"\n\n    Looks good. Adheres to all constraints.cw",
+          "thinking_finished": true,
+          "wall_seconds": 98.675
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

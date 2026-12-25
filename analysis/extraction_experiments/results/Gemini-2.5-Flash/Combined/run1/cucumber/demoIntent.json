@@ -1,0 +1,80 @@
+{
+  "test_case_id": "tc_demo",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/demo.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:13:13.233054+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "objects": [
+        "calc mode",
+        "service",
+        "result"
+      ],
+      "goals": [
+        "Verify that the service is healthy",
+        "Verify that the addition of 2 and 3 yields 5"
+      ],
+      "activities": [
+        "Set the system to calc mode",
+        "Verify the service is healthy",
+        "Provide numbers 2 and 3",
+        "Perform addition operation",
+        "Inspect that the result is 5"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"calc mode\", \"service\", \"result\"], \"goals\": [\"Verify that the service is healthy\", \"Verify that the addition of 2 and 3 yields 5\"], \"activities\": [\"Set the system to calc mode\", \"Verify the service is healthy\", \"Provide numbers 2 and 3\", \"Perform addition operation\", \"Inspect that the result is 5\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 665,
+          "output_tokens": 80,
+          "thinking_tokens": 3363,
+          "seconds": 16.367,
+          "attempts": 1,
+          "wall_seconds": 21.367
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "objects": [
+        "calculator",
+        "service"
+      ],
+      "goals": [
+        "Verify that the calculator correctly performs subtraction for given numbers."
+      ],
+      "activities": [
+        "Set the calculator to calculation mode.",
+        "Ensure the service is healthy.",
+        "Provide two numbers (a and b) for subtraction.",
+        "Execute the subtraction operation on the provided numbers.",
+        "Verify that the subtraction result matches the expected value."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"calculator\", \"service\"], \"goals\": [\"Verify that the calculator correctly performs subtraction for given numbers.\"], \"activities\": [\"Set the calculator to calculation mode.\", \"Ensure the service is healthy.\", \"Provide two numbers (a and b) for subtraction.\", \"Execute the subtraction operation on the provided numbers.\", \"Verify that the subtraction result matches the expected value.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 711,
+          "output_tokens": 76,
+          "thinking_tokens": 2752,
+          "seconds": 12.572,
+          "attempts": 1,
+          "wall_seconds": 17.572
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

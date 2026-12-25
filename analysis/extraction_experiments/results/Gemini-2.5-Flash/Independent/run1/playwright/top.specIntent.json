@@ -1,0 +1,183 @@
+{
+  "test_case_id": "tc_top.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/top.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:39:48.677877+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "objects": [
+        "/",
+        "element with role navigation",
+        "element with role link and name 'Login'"
+      ],
+      "goals": [
+        "Verify that the navigation bar on the root page contains the text \"SPARQList\".",
+        "Verify that the \"Login\" link is visible on the root page."
+      ],
+      "activities": [
+        "Navigate the page to the root URL \"/\".",
+        "Verify that the navigation element contains the text \"SPARQList\".",
+        "Verify that a link with the name \"Login\" is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"element with role navigation\", \"element with role link and name 'Login'\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the navigation bar on the root page contains the text \\\"SPARQList\\\".\", \"Verify that the \\\"Login\\\" link is visible on the root page.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate the page to the root URL \\\"/\\\".\", \"Verify that the navigation element contains the text \\\"SPARQList\\\".\", \"Verify that a link with the name \\\"Login\\\" is visible.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 372,
+          "output_tokens": 22,
+          "thinking_tokens": 1593,
+          "seconds": 9.542,
+          "attempts": 1,
+          "wall_seconds": 14.542
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 39,
+          "thinking_tokens": 418,
+          "seconds": 3.951,
+          "attempts": 1,
+          "wall_seconds": 8.952
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 46,
+          "thinking_tokens": 288,
+          "seconds": 3.482,
+          "attempts": 1,
+          "wall_seconds": 8.482
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "objects": [
+        "page"
+      ],
+      "goals": [
+        "Verify that clicking the 'Login' UI element on the root page ('/') navigates the user to the '/-login' URL."
+      ],
+      "activities": [
+        "Navigate the page to the root URL.",
+        "Click on an element containing the text 'Login'.",
+        "Assert that the page's current URL is '/-login'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that clicking the 'Login' UI element on the root page ('/') navigates the user to the '/-login' URL.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate the page to the root URL.\", \"Click on an element containing the text 'Login'.\", \"Assert that the page's current URL is '/-login'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 355,
+          "output_tokens": 6,
+          "thinking_tokens": 538,
+          "seconds": 4.585,
+          "attempts": 1,
+          "wall_seconds": 9.585
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 32,
+          "thinking_tokens": 550,
+          "seconds": 4.314,
+          "attempts": 1,
+          "wall_seconds": 9.314
+        },
+        {
+          "input_tokens": 309,
+          "output_tokens": 39,
+          "thinking_tokens": 220,
+          "seconds": 3.055,
+          "attempts": 1,
+          "wall_seconds": 8.055
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "objects": [
+        "the web page at path '/'",
+        "UI elements identified by selector '.list-group a.list-group-item'",
+        "UI element identified by selector 'input[type=search]'"
+      ],
+      "goals": [
+        "Verify that the web page initially displays multiple list items.",
+        "Verify that entering an item's identifier into the search input filters the displayed list to contain only that specific item.",
+        "Verify that the single item remaining after search has an `href` attribute corresponding to the entered identifier."
+      ],
+      "activities": [
+        "Navigate to the base URL.",
+        "Locate all list items.",
+        "Get the initial count of list items.",
+        "Assert that the initial count of list items is greater than 1.",
+        "Assert that the first list item is visible.",
+        "Get the href attribute of the first list item.",
+        "Extract the ID from the first list item's href.",
+        "Assert that the extracted item ID is not empty.",
+        "Use the extracted item ID as the search text.",
+        "Fill the search input with the extracted item ID.",
+        "Assert that only one list item is displayed after search.",
+        "Assert that the displayed list item's href matches the searched item ID."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the web page at path '/'\", \"UI elements identified by selector '.list-group a.list-group-item'\", \"UI element identified by selector 'input[type=search]'\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the web page initially displays multiple list items.\", \"Verify that entering an item's identifier into the search input filters the displayed list to contain only that specific item.\", \"Verify that the single item remaining after search has an `href` attribute corresponding to the entered identifier.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the base URL.\", \"Locate all list items.\", \"Get the initial count of list items.\", \"Assert that the initial count of list items is greater than 1.\", \"Assert that the first list item is visible.\", \"Get the href attribute of the first list item.\", \"Extract the ID from the first list item's href.\", \"Assert that the extracted item ID is not empty.\", \"Use the extracted item ID as the search text.\", \"Fill the search input with the extracted item ID.\", \"Assert that only one list item is displayed after search.\", \"Assert that the displayed list item's href matches the searched item ID.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 486,
+          "output_tokens": 42,
+          "thinking_tokens": 2211,
+          "seconds": 11.07,
+          "attempts": 1,
+          "wall_seconds": 16.07
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 61,
+          "thinking_tokens": 1326,
+          "seconds": 8.127,
+          "attempts": 1,
+          "wall_seconds": 13.127
+        },
+        {
+          "input_tokens": 440,
+          "output_tokens": 137,
+          "thinking_tokens": 913,
+          "seconds": 5.231,
+          "attempts": 1,
+          "wall_seconds": 10.231
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_unit_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/unit_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:06:12.318298+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "objects": [
+        "User",
+        "Person"
+      ],
+      "goals": [
+        "verify user's name and email"
+      ],
+      "activities": [
+        "Configure Flask application and database",
+        "Send a request to obtain the user's name and email",
+        "Verify response status code is 200",
+        "Verify output is correct"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"Person\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the goal of the test is to verify that the obtainUserNameEmail backend function is working correctly. The test sends a request to the backend with a valid email and password, and expects the response to contain the user's first name, last name, and email.\n\nThe output JSON object should contain an array of strings representing the supported verification purposes:\n\n{\"goals\": [\"verify user's name and email\"]}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are as follows:\n\n1. Test setup: Configure the Flask application and database.\n2. Test execution: Send a request to the backend to obtain the user's name and email.\n3. Intermediate observation: Verify that the response status code is 200.\n4. Intermediate observation: Verify that the output is correct.\n\nOutput:\n```css\n{\n  \"activities\": [\n    \"Configure Flask application and database\",\n    \"Send a request to obtain the user's name and email\",\n    \"Verify response status code is 200\",\n    \"Verify output is correct\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 771,
+          "output_tokens": 14,
+          "seconds": 0.39,
+          "wall_seconds": 0.395
+        },
+        {
+          "input_tokens": 733,
+          "output_tokens": 94,
+          "seconds": 2.389,
+          "wall_seconds": 2.394
+        },
+        {
+          "input_tokens": 724,
+          "output_tokens": 153,
+          "seconds": 3.869,
+          "wall_seconds": 3.873
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

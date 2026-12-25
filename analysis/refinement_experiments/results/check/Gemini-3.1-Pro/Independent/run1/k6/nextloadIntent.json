@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/k6/nextload.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "intent": {
+        "objects": [
+          "https://lol.com/",
+          "https://lol.com/api/hello"
+        ],
+        "goals": [
+          "Verify that the home page endpoint (https://lol.com/) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users.",
+          "Verify that the API endpoint (https://lol.com/api/hello) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users."
+        ],
+        "activities": [
+          "Configure load test stages: ramp-up to 10 users over 30 seconds, maintain 10 users for 1 minute, and ramp-down to 0 users over 10 seconds.",
+          "Send a GET request to the home page endpoint at https://lol.com/.",
+          "Verify the home page response status is 200 and the response time is less than 500ms.",
+          "Send a GET request to the API endpoint at https://lol.com/api/hello.",
+          "Verify the API response status is 200 and the response time is less than 500ms.",
+          "Pause execution for 1 second to simulate user wait time before the next iteration.",
+          "Generate an HTML report and text summary from the test execution data."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 843,
+          "output_tokens": 17,
+          "seconds": 2.289,
+          "wall_seconds": 2.297
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 399,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        }
+      ]
+    }
+  ]
+}

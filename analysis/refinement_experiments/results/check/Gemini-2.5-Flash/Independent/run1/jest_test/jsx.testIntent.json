@@ -1,0 +1,100 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/jsx.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "intent": {
+        "objects": [
+          "create",
+          "addonRule",
+          "addonCache",
+          "addonJsx",
+          "nano.jsx"
+        ],
+        "goals": [
+          "The test verifies that the `jsx` property on the `nano` instance is a function after `addonJsx` has been applied."
+        ],
+        "activities": [
+          "create a nano instance",
+          "assert that the 'jsx' property of the nano instance is a function"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Goal requires applying 'addonJsx' to the instance, but 'activities' only list creation and assertion, missing the application step.",
+          "inconsistent: Test Objects list 'addonRule' and 'addonCache' which are not referenced in the Goal or Activities."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 364,
+          "output_tokens": 15,
+          "seconds": 1.95,
+          "wall_seconds": 1.956
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Goal requires applying 'addonJsx' to the instance, but 'activities' only list creation and assertion, missing the application step.\", \"Test Objects list 'addonRule' and 'addonCache' which are not referenced in the Goal or Activities.\"]}",
+          "input_tokens": 199,
+          "output_tokens": 62,
+          "seconds": 6.54,
+          "wall_seconds": 6.546
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "intent": {
+        "objects": [
+          "../../index.create",
+          "../../addon/rule.addon",
+          "../../addon/cache.addon",
+          "../../addon/jsx.addon",
+          "nano.jsx",
+          "Comp"
+        ],
+        "goals": [
+          "Verify that the `nano.jsx` function returns a function when invoked with a tag name and style properties."
+        ],
+        "activities": [
+          "Initialize a `nano` instance.",
+          "Call the `jsx` method on the `nano` instance with tag `'button'` and style `{color: 'red'}`.",
+          "Verify that the type of the returned component `Comp` is a function."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 418,
+          "output_tokens": 15,
+          "seconds": 1.961,
+          "wall_seconds": 1.967
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 236,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.518
+        }
+      ]
+    }
+  ]
+}

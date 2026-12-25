@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_locustfile_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_1.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:30:59.812659+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_1",
+      "objects": [
+        "/",
+        "/api/translate"
+      ],
+      "goals": [
+        "Verify the performance and availability of the index endpoint ('/') under simulated user load.",
+        "Verify the performance and availability of the translation API endpoint ('/api/translate') under simulated user load when submitting text translation requests from English to randomly selected target languages."
+      ],
+      "activities": [
+        "Wait between 5 and 15 seconds between tasks.",
+        "Send a GET request to '/'.",
+        "Define a text string about Jazz.",
+        "Set the source language to 'en'.",
+        "Select a random target language from a predefined list of languages.",
+        "Construct a JSON payload with the format, text content, source language, and target language.",
+        "Send a POST request to '/api/translate' with the JSON payload."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"/\",\n    \"/api/translate\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the performance and availability of the index endpoint ('/') under simulated user load.\",\n    \"Verify the performance and availability of the translation API endpoint ('/api/translate') under simulated user load when submitting text translation requests from English to randomly selected target languages.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Wait between 5 and 15 seconds between tasks.\",\n    \"Send a GET request to '/'.\",\n    \"Define a text string about Jazz.\",\n    \"Set the source language to 'en'.\",\n    \"Select a random target language from a predefined list of languages.\",\n    \"Construct a JSON payload with the format, text content, source language, and target language.\",\n    \"Send a POST request to '/api/translate' with the JSON payload.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 614,
+          "output_tokens": 23,
+          "thinking_tokens": 798,
+          "seconds": 9.889,
+          "attempts": 1,
+          "wall_seconds": 14.889
+        },
+        {
+          "input_tokens": 576,
+          "output_tokens": 67,
+          "thinking_tokens": 638,
+          "seconds": 9.411,
+          "attempts": 1,
+          "wall_seconds": 14.411
+        },
+        {
+          "input_tokens": 568,
+          "output_tokens": 114,
+          "thinking_tokens": 1168,
+          "seconds": 15.967,
+          "attempts": 1,
+          "wall_seconds": 20.967
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

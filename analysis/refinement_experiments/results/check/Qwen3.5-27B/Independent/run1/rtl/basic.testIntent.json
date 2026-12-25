@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/basic.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "intent": {
+        "objects": [
+          "App"
+        ],
+        "goals": [
+          "Verify the App component initially renders with zero list items and a visible 'no items yet' message",
+          "Verify clicking the 'add item' button results in one list item with the text content 'Item 1'",
+          "Verify the 'no items yet' message is no longer present in the document after adding an item"
+        ],
+        "activities": [
+          "Render the App component",
+          "Verify initial list items length is 0",
+          "Verify no items message is visible",
+          "Locate the add item button",
+          "Click the add item button",
+          "Verify list items length is 1",
+          "Verify first item text content equals Item 1",
+          "Verify no items message is not in document"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 527,
+          "output_tokens": 11,
+          "seconds": 1.616,
+          "wall_seconds": 1.623
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.552,
+          "wall_seconds": 1.557
+        }
+      ]
+    }
+  ]
+}

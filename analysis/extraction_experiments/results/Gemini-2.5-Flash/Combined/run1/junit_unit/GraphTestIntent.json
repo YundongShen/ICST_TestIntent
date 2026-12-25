@@ -1,0 +1,47 @@
+{
+  "test_case_id": "tc_GraphTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/GraphTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:34:30.165423+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "objects": [
+        "src.Graph",
+        "src.Graph.NumberOfIslands",
+        "src.Graph.NumberOfIslands.numIslands"
+      ],
+      "goals": [
+        "Verify that src.Graph.NumberOfIslands.numIslands returns 3 for the provided grid input."
+      ],
+      "activities": [
+        "Define a 2D character array `grid` with a specific island configuration.",
+        "Set the expected number of islands `ans` to 3.",
+        "Instantiate src.Graph.NumberOfIslands using the mocked Graph object.",
+        "Call numIslands method on the NumberOfIslands instance with `grid` as input.",
+        "Assert that the returned result equals the expected number of islands (3)."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"src.Graph\", \"src.Graph.NumberOfIslands\", \"src.Graph.NumberOfIslands.numIslands\"], \"goals\": [\"Verify that src.Graph.NumberOfIslands.numIslands returns 3 for the provided grid input.\"], \"activities\": [\"Define a 2D character array `grid` with a specific island configuration.\", \"Set the expected number of islands `ans` to 3.\", \"Instantiate src.Graph.NumberOfIslands using the mocked Graph object.\", \"Call numIslands method on the NumberOfIslands instance with `grid` as input.\", \"Assert that the returned result equals the expected number of islands (3).\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 835,
+          "output_tokens": 147,
+          "thinking_tokens": 2196,
+          "seconds": 11.286,
+          "attempts": 1,
+          "wall_seconds": 16.286
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

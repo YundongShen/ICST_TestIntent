@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "intent": {
+        "objects": [
+          "cssCode directive"
+        ],
+        "goals": [
+          "The test verifies that the `cssCode` directive renders the text 'this is the cssCode directive'."
+        ],
+        "activities": [
+          "Load the 'googleWebfontsHelperApp' module.",
+          "Load the 'app/cssCode/cssCode.html' module.",
+          "Create a new Angular root scope.",
+          "Create an Angular element for the 'css-code' directive.",
+          "Compile the 'css-code' directive element using the scope.",
+          "Apply scope changes to trigger a digest cycle.",
+          "Assert that the text content of the compiled element is 'this is the cssCode directive'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 401,
+          "output_tokens": 17,
+          "seconds": 2.158,
+          "wall_seconds": 2.165
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 246,
+          "output_tokens": 11,
+          "seconds": 1.521,
+          "wall_seconds": 1.526
+        }
+      ]
+    }
+  ]
+}

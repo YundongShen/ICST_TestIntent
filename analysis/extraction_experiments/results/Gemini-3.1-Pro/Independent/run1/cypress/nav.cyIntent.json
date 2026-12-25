@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_nav.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/nav.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:34:23.983173+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nav.cy",
+      "objects": [
+        "Nav"
+      ],
+      "goals": [
+        "Verify that clicking the 'Reading List', 'Finished Books', and 'Discover' links in the Nav component updates the URL to contain '/list', '/finished', and '/discover' respectively."
+      ],
+      "activities": [
+        "Mount the Nav component wrapped in a Router",
+        "Click the element containing 'Reading List'",
+        "Verify that the URL contains '/list'",
+        "Click the element containing 'Finished Books'",
+        "Verify that the URL contains '/finished'",
+        "Click the element containing 'Discover'",
+        "Verify that the URL contains '/discover'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Nav\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the 'Reading List', 'Finished Books', and 'Discover' links in the Nav component updates the URL to contain '/list', '/finished', and '/discover' respectively.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mount the Nav component wrapped in a Router\",\n    \"Click the element containing 'Reading List'\",\n    \"Verify that the URL contains '/list'\",\n    \"Click the element containing 'Finished Books'\",\n    \"Verify that the URL contains '/finished'\",\n    \"Click the element containing 'Discover'\",\n    \"Verify that the URL contains '/discover'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 433,
+          "output_tokens": 17,
+          "thinking_tokens": 348,
+          "seconds": 4.588,
+          "attempts": 1,
+          "wall_seconds": 9.588
+        },
+        {
+          "input_tokens": 395,
+          "output_tokens": 53,
+          "thinking_tokens": 332,
+          "seconds": 5.503,
+          "attempts": 1,
+          "wall_seconds": 10.503
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 89,
+          "thinking_tokens": 967,
+          "seconds": 12.18,
+          "attempts": 1,
+          "wall_seconds": 17.18
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

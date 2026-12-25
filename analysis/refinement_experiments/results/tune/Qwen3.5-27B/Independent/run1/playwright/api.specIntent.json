@@ -1,0 +1,57 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify that the first page title is 'Heroic Games Launcher'"
+        ],
+        "activities": [
+          "Verify page title is 'Heroic Games Launcher'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "application interface"
+        ],
+        "goals": [
+          "Confirm the application displays the correct title"
+        ],
+        "activities": [
+          "Check that the displayed title matches the expected value"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: The specific verification target 'Heroic Games Launcher' was removed, making the goal and activities too generic to verify the exact expected value.; The object 'page' was generalized to 'application interface', losing the specific context of the first page.",
+      "calls": [
+        {
+          "response": "{\"objects\": [\"application interface\"], \"goals\": [\"Confirm the application displays the correct title\"], \"activities\": [\"Check that the displayed title matches the expected value\"]}",
+          "input_tokens": 227,
+          "output_tokens": 34,
+          "seconds": 3.936,
+          "wall_seconds": 3.942
+        },
+        {
+          "response": "{\"preserved\": false, \"issues\": [\"The specific verification target 'Heroic Games Launcher' was removed, making the goal and activities too generic to verify the exact expected value.\", \"The object 'page' was generalized to 'application interface', losing the specific context of the first page.\"]}",
+          "input_tokens": 278,
+          "output_tokens": 61,
+          "seconds": 6.628,
+          "wall_seconds": 6.637
+        }
+      ]
+    }
+  ]
+}

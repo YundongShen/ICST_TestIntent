@@ -1,0 +1,114 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cypress/xhr.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the HTTP response status code is 200 for the request to https://jsonplaceholder.cypress.io/comments",
+          "Verify the response body array length is 500",
+          "Verify the response object contains the 'headers' property",
+          "Verify the response 'content-type' header value equals 'application/json; charset=utf-8'"
+        ],
+        "activities": [
+          "Send HTTP request to https://jsonplaceholder.cypress.io/comments",
+          "Verify the HTTP response status code is 200",
+          "Verify the response body array length is 500",
+          "Verify the response object contains the 'headers' property",
+          "Verify the response 'content-type' header value equals 'application/json; charset=utf-8'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the HTTP status code of the GET request to https://jsonplaceholder.cypress.io/comments is 200",
+          "Verify the response body length is 500",
+          "Verify the response object has a headers property",
+          "Verify the content-type header value is application/json; charset=utf-8"
+        ],
+        "activities": [
+          "Send a GET request to https://jsonplaceholder.cypress.io/comments",
+          "Verify the response status code is 200",
+          "Verify the response body length is 500",
+          "Verify the response object has a headers property",
+          "Verify the content-type header value is application/json; charset=utf-8"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify the response content-type header includes 'application/json'",
+          "Verify the response status code is 200"
+        ],
+        "activities": [
+          "Send HTTP request to https://jsonplaceholder.cypress.io/comments",
+          "Inspect response headers",
+          "Inspect content-type header",
+          "Assert content-type includes 'application/json'",
+          "Send HTTP request to https://jsonplaceholder.cypress.io/comments",
+          "Inspect response status",
+          "Assert status equals 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 343,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.555
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 223,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.525
+        }
+      ]
+    }
+  ]
+}

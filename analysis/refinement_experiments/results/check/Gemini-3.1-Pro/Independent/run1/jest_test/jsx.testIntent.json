@@ -1,0 +1,89 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/jsx.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "intent": {
+        "objects": [
+          "createNano",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that the jsx addon installs the jsx interface as a function on the nano instance."
+        ],
+        "activities": [
+          "Create a nano instance",
+          "Verify that the type of the nano.jsx property is 'function'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 340,
+          "output_tokens": 11,
+          "seconds": 1.572,
+          "wall_seconds": 1.577
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 175,
+          "output_tokens": 11,
+          "seconds": 1.516,
+          "wall_seconds": 1.521
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "intent": {
+        "objects": [
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that jsx() returns a function when creating a styling block."
+        ],
+        "activities": [
+          "Create a nano instance",
+          "Call nano.jsx() with 'button' and {color: 'red'}",
+          "Assert that the type of the returned component is 'function'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 365,
+          "output_tokens": 17,
+          "seconds": 2.172,
+          "wall_seconds": 2.178
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.525
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_spring/ESClientTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "intent": {
+        "objects": [
+          "QueryDAO"
+        ],
+        "goals": [
+          "Verify that the indexRequest method returns a non-null result"
+        ],
+        "activities": [
+          "Initialize a Document object with constructor arguments null, 'Hüseyin', 'Akdoğan', 'Hello!'",
+          "Invoke the indexRequest method on the QueryDAO instance with the Document object",
+          "Assert that the return value of indexRequest is not null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 479,
+          "output_tokens": 17,
+          "seconds": 2.222,
+          "wall_seconds": 2.228
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 197,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "intent": {
+        "objects": [
+          "QueryDAO"
+        ],
+        "goals": [
+          "Verify that matchAllQuery returns a non-empty result"
+        ],
+        "activities": [
+          "Invoke matchAllQuery on dao",
+          "Assert that the result is not empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 444,
+          "output_tokens": 11,
+          "seconds": 1.583,
+          "wall_seconds": 1.589
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 160,
+          "output_tokens": 11,
+          "seconds": 1.503,
+          "wall_seconds": 1.507
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "intent": {
+        "objects": [
+          "QueryDAO"
+        ],
+        "goals": [
+          "Verify that wildcardQuery returns a non-empty result for input 'akd'"
+        ],
+        "activities": [
+          "Invoke wildcardQuery on QueryDAO with argument 'akd'",
+          "Assert that the returned result is not empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 458,
+          "output_tokens": 11,
+          "seconds": 1.596,
+          "wall_seconds": 1.602
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 171,
+          "output_tokens": 11,
+          "seconds": 1.506,
+          "wall_seconds": 1.511
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "intent": {
+        "objects": [
+          "QueryDAO",
+          "Document"
+        ],
+        "goals": [
+          "Verify that deleting all existing documents and refreshing the index results in an empty document list"
+        ],
+        "activities": [
+          "Invoke matchAllQuery on QueryDAO to retrieve existing documents",
+          "Invoke deleteDocument on QueryDAO for each document ID in the retrieved list",
+          "Invoke refreshRequest on QueryDAO",
+          "Invoke matchAllQuery on QueryDAO and assert the returned list is empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 524,
+          "output_tokens": 15,
+          "seconds": 2.009,
+          "wall_seconds": 2.019
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 205,
+          "output_tokens": 11,
+          "seconds": 1.523,
+          "wall_seconds": 1.528
+        }
+      ]
+    }
+  ]
+}

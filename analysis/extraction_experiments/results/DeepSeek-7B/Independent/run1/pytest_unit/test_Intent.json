@@ -1,0 +1,163 @@
+{
+  "test_case_id": "tc_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:07:29.354945+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1",
+      "objects": [
+        "client",
+        "client.call_client",
+        "client.call_client.requests",
+        "response",
+        "req"
+      ],
+      "goals": [
+        "Ensure that the client does not have any requests when it is initialized",
+        "Ensure that the client has at least one request after a successful GET request",
+        "Ensure that the last request in the client's request list has the correct service URL and content"
+      ],
+      "activities": [
+        "Identify client",
+        "Get response",
+        "Check requests",
+        "Check response content"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"client\", \"client.call_client\", \"client.call_client.requests\", \"response\", \"req\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the client does not have any requests when it is initialized\",\n\"Ensure that the client has at least one request after a successful GET request\",\n\"Ensure that the last request in the client's request list has the correct service URL and content\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify client\", \"Get response\", \"Check requests\", \"Check response content\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 417,
+          "output_tokens": 33,
+          "seconds": 0.844,
+          "wall_seconds": 0.848
+        },
+        {
+          "input_tokens": 379,
+          "output_tokens": 66,
+          "seconds": 1.662,
+          "wall_seconds": 1.665
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 25,
+          "seconds": 0.636,
+          "wall_seconds": 0.639
+        }
+      ]
+    },
+    {
+      "test_case": "test__2",
+      "objects": [],
+      "goals": [
+        "Verify GET request to /adminer/foo",
+        "Verify response length"
+      ],
+      "activities": [
+        "test_path",
+        "get_call_client",
+        "assert len",
+        "assert req"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"client\", \"client.call_client\", \"client.call_client.requests\", \"client.call_client.requests[-1]\", \"client.call_client.requests[-1]\"][\"path\", \"client.call_client.requests[-1]\"][\"service\"]\n}"
+        },
+        {
+          "response": "Here's the output for the given test artifact:\n\n```json\n{\n  \"goals\": [\"Verify GET request to /adminer/foo\", \"Verify response length\"]\n}\n```"
+        },
+        {
+          "response": "{\n\"activities\": [\"test_path\", \"get_call_client\", \"assert len\", \"assert req\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 424,
+          "output_tokens": 66,
+          "seconds": 1.668,
+          "wall_seconds": 1.671
+        },
+        {
+          "input_tokens": 386,
+          "output_tokens": 43,
+          "seconds": 1.094,
+          "wall_seconds": 1.097
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 28,
+          "seconds": 0.712,
+          "wall_seconds": 0.715
+        }
+      ]
+    },
+    {
+      "test_case": "test__3",
+      "objects": [
+        "headers"
+      ],
+      "goals": [
+        "Test Client headers verification"
+      ],
+      "activities": [
+        "Create a test client with the name TestClient and import it from the mock module.",
+        "Define a test method called test_headers with a client argument.",
+        "Create a test client object by calling the test method with the client argument.",
+        "Set the headers parameter of the client object to include a key-value pair.",
+        "Make a GET request to the /foo endpoint with the client object and the set headers.",
+        "Retrieve the last request of the client object and store it in the req variable.",
+        "Check if the headers parameter of the request is included in the req variable.",
+        "Check if the value of the 'here' key in the req variable is equal to 'There'.",
+        "Check if the 'here' key is included in the response headers of the received response object.",
+        "Check if the value of the 'here' key in the response headers is equal to 'There'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"headers\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test Client headers verification\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Create a test client with the name TestClient and import it from the mock module.\",\n\"Define a test method called test_headers with a client argument.\",\n\"Create a test client object by calling the test method with the client argument.\",\n\"Set the headers parameter of the client object to include a key-value pair.\",\n\"Make a GET request to the /foo endpoint with the client object and the set headers.\",\n\"Retrieve the last request of the client object and store it in the req variable.\",\n\"Check if the headers parameter of the request is included in the req variable.\",\n\"Check if the value of the 'here' key in the req variable is equal to 'There'.\",\n\"Check if the 'here' key is included in the response headers of the received response object.\",\n\"Check if the value of the 'here' key in the response headers is equal to 'There'.\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 11,
+          "seconds": 0.293,
+          "wall_seconds": 0.296
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 18,
+          "seconds": 0.461,
+          "wall_seconds": 0.464
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 202,
+          "seconds": 5.062,
+          "wall_seconds": 5.065
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

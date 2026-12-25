@@ -1,0 +1,222 @@
+{
+  "test_case_id": "tc_ESClientTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ESClientTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:05:58.783788+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "objects": [
+        "com.kodcu.dao.QueryDAO.indexRequest",
+        "com.kodcu.entity.Document"
+      ],
+      "goals": [
+        "Verify that `QueryDAO.indexRequest()` returns a non-null result when attempting to index a new `Document` object."
+      ],
+      "activities": [
+        "Call the `indexRequest` method on the `dao` object with a `Document` instance.",
+        "Assert that the return value of the `indexRequest` method call is not null."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"com.kodcu.dao.QueryDAO.indexRequest\", \"com.kodcu.entity.Document\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `QueryDAO.indexRequest()` returns a non-null result when attempting to index a new `Document` object.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Call the `indexRequest` method on the `dao` object with a `Document` instance.\", \"Assert that the return value of the `indexRequest` method call is not null.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 618,
+          "output_tokens": 27,
+          "thinking_tokens": 1904,
+          "seconds": 10.441,
+          "attempts": 1,
+          "wall_seconds": 15.441
+        },
+        {
+          "input_tokens": 580,
+          "output_tokens": 31,
+          "thinking_tokens": 565,
+          "seconds": 4.996,
+          "attempts": 1,
+          "wall_seconds": 9.996
+        },
+        {
+          "input_tokens": 572,
+          "output_tokens": 48,
+          "thinking_tokens": 1113,
+          "seconds": 7.012,
+          "attempts": 1,
+          "wall_seconds": 12.012
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "objects": [
+        "QueryDAO.matchAllQuery()"
+      ],
+      "goals": [
+        "Verify that the `QueryDAO.matchAllQuery()` method returns a non-empty list of results."
+      ],
+      "activities": [
+        "Invoke the `matchAllQuery` method on the `dao` object.",
+        "Check if the result of the `matchAllQuery` method is empty.",
+        "Assert that the result of checking for emptiness is false."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.matchAllQuery()\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `QueryDAO.matchAllQuery()` method returns a non-empty list of results.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Invoke the `matchAllQuery` method on the `dao` object.\", \"Check if the result of the `matchAllQuery` method is empty.\", \"Assert that the result of checking for emptiness is false.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 12,
+          "thinking_tokens": 2092,
+          "seconds": 11.024,
+          "attempts": 1,
+          "wall_seconds": 16.024
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 26,
+          "thinking_tokens": 865,
+          "seconds": 5.882,
+          "attempts": 1,
+          "wall_seconds": 10.882
+        },
+        {
+          "input_tokens": 573,
+          "output_tokens": 48,
+          "thinking_tokens": 300,
+          "seconds": 3.319,
+          "attempts": 1,
+          "wall_seconds": 8.319
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "objects": [
+        "QueryDAO.wildcardQuery"
+      ],
+      "goals": [
+        "Verify that the `QueryDAO.wildcardQuery` method returns a non-empty list of results when queried with the wildcard pattern 'akd'."
+      ],
+      "activities": [
+        "Call the `wildcardQuery` method on the `dao` object with the input \"akd\"",
+        "Check if the result of the `wildcardQuery` is empty",
+        "Assert that the result of checking for emptiness is false"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.wildcardQuery\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `QueryDAO.wildcardQuery` method returns a non-empty list of results when queried with the wildcard pattern 'akd'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `wildcardQuery` method on the `dao` object with the input \\\"akd\\\"\", \"Check if the result of the `wildcardQuery` is empty\", \"Assert that the result of checking for emptiness is false\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 621,
+          "output_tokens": 11,
+          "thinking_tokens": 793,
+          "seconds": 5.152,
+          "attempts": 1,
+          "wall_seconds": 10.152
+        },
+        {
+          "input_tokens": 583,
+          "output_tokens": 35,
+          "thinking_tokens": 933,
+          "seconds": 6.585,
+          "attempts": 1,
+          "wall_seconds": 11.585
+        },
+        {
+          "input_tokens": 575,
+          "output_tokens": 51,
+          "thinking_tokens": 307,
+          "seconds": 3.603,
+          "attempts": 1,
+          "wall_seconds": 8.604
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "objects": [
+        "com.kodcu.dao.QueryDAO.matchAllQuery",
+        "com.kodcu.dao.QueryDAO.deleteDocument",
+        "com.kodcu.dao.QueryDAO.refreshRequest"
+      ],
+      "goals": [
+        "Verify that all documents can be retrieved and subsequently deleted, leaving the data store empty."
+      ],
+      "activities": [
+        "Retrieve all documents from the data access object.",
+        "Iterate through the retrieved documents and delete each document by its ID using the data access object.",
+        "Send a refresh request to the data access object.",
+        "Retrieve all documents from the data access object again.",
+        "Assert that the list of all documents retrieved from the data access object is empty."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"com.kodcu.dao.QueryDAO.matchAllQuery\", \"com.kodcu.dao.QueryDAO.deleteDocument\", \"com.kodcu.dao.QueryDAO.refreshRequest\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that all documents can be retrieved and subsequently deleted, leaving the data store empty.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Retrieve all documents from the data access object.\", \"Iterate through the retrieved documents and delete each document by its ID using the data access object.\", \"Send a refresh request to the data access object.\", \"Retrieve all documents from the data access object again.\", \"Assert that the list of all documents retrieved from the data access object is empty.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 51,
+          "thinking_tokens": 3510,
+          "seconds": 17.338,
+          "attempts": 1,
+          "wall_seconds": 22.338
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 22,
+          "thinking_tokens": 708,
+          "seconds": 6.563,
+          "attempts": 1,
+          "wall_seconds": 11.563
+        },
+        {
+          "input_tokens": 615,
+          "output_tokens": 73,
+          "thinking_tokens": 465,
+          "seconds": 4.075,
+          "attempts": 1,
+          "wall_seconds": 9.075
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

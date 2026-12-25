@@ -1,0 +1,79 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "initial_intent": {
+        "objects": [
+          "GetWorkshop",
+          "WorkshopTest",
+          "GetWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify the GetWorkshop API returns HTTP 200 status and application/json Content-Type for a valid workshop ID",
+          "Verify the GetWorkshop API response body contains status 200 and the expected success message",
+          "Verify the GetWorkshop API response body data matches the inserted workshop object",
+          "Verify the GetWorkshop API response body does not contain the 'detail' field"
+        ],
+        "activities": [
+          "Clean workshop test data",
+          "Insert a workshop with name qaRHR_name1",
+          "Insert a workshop with name qaRHR_name2",
+          "Retrieve the ID of the first inserted workshop",
+          "Construct the API URL using the main server URL and workshop ID",
+          "Send a GET request to the API URL with SSL verification disabled",
+          "Parse the response JSON into a GetWorkshopRepBody object",
+          "Assert the HTTP response status code is 200",
+          "Assert the response Content-Type header is application/json",
+          "Assert the response body status field is 200",
+          "Assert the response body message matches the success message",
+          "Assert the response body data matches the expected workshop data",
+          "Assert the response body does not contain the detail field"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "GetWorkshop",
+          "WorkshopTest",
+          "GetWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify the GetWorkshop API returns HTTP 200 status and application/json Content-Type for a valid workshop ID",
+          "Verify the GetWorkshop API response body contains status 200 and the expected success message",
+          "Verify the GetWorkshop API response body data matches the inserted workshop object",
+          "Verify the GetWorkshop API response body does not contain the 'detail' field"
+        ],
+        "activities": [
+          "Clean workshop test data",
+          "Insert a workshop with name qaRHR_name1",
+          "Insert a workshop with name qaRHR_name2",
+          "Retrieve the ID of the first inserted workshop",
+          "Construct the API URL using the main server URL and workshop ID",
+          "Send a GET request to the API URL with SSL verification disabled",
+          "Parse the response JSON into a GetWorkshopRepBody object",
+          "Assert the HTTP response status code is 200",
+          "Assert the response Content-Type header is application/json",
+          "Assert the response body status field is 200",
+          "Assert the response body message matches the success message",
+          "Assert the response body data matches the expected workshop data",
+          "Assert the response body does not contain the detail field"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

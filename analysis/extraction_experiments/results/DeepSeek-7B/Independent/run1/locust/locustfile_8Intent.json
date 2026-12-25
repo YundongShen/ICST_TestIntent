@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-24T16:03:19.471807+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "objects": [
+        "UsuarioSimulado",
+        "cargar_home",
+        "cargar_login",
+        "cargar_nosotros",
+        "ver_apunte",
+        "ver_perfil"
+      ],
+      "goals": [
+        "Test if the application loads the home page correctly",
+        "Test if the application loads the login page correctly",
+        "Test if the application loads the 'Nosotros' page correctly"
+      ],
+      "activities": [
+        "cargar_home",
+        "cargar_login",
+        "cargar_nosotros",
+        "ver_apunte",
+        "ver_perfil"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"UsuarioSimulado\", \"cargar_home\", \"cargar_login\", \"cargar_nosotros\", \"ver_apunte\", \"ver_perfil\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test if the application loads the home page correctly\",\n\"Test if the application loads the login page correctly\",\n\"Test if the application loads the 'Nosotros' page correctly\"\n]\n}"
+        },
+        {
+          "response": "Here is the extraction of test activities from the provided test artifact:\n```css\n{\n  \"activities\": [\"cargar_home\", \"cargar_login\", \"cargar_nosotros\", \"ver_apunte\", \"ver_perfil\"]\n}\n```\nThe test artifact defines two user scenarios: `UsuarioSimulado`. The first scenario involves loading the home page, the login page, and the about us page. The second scenario involves loading a random apuntes page and a random user profile page."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 571,
+          "output_tokens": 45,
+          "seconds": 1.153,
+          "wall_seconds": 1.157
+        },
+        {
+          "input_tokens": 533,
+          "output_tokens": 50,
+          "seconds": 1.274,
+          "wall_seconds": 1.279
+        },
+        {
+          "input_tokens": 524,
+          "output_tokens": 110,
+          "seconds": 2.776,
+          "wall_seconds": 2.78
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

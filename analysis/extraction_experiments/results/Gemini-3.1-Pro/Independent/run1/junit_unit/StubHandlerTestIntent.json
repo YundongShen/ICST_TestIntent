@@ -1,0 +1,75 @@
+{
+  "test_case_id": "tc_StubHandlerTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:23:37.803251+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "objects": [
+        "{{ operation }}Handler.handleRequest"
+      ],
+      "goals": [
+        "Verify that {{ operation }}Handler.handleRequest successfully processes a simple ResourceHandlerRequest, returning a ProgressEvent with an OperationStatus of SUCCESS, the requested desired resource state, and no callback context, delay, error code, or message."
+      ],
+      "activities": [
+        "Mock the AmazonWebServicesClientProxy and Logger",
+        "Instantiate the {{ operation }}Handler",
+        "Build an empty {{ pojo_name }} model",
+        "Build a ResourceHandlerRequest with the {{ pojo_name }} model as the desired resource state",
+        "Invoke handleRequest on the handler using the mocked proxy, the created request, a null callback context, and the mocked logger to capture the ProgressEvent response",
+        "Assert that the response is not null",
+        "Assert that the response status is SUCCESS",
+        "Assert that the response callback context is null",
+        "Assert that the response callback delay seconds is 0",
+        "Assert that the response resource model equals the desired resource state from the request",
+        "Assert that the response resource models collection is null",
+        "Assert that the response message is null",
+        "Assert that the response error code is null"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"{{ operation }}Handler.handleRequest\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that {{ operation }}Handler.handleRequest successfully processes a simple ResourceHandlerRequest, returning a ProgressEvent with an OperationStatus of SUCCESS, the requested desired resource state, and no callback context, delay, error code, or message.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock the AmazonWebServicesClientProxy and Logger\",\n    \"Instantiate the {{ operation }}Handler\",\n    \"Build an empty {{ pojo_name }} model\",\n    \"Build a ResourceHandlerRequest with the {{ pojo_name }} model as the desired resource state\",\n    \"Invoke handleRequest on the handler using the mocked proxy, the created request, a null callback context, and the mocked logger to capture the ProgressEvent response\",\n    \"Assert that the response is not null\",\n    \"Assert that the response status is SUCCESS\",\n    \"Assert that the response callback context is null\",\n    \"Assert that the response callback delay seconds is 0\",\n    \"Assert that the response resource model equals the desired resource state from the request\",\n    \"Assert that the response resource models collection is null\",\n    \"Assert that the response message is null\",\n    \"Assert that the response error code is null\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 763,
+          "output_tokens": 12,
+          "thinking_tokens": 273,
+          "seconds": 4.043,
+          "attempts": 1,
+          "wall_seconds": 9.043
+        },
+        {
+          "input_tokens": 725,
+          "output_tokens": 62,
+          "thinking_tokens": 929,
+          "seconds": 11.073,
+          "attempts": 1,
+          "wall_seconds": 16.073
+        },
+        {
+          "input_tokens": 717,
+          "output_tokens": 209,
+          "thinking_tokens": 1245,
+          "seconds": 15.756,
+          "attempts": 1,
+          "wall_seconds": 20.756
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

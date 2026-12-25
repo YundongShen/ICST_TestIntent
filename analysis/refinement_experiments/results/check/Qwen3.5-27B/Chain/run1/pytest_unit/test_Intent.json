@@ -1,0 +1,150 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__1",
+      "intent": {
+        "objects": [
+          "client",
+          "client.call_client",
+          "client.get",
+          "response"
+        ],
+        "goals": [
+          "Verify that client.call_client.requests is empty before client.get(\"/foo\") is called",
+          "Verify that client.call_client.requests is not empty after client.get(\"/foo\") is called",
+          "Verify that the last request in client.call_client.requests has service localhost:8080",
+          "Verify that response.content equals b\"mock\""
+        ],
+        "activities": [
+          "Assert that client.call_client.requests is empty",
+          "Call client.get(\"/foo\") and assign to response",
+          "Assert that client.call_client.requests is not empty",
+          "Assign client.call_client.requests[-1] to req",
+          "Assert that req[\"service\"] equals \"localhost:8080\"",
+          "Assert that response.content equals b\"mock\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 391,
+          "output_tokens": 17,
+          "seconds": 2.169,
+          "wall_seconds": 2.175
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 286,
+          "output_tokens": 17,
+          "seconds": 2.12,
+          "wall_seconds": 2.125
+        }
+      ]
+    },
+    {
+      "test_case": "test__2",
+      "intent": {
+        "objects": [
+          "client.get",
+          "client.call_client.requests"
+        ],
+        "goals": [
+          "Verify that client.get increments the length of client.call_client.requests by 1",
+          "Verify that the path of the last request in client.call_client.requests is '/adminer/foo'",
+          "Verify that the service of the last request in client.call_client.requests is 'localhost:8080'"
+        ],
+        "activities": [
+          "Record the initial length of client.call_client.requests",
+          "Invoke client.get with path '/adminer/foo'",
+          "Assert the length of client.call_client.requests is the initial length plus 1",
+          "Retrieve the last request from client.call_client.requests",
+          "Assert the path of the last request is '/adminer/foo'",
+          "Assert the service of the last request is 'localhost:8080'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 389,
+          "output_tokens": 17,
+          "seconds": 2.161,
+          "wall_seconds": 2.172
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 280,
+          "output_tokens": 17,
+          "seconds": 2.133,
+          "wall_seconds": 2.138
+        }
+      ]
+    },
+    {
+      "test_case": "test__3",
+      "intent": {
+        "objects": [
+          "client.get",
+          "client.call_client.requests",
+          "response.headers"
+        ],
+        "goals": [
+          "Verify that the request in client.call_client.requests contains the headers key and the header 'here' equals 'There'",
+          "Verify that response.headers contains the key 'here' with the value 'There'"
+        ],
+        "activities": [
+          "Invoke client.get on '/foo' with headers {'here': 'There'}",
+          "Retrieve the last request from client.call_client.requests into req",
+          "Verify that 'headers' is in req",
+          "Verify that req['headers']['here'] equals 'There'",
+          "Verify that 'here' is in response.headers",
+          "Verify that response.headers['here'] equals 'There'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 373,
+          "output_tokens": 11,
+          "seconds": 1.563,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 260,
+          "output_tokens": 17,
+          "seconds": 2.12,
+          "wall_seconds": 2.125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/utils.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "utils.spec_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "levenstein"
+        ],
+        "goals": [
+          "Verify that the levenstein function calculates the distance between 'gmail.com' and 'gnaul.com' as 2"
+        ],
+        "activities": [
+          "Invoke the levenstein function with arguments 'gmail.com' and 'gnaul.com'",
+          "Assert that the returned value equals 2"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "a string similarity function"
+        ],
+        "goals": [
+          "Verify that the function calculates the distance between two specific domain names correctly"
+        ],
+        "activities": [
+          "Invoke the function with the two domain names as arguments",
+          "Assert that the returned distance value matches the expected result"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: The expected distance value of 2 is not preserved in the rewritten goal or activity.; Missing specific input data: The specific domain names 'gmail.com' and 'gnaul.com' are generalized to 'two specific domain names' without retaining the concrete test case required to verify the distance of 2.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"a string similarity function\"],\n  \"goals\": [\"Verify that the function calculates the distance between two specific domain names correctly\"],\n  \"activities\": [\"Invoke the function with the two domain names as arguments\", \"Assert that the returned distance value matches the expected result\"]\n}",
+          "input_tokens": 256,
+          "output_tokens": 64,
+          "seconds": 6.686,
+          "wall_seconds": 6.693
+        },
+        {
+          "response": "{\"preserved\": false, \"issues\": [\"Missing specific verification claim: The expected distance value of 2 is not preserved in the rewritten goal or activity.\", \"Missing specific input data: The specific domain names 'gmail.com' and 'gnaul.com' are generalized to 'two specific domain names' without retaining the concrete test case required to verify the distance of 2.\"]}",
+          "input_tokens": 328,
+          "output_tokens": 79,
+          "seconds": 8.184,
+          "wall_seconds": 8.198
+        }
+      ]
+    }
+  ]
+}

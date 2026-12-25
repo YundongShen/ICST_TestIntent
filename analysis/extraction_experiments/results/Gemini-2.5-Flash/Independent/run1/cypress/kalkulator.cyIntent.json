@@ -1,0 +1,180 @@
+{
+  "test_case_id": "tc_kalkulator.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/kalkulator.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:30:58.286492+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "objects": [],
+      "goals": [
+        "Verify that the calculator correctly performs the addition operation '2 + 3' and displays '5'."
+      ],
+      "activities": [
+        "Navigate to 'http://127.0.0.1:8080'",
+        "Click the button with data-key '2'",
+        "Click the button with data-key '+'",
+        "Click the button with data-key '3'",
+        "Click the button with data-key '='",
+        "Verify the element with class 'display output' displays the text '5'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"2\\\"]\", \"[data-key=\\'+\\']\", \"[data-key=\\\"3\\\"]\", \"[data-key=\\\"=\\\"]\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the calculator correctly performs the addition operation '2 + 3' and displays '5'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to 'http://127.0.0.1:8080'\", \"Click the button with data-key '2'\", \"Click the button with data-key '+'\", \"Click the button with data-key '3'\", \"Click the button with data-key '='\", \"Verify the element with class 'display output' displays the text '5'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 426,
+          "output_tokens": 41,
+          "thinking_tokens": 742,
+          "seconds": 5.332,
+          "attempts": 1,
+          "wall_seconds": 10.332
+        },
+        {
+          "input_tokens": 388,
+          "output_tokens": 25,
+          "thinking_tokens": 839,
+          "seconds": 5.592,
+          "attempts": 1,
+          "wall_seconds": 10.592
+        },
+        {
+          "input_tokens": 380,
+          "output_tokens": 83,
+          "thinking_tokens": 517,
+          "seconds": 3.997,
+          "attempts": 1,
+          "wall_seconds": 8.997
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "objects": [
+        "[data-key=\"6\"]",
+        "[data-key=\"*\"]",
+        "[data-key=\"7\"]",
+        "[data-key=\"=\"]",
+        ".display .output"
+      ],
+      "goals": [
+        "Verify that the calculator correctly performs the multiplication of 6 by 7 and displays '42'."
+      ],
+      "activities": [
+        "Navigate to the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the button labeled \"6\".",
+        "Click the button labeled \"*\".",
+        "Click the button labeled \"7\".",
+        "Click the button labeled \"=\".",
+        "Verify that the display output shows the text \"42\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"6\\\"]\", \"[data-key=\\\"*\\\"]\", \"[data-key=\\\"7\\\"]\", \"[data-key=\\\"=\\\"]\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the calculator correctly performs the multiplication of 6 by 7 and displays '42'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the calculator application at 'http://127.0.0.1:8080'.\", \"Click the button labeled \\\"6\\\".\", \"Click the button labeled \\\"*\\\".\", \"Click the button labeled \\\"7\\\".\", \"Click the button labeled \\\"=\\\".\", \"Verify that the display output shows the text \\\"42\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 429,
+          "output_tokens": 40,
+          "thinking_tokens": 800,
+          "seconds": 5.49,
+          "attempts": 1,
+          "wall_seconds": 10.49
+        },
+        {
+          "input_tokens": 391,
+          "output_tokens": 25,
+          "thinking_tokens": 646,
+          "seconds": 4.816,
+          "attempts": 1,
+          "wall_seconds": 9.816
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 80,
+          "thinking_tokens": 591,
+          "seconds": 4.048,
+          "attempts": 1,
+          "wall_seconds": 9.048
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "objects": [
+        "[data-key=\"9\"]",
+        "[data-key=\"clear\"]",
+        ".display .input",
+        ".display .output"
+      ],
+      "goals": [
+        "Verify that clicking the 'clear' button on the calculator empties both the input and output displays."
+      ],
+      "activities": [
+        "Navigate to the calculator application at `http://127.0.0.1:8080`.",
+        "Click the button with data-key '9'.",
+        "Click the button with data-key 'clear'.",
+        "Verify that the input display is empty.",
+        "Verify that the output display is empty."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"9\\\"]\", \"[data-key=\\\"clear\\\"]\", \".display .input\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that clicking the 'clear' button on the calculator empties both the input and output displays.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the calculator application at `http://127.0.0.1:8080`.\", \"Click the button with data-key '9'.\", \"Click the button with data-key 'clear'.\", \"Verify that the input display is empty.\", \"Verify that the output display is empty.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 408,
+          "output_tokens": 29,
+          "thinking_tokens": 730,
+          "seconds": 4.957,
+          "attempts": 1,
+          "wall_seconds": 9.957
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 24,
+          "thinking_tokens": 601,
+          "seconds": 4.613,
+          "attempts": 1,
+          "wall_seconds": 9.613
+        },
+        {
+          "input_tokens": 362,
+          "output_tokens": 72,
+          "thinking_tokens": 568,
+          "seconds": 4.118,
+          "attempts": 1,
+          "wall_seconds": 9.119
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/k6/soak.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "intent": {
+        "objects": [
+          "http://localhost:5249/urls/test"
+        ],
+        "goals": [
+          "Verify that the '/urls/test' endpoint returns an HTTP 301 redirect status code for GET requests under a simulated load of up to 5000 concurrent users."
+        ],
+        "activities": [
+          "Configure load test stages to ramp up to 5000 virtual users over 5 seconds, hold at 5000 virtual users for 1 minute, and ramp down to 0 virtual users over 5 seconds",
+          "Send an HTTP GET request to 'http://localhost:5249/urls/test'",
+          "Check that the response status is 301",
+          "Sleep for 1 second"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 430,
+          "output_tokens": 17,
+          "seconds": 2.15,
+          "wall_seconds": 2.156
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 265,
+          "output_tokens": 15,
+          "seconds": 1.928,
+          "wall_seconds": 1.933
+        }
+      ]
+    }
+  ]
+}

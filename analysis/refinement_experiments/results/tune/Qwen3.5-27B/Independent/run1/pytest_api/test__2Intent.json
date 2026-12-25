@@ -1,0 +1,83 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__2.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "project_from_options",
+          "TopLevelCommand",
+          "TopLevelCommand.up",
+          "TopLevelCommand.down",
+          "TopLevelCommand.project"
+        ],
+        "goals": [
+          "Verify the Docker Compose service returns the response 'Hello World! I have been seen 1 times.\\n' on the first HTTP request to http://0.0.0.0:5000/",
+          "Verify the Docker Compose service returns the response 'Hello World! I have been seen 2 times.\\n' on the second HTTP request to http://0.0.0.0:5000/"
+        ],
+        "activities": [
+          "Define Docker Compose options dictionary with flags for dependencies, recreation, and build settings",
+          "Initialize Docker Compose project and TopLevelCommand instance from the path and options",
+          "Start Docker Compose services using the configured options",
+          "Wait for one second for the server to be ready",
+          "Send HTTP GET request to http://0.0.0.0:5000/",
+          "Print the Docker Compose project dictionary attributes",
+          "Assert the response text equals 'Hello World! I have been seen 1 times.\\n'",
+          "Wait for one second",
+          "Send HTTP GET request to http://0.0.0.0:5000/",
+          "Assert the response text equals 'Hello World! I have been seen 2 times.\\n'",
+          "Stop Docker Compose services using the configured options"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Docker Compose project and command components"
+        ],
+        "goals": [
+          "Verify the service returns the expected response on the first request",
+          "Verify the service returns the expected response on the second request"
+        ],
+        "activities": [
+          "Configure Docker Compose options",
+          "Initialize the Docker Compose project and command",
+          "Start the Docker Compose services",
+          "Wait for the server to be ready",
+          "Send an HTTP request to the service",
+          "Output project attributes",
+          "Assert the first response matches the expected text",
+          "Wait for a brief interval",
+          "Send a second HTTP request to the service",
+          "Assert the second response matches the expected text",
+          "Stop the Docker Compose services"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Docker Compose project and command components\"],\n  \"goals\": [\"Verify the service returns the expected response on the first request\", \"Verify the service returns the expected response on the second request\"],\n  \"activities\": [\"Configure Docker Compose options\", \"Initialize the Docker Compose project and command\", \"Start the Docker Compose services\", \"Wait for the server to be ready\", \"Send an HTTP request to the service\", \"Output project attributes\", \"Assert the first response matches the expected text\", \"Wait for a brief interval\", \"Send a second HTTP request to the service\", \"Assert the second response matches the expected text\", \"Stop the Docker Compose services\"]\n}",
+          "input_tokens": 487,
+          "output_tokens": 148,
+          "seconds": 15.354,
+          "wall_seconds": 15.362
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 643,
+          "output_tokens": 18,
+          "seconds": 2.346,
+          "wall_seconds": 2.354
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "test_case_id": "tc_e2e.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/e2e.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:40:48.796760+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "e2e.spec_1",
+      "objects": [
+        "The web page (for its title and URL)",
+        "Text content \"Acheronta altoque\"",
+        "\"Read more\" link",
+        "Image with alt text \"Author's avatar\"",
+        "Text content \"August 30, 2022\"",
+        "Text content \"Sine aequum praeferret mihi\"",
+        "Text content \"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\"",
+        "Text content \"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\"",
+        "Link with name \"Blog\"",
+        "Text content \"All posts\""
+      ],
+      "goals": [
+        "Verify the homepage title is \"simple-remix-blog\".",
+        "Verify the post title \"Acheronta altoque\" is visible on the homepage.",
+        "Verify navigation to the post details page via \"Read more\" link.",
+        "Verify the post details page URL is \"http://localhost:3000/posts/example-post-2\".",
+        "Verify the \"Author's avatar\" image is visible on the post details page.",
+        "Verify the post date \"August 30, 2022\" is visible on the post details page.",
+        "Verify the post heading \"Sine aequum praeferret mihi\" is visible on the post details page.",
+        "Verify the post body text \"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\" is visible on the post details page.",
+        "Verify the post body text \"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\" is visible on the post details page.",
+        "Verify navigation to the blog listing page via \"Blog\" link.",
+        "Verify the blog listing page URL is \"http://localhost:3000/blog\".",
+        "Verify the \"All posts\" heading is visible on the blog listing page."
+      ],
+      "activities": [
+        "Navigate to the application homepage at \"http://localhost:3000/\".",
+        "Verify the page title is \"simple-remix-blog\".",
+        "Verify the text \"Acheronta altoque\" is visible.",
+        "Click the first \"Read more\" link.",
+        "Verify the page URL is \"http://localhost:3000/posts/example-post-2\".",
+        "Verify the image with alt text \"Author's avatar\" is visible.",
+        "Verify the text \"August 30, 2022\" is visible.",
+        "Verify the text \"Sine aequum praeferret mihi\" is visible.",
+        "Verify the text \"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\" is visible.",
+        "Verify the text \"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\" is visible.",
+        "Click the \"Blog\" navigation link.",
+        "Verify the page URL is \"http://localhost:3000/blog\".",
+        "Verify the text \"All posts\" is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"The web page (for its title and URL)\",\n    \"Text content \\\"Acheronta altoque\\\"\",\n    \"\\\"Read more\\\" link\",\n    \"Image with alt text \\\"Author's avatar\\\"\",\n    \"Text content \\\"August 30, 2022\\\"\",\n    \"Text content \\\"Sine aequum praeferret mihi\\\"\",\n    \"Text content \\\"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\\\"\",\n    \"Text content \\\"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\\\"\",\n    \"Link with name \\\"Blog\\\"\",\n    \"Text content \\\"All posts\\\"\"\n  ],\n  \"goals\": [\n    \"Verify the homepage title is \\\"simple-remix-blog\\\".\",\n    \"Verify the post title \\\"Acheronta altoque\\\" is visible on the homepage.\",\n    \"Verify navigation to the post details page via \\\"Read more\\\" link.\",\n    \"Verify the post details page URL is \\\"http://localhost:3000/posts/example-post-2\\\".\",\n    \"Verify the \\\"Author's avatar\\\" image is visible on the post details page.\",\n    \"Verify the post date \\\"August 30, 2022\\\" is visible on the post details page.\",\n    \"Verify the post heading \\\"Sine aequum praeferret mihi\\\" is visible on the post details page.\",\n    \"Verify the post body text \\\"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\\\" is visible on the post details page.\",\n    \"Verify the post body text \\\"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\\\" is visible on the post details page.\",\n    \"Verify navigation to the blog listing page via \\\"Blog\\\" link.\",\n    \"Verify the blog listing page URL is \\\"http://localhost:3000/blog\\\".\",\n    \"Verify the \\\"All posts\\\" heading is visible on the blog listing page.\"\n  ],\n  \"activities\": [\n    \"Navigate to the application homepage at \\\"http://localhost:3000/\\\".\",\n    \"Verify the page title is \\\"simple-remix-blog\\\".\",\n    \"Verify the text \\\"Acheronta altoque\\\" is visible.\",\n    \"Click the first \\\"Read more\\\" link.\",\n    \"Verify the page URL is \\\"http://localhost:3000/posts/example-post-2\\\".\",\n    \"Verify the image with alt text \\\"Author's avatar\\\" is visible.\",\n    \"Verify the text \\\"August 30, 2022\\\" is visible.\",\n    \"Verify the text \\\"Sine aequum praeferret mihi\\\" is visible.\",\n    \"Verify the text \\\"Lorem markdownum figuris arcum, vestes, traharis reperire quia.\\\" is visible.\",\n    \"Verify the text \\\"Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.\\\" is visible.\",\n    \"Click the \\\"Blog\\\" navigation link.\",\n    \"Verify the page URL is \\\"http://localhost:3000/blog\\\".\",\n    \"Verify the text \\\"All posts\\\" is visible.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 937,
+          "output_tokens": 731,
+          "thinking_tokens": 4220,
+          "seconds": 17.769,
+          "attempts": 1,
+          "wall_seconds": 22.769
+        }
+      ]
+    },
+    {
+      "test_case": "e2e.spec_2",
+      "objects": [
+        "page (representing the web application)",
+        "page title",
+        "link with accessible name 'Blog'",
+        "URL 'http://localhost:3000/blog'",
+        "text 'All posts'",
+        "elements containing text 'Read more'"
+      ],
+      "goals": [
+        "Verify that the initial page title is 'simple-remix-blog'.",
+        "Verify that clicking the 'Blog' link navigates to 'http://localhost:3000/blog'.",
+        "Verify that the text 'All posts' is visible on the blog page.",
+        "Verify that exactly 4 elements containing 'Read more' text are present on the blog page."
+      ],
+      "activities": [
+        "Navigate to 'http://localhost:3000/'.",
+        "Assert that the page title is 'simple-remix-blog'.",
+        "Click the link with the accessible name 'Blog'.",
+        "Assert that the URL is 'http://localhost:3000/blog'.",
+        "Assert that the text 'All posts' is visible.",
+        "Assert that the count of elements with text 'Read more' is 4."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page (representing the web application)\", \"page title\", \"link with accessible name 'Blog'\", \"URL 'http://localhost:3000/blog'\", \"text 'All posts'\", \"elements containing text 'Read more'\"], \"goals\": [\"Verify that the initial page title is 'simple-remix-blog'.\", \"Verify that clicking the 'Blog' link navigates to 'http://localhost:3000/blog'.\", \"Verify that the text 'All posts' is visible on the blog page.\", \"Verify that exactly 4 elements containing 'Read more' text are present on the blog page.\"], \"activities\": [\"Navigate to 'http://localhost:3000/'.\", \"Assert that the page title is 'simple-remix-blog'.\", \"Click the link with the accessible name 'Blog'.\", \"Assert that the URL is 'http://localhost:3000/blog'.\", \"Assert that the text 'All posts' is visible.\", \"Assert that the count of elements with text 'Read more' is 4.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 731,
+          "output_tokens": 228,
+          "thinking_tokens": 2124,
+          "seconds": 11.2,
+          "attempts": 1,
+          "wall_seconds": 16.2
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

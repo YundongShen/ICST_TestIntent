@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/k6/simian.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "intent": {
+        "objects": [
+          "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+        ],
+        "goals": [
+          "Verify that the /dna/simian endpoint returns a 200 HTTP status code when receiving a POST request with a specific DNA sequence JSON payload under a staged load pattern of up to 40 virtual users.",
+          "Verify that the total number of HTTP requests generated during the load test stages is less than 1200."
+        ],
+        "activities": [
+          "Configure load test stages to ramp up to 40 virtual users for 1 minute, scale to 20 virtual users for 1 minute, and ramp down to 0 virtual users for 1 minute",
+          "Set a test threshold to ensure the total request count is less than 1200",
+          "Construct a JSON payload containing an array of DNA sequences and set the Content-Type header to application/json",
+          "Send an HTTP POST request with the JSON payload and headers to http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian",
+          "Pause execution for 1 second",
+          "Verify that the HTTP response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 714,
+          "output_tokens": 17,
+          "seconds": 2.246,
+          "wall_seconds": 2.253
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 358,
+          "output_tokens": 15,
+          "seconds": 1.942,
+          "wall_seconds": 1.947
+        }
+      ]
+    }
+  ]
+}

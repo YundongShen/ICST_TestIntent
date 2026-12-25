@@ -1,0 +1,75 @@
+{
+  "test_case_id": "tc_vlSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:58:35.511709+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "objects": [
+        "vlSpecEditor",
+        "element.find('.vlspec')",
+        "element.find('.shorthand')"
+      ],
+      "goals": [
+        "Verify that the 'vlSpecEditor' directive displays the mocked 'cleanSpec' value ('{}') in the element with class 'vlspec'.",
+        "Verify that the 'vlSpecEditor' directive displays the mocked 'shorthand' value ('point.') in the element with class 'shorthand'."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide the 'vl' constant with the global 'vl' object.",
+        "Mock the 'uiZeroclipDirective' factory to return an empty object.",
+        "Provide the 'Spec' service with a mock 'chart' object containing 'cleanSpec: {}' and 'shorthand: 'point.'.",
+        "Create a new isolated scope.",
+        "Create an Angular element for the 'vlSpecEditor' directive.",
+        "Compile the 'vlSpecEditor' element using the scope.",
+        "Trigger a digest cycle on the scope.",
+        "Assert that the value of 'element.find('.vlspec')' is '{}'.",
+        "Assert that the value of 'element.find('.shorthand')' is 'point.'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vlSpecEditor\", \"element.find('.vlspec')\", \"element.find('.shorthand')\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'vlSpecEditor' directive displays the mocked 'cleanSpec' value ('{}') in the element with class 'vlspec'.\", \"Verify that the 'vlSpecEditor' directive displays the mocked 'shorthand' value ('point.') in the element with class 'shorthand'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the 'polestar' module.\", \"Provide the 'vl' constant with the global 'vl' object.\", \"Mock the 'uiZeroclipDirective' factory to return an empty object.\", \"Provide the 'Spec' service with a mock 'chart' object containing 'cleanSpec: {}' and 'shorthand: 'point.'.\", \"Create a new isolated scope.\", \"Create an Angular element for the 'vlSpecEditor' directive.\", \"Compile the 'vlSpecEditor' element using the scope.\", \"Trigger a digest cycle on the scope.\", \"Assert that the value of 'element.find('.vlspec')' is '{}'.\", \"Assert that the value of 'element.find('.shorthand')' is 'point.'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 598,
+          "output_tokens": 27,
+          "thinking_tokens": 2913,
+          "seconds": 17.09,
+          "attempts": 1,
+          "wall_seconds": 22.09
+        },
+        {
+          "input_tokens": 592,
+          "output_tokens": 68,
+          "thinking_tokens": 1024,
+          "seconds": 6.898,
+          "attempts": 1,
+          "wall_seconds": 11.898
+        },
+        {
+          "input_tokens": 657,
+          "output_tokens": 159,
+          "thinking_tokens": 981,
+          "seconds": 6.288,
+          "attempts": 1,
+          "wall_seconds": 11.289
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

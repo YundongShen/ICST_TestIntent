@@ -1,0 +1,74 @@
+{
+  "test_case_id": "tc_Drawer.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Drawer.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:00:55.619970+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "objects": [
+        "Drawer",
+        "button"
+      ],
+      "goals": [
+        "Verify that the Drawer component is initially hidden, as indicated by the presence of the CSS class -translate-x-full.",
+        "Verify that clicking the external toggle button makes the Drawer component visible, as indicated by the presence of the CSS class transform-none.",
+        "Verify that clicking the external toggle button again hides the Drawer component, as indicated by the presence of the CSS class -translate-x-full."
+      ],
+      "activities": [
+        "Set up user event simulation.",
+        "Render the DrawerTest component.",
+        "Retrieve the first button element from the rendered component.",
+        "Retrieve the dialog element from the rendered component.",
+        "Assert that the retrieved dialog element has the CSS class \"-translate-x-full\".",
+        "Simulate a user click on the retrieved button element.",
+        "Assert that the retrieved dialog element has the CSS class \"transform-none\".",
+        "Simulate a user click on the retrieved button element.",
+        "Assert that the retrieved dialog element has the CSS class \"-translate-x-full\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Drawer\", \"button\"]}"
+        },
+        {
+          "response": "```json\n{\"goals\": [\"Verify that the Drawer component is initially hidden, as indicated by the presence of the CSS class -translate-x-full.\", \"Verify that clicking the external toggle button makes the Drawer component visible, as indicated by the presence of the CSS class transform-none.\", \"Verify that clicking the external toggle button again hides the Drawer component, as indicated by the presence of the CSS class -translate-x-full.\"]}\n```"
+        },
+        {
+          "response": "{\"activities\": [\"Set up user event simulation.\", \"Render the DrawerTest component.\", \"Retrieve the first button element from the rendered component.\", \"Retrieve the dialog element from the rendered component.\", \"Assert that the retrieved dialog element has the CSS class \\\"-translate-x-full\\\".\", \"Simulate a user click on the retrieved button element.\", \"Assert that the retrieved dialog element has the CSS class \\\"transform-none\\\".\", \"Simulate a user click on the retrieved button element.\", \"Assert that the retrieved dialog element has the CSS class \\\"-translate-x-full\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 731,
+          "output_tokens": 9,
+          "thinking_tokens": 2012,
+          "seconds": 11.77,
+          "attempts": 1,
+          "wall_seconds": 16.77
+        },
+        {
+          "input_tokens": 707,
+          "output_tokens": 92,
+          "thinking_tokens": 1743,
+          "seconds": 11.809,
+          "attempts": 1,
+          "wall_seconds": 16.809
+        },
+        {
+          "input_tokens": 790,
+          "output_tokens": 120,
+          "thinking_tokens": 1003,
+          "seconds": 5.994,
+          "attempts": 1,
+          "wall_seconds": 10.995
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

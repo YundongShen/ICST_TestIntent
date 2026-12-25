@@ -1,0 +1,285 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/supertest/api.test_1.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.test_1_1",
+      "intent": {
+        "objects": [
+          "app",
+          "/api/books"
+        ],
+        "goals": [
+          "Verify GET /api/books returns HTTP status code 200",
+          "Verify GET /api/books returns a response body that is an array"
+        ],
+        "activities": [
+          "Send GET request to /api/books",
+          "Verify response status code is 200",
+          "Verify response body is an array"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 294,
+          "output_tokens": 11,
+          "seconds": 1.54,
+          "wall_seconds": 1.546
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 192,
+          "output_tokens": 11,
+          "seconds": 1.486,
+          "wall_seconds": 1.491
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_2",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that GET /api/books/:id returns HTTP status 200 for a valid ID",
+          "Verify that the response body id matches the requested id"
+        ],
+        "activities": [
+          "Send GET request to /api/books/1 on app",
+          "Verify response statusCode is 200",
+          "Verify response body id is 1"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 302,
+          "output_tokens": 11,
+          "seconds": 1.533,
+          "wall_seconds": 1.539
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 195,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.525
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_3",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the GET /api/books/:id endpoint returns a 404 status code for an invalid ID"
+        ],
+        "activities": [
+          "Send a GET request to /api/books/999",
+          "Assert that the response status code is 404"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "api.test_1_4",
+      "intent": {
+        "objects": [
+          "app",
+          "POST /api/books"
+        ],
+        "goals": [
+          "Verify that POST /api/books returns a 201 status code and the response body title matches the input title"
+        ],
+        "activities": [
+          "Create a book object containing title 'Dune', author 'Frank Herbert', genre 'Sci-Fi', and copiesAvailable 4",
+          "Send a POST request to /api/books on the app with the book object",
+          "Verify the response status code is 201",
+          "Verify the response body title is 'Dune'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 384,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.561
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 229,
+          "output_tokens": 11,
+          "seconds": 1.523,
+          "wall_seconds": 1.534
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_5",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that the app returns a 200 status code and the updated title in the response body for a PUT request to /api/books/:id"
+        ],
+        "activities": [
+          "Send a PUT request to /api/books/1 with body { title: \"Updated Title\" } to the app",
+          "Verify the response status code is 200",
+          "Verify the response body title is \"Updated Title\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 333,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.559
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 211,
+          "output_tokens": 11,
+          "seconds": 1.522,
+          "wall_seconds": 1.531
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_6",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the Books API returns a 404 status code when a PUT request is made to /api/books/:id with a non-existent ID"
+        ],
+        "activities": [
+          "Send a PUT request to /api/books/999 with body { title: 'No Book' }",
+          "Verify that the response status code is 404"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "api.test_1_7",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that the DELETE request to /api/books/1 returns a status code of 200"
+        ],
+        "activities": [
+          "Execute a DELETE request to /api/books/1 on the app",
+          "Assert that the response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 274,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.539
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 180,
+          "output_tokens": 11,
+          "seconds": 1.495,
+          "wall_seconds": 1.499
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_8",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the DELETE /api/books/:id endpoint returns a 404 status code when the book ID is not found"
+        ],
+        "activities": [
+          "Send a DELETE request to /api/books/999",
+          "Assert that the response status code is 404"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

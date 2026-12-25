@@ -1,0 +1,96 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/MapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "intent": {
+        "objects": [
+          "TestModel",
+          "TestModelMapper"
+        ],
+        "goals": [
+          "Verify that TestModelMapper.insert executes without exception for a TestModel instance with age, createdAt, updatedAt, and userName set"
+        ],
+        "activities": [
+          "Instantiate a TestModel object",
+          "Set the age property to 1",
+          "Set the createdAt property to a new Date",
+          "Set the updatedAt property to a new Date",
+          "Set the userName property to 'lalal'",
+          "Invoke the insert method on testModelMapper with the TestModel instance"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 515,
+          "output_tokens": 17,
+          "seconds": 2.684,
+          "wall_seconds": 32.442
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 223,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.526
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "intent": {
+        "objects": [
+          "TestModelMapper",
+          "TestModelService"
+        ],
+        "goals": [
+          "Verify that TestModelService.findByIdGreaterThanWithPage returns a Page object with a size of 20 when called with arguments (0, 1, 20)",
+          "Verify that TestModelService.findByIdGreaterThanWithPage returns a Page object with a pageSize greater than or equal to 5 when called with arguments (0, 1, 20)"
+        ],
+        "activities": [
+          "Insert 100 TestModel records with age 1, userName 'lalal', and createdAt/updatedAt set to new Date() using testModelMapper",
+          "Invoke testModelService.findByIdGreaterThanWithPage with parameters 0, 1, 20",
+          "Assert byIdGreaterThanWithPage.getPageSize() is greater than or equal to 5",
+          "Assert byIdGreaterThanWithPage.size() is equal to 20"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 680,
+          "output_tokens": 17,
+          "seconds": 2.223,
+          "wall_seconds": 2.233
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 300,
+          "output_tokens": 11,
+          "seconds": 1.512,
+          "wall_seconds": 1.518
+        }
+      ]
+    }
+  ]
+}

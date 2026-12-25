@@ -1,0 +1,66 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__6.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "intent": {
+        "objects": [
+          "WorkshopTest",
+          "DeleteWorkshop",
+          "DeleteWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify the delete workshop API returns HTTP status code 200 and Content-Type application/json",
+          "Verify the response body contains status 200, success message, expected data, and excludes the detail field",
+          "Verify the workshop associated with the provided ID is removed from the system",
+          "Verify other workshops remain unaffected by the deletion operation"
+        ],
+        "activities": [
+          "Clean the workshop test environment",
+          "Insert a workshop with name qaRHR_name1",
+          "Insert a workshop with name qaRHR_name2",
+          "Retrieve the ID of the first workshop",
+          "Construct the delete API URL using the workshop ID",
+          "Send a DELETE request to the API URL",
+          "Parse the response JSON into a response body object",
+          "Assert the HTTP status code is 200",
+          "Assert the Content-Type header is application/json",
+          "Assert the response body status is 200",
+          "Assert the response body message matches the success message",
+          "Assert the response body data matches the expected data for the first workshop",
+          "Assert the response body does not contain the detail field",
+          "Verify the first workshop does not exist by ID",
+          "Verify the second workshop data by ID"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 732,
+          "output_tokens": 17,
+          "seconds": 2.217,
+          "wall_seconds": 2.224
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 378,
+          "output_tokens": 15,
+          "seconds": 1.919,
+          "wall_seconds": 1.929
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vlSpecEditor"
+        ],
+        "goals": [
+          "Verify that the `vlSpecEditor` directive renders the `Spec.chart.cleanSpec` value (mocked as '{}') in an element with class `vlspec`.",
+          "Verify that the `vlSpecEditor` directive renders the `Spec.chart.shorthand` value (mocked as 'point.') in an element with class `shorthand`."
+        ],
+        "activities": [
+          "Load the 'polestar' module.",
+          "Configure the 'polestar' module by registering 'vl' as a constant.",
+          "Configure the 'polestar' module by mocking the 'uiZeroclipDirective' factory.",
+          "Configure the 'polestar' module by defining a mock 'Spec' object with 'cleanSpec' as an empty object and 'shorthand' as 'point.'.",
+          "Configure the 'polestar' module by registering the mock 'Spec' service.",
+          "Create a new Angular scope.",
+          "Create a DOM element for the 'vl-spec-editor' directive.",
+          "Compile the 'vl-spec-editor' directive with the created scope.",
+          "Trigger an Angular digest cycle on the scope.",
+          "Assert that the value of the element with class 'vlspec' within the compiled directive is '{}'.",
+          "Assert that the value of the element with class 'shorthand' within the compiled directive is 'point.'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 692,
+          "output_tokens": 17,
+          "seconds": 2.261,
+          "wall_seconds": 2.269
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 396,
+          "output_tokens": 15,
+          "seconds": 1.985,
+          "wall_seconds": 1.991
+        }
+      ]
+    }
+  ]
+}

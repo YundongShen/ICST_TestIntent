@@ -1,0 +1,204 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/csp.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "intent": {
+        "objects": [
+          "the server's response for the path '/'",
+          "the 'content-security-policy' header in the server's response for the path '/'"
+        ],
+        "goals": [
+          "Verify that the Content Security Policy (CSP) header returned by the server for the root path (`/`) is defined and contains the directives `default-src 'none'`, `script-src 'self'`, `style-src 'self'`, `img-src 'self' data:`, `frame-src blob:`, `object-src blob:`, and `form-action 'none'`."
+        ],
+        "activities": [
+          "Navigate the page to the root URL.",
+          "Verify the response from the navigation is not null.",
+          "Retrieve the headers from the response.",
+          "Extract the 'content-security-policy' header.",
+          "Verify the 'content-security-policy' header is defined.",
+          "Verify the 'content-security-policy' header contains \"default-src 'none'\".",
+          "Verify the 'content-security-policy' header contains \"script-src 'self'\".",
+          "Verify the 'content-security-policy' header contains \"style-src 'self'\".",
+          "Verify the 'content-security-policy' header contains \"img-src 'self' data:\".",
+          "Verify the 'content-security-policy' header contains \"frame-src blob:\".",
+          "Verify the 'content-security-policy' header contains \"object-src blob:\".",
+          "Verify the 'content-security-policy' header contains \"form-action 'none'\".\n"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 613,
+          "output_tokens": 11,
+          "seconds": 1.649,
+          "wall_seconds": 1.655
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 411,
+          "output_tokens": 11,
+          "seconds": 1.589,
+          "wall_seconds": 1.595
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "intent": {
+        "objects": [
+          "HTTP response object",
+          "HTTP response headers collection",
+          "HTTP response header 'x-content-type-options'",
+          "HTTP response header 'x-frame-options'",
+          "HTTP response header 'referrer-policy'",
+          "HTTP response header 'permissions-policy'"
+        ],
+        "goals": [
+          "Verify that the server provides a response when navigating to the root URL.",
+          "Verify that the 'x-content-type-options' header is set to 'nosniff' in the server's response.",
+          "Verify that the 'x-frame-options' header is set to 'DENY' in the server's response.",
+          "Verify that the 'referrer-policy' header is set to 'strict-origin-when-cross-origin' in the server's response.",
+          "Verify that the 'permissions-policy' header in the server's response contains 'camera=()'."
+        ],
+        "activities": [
+          "Navigate the page to the root URL and record the response.",
+          "Verify the response is not null.",
+          "Extract headers from the response.",
+          "Verify the 'x-content-type-options' header is 'nosniff'.",
+          "Verify the 'x-frame-options' header is 'DENY'.",
+          "Verify the 'referrer-policy' header is 'strict-origin-when-cross-origin'.",
+          "Verify the 'permissions-policy' header contains 'camera=()'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 522,
+          "output_tokens": 11,
+          "seconds": 1.63,
+          "wall_seconds": 1.642
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 377,
+          "output_tokens": 17,
+          "seconds": 2.197,
+          "wall_seconds": 2.207
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "intent": {
+        "objects": [
+          "page",
+          "Content-Security-Policy",
+          "console",
+          "pageerror",
+          "[data-testid=\"items-container\"]"
+        ],
+        "goals": [
+          "The test verifies that loading the application's root page ('/') results in no Content Security Policy (CSP) violations or page errors being reported in the browser console."
+        ],
+        "activities": [
+          "Initialize an empty list to store detected violations.",
+          "Set up an event listener to capture console messages containing 'Content-Security-Policy' or 'CSP' into the violations list.",
+          "Set up an event listener to capture page errors into the violations list.",
+          "Navigate the browser page to the root URL.",
+          "Wait for the element with data-testid 'items-container' to be present on the page.",
+          "Wait for 500 milliseconds to allow for asynchronous CSP violation reports.",
+          "Assert that the violations list is empty."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 482,
+          "output_tokens": 17,
+          "seconds": 2.221,
+          "wall_seconds": 2.232
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 295,
+          "output_tokens": 17,
+          "seconds": 2.155,
+          "wall_seconds": 2.16
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "intent": {
+        "objects": [
+          "HTML content served at /",
+          "HTML body content",
+          "inline style attributes"
+        ],
+        "goals": [
+          "Verify that the HTML body content returned by an HTTP GET request to the root path (`/`) does not contain any `style=\"` attributes."
+        ],
+        "activities": [
+          "Send an HTTP GET request to the root path.",
+          "Retrieve the text content (HTML) from the HTTP response.",
+          "Extract the content within the <body> tags from the retrieved HTML.",
+          "Search the extracted <body> content for occurrences of the string ' style=\"'.",
+          "Assert that no occurrences of ' style=\"' were found within the <body> content."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 412,
+          "output_tokens": 17,
+          "seconds": 2.206,
+          "wall_seconds": 2.212
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 252,
+          "output_tokens": 11,
+          "seconds": 1.559,
+          "wall_seconds": 1.569
+        }
+      ]
+    }
+  ]
+}

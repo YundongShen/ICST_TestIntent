@@ -1,0 +1,77 @@
+{
+  "test_case_id": "tc_App.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/App.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:18:58.378901+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "App.spec_1",
+      "objects": [
+        "App"
+      ],
+      "goals": [
+        "Verify that the App component renders correctly.",
+        "Verify that the App component, when rendered, displays the text \"Click on the Vite and Vue logos to learn more\"."
+      ],
+      "activities": [
+        "Render the App component.",
+        "Query the rendered App component for an element containing the text \"Click on the Vite and Vue logos to learn more\".",
+        "Assert that the element containing the text is present."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\"], \"goals\": [\"Verify that the App component renders correctly.\", \"Verify that the App component, when rendered, displays the text \\\"Click on the Vite and Vue logos to learn more\\\".\"], \"activities\": [\"Render the App component.\", \"Query the rendered App component for an element containing the text \\\"Click on the Vite and Vue logos to learn more\\\".\", \"Assert that the element containing the text is present.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 690,
+          "output_tokens": 90,
+          "thinking_tokens": 1207,
+          "seconds": 6.843,
+          "attempts": 1,
+          "wall_seconds": 11.844
+        }
+      ]
+    },
+    {
+      "test_case": "App.spec_2",
+      "objects": [
+        "App component",
+        "the first button element within the App component"
+      ],
+      "goals": [
+        "Verify that the App component's counter increments from 0 to 1 when its button is clicked."
+      ],
+      "activities": [
+        "Render the App component.",
+        "Locate the first button element within the rendered App component.",
+        "Assert that the located button element is defined.",
+        "Assert that the button element's inner HTML is 'count is 0'.",
+        "Simulate a click event on the button element.",
+        "Assert that the button element's inner HTML is 'count is 1'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App component\", \"the first button element within the App component\"], \"goals\": [\"Verify that the App component's counter increments from 0 to 1 when its button is clicked.\"], \"activities\": [\"Render the App component.\", \"Locate the first button element within the rendered App component.\", \"Assert that the located button element is defined.\", \"Assert that the button element's inner HTML is 'count is 0'.\", \"Simulate a click event on the button element.\", \"Assert that the button element's inner HTML is 'count is 1'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 740,
+          "output_tokens": 121,
+          "thinking_tokens": 1715,
+          "seconds": 8.59,
+          "attempts": 1,
+          "wall_seconds": 13.59
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

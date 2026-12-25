@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/auth.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "intent": {
+        "objects": [
+          "app",
+          "POST /api/auth/register"
+        ],
+        "goals": [
+          "Verify that sending a POST request with a valid username, email, and password to the /api/auth/register endpoint returns a 201 status code and includes a token in the response body."
+        ],
+        "activities": [
+          "Connect to the MongoDB database using the configured environment URI",
+          "Send a POST request to '/api/auth/register' with a payload containing username 'testuser', email 'test@example.com', and password 'password123'",
+          "Verify that the response status code equals 201",
+          "Verify that the response body has a 'token' property",
+          "Close the MongoDB database connection"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 463,
+          "output_tokens": 17,
+          "seconds": 2.161,
+          "wall_seconds": 2.168
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 257,
+          "output_tokens": 17,
+          "seconds": 2.118,
+          "wall_seconds": 2.124
+        }
+      ]
+    }
+  ]
+}

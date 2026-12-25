@@ -1,0 +1,59 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/grid.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Grid.create"
+        ],
+        "goals": [
+          "Verify that Grid.create throws an error when providing an invalid seed by the length"
+        ],
+        "activities": [
+          "Invoke Grid.create with arguments 3, 3, and \"1 0 0 1 1 0\"",
+          "Assert that the invocation throws an error matching a snapshot"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Grid creation function"
+        ],
+        "goals": [
+          "Verify that the Grid creation function handles invalid seed length inputs correctly"
+        ],
+        "activities": [
+          "Invoke the Grid creation function with specific arguments",
+          "Assert that the invocation results in an expected error"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification condition: The original intent specifies the invalid seed is invalid 'by the length' and provides the exact seed string '1 0 0 1 1 0'. The rewritten version generalizes this to 'invalid seed length inputs' without confirming the specific length constraint or the input data, potentially altering the scope of the test case.; Unsupported detail removal: The original intent explicitly requires asserting an error 'matching a snapshot'. The rewritten version changes this to an 'expected error', which is a broader claim that may not enforce the specific snapshot comparison logic required by the original test.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Grid creation function\"],\n  \"goals\": [\"Verify that the Grid creation function handles invalid seed length inputs correctly\"],\n  \"activities\": [\"Invoke the Grid creation function with specific arguments\", \"Assert that the invocation results in an expected error\"]\n}",
+          "input_tokens": 256,
+          "output_tokens": 59,
+          "seconds": 6.193,
+          "wall_seconds": 6.2
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific verification condition: The original intent specifies the invalid seed is invalid 'by the length' and provides the exact seed string '1 0 0 1 1 0'. The rewritten version generalizes this to 'invalid seed length inputs' without confirming the specific length constraint or the input data, potentially altering the scope of the test case.\",\n    \"Unsupported detail removal: The original intent explicitly requires asserting an error 'matching a snapshot'. The rewritten version changes this to an 'expected error', which is a broader claim that may not enforce the specific snapshot comparison logic required by the original test.\"\n  ]\n}",
+          "input_tokens": 323,
+          "output_tokens": 146,
+          "seconds": 14.718,
+          "wall_seconds": 14.725
+        }
+      ]
+    }
+  ]
+}

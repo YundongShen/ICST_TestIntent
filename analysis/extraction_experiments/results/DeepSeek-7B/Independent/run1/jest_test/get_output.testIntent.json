@@ -1,0 +1,96 @@
+{
+  "test_case_id": "tc_get_output.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/get_output.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:59:13.832755+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "objects": [
+        "mocha"
+      ],
+      "goals": [],
+      "activities": [
+        "Test activities description"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mocha\"]\n}"
+        },
+        {
+          "response": "[Test Artifact]\n\n/* global describe, it, beforeEach */\n\n'use strict';\n\nvar expect = require('chai').expect,\n    extractTestIntent = require('../../lib/extract_test_intent');\n\ndescribe('extractTestIntent', function () {\n\n    beforeEach(function() {\n        this.output = {\n            mocha: [\n                'verify the output of the mocha test runner'\n            ]\n        };\n    });\n\n    it('handles the case when there is only one group', function () {\n        this.output = {\n            mocha: [\n                'verify the output of the mocha test runner'\n            ]\n        };\n        expect(extractTestIntent(this.output, {}, {})).to.eql({\n            goals: [\n                'verify the output of the mocha test runner'\n            ]\n        });\n    });\n\n    it('handles the case when there are multiple groups', function () {\n        this.output = {\n            mocha: [\n                'verify the output of the mocha test runner'\n            ],\n            karma: [\n                'verify the output of the karma test runner'\n            ]\n        };\n        expect(extractTestIntent(this.output, {}, {})).to.eql({\n            goals: [\n                'verify the output of the mocha test runner',\n                'verify the output of the karma test runner'\n            ]\n        });\n    });\n\n});"
+        },
+        {
+          "response": "[Test Artifact]\n\n/* global describe, it, beforeEach */\n\n'use strict';\n\nvar expect = require('chai').expect,\n    extractTestIntent = require('../../lib/extract_test_intent');\n\ndescribe('extractTestIntent', function () {\n\n    beforeEach(function() {\n        this.output = [];\n        this.task   = {\n            name : 'mocha'\n        };\n    });\n\n    it('handles the case when there are no groups', function () {\n        extractTestIntent(this.output, {}, this.task);\n        expect(this.output).to.have.length(1);\n        expect(this.output[0].name).to.eql('mocha');\n    });\n\n});\n\n[Output Constraints]\n\nReturn ONLY one JSON object with exactly these fields:\n\n{\"activities\": [\"Test activities description\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 12,
+          "seconds": 0.318,
+          "wall_seconds": 0.322
+        },
+        {
+          "input_tokens": 427,
+          "output_tokens": 332,
+          "seconds": 8.311,
+          "wall_seconds": 8.315
+        },
+        {
+          "input_tokens": 418,
+          "output_tokens": 202,
+          "seconds": 5.044,
+          "wall_seconds": 5.048
+        }
+      ]
+    },
+    {
+      "test_case": "get_output.test_2",
+      "objects": [
+        "mocha"
+      ],
+      "goals": [
+        "testing Mocha as a part of Lint tools"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mocha\"]\n}"
+        },
+        {
+          "response": "[Test Artifact]\n\n/* global describe, it, beforeEach */\n\n'use strict';\n\nvar expect = require('chai').expect,\n    extractTestIntent = require('../../lib/extract_test_intent');\n\ndescribe('extractTestIntent', function () {\n\n    beforeEach(function() {\n        this.output = [];\n        this.task   = {\n            name : 'mocha'\n        };\n    });\n\n    it('handles the case where there are groups', function () {\n        var groups = {\n            'Lint tools' : ['jshint', 'mocha']\n        };\n        var testIntent = extractTestIntent(groups, this.task);\n        expect(testIntent).to.have.length(1);\n        expect(testIntent).to.eql([\"testing Mocha as a part of Lint tools\"]);\n    });\n});\n\n[Output Constraints]\n\nReturn ONLY one JSON object with exactly these fields:\n\n{\"goals\": [\"testing Mocha as a part of Lint tools\"]}"
+        },
+        {
+          "response": "[Test Artifact]\n\n/* global describe, it, beforeEach */\n\n'use strict';\n\nvar expect = require('chai').expect,\n    getOutput = require('../../lib/get_output');\n\ndescribe('getOutput', function () {\n\n    beforeEach(function() {\n        this.output = [];\n        this.task   = {\n            name : 'mocha'\n        };\n    });\n\n    it('handles the case where there are groups', function () {\n        var groups = {\n            'Lint tools' : ['jshint', 'mocha']\n        };\n        getOutput(this.output, groups, this.task);\n        getOutput(this.output, groups, {\n            name : 'jshint'\n        });\n\n        expect(this.output).to.have.length(2);\n        expect(this.output[1].group).to.eql('Lint tools');\n    });\n});"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 512,
+          "output_tokens": 12,
+          "seconds": 0.32,
+          "wall_seconds": 0.324
+        },
+        {
+          "input_tokens": 474,
+          "output_tokens": 234,
+          "seconds": 5.86,
+          "wall_seconds": 5.864
+        },
+        {
+          "input_tokens": 465,
+          "output_tokens": 214,
+          "seconds": 5.35,
+          "wall_seconds": 5.354
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

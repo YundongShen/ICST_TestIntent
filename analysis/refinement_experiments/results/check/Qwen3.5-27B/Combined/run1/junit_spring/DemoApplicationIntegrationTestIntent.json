@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "intent": {
+        "objects": [
+          "DemoApplication",
+          "root HTTP endpoint"
+        ],
+        "goals": [
+          "Verify the root HTTP endpoint returns 'Hello world'"
+        ],
+        "activities": [
+          "Initialize Spring application context on random port",
+          "Construct request URL using localhost and local server port",
+          "Execute HTTP GET request to root endpoint",
+          "Assert response body equals 'Hello world'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact declares `private RestTemplate restTemplate;` but fails to initialize it (e.g., via `@Autowired` or constructor injection), making the `restTemplate.getForObject` call in the `contextLoads` method invalid and preventing the execution of the HTTP GET request.",
+          "not supported by the artifact: The test artifact imports `SpringBootTest.WebEnvironment` but uses the correct `WebEnvironment` class from `org.springframework.boot.test.context.SpringBootTest`; however, the primary failure is the uninitialized `RestTemplate` which renders the goal of verifying the endpoint response impossible to achieve as written."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test artifact declares `private RestTemplate restTemplate;` but fails to initialize it (e.g., via `@Autowired` or constructor injection), making the `restTemplate.getForObject` call in the `contextLoads` method invalid and preventing the execution of the HTTP GET request.\",\n    \"The test artifact imports `SpringBootTest.WebEnvironment` but uses the correct `WebEnvironment` class from `org.springframework.boot.test.context.SpringBootTest`; however, the primary failure is the uninitialized `RestTemplate` which renders the goal of verifying the endpoint response impossible to achieve as written.\"\n  ]\n}",
+          "input_tokens": 375,
+          "output_tokens": 137,
+          "seconds": 14.043,
+          "wall_seconds": 14.049
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 187,
+          "output_tokens": 11,
+          "seconds": 1.508,
+          "wall_seconds": 1.513
+        }
+      ]
+    }
+  ]
+}

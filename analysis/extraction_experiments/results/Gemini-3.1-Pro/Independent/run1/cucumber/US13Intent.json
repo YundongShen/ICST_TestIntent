@@ -1,0 +1,120 @@
+{
+  "test_case_id": "tc_US13",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US13.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:21:04.443123+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "objects": [
+        "navegador de diferentes cultivos",
+        "lista de plantas"
+      ],
+      "goals": [
+        "Verify that entering a plant name in the crops browser displays a list of plants whose names match the search input."
+      ],
+      "activities": [
+        "Set the precondition that the user wants to see details of a specific plant",
+        "Enter the crop navigator",
+        "Type the name of the plant using inputs such as 'Nombre de planta 1', 'Nombre de planta 2', 'Nombre de planta 3', or 'Nombre de planta 4'",
+        "Verify that a list of plants whose name matches appears, displaying data such as 'Foto basica de planta', 'Nombre de planta', and 'Datos basicos de planta'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"navegador de diferentes cultivos\",\n    \"lista de plantas\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that entering a plant name in the crops browser displays a list of plants whose names match the search input.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set the precondition that the user wants to see details of a specific plant\",\n    \"Enter the crop navigator\",\n    \"Type the name of the plant using inputs such as 'Nombre de planta 1', 'Nombre de planta 2', 'Nombre de planta 3', or 'Nombre de planta 4'\",\n    \"Verify that a list of plants whose name matches appears, displaying data such as 'Foto basica de planta', 'Nombre de planta', and 'Datos basicos de planta'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 28,
+          "thinking_tokens": 394,
+          "seconds": 5.551,
+          "attempts": 1,
+          "wall_seconds": 10.551
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 37,
+          "thinking_tokens": 973,
+          "seconds": 11.816,
+          "attempts": 1,
+          "wall_seconds": 16.816
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 118,
+          "thinking_tokens": 2263,
+          "seconds": 25.436,
+          "attempts": 1,
+          "wall_seconds": 30.436
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "objects": [
+        "planta buscada en el navegador",
+        "planta deseada",
+        "página detallada sobre las necesidades y propiedades de esta planta"
+      ],
+      "goals": [
+        "Verify that clicking on a desired plant in the browser opens a detailed page displaying the plant's needs and properties, including its name, photo, basic data, needs, and specific data."
+      ],
+      "activities": [
+        "Encontrar la planta buscada en el navegador",
+        "Hacer click en la planta deseada",
+        "Verificar que se abre una página detallada sobre las necesidades y propiedades de esta planta"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"planta buscada en el navegador\",\n    \"planta deseada\",\n    \"página detallada sobre las necesidades y propiedades de esta planta\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking on a desired plant in the browser opens a detailed page displaying the plant's needs and properties, including its name, photo, basic data, needs, and specific data.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Encontrar la planta buscada en el navegador\",\n    \"Hacer click en la planta deseada\",\n    \"Verificar que se abre una página detallada sobre las necesidades y propiedades de esta planta\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 401,
+          "output_tokens": 47,
+          "thinking_tokens": 631,
+          "seconds": 9.109,
+          "attempts": 1,
+          "wall_seconds": 14.109
+        },
+        {
+          "input_tokens": 363,
+          "output_tokens": 53,
+          "thinking_tokens": 807,
+          "seconds": 10.143,
+          "attempts": 1,
+          "wall_seconds": 15.143
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 58,
+          "thinking_tokens": 641,
+          "seconds": 9.417,
+          "attempts": 1,
+          "wall_seconds": 14.417
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

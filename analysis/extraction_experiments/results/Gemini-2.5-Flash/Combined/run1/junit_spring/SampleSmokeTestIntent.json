@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_SampleSmokeTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:32:08.181999+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "objects": [
+        "web application's root endpoint"
+      ],
+      "goals": [
+        "Verify that the web application's root endpoint returns an HTTP status code of 200",
+        "Verify that the web application's root endpoint returns a response body that starts with 'Welcome'"
+      ],
+      "activities": [
+        "Configure RestAssured base URI to the application's test URL",
+        "Enable relaxed HTTPS validation for RestAssured",
+        "Perform an HTTP GET request to the application's root endpoint, specifying Content-Type as JSON, and store the response",
+        "Assert that the HTTP response status code is 200",
+        "Assert that the HTTP response body starts with 'Welcome'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"web application's root endpoint\"], \"goals\": [\"Verify that the web application's root endpoint returns an HTTP status code of 200\", \"Verify that the web application's root endpoint returns a response body that starts with 'Welcome'\"], \"activities\": [\"Configure RestAssured base URI to the application's test URL\", \"Enable relaxed HTTPS validation for RestAssured\", \"Perform an HTTP GET request to the application's root endpoint, specifying Content-Type as JSON, and store the response\", \"Assert that the HTTP response status code is 200\", \"Assert that the HTTP response body starts with 'Welcome'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 980,
+          "output_tokens": 135,
+          "thinking_tokens": 2066,
+          "seconds": 10.984,
+          "attempts": 1,
+          "wall_seconds": 15.984
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

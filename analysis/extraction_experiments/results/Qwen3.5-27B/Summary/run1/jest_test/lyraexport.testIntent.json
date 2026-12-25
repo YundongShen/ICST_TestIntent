@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_lyraexport.test",
+  "source_file": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T21:43:21.543098+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "summary": "This test case validates the `lyraExport` directive within the `polestar` module. It configures the test environment by loading the module, providing a mock `Spec` service, and creating a new scope. The test compiles an HTML element using the `<lyra-export>` tag and asserts that the text content of the resulting element is exactly \"Export to lyra\".",
+      "raw_responses": [
+        {
+          "response": "This test case validates the `lyraExport` directive within the `polestar` module. It configures the test environment by loading the module, providing a mock `Spec` service, and creating a new scope. The test compiles an HTML element using the `<lyra-export>` tag and asserts that the text content of the resulting element is exactly \"Export to lyra\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 244,
+          "output_tokens": 1321,
+          "seconds": 128.645,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (`lyraexport.test.js`), including imports and shared setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows (no invented behavior), write in English, use no emoji.\n\n2.  **Analyze the Code:**\n    *   **File:** `lyraexport.test.js`\n    *   **Framework:** Jasmine/Mocha style (using `describe`, `it`, `expect`), AngularJS testing utilities (`module`, `inject`, `$compile`, `$rootScope`).\n    *   **Subject:** `Directive: lyraExport`.\n    *   **Setup:**\n        *   Loads the `polestar` module.\n        *   Mocks a `Spec` service with a `vgSpec` property (though this mock doesn't seem to be used in the specific test case shown).\n        *   Creates a new scope (`$rootScope.$new()`).\n    *   **Test Case (`it` block):**\n        *   **Description:** 'should make hidden element visible'. (Note: This description might be misleading based on the assertion, but I must summarize what the test *does*, while acknowledging the description if relevant, or focusing on the actual assertion).\n        *   **Action:**\n            *   Creates an Angular element: `<lyra-export></lyra-export>`.\n            *   Compiles the element with the scope.\n            *   Gets the text content of the compiled element.\n        *   **Assertion:** `expect(element.text()).to.eql('Export to lyra');`\n    *   **Observation:** The test description says \"make hidden element visible\", but the assertion checks the text content equals 'Export to lyra'. The code doesn't actually check visibility (e.g., `display` style or `hidden` attribute). It checks the text content. I should report what the code *actually* verifies.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe the test's purpose and actions based strictly on the code.\n    *   *Context:* It tests the `lyraExport` directive within the `polestar` module.\n    *   *Setup:* It mocks the `Spec` service and creates a new scope.\n    *   *Action:* It compiles an HTML element with the tag `<lyra-export>`.\n    *   *Verification:* It asserts that the text content of the compiled element is exactly \"Export to lyra\".\n    *   *Note on Description:* The test title says \"should make hidden element visible\", but the assertion checks text content. I should mention the assertion specifically as that's the truth of the test logic.\n\n4.  **Refining the Summary:**\n    *   \"This test case verifies the behavior of the `lyraExport` directive within the `polestar` module.\"\n    *   \"It sets up a new scope and mocks the `Spec` service.\"\n    *   \"The test compiles an element using the `<lyra-export>` tag.\"\n    *   \"It then asserts that the text content of the compiled element equals 'Export to lyra'.\"\n    *   (Self-Correction): Keep it concise and natural.\n\n5.  **Final Polish:**\n    This test case validates the `lyraExport` directive in the `polestar` module. It initializes a new scope and mocks the `Spec` service. The test compiles an HTML element with the `<lyra-export>` tag and asserts that the resulting element's text content is exactly \"Export to lyra\".\n\n6.  **Checking Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (didn't infer visibility logic beyond the text check).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the polished draft).\n    *   Wait, looking closely at the test description: `'should make hidden element visible'`. This is likely a copy-paste error in the original test code (common in Angular tutorials), but my instruction is to summarize the test case *based on what the test shows*. The code asserts text content. I should mention the text content assertion as the primary verification. I can mention the test title but clarify the actual check.\n    *   Actually, simpler is better. Just describe the execution flow and assertion.\n\n    *Draft:*\n    This test case checks the `lyraExport` directive within the `polestar` module. It sets up a test environment by loading the module, mocking the `Spec` service, and creating a new scope. The test compiles an element using the `<lyra-export>` tag and verifies that the text content of the compiled element is equal to the string \"Export to lyra\".\n\n    *Review against \"Do not invent behavior\":* The test title claims visibility, but the code checks text. I will focus on the code's assertion.\n\n    *Final Plan:*\n    1. Identify subject: `lyraExport` directive.\n    2. Identify setup: `polestar` module, `Spec` mock, new scope.\n    3. Identify action: Compile `<lyra-export>`.\n    4. Identify assertion: Text equals 'Export to lyra'.\n\n    *Final Text:*\n    This test case validates the `lyraExport` directive within the `polestar` module. It configures the test environment by loading the module, providing a mock `Spec` service, and creating a new scope. The test compiles an HTML element using the `<lyra-export>` tag and asserts that the text content of the resulting element is exactly \"Export to lyra\".",
+          "thinking_finished": true,
+          "wall_seconds": 128.653
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_send_message.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/send_message.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T20:58:06.048638+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "objects": [
+        "the Express application",
+        "the /send-message endpoint"
+      ],
+      "goals": [
+        "Verify that the /send-message endpoint responds with a 400 status code when a POST request is made with a 'name' field in the body.",
+        "Verify that the /send-message endpoint responds with a 'Content-Type: application/json' header when a POST request is made with a 'name' field in the body."
+      ],
+      "activities": [
+        "Initialize an HTTP request agent for the Express application.",
+        "Send an HTTP POST request to the '/send-message' endpoint.",
+        "Set the request body to '{name: 'john'}'",
+        "Set the 'Accept' request header to 'application/json'.",
+        "Assert that the response 'Content-Type' header matches '/json/'.",
+        "Assert that the response status code is 400."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the Express application\", \"the /send-message endpoint\"], \"goals\": [\"Verify that the /send-message endpoint responds with a 400 status code when a POST request is made with a 'name' field in the body.\", \"Verify that the /send-message endpoint responds with a 'Content-Type: application/json' header when a POST request is made with a 'name' field in the body.\"], \"activities\": [\"Initialize an HTTP request agent for the Express application.\", \"Send an HTTP POST request to the '/send-message' endpoint.\", \"Set the request body to '{name: 'john'}'\", \"Set the 'Accept' request header to 'application/json'.\", \"Assert that the response 'Content-Type' header matches '/json/'.\", \"Assert that the response status code is 400.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 180,
+          "thinking_tokens": 1728,
+          "seconds": 10.027,
+          "attempts": 1,
+          "wall_seconds": 15.027
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "objects": [
+        "/send-message endpoint",
+        "HTTP response Content-Type header",
+        "HTTP response status code"
+      ],
+      "goals": [
+        "Verify that the POST /send-message endpoint responds with a Content-Type header indicating JSON.",
+        "Verify that the POST /send-message endpoint responds with an HTTP status code of 200."
+      ],
+      "activities": [
+        "Send a POST request to the /send-message endpoint of the application.",
+        "Include a JSON payload in the request body with specific sender, registration IDs, and data fields.",
+        "Set the Accept request header to application/json.",
+        "Assert that the response Content-Type header is JSON.",
+        "Assert that the response HTTP status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/send-message endpoint\", \"HTTP response Content-Type header\", \"HTTP response status code\"], \"goals\": [\"Verify that the POST /send-message endpoint responds with a Content-Type header indicating JSON.\", \"Verify that the POST /send-message endpoint responds with an HTTP status code of 200.\"], \"activities\": [\"Send a POST request to the /send-message endpoint of the application.\", \"Include a JSON payload in the request body with specific sender, registration IDs, and data fields.\", \"Set the Accept request header to application/json.\", \"Assert that the response Content-Type header is JSON.\", \"Assert that the response HTTP status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 811,
+          "output_tokens": 146,
+          "thinking_tokens": 3012,
+          "seconds": 17.873,
+          "attempts": 1,
+          "wall_seconds": 22.874
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

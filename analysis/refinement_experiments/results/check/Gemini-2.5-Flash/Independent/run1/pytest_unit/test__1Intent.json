@@ -1,0 +1,132 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "intent": {
+        "objects": [
+          "myCode.BASE_URL",
+          "myCode.build_url"
+        ],
+        "goals": [
+          "Verify that `myCode.build_url` constructs a URL by appending `minPrice`, `maxPrice`, and `order` as query parameters to the `BASE_URL`."
+        ],
+        "activities": [
+          "Patch `myCode.BASE_URL` to 'http://localhost/products'.",
+          "Call `myCode.build_url` with `minPrice=100`, `maxPrice=500`, and `order='desc'`.",
+          "Assert that the result of `myCode.build_url` is equal to 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 372,
+          "output_tokens": 11,
+          "seconds": 1.59,
+          "wall_seconds": 1.596
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.575
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "intent": {
+        "objects": [
+          "myCode.get_meaning_of_life"
+        ],
+        "goals": [
+          "Verifies that myCode.get_meaning_of_life() returns 'The meaning of life is wibble' when mockdemo.myCode.calculate_meaning_of_life is mocked to return 'wibble'."
+        ],
+        "activities": [
+          "Patch 'mockdemo.myCode.calculate_meaning_of_life' to return 'wibble'.",
+          "Call 'myCode.get_meaning_of_life()' and store its return value.",
+          "Assert that the return value is 'The meaning of life is wibble'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 324,
+          "output_tokens": 11,
+          "seconds": 1.59,
+          "wall_seconds": 1.596
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 233,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.554
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "intent": {
+        "objects": [
+          "myCode.get_product",
+          "mockdemo.myCode.DataLoader.load_product"
+        ],
+        "goals": [
+          "The test verifies that `myCode.get_product()` returns the string 'Product is wibble' when `mockdemo.myCode.DataLoader.load_product` is mocked to return 'wibble'."
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+          "Call myCode.get_product() to get the actual product",
+          "Define expected product string as 'Product is wibble'",
+          "Assert that the actual product matches the expected product 'Product is wibble'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 324,
+          "output_tokens": 17,
+          "seconds": 2.188,
+          "wall_seconds": 2.193
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 242,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.559
+        }
+      ]
+    }
+  ]
+}

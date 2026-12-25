@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_lyraexport.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/lyraexport.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:52:52.291979+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "objects": [
+        "lyraExport directive"
+      ],
+      "goals": [
+        "The lyraExport directive should render the text 'Export to lyra'."
+      ],
+      "activities": [
+        "Create a DOM element for the 'lyra-export' directive using the tag '<lyra-export></lyra-export>'",
+        "Compile the created DOM element against the scope to render the directive",
+        "Assert that the text content of the compiled element is 'Export to lyra'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"lyraExport directive\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The lyraExport directive should render the text 'Export to lyra'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a DOM element for the 'lyra-export' directive using the tag '<lyra-export></lyra-export>'\", \"Compile the created DOM element against the scope to render the directive\", \"Assert that the text content of the compiled element is 'Export to lyra'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 9,
+          "thinking_tokens": 893,
+          "seconds": 8.837,
+          "attempts": 1,
+          "wall_seconds": 13.837
+        },
+        {
+          "input_tokens": 441,
+          "output_tokens": 20,
+          "thinking_tokens": 541,
+          "seconds": 4.473,
+          "attempts": 1,
+          "wall_seconds": 9.473
+        },
+        {
+          "input_tokens": 458,
+          "output_tokens": 64,
+          "thinking_tokens": 439,
+          "seconds": 5.154,
+          "attempts": 1,
+          "wall_seconds": 10.154
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

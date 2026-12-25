@@ -1,0 +1,123 @@
+{
+  "test_case_id": "tc_grid.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/grid.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:46:26.023049+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "objects": [
+        "Grid.create"
+      ],
+      "goals": [
+        "Verify that Grid.create throws an error when providing an invalid seed by length."
+      ],
+      "activities": [
+        "Execute Grid.create with arguments 3, 3, and '1 0 0 1 1 0'",
+        "Assert that the execution throws an error matching the snapshot"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Grid.create\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that Grid.create throws an error when providing an invalid seed by length.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Execute Grid.create with arguments 3, 3, and '1 0 0 1 1 0'\",\n    \"Assert that the execution throws an error matching the snapshot\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 369,
+          "output_tokens": 18,
+          "thinking_tokens": 281,
+          "seconds": 4.269,
+          "attempts": 1,
+          "wall_seconds": 9.27
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 31,
+          "thinking_tokens": 407,
+          "seconds": 5.787,
+          "attempts": 1,
+          "wall_seconds": 10.788
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 55,
+          "thinking_tokens": 582,
+          "seconds": 7.829,
+          "attempts": 1,
+          "wall_seconds": 12.829
+        }
+      ]
+    },
+    {
+      "test_case": "grid.spec_2",
+      "objects": [
+        "Grid.create",
+        "grid.neighbors"
+      ],
+      "goals": [
+        "Verify the array of cell neighbors returned by Grid.neighbors for out-of-range indices.",
+        "Verify the array of cell neighbors returned by Grid.neighbors for a cell in the center of the grid.",
+        "Verify the array of cell neighbors returned by Grid.neighbors for cells on the edges of the grid."
+      ],
+      "activities": [
+        "Create a 3x3 Grid with the string '1 0 0 1 1 0 0 1 0'",
+        "Verify that the neighbors of out of range index 7 match the snapshot",
+        "Verify that the neighbors of out of range index -1 match the snapshot",
+        "Verify that the neighbors of center index 4 match the snapshot",
+        "Verify that the neighbors of edge index 0 match the snapshot",
+        "Verify that the neighbors of edge index 2 match the snapshot",
+        "Verify that the neighbors of edge index 6 match the snapshot",
+        "Verify that the neighbors of edge index 8 match the snapshot"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid.create\", \"grid.neighbors\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the array of cell neighbors returned by Grid.neighbors for out-of-range indices.\", \"Verify the array of cell neighbors returned by Grid.neighbors for a cell in the center of the grid.\", \"Verify the array of cell neighbors returned by Grid.neighbors for cells on the edges of the grid.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Create a 3x3 Grid with the string '1 0 0 1 1 0 0 1 0'\",\n    \"Verify that the neighbors of out of range index 7 match the snapshot\",\n    \"Verify that the neighbors of out of range index -1 match the snapshot\",\n    \"Verify that the neighbors of center index 4 match the snapshot\",\n    \"Verify that the neighbors of edge index 0 match the snapshot\",\n    \"Verify that the neighbors of edge index 2 match the snapshot\",\n    \"Verify that the neighbors of edge index 6 match the snapshot\",\n    \"Verify that the neighbors of edge index 8 match the snapshot\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 477,
+          "output_tokens": 13,
+          "thinking_tokens": 353,
+          "seconds": 5.3,
+          "attempts": 1,
+          "wall_seconds": 10.3
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 67,
+          "thinking_tokens": 935,
+          "seconds": 11.651,
+          "attempts": 1,
+          "wall_seconds": 16.651
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 160,
+          "thinking_tokens": 1070,
+          "seconds": 14.086,
+          "attempts": 1,
+          "wall_seconds": 19.087
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

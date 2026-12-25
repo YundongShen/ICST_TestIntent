@@ -1,0 +1,62 @@
+{
+  "test_case_id": "tc_AssertTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/AssertTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:04.089616+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "objects": [
+        "List<String> mockList"
+      ],
+      "goals": [
+        "verify size of list is 999"
+      ],
+      "activities": [
+        "test1.test.org.junit.jupiter.api.Test.run",
+        "test1.when.thenReturn",
+        "test1.when.thenReturn.thenReturn",
+        "test1.assertThat.assertThat.equalTo",
+        "test1.assertThat.assertThat.isEqualTo",
+        "test1.junit.jupiter.api.Assertions.assertEquals"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"List<String> mockList\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"verify size of list is 999\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"test1.test.org.junit.jupiter.api.Test.run\",\n\"test1.when.thenReturn\",\n\"test1.when.thenReturn.thenReturn\",\n\"test1.assertThat.assertThat.equalTo\",\n\"test1.assertThat.assertThat.isEqualTo\",\n\"test1.junit.jupiter.api.Assertions.assertEquals\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 653,
+          "output_tokens": 20,
+          "seconds": 0.532,
+          "wall_seconds": 0.537
+        },
+        {
+          "input_tokens": 615,
+          "output_tokens": 23,
+          "seconds": 0.598,
+          "wall_seconds": 0.602
+        },
+        {
+          "input_tokens": 606,
+          "output_tokens": 94,
+          "seconds": 2.375,
+          "wall_seconds": 2.379
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

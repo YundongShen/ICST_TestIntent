@@ -1,0 +1,215 @@
+{
+  "test_case_id": "tc_sample.test_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/sample.test_3.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:08:31.142155+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "objects": [
+        "config"
+      ],
+      "goals": [
+        "Verify that the configuration object is defined."
+      ],
+      "activities": [
+        "Assign the configuration from './authConfig.js' to global.config",
+        "Assert that the config object is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the configuration object is defined.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Assign the configuration from './authConfig.js' to global.config\", \"Assert that the config object is defined\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 363,
+          "output_tokens": 6,
+          "thinking_tokens": 215,
+          "seconds": 4.805,
+          "attempts": 1,
+          "wall_seconds": 9.805
+        },
+        {
+          "input_tokens": 325,
+          "output_tokens": 13,
+          "thinking_tokens": 313,
+          "seconds": 5.251,
+          "attempts": 1,
+          "wall_seconds": 10.251
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 27,
+          "thinking_tokens": 717,
+          "seconds": 9.187,
+          "attempts": 1,
+          "wall_seconds": 14.187
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "objects": [
+        "config.credentials.clientID"
+      ],
+      "goals": [
+        "Verify that the configuration object is sanitized by ensuring config.credentials.clientID does not match a valid GUID format."
+      ],
+      "activities": [
+        "Load the authentication configuration object into the global context.",
+        "Verify that the clientID in the configuration credentials does not match a GUID regular expression."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"config.credentials.clientID\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the configuration object is sanitized by ensuring config.credentials.clientID does not match a valid GUID format.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the authentication configuration object into the global context.\",\n    \"Verify that the clientID in the configuration credentials does not match a GUID regular expression.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 438,
+          "output_tokens": 21,
+          "thinking_tokens": 376,
+          "seconds": 5.576,
+          "attempts": 1,
+          "wall_seconds": 10.577
+        },
+        {
+          "input_tokens": 400,
+          "output_tokens": 37,
+          "thinking_tokens": 601,
+          "seconds": 8.4,
+          "attempts": 1,
+          "wall_seconds": 13.4
+        },
+        {
+          "input_tokens": 392,
+          "output_tokens": 45,
+          "thinking_tokens": 542,
+          "seconds": 10.241,
+          "attempts": 1,
+          "wall_seconds": 15.241
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "objects": [
+        "config.credentials.tenantId"
+      ],
+      "goals": [
+        "Verify that the tenantId in the configuration credentials is not a valid GUID."
+      ],
+      "activities": [
+        "Set the global configuration to the contents of authConfig.js",
+        "Assert that the tenantId in the configuration credentials does not match a GUID regular expression"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config.credentials.tenantId\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the tenantId in the configuration credentials is not a valid GUID.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set the global configuration to the contents of authConfig.js\",\n    \"Assert that the tenantId in the configuration credentials does not match a GUID regular expression\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 439,
+          "output_tokens": 11,
+          "thinking_tokens": 377,
+          "seconds": 5.38,
+          "attempts": 1,
+          "wall_seconds": 10.38
+        },
+        {
+          "input_tokens": 401,
+          "output_tokens": 30,
+          "thinking_tokens": 364,
+          "seconds": 5.529,
+          "attempts": 1,
+          "wall_seconds": 10.53
+        },
+        {
+          "input_tokens": 393,
+          "output_tokens": 48,
+          "thinking_tokens": 924,
+          "seconds": 12.306,
+          "attempts": 1,
+          "wall_seconds": 17.306
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "objects": [
+        "GET /api"
+      ],
+      "goals": [
+        "Verify that a GET request to the '/api' endpoint returns a 401 status code to ensure the endpoint is protected."
+      ],
+      "activities": [
+        "Set the NODE_ENV environment variable to 'test'",
+        "Send a GET request to the '/api' endpoint",
+        "Verify that the response status code is equal to 401"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"GET /api\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the '/api' endpoint returns a 401 status code to ensure the endpoint is protected.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set the NODE_ENV environment variable to 'test'\",\n    \"Send a GET request to the '/api' endpoint\",\n    \"Verify that the response status code is equal to 401\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 385,
+          "output_tokens": 19,
+          "thinking_tokens": 363,
+          "seconds": 5.881,
+          "attempts": 1,
+          "wall_seconds": 10.881
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 41,
+          "thinking_tokens": 380,
+          "seconds": 6.051,
+          "attempts": 1,
+          "wall_seconds": 11.051
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 57,
+          "thinking_tokens": 587,
+          "seconds": 8.339,
+          "attempts": 1,
+          "wall_seconds": 13.34
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

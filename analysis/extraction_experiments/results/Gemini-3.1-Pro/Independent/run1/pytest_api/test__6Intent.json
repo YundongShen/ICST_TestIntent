@@ -1,0 +1,80 @@
+{
+  "test_case_id": "tc_test__6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__6.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:58:33.887283+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "objects": [
+        "DeleteWorkshop",
+        "DeleteWorkshopRepBody",
+        "WorkshopTest.check_data_by_id",
+        "WorkshopTest.check_doesnt_exist_by_id",
+        "WorkshopTest.insert"
+      ],
+      "goals": [
+        "Verify that the Delete Workshop API successfully deletes a specified workshop by its ID, returns a 200 status code with the expected JSON response, and does not delete other existing workshops."
+      ],
+      "activities": [
+        "Clean workshops",
+        "Insert a workshop named 'qaRHR_name1'",
+        "Insert a workshop named 'qaRHR_name2'",
+        "Send a DELETE request to the delete workshop endpoint with the ID of the first workshop",
+        "Parse the response JSON into a DeleteWorkshopRepBody object",
+        "Assert the response status code is 200",
+        "Assert the response header 'Content-Type' is 'application/json'",
+        "Assert the response body status is 200",
+        "Assert the response body message is the expected success message",
+        "Assert the response body data matches the expected data for the first workshop",
+        "Assert 'detail' is not in the response body",
+        "Check that the first workshop does not exist by ID",
+        "Check that the second workshop data exists by ID",
+        "Clean workshops"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DeleteWorkshop\", \"DeleteWorkshopRepBody\", \"WorkshopTest.check_data_by_id\", \"WorkshopTest.check_doesnt_exist_by_id\", \"WorkshopTest.insert\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the Delete Workshop API successfully deletes a specified workshop by its ID, returns a 200 status code with the expected JSON response, and does not delete other existing workshops.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Clean workshops\",\n    \"Insert a workshop named 'qaRHR_name1'\",\n    \"Insert a workshop named 'qaRHR_name2'\",\n    \"Send a DELETE request to the delete workshop endpoint with the ID of the first workshop\",\n    \"Parse the response JSON into a DeleteWorkshopRepBody object\",\n    \"Assert the response status code is 200\",\n    \"Assert the response header 'Content-Type' is 'application/json'\",\n    \"Assert the response body status is 200\",\n    \"Assert the response body message is the expected success message\",\n    \"Assert the response body data matches the expected data for the first workshop\",\n    \"Assert 'detail' is not in the response body\",\n    \"Check that the first workshop does not exist by ID\",\n    \"Check that the second workshop data exists by ID\",\n    \"Clean workshops\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 680,
+          "output_tokens": 46,
+          "thinking_tokens": 1549,
+          "seconds": 17.838,
+          "attempts": 1,
+          "wall_seconds": 22.838
+        },
+        {
+          "input_tokens": 642,
+          "output_tokens": 52,
+          "thinking_tokens": 573,
+          "seconds": 8.031,
+          "attempts": 1,
+          "wall_seconds": 13.031
+        },
+        {
+          "input_tokens": 634,
+          "output_tokens": 207,
+          "thinking_tokens": 1234,
+          "seconds": 15.895,
+          "attempts": 1,
+          "wall_seconds": 20.895
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

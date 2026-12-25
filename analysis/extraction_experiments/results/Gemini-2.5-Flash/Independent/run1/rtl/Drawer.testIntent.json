@@ -1,0 +1,74 @@
+{
+  "test_case_id": "tc_Drawer.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Drawer.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:04:54.321105+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "objects": [
+        "Drawer",
+        "Toggle button"
+      ],
+      "goals": [
+        "Verify that the Drawer component is initially hidden.",
+        "Verify that clicking an external toggle button shows the Drawer component.",
+        "Verify that clicking an external toggle button again hides the Drawer component."
+      ],
+      "activities": [
+        "Initialize user event simulation",
+        "Render the DrawerTest component",
+        "Locate the toggle button",
+        "Locate the drawer dialog",
+        "Verify the drawer has the class '-translate-x-full'",
+        "Simulate clicking the toggle button",
+        "Verify the drawer has the class 'transform-none'",
+        "Simulate clicking the toggle button",
+        "Verify the drawer has the class '-translate-x-full'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Drawer\", \"Toggle button\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Drawer component is initially hidden.\", \"Verify that clicking an external toggle button shows the Drawer component.\", \"Verify that clicking an external toggle button again hides the Drawer component.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize user event simulation\", \"Render the DrawerTest component\", \"Locate the toggle button\", \"Locate the drawer dialog\", \"Verify the drawer has the class '-translate-x-full'\", \"Simulate clicking the toggle button\", \"Verify the drawer has the class 'transform-none'\", \"Simulate clicking the toggle button\", \"Verify the drawer has the class '-translate-x-full'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 731,
+          "output_tokens": 10,
+          "thinking_tokens": 2620,
+          "seconds": 13.606,
+          "attempts": 1,
+          "wall_seconds": 18.606
+        },
+        {
+          "input_tokens": 693,
+          "output_tokens": 41,
+          "thinking_tokens": 763,
+          "seconds": 5.1,
+          "attempts": 1,
+          "wall_seconds": 10.1
+        },
+        {
+          "input_tokens": 685,
+          "output_tokens": 87,
+          "thinking_tokens": 831,
+          "seconds": 5.048,
+          "attempts": 1,
+          "wall_seconds": 10.049
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,238 @@
+{
+  "test_case_id": "tc_qa.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/qa.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:36:22.569359+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_1",
+      "objects": [
+        "QA View"
+      ],
+      "goals": [
+        "Verify that the application navigates to the '/qa' route.",
+        "Verify that the main content of the QA view is rendered and visible on the page."
+      ],
+      "activities": [
+        "Mock API routes for the page",
+        "Navigate the page to the '/qa' URL",
+        "Wait for the application on the page to be ready",
+        "Assert that the page's current URL is '/qa'",
+        "Assert that the 'body' element of the page is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the application navigates to the '/qa' route.\", \"Verify that the main content of the QA view is rendered and visible on the page.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock API routes for the page\", \"Navigate the page to the '/qa' URL\", \"Wait for the application on the page to be ready\", \"Assert that the page's current URL is '/qa'\", \"Assert that the 'body' element of the page is visible\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 6,
+          "thinking_tokens": 1415,
+          "seconds": 7.987,
+          "attempts": 1,
+          "wall_seconds": 12.987
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 36,
+          "thinking_tokens": 1428,
+          "seconds": 8.077,
+          "attempts": 1,
+          "wall_seconds": 13.077
+        },
+        {
+          "input_tokens": 409,
+          "output_tokens": 61,
+          "thinking_tokens": 476,
+          "seconds": 3.824,
+          "attempts": 1,
+          "wall_seconds": 8.824
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_2",
+      "objects": [
+        "QA View",
+        "QA dashboard",
+        "QA metrics",
+        "cards",
+        "quality gates"
+      ],
+      "goals": [
+        "Verify that the count of elements identified as QA metrics or cards within the QA View is greater than or equal to zero."
+      ],
+      "activities": [
+        "Mock API routes for the page.",
+        "Navigate the page to the '/qa' URL.",
+        "Wait for the application to be ready.",
+        "Locate elements on the page matching class selectors for 'qa', 'metric', 'card', or 'quality'.",
+        "Count the number of located elements.",
+        "Assert that the count of located elements is greater than or equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\", \"QA dashboard\", \"QA metrics\", \"cards\", \"quality gates\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the count of elements identified as QA metrics or cards within the QA View is greater than or equal to zero.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock API routes for the page.\", \"Navigate the page to the '/qa' URL.\", \"Wait for the application to be ready.\", \"Locate elements on the page matching class selectors for 'qa', 'metric', 'card', or 'quality'.\", \"Count the number of located elements.\", \"Assert that the count of located elements is greater than or equal to 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 493,
+          "output_tokens": 22,
+          "thinking_tokens": 2257,
+          "seconds": 11.435,
+          "attempts": 1,
+          "wall_seconds": 16.436
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 29,
+          "thinking_tokens": 4427,
+          "seconds": 22.32,
+          "attempts": 1,
+          "wall_seconds": 27.32
+        },
+        {
+          "input_tokens": 447,
+          "output_tokens": 82,
+          "thinking_tokens": 582,
+          "seconds": 4.333,
+          "attempts": 1,
+          "wall_seconds": 9.333
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_3",
+      "objects": [
+        "QA dashboard",
+        "test results",
+        "status",
+        "quality gates"
+      ],
+      "goals": [
+        "Verify that the QA View loads and permits the successful counting of elements designated as test results, status indicators, or quality gates, yielding a count of zero or more."
+      ],
+      "activities": [
+        "Mock API routes",
+        "Navigate the page to the '/qa' URL",
+        "Wait for the application to load on the page",
+        "Locate elements on the page by class containing 'test', 'result', 'status', or 'gate'",
+        "Get the count of the located elements",
+        "Assert that the count of located elements is greater than or equal to 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"QA dashboard\", \"test results\", \"status\", \"quality gates\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the QA View loads and permits the successful counting of elements designated as test results, status indicators, or quality gates, yielding a count of zero or more.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock API routes\", \"Navigate the page to the '/qa' URL\", \"Wait for the application to load on the page\", \"Locate elements on the page by class containing 'test', 'result', 'status', or 'gate'\", \"Get the count of the located elements\", \"Assert that the count of located elements is greater than or equal to 0\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 493,
+          "output_tokens": 23,
+          "thinking_tokens": 2475,
+          "seconds": 12.671,
+          "attempts": 1,
+          "wall_seconds": 17.672
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 38,
+          "thinking_tokens": 4524,
+          "seconds": 22.548,
+          "attempts": 1,
+          "wall_seconds": 27.549
+        },
+        {
+          "input_tokens": 447,
+          "output_tokens": 79,
+          "thinking_tokens": 718,
+          "seconds": 4.903,
+          "attempts": 1,
+          "wall_seconds": 9.903
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_4",
+      "objects": [
+        "QA Metrics View",
+        "chart, coverage, or progress elements"
+      ],
+      "goals": [
+        "Verify that the QA view, after navigation and app readiness, contains a non-negative number of elements matching selectors for charts, coverage, or progress indicators."
+      ],
+      "activities": [
+        "Mock API routes for the page.",
+        "Navigate the page to the '/qa' URL.",
+        "Wait for the application to be ready on the page.",
+        "Locate SVG, canvas, or elements with class names containing 'chart', 'coverage', or 'progress' on the page.",
+        "Count the number of located chart/coverage/progress elements.",
+        "Assert that the count of chart/coverage/progress elements is greater than or equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA Metrics View\", \"chart, coverage, or progress elements\"]}"
+        },
+        {
+          "response": "```json\n{\"goals\": [\"Verify that the QA view, after navigation and app readiness, contains a non-negative number of elements matching selectors for charts, coverage, or progress indicators.\"]}\n```"
+        },
+        {
+          "response": "{\"activities\": [\"Mock API routes for the page.\", \"Navigate the page to the '/qa' URL.\", \"Wait for the application to be ready on the page.\", \"Locate SVG, canvas, or elements with class names containing 'chart', 'coverage', or 'progress' on the page.\", \"Count the number of located chart/coverage/progress elements.\", \"Assert that the count of chart/coverage/progress elements is greater than or equal to 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 492,
+          "output_tokens": 17,
+          "thinking_tokens": 2775,
+          "seconds": 14.198,
+          "attempts": 1,
+          "wall_seconds": 19.198
+        },
+        {
+          "input_tokens": 454,
+          "output_tokens": 41,
+          "thinking_tokens": 5804,
+          "seconds": 30.901,
+          "attempts": 1,
+          "wall_seconds": 35.901
+        },
+        {
+          "input_tokens": 446,
+          "output_tokens": 95,
+          "thinking_tokens": 505,
+          "seconds": 4.009,
+          "attempts": 1,
+          "wall_seconds": 9.009
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

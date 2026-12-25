@@ -1,0 +1,115 @@
+{
+  "test_case_id": "tc_ADD_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:50:29.904099+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "objects": [
+        "ADD.ADD",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the `ADD.ADD` function correctly performs element-wise addition of two `Vector` objects.",
+        "Verify that the `v` attribute of the `Vector` object returned by `ADD.ADD` matches the element-wise sum of the `v` attributes of the input `Vector` objects."
+      ],
+      "activities": [
+        "Import the `ADD` module.",
+        "Initialize a `Vector` object `x` with data `np.arange(-10, 10, 1)`.",
+        "Initialize a `Vector` object `y` with data `np.arange(-20, 20, 2)`.",
+        "Call the `ADD.ADD` function with `x` as argument `a` and `[y]` as argument `b`.",
+        "Assert that the `v` attribute of the `Vector` result is approximately equal to the element-wise sum of `x.v` and `y.v`."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"ADD.ADD\",\n    \"Vector\"\n  ],\n  \"goals\": [\n    \"Verify that the `ADD.ADD` function correctly performs element-wise addition of two `Vector` objects.\",\n    \"Verify that the `v` attribute of the `Vector` object returned by `ADD.ADD` matches the element-wise sum of the `v` attributes of the input `Vector` objects.\"\n  ],\n  \"activities\": [\n    \"Import the `ADD` module.\",\n    \"Initialize a `Vector` object `x` with data `np.arange(-10, 10, 1)`.\",\n    \"Initialize a `Vector` object `y` with data `np.arange(-20, 20, 2)`.\",\n    \"Call the `ADD.ADD` function with `x` as argument `a` and `[y]` as argument `b`.\",\n    \"Assert that the `v` attribute of the `Vector` result is approximately equal to the element-wise sum of `x.v` and `y.v`.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 709,
+          "output_tokens": 253,
+          "thinking_tokens": 2655,
+          "seconds": 12.425,
+          "attempts": 1,
+          "wall_seconds": 17.425
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__2",
+      "objects": [
+        "ADD.ADD function",
+        "Vector object",
+        "Scalar object"
+      ],
+      "goals": [
+        "Verify that the ADD.ADD function correctly performs element-wise addition of multiple Scalar values to a Vector object."
+      ],
+      "activities": [
+        "Import the ADD module.",
+        "Create a Vector object 'x' with elements ranging from -10 to 9.",
+        "Call the ADD.ADD function, passing 'x' and a list containing two Scalar objects with values 2 and 3.",
+        "Assert that the 'v' attribute of the result 'res' is approximately equal to the 'v' attribute of 'x' plus 2 and 3, element-wise."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD function\", \"Vector object\", \"Scalar object\"], \"goals\": [\"Verify that the ADD.ADD function correctly performs element-wise addition of multiple Scalar values to a Vector object.\"], \"activities\": [\"Import the ADD module.\", \"Create a Vector object 'x' with elements ranging from -10 to 9.\", \"Call the ADD.ADD function, passing 'x' and a list containing two Scalar objects with values 2 and 3.\", \"Assert that the 'v' attribute of the result 'res' is approximately equal to the 'v' attribute of 'x' plus 2 and 3, element-wise.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 699,
+          "output_tokens": 137,
+          "thinking_tokens": 2100,
+          "seconds": 10.19,
+          "attempts": 1,
+          "wall_seconds": 15.19
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "objects": [
+        "ADD.ADD function",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that the `ADD.ADD` function correctly performs addition between an `OrderedPair` and a `Vector`.",
+        "Verify that the `x` attribute of the resulting `OrderedPair` is unchanged from the input `OrderedPair`'s `x` attribute.",
+        "Verify that the `y` attribute of the resulting `OrderedPair` is the sum of the input `OrderedPair`'s `y` attribute and the input `Vector`'s `v` attribute."
+      ],
+      "activities": [
+        "Import the `ADD` module.",
+        "Prepare a numpy array `x`.",
+        "Prepare a numpy array `y`.",
+        "Prepare a numpy array `z`.",
+        "Invoke the `ADD.ADD` function with an `OrderedPair` (x=`x`, y=`y`) and a list containing a `Vector` (v=`z`) as inputs.",
+        "Verify that the `x` attribute of the resulting `OrderedPair` matches the input `x` array.",
+        "Verify that the `y` attribute of the resulting `OrderedPair` matches the sum of the input `y` array and `z` array."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"ADD.ADD function\",\n    \"OrderedPair\"\n  ],\n  \"goals\": [\n    \"Verify that the `ADD.ADD` function correctly performs addition between an `OrderedPair` and a `Vector`.\",\n    \"Verify that the `x` attribute of the resulting `OrderedPair` is unchanged from the input `OrderedPair`'s `x` attribute.\",\n    \"Verify that the `y` attribute of the resulting `OrderedPair` is the sum of the input `OrderedPair`'s `y` attribute and the input `Vector`'s `v` attribute.\"\n  ],\n  \"activities\": [\n    \"Import the `ADD` module.\",\n    \"Prepare a numpy array `x`.\",\n    \"Prepare a numpy array `y`.\",\n    \"Prepare a numpy array `z`.\",\n    \"Invoke the `ADD.ADD` function with an `OrderedPair` (x=`x`, y=`y`) and a list containing a `Vector` (v=`z`) as inputs.\",\n    \"Verify that the `x` attribute of the resulting `OrderedPair` matches the input `x` array.\",\n    \"Verify that the `y` attribute of the resulting `OrderedPair` matches the sum of the input `y` array and `z` array.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 746,
+          "output_tokens": 298,
+          "thinking_tokens": 2575,
+          "seconds": 11.813,
+          "attempts": 1,
+          "wall_seconds": 16.813
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

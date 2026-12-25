@@ -1,0 +1,133 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "intent": {
+        "objects": [
+          "2",
+          "3",
+          "1",
+          "5",
+          "=",
+          "<",
+          ".display",
+          "output"
+        ],
+        "goals": [
+          "Verify that the Kalkulator application correctly performs addition operation",
+          "Verify that the Kalkulator application displays the correct result after addition operation"
+        ],
+        "activities": [
+          "Before each",
+          "Visits URL http://127.0.0.1:8080",
+          "Clicks on element with data-key '2'",
+          "Clicks on element with data-key '+'",
+          "Clicks on element with data-key '3'",
+          "Clicks on element with data-key '='",
+          "Checks if element with class 'output' has text '5'",
+          "Dodawanie 2 + 3 = 5"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "could not confirm support from the artifact"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    {\n      \"object\": \"1\",\n      \"reason\": \"The number '1' is listed in objects but does not appear in the test code, assertions, or description.\"\n    },\n    {\n      \"object\": \"<\",\n      \"reason\": \"The symbol '<' is listed in objects but is not used or referenced in the test code or description.\"\n    },\n    {\n      \"activity\": \"Checks if element with class 'output' has text '5'\",\n      \"reason\": \"The test code selects the element using the selector '.display .output', which implies 'output' is a class within an element with class 'display'. The description phrasing 'element with class output' is imprecise regarding the full selector context, though the core check is present. However, strictly speaking, the selector is compound.\"\n    }\n  ]\n}",
+          "input_tokens": 413,
+          "output_tokens": 201,
+          "seconds": 20.559,
+          "wall_seconds": 20.565
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 271,
+          "output_tokens": 17,
+          "seconds": 2.158,
+          "wall_seconds": 2.164
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "intent": {
+        "objects": [
+          "6",
+          "7",
+          "*",
+          "=",
+          "42"
+        ],
+        "goals": [
+          "Mnożenie 6 × 7 = 42"
+        ],
+        "activities": [
+          "Before all tests: navigate to URL http://127.0.0.1:8080",
+          "Execute test action 1: click on element with data-key '6'",
+          "Execute test action 2: click on element with data-key '*'",
+          "Execute test action 3: click on element with data-key '7'",
+          "Execute test action 4: click on element with data-key '='",
+          "Execute test action 5: check if element with class 'display' and class 'output' has text '42'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 414,
+          "output_tokens": 11,
+          "seconds": 1.593,
+          "wall_seconds": 1.599
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 268,
+          "output_tokens": 11,
+          "seconds": 1.558,
+          "wall_seconds": 1.563
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Czyszczenie ekranu"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions",
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

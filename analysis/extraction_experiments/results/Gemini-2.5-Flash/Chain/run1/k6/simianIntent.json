@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_simian",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/simian.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:15:21.433115+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "objects": [
+        "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+      ],
+      "goals": [
+        "Verify that the API endpoint http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian responds with an HTTP status code of 200 to a POST request containing a JSON payload with DNA sequences, under varying load conditions."
+      ],
+      "activities": [
+        "Configure the load test to ramp up to 40 virtual users over 1 minute, then ramp down to 20 virtual users over 1 minute, and finally ramp down to 0 virtual users over 1 minute.",
+        "Set a performance threshold requiring the total number of HTTP requests to be less than 1200.",
+        "Prepare a JSON payload containing DNA sequences: [\"ATGCGA\", \"CAGTGC\", \"TTATGT\", \"AGAAGG\", \"CCCCTA\", \"TCACTG\"].",
+        "Set the HTTP request header 'Content-Type' to 'application/json'.",
+        "Send an HTTP POST request to \"http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian\" with the prepared JSON payload and headers.",
+        "Pause the test execution for 1 second.",
+        "Assert that the HTTP response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the API endpoint http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian responds with an HTTP status code of 200 to a POST request containing a JSON payload with DNA sequences, under varying load conditions.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Configure the load test to ramp up to 40 virtual users over 1 minute, then ramp down to 20 virtual users over 1 minute, and finally ramp down to 0 virtual users over 1 minute.\", \"Set a performance threshold requiring the total number of HTTP requests to be less than 1200.\", \"Prepare a JSON payload containing DNA sequences: [\\\"ATGCGA\\\", \\\"CAGTGC\\\", \\\"TTATGT\\\", \\\"AGAAGG\\\", \\\"CCCCTA\\\", \\\"TCACTG\\\"].\", \"Set the HTTP request header 'Content-Type' to 'application/json'.\", \"Send an HTTP POST request to \\\"http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian\\\" with the prepared JSON payload and headers.\", \"Pause the test execution for 1 second.\", \"Assert that the HTTP response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 636,
+          "output_tokens": 28,
+          "thinking_tokens": 992,
+          "seconds": 5.566,
+          "attempts": 1,
+          "wall_seconds": 10.566
+        },
+        {
+          "input_tokens": 631,
+          "output_tokens": 61,
+          "thinking_tokens": 1877,
+          "seconds": 11.544,
+          "attempts": 1,
+          "wall_seconds": 16.544
+        },
+        {
+          "input_tokens": 688,
+          "output_tokens": 195,
+          "thinking_tokens": 1098,
+          "seconds": 6.691,
+          "attempts": 1,
+          "wall_seconds": 11.691
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

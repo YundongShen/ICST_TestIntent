@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_server.spec_1",
+  "source_file": "Data/Test_Suite/jest_spec/server.spec_1.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T22:23:40.541461+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "summary": "This test verifies that making a GET request to the root path \"/\" of the server returns an HTTP status code of 200.",
+      "raw_responses": [
+        {
+          "response": "This test verifies that making a GET request to the root path \"/\" of the server returns an HTTP status code of 200."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 152,
+          "output_tokens": 504,
+          "seconds": 50.46,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case snippet (`server.spec_1.js`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   Imports: `request` from \"supertest\", `server` from \"./server.js\".\n    *   Describe block: `\"server.js index route\"`.\n    *   It block: `\"should return 200 status code\"`.\n    *   Action: `await request(server).get(\"/\")` (Makes an HTTP GET request to the root path \"/\" of the server).\n    *   Assertion: `expect(response.status).toEqual(200)` (Checks if the HTTP status code of the response is 200).\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks the server.js index route. It sends a GET request to \"/\" and expects a 200 status code.\n    *   *Draft 2:* The test verifies that the index route of the server returns a 200 status code. It uses supertest to make a GET request to the root path.\n    *   *Refinement:* Keep it concise and strictly based on the code.\n\n4.  **Final Polish (adhering to constraints):**\n    *   The test verifies that the index route of the server module returns an HTTP status code of 200 when a GET request is made to the root path.\n\n5.  **Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (GET /, expect 200).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation:** (Selecting the most accurate phrasing)\n    This test verifies that making a GET request to the root path \"/\" of the server returns an HTTP status code of 200.cw",
+          "thinking_finished": true,
+          "wall_seconds": 50.467
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "summary": "This test case validates the index route of the server module. It performs an HTTP GET request to the root path and asserts that the response content type is \"text/html\".",
+      "raw_responses": [
+        {
+          "response": "This test case validates the index route of the server module. It performs an HTTP GET request to the root path and asserts that the response content type is \"text/html\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 150,
+          "output_tokens": 1223,
+          "seconds": 121.503,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case snippet (`server.spec_1.js`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `server.spec_1.js`\n    *   **Imports:** `supertest` (for HTTP testing), `./server.js` (the application under test).\n    *   **Test Suite:** `describe(\"server.js index route\", () => { ... })` - Indicates the test is about the index route of `server.js`.\n    *   **Test Case:** `it(\"should return a response in text format\", async () => { ... })` - Describes the specific expectation.\n    *   **Action:** `const response = await request(server).get(\"/\");` - Makes an HTTP GET request to the root path (\"/\") of the server.\n    *   **Assertion:** `expect(response.type).toEqual(\"text/html\");` - Checks that the response content type is exactly \"text/html\".\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does and what it verifies.\n    *   *Draft 1:* This test checks the server.js index route. It sends a GET request to the root path. It expects the response type to be text/html.\n    *   *Refinement (more natural):* The test verifies the behavior of the index route in server.js. It performs an HTTP GET request to the root path \"/\" and asserts that the response content type is \"text/html\".\n    *   *Checking Constraints:* English? Yes. No emoji? Yes. Only what the test shows? Yes (doesn't claim status code 200, doesn't claim specific HTML content, just the type).\n\n4.  **Final Polish:**\n    *   \"This test case verifies the index route of the server module. It sends an HTTP GET request to the root path and asserts that the response content type is set to text/html.\"\n\n5.  **Final Review against Constraints:**\n    *   Use only what the test shows: The test checks `response.type` equals `\"text/html\"`. It doesn't check status code or body content.\n    *   English: Yes.\n    *   No emoji: Yes.\n\n    *Revised Draft:* This test case validates the index route of the server module. It executes an HTTP GET request against the root path and asserts that the response content type is equal to \"text/html\".\n\n    *Simpler version:* This test checks the server's index route by sending a GET request to the root path. It verifies that the response type is \"text/html\".\n\n    Let's go with a clear, concise version.\n\n    \"This test case verifies the index route of the server module. It sends a GET request to the root path and asserts that the response content type is 'text/html'.\"\n\n6.  **Final Output Generation** (matching the thought process).\n\n    *Wait, one detail:* The test description says \"should return a response in text format\", but the assertion checks for \"text/html\". I should reflect the assertion accurately.\n    *Also:* The imports show `supertest` and `server.js`.\n    *Summary:* The test describes the server.js index route. It makes a GET request to \"/\" and expects the response type to be \"text/html\".\n\n    Let's combine for flow.\n\n    \"This test suite focuses on the index route of the server module. It performs an HTTP GET request to the root path and asserts that the response content type is 'text/html'.\"\n\n    Looks good.\n\n    Wait, I need to make sure I don't imply it *only* checks that, but that is the *only* assertion shown. So \"asserts that\" is accurate.\n\n    Final check: \"Use only what the test shows.\"\n    The test shows:\n    1. Import supertest and server.\n    2. Describe block for \"server.js index route\".\n    3. It block for \"should return a response in text format\".\n    4. GET request to \"/\".\n    5. Expectation: response.type === \"text/html\".\n\n    Summary: This test case verifies the index route of the server module by sending a GET request to the root path. It asserts that the response content type is set to \"text/html\".\n\n    This is accurate.\n\n    One more check: \"text format\" in the test name vs \"text/html\" in the code. The summary should reflect the code's actual check (text/html) as that is the concrete behavior being tested.\n\n    Final Polish:\n    This test case validates the index route of the server module. It sends an HTTP GET request to the root path and asserts that the response content type is \"text/html\".\n\n    Wait, I should mention the file context? \"Test file: server.spec_1.js\". The prompt asks for a summary of the test case. Usually, mentioning the file isn't strictly necessary for the *behavior* summary, but context helps. I'll stick to the behavior.\n\n    \"This test case checks the index route of the server module. It performs a GET request to the root path and verifies that the response type is 'text/html'.\"\n\n    Okay, ready to write.cw",
+          "thinking_finished": true,
+          "wall_seconds": 121.51
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "summary": "This test case verifies the behavior of the index route in server.js. It makes a GET request to the root path and asserts that the response text matches the string \"Hello City\".",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the index route in server.js. It makes a GET request to the root path and asserts that the response text matches the string \"Hello City\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 157,
+          "output_tokens": 989,
+          "seconds": 98.382,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`server.spec_1.js`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Imports:** `supertest` for HTTP testing, `./server.js` for the server instance.\n    *   **Describe Block:** `\"server.js index route\"` - Indicates the scope is testing the root/index route of the server.\n    *   **Test Case (`it`):** `\"should return a string with expected content\"` - Describes the specific assertion.\n    *   **Setup:** `const expected = \"Hello City\";` - Defines the expected response string.\n    *   **Action:** `await request(server).get(\"/\")` - Makes a GET request to the root path (`/`) of the server.\n    *   **Assertion:** `expect(response.text).toMatch(expected);` - Checks that the response text matches the expected string (\"Hello City\").\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks the server.js index route. It sends a GET request to \"/\" and expects the response text to match \"Hello City\".\n    *   *Draft 2:* The test verifies that the index route of the server returns specific content. It performs a GET request to the root path and asserts that the response body contains the string \"Hello City\".\n    *   *Refining for constraints:* Ensure no invented behavior (e.g., don't say it returns JSON if it checks `.text`, don't say it returns 200 OK unless implied by `.text` access though usually implied, stick to what's checked). The test checks `response.text`.\n\n4.  **Final Polish:**\n    *   The test case verifies the behavior of the index route in `server.js`.\n    *   It sends an HTTP GET request to the root path (`/`).\n    *   It asserts that the response text matches the string \"Hello City\".\n\n5.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Construct Output:** (Combine the points into a coherent paragraph).\n    This test case verifies the index route of the server. It sends a GET request to the root path and asserts that the response text matches the string \"Hello City\".\n\n    *Self-Correction:* Make sure to mention the file context if relevant, but the prompt asks for a summary of the *test case*.\n    *Revised:* This test validates the root route of the server module. It performs a GET request to the \"/\" endpoint and expects the response body text to contain the string \"Hello City\".\n\n    *Wait, `toMatch` vs `toBe`:* The code uses `.toMatch(expected)`. In Jest, `toMatch` checks if a string matches a regex or contains the string. Since `expected` is a string, it checks if the response text contains \"Hello City\". I should be precise.\n    *Correction:* It asserts that the response text matches the expected string \"Hello City\".\n\n    *Final Plan:*\n    1. Identify the target: `server.js` index route.\n    2. Identify the action: GET request to `/`.\n    3. Identify the expectation: Response text matches \"Hello City\".\n\n    *Final Text:* This test case validates the index route of the server. It sends a GET request to the root path and asserts that the response text matches the string \"Hello City\".\n\n    *Wait, one more check:* `expect(response.text).toMatch(expected)`. `response.text` is the body. `toMatch` with a string argument checks if the string includes the substring or matches it (depending on implementation, usually substring or regex match). Safest to say \"matches\".\n\n    Let's write it clearly.\n\n    \"This test case verifies the behavior of the index route in server.js. It makes a GET request to the root path and asserts that the response text matches the string 'Hello City'.\"\n\n    Looks good.\n\n7.  **Final Output Generation** (matching the thought process).",
+          "thinking_finished": true,
+          "wall_seconds": 98.389
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

@@ -1,0 +1,95 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "intent": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify the first page renders with the title 'Heroic Games Launcher'"
+        ],
+        "activities": [
+          "Assert the page title is 'Heroic Games Launcher'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 256,
+          "output_tokens": 11,
+          "seconds": 1.508,
+          "wall_seconds": 1.513
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 159,
+          "output_tokens": 11,
+          "seconds": 1.492,
+          "wall_seconds": 1.497
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "intent": {
+        "objects": [
+          "window.api.getHeroicVersion",
+          "window.api.getLegendaryVersion",
+          "window.api.getGogdlVersion"
+        ],
+        "goals": [
+          "Verify heroic version is greater than or equal to 2.6.3",
+          "Verify legendary version is greater than or equal to 0.20.32",
+          "Verify gogdl version is greater than or equal to 0.7.1"
+        ],
+        "activities": [
+          "Invoke window.api.getHeroicVersion via page.evaluate",
+          "Assert heroicVersion is greater than or equal to 2.6.3",
+          "Invoke window.api.getLegendaryVersion via page.evaluate",
+          "Trim and split legendaryVersion string to extract version",
+          "Assert legendaryVersion is greater than or equal to 0.20.32",
+          "Invoke window.api.getGogdlVersion via page.evaluate",
+          "Assert gogdlVersion is greater than or equal to 0.7.1"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 633,
+          "output_tokens": 11,
+          "seconds": 1.61,
+          "wall_seconds": 1.617
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 308,
+          "output_tokens": 17,
+          "seconds": 2.125,
+          "wall_seconds": 2.13
+        }
+      ]
+    }
+  ]
+}

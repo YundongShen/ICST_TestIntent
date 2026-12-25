@@ -1,0 +1,67 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/api.test_1.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.test_1_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "app",
+          "POST /api/books"
+        ],
+        "goals": [
+          "Verify that a POST request to /api/books returns a 201 status code",
+          "Verify that the response body title matches the title provided in the request"
+        ],
+        "activities": [
+          "Define a new book object with title Dune, author Frank Herbert, genre Sci-Fi, and copiesAvailable 4",
+          "Send a POST request to /api/books with the new book object",
+          "Assert the response status code is 201",
+          "Assert the response body title is Dune"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "application",
+          "book creation endpoint"
+        ],
+        "goals": [
+          "Verify the creation request succeeds",
+          "Verify the response content matches the request"
+        ],
+        "activities": [
+          "Prepare a new book record",
+          "Submit the book record to the endpoint",
+          "Confirm the success status",
+          "Confirm the book title in the response"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: The original intent explicitly verifies a '201' status code, whereas the rewritten version only confirms a generic 'success status', losing the specific HTTP code requirement.; Missing specific verification claim: The original intent asserts the title matches 'Dune', while the rewritten version only confirms the title exists in the response without verifying the specific value provided in the request.; Missing specific verification claim: The original intent includes specific data attributes (author, genre, copiesAvailable) in the setup, which are omitted in the rewritten 'Prepare a new book record' step, potentially altering the scope of the test data.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"application\", \"book creation endpoint\"],\n  \"goals\": [\"Verify the creation request succeeds\", \"Verify the response content matches the request\"],\n  \"activities\": [\"Prepare a new book record\", \"Submit the book record to the endpoint\", \"Confirm the success status\", \"Confirm the book title in the response\"]\n}",
+          "input_tokens": 302,
+          "output_tokens": 74,
+          "seconds": 7.766,
+          "wall_seconds": 7.773
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific verification claim: The original intent explicitly verifies a '201' status code, whereas the rewritten version only confirms a generic 'success status', losing the specific HTTP code requirement.\",\n    \"Missing specific verification claim: The original intent asserts the title matches 'Dune', while the rewritten version only confirms the title exists in the response without verifying the specific value provided in the request.\",\n    \"Missing specific verification claim: The original intent includes specific data attributes (author, genre, copiesAvailable) in the setup, which are omitted in the rewritten 'Prepare a new book record' step, potentially altering the scope of the test data.\"\n  ]\n}",
+          "input_tokens": 384,
+          "output_tokens": 154,
+          "seconds": 15.711,
+          "wall_seconds": 15.718
+        }
+      ]
+    }
+  ]
+}

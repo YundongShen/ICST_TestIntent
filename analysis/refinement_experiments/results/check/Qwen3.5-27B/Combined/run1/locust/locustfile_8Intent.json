@@ -1,0 +1,62 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_8.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "intent": {
+        "objects": [
+          "HTTP endpoint '/'",
+          "HTTP endpoint '/login/'",
+          "HTTP endpoint '/nosotros/'",
+          "HTTP endpoint '/apunte/{id}/'",
+          "HTTP endpoint '/perfil/{id}/'"
+        ],
+        "goals": [
+          "Verify system handles simulated GET requests to home page endpoint",
+          "Verify system handles simulated GET requests to login page endpoint",
+          "Verify system handles simulated GET requests to about page endpoint",
+          "Verify system handles simulated GET requests to note detail endpoint",
+          "Verify system handles simulated GET requests to user profile endpoint"
+        ],
+        "activities": [
+          "Set wait time between 1 and 3 seconds",
+          "Send GET request to '/'",
+          "Send GET request to '/login/'",
+          "Send GET request to '/nosotros/'",
+          "Generate random integer for note ID between 1 and 10",
+          "Send GET request to '/apunte/{id}/'",
+          "Generate random integer for user ID between 1 and 10",
+          "Send GET request to '/perfil/{id}/'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 549,
+          "output_tokens": 17,
+          "seconds": 2.186,
+          "wall_seconds": 2.193
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 319,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

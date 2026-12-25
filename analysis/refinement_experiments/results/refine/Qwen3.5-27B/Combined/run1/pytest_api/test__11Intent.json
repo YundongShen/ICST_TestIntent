@@ -1,0 +1,81 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__11.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "initial_intent": {
+        "objects": [
+          "UpdateWorkshop",
+          "Workshop"
+        ],
+        "goals": [
+          "Verify HTTP status code is 200",
+          "Verify Content-Type header is application/json",
+          "Verify response body status is 200",
+          "Verify response body message matches success",
+          "Verify response body data matches updated workshop",
+          "Verify 'detail' key is absent from response",
+          "Verify workshop data is persisted in system"
+        ],
+        "activities": [
+          "Clean test environment",
+          "Insert workshop and retrieve ID",
+          "Construct update body with name, description, categories, and invalid fields",
+          "Send PUT request to UpdateWorkshop URL",
+          "Parse response JSON into UpdateWorkshopRepBody",
+          "Assert response status code is 200",
+          "Assert Content-Type header is application/json",
+          "Assert response body status is 200",
+          "Assert response body message is success",
+          "Assert response body data matches expected",
+          "Assert 'detail' not in response body",
+          "Check workshop data by ID"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "UpdateWorkshop",
+          "Workshop"
+        ],
+        "goals": [
+          "Verify HTTP status code is 200",
+          "Verify Content-Type header is application/json",
+          "Verify response body status is 200",
+          "Verify response body message matches success",
+          "Verify response body data matches updated workshop",
+          "Verify 'detail' key is absent from response",
+          "Verify workshop data is persisted in system"
+        ],
+        "activities": [
+          "Clean test environment",
+          "Insert workshop and retrieve ID",
+          "Construct update body with name, description, categories, and invalid fields",
+          "Send PUT request to UpdateWorkshop URL",
+          "Parse response JSON into UpdateWorkshopRepBody",
+          "Assert response status code is 200",
+          "Assert Content-Type header is application/json",
+          "Assert response body status is 200",
+          "Assert response body message is success",
+          "Assert response body data matches expected",
+          "Assert 'detail' not in response body",
+          "Check workshop data by ID"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "test_case_id": "tc_script",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/script.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:27:54.240864+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "objects": [
+        "http://${target}/",
+        "https://${target}/books?page=1"
+      ],
+      "goals": [
+        "Verify that an HTTP GET request to the root URL returns a 301 or 308 status code and sets the Location header to the corresponding HTTPS URL.",
+        "Verify that an HTTPS GET request to the books API endpoint returns a 200 status code and includes a Link header referencing the HTTPS docs.jsonld URL.",
+        "Verify that the 95th percentile of HTTP request durations is under 5000 milliseconds, the HTTP request failure rate is below 1%, and the check success rate is above 95%."
+      ],
+      "activities": [
+        "Send an HTTP GET request to http://${target}/",
+        "Verify the response status is 301 or 308",
+        "Verify the response Location header starts with https://${target}",
+        "Send an HTTP GET request to https://${target}/books?page=1",
+        "Verify the response status is 200",
+        "Verify the response Link header matches https://${target}/docs.jsonld",
+        "Sleep for 1 second"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"http://${target}/\",\n    \"https://${target}/books?page=1\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that an HTTP GET request to the root URL returns a 301 or 308 status code and sets the Location header to the corresponding HTTPS URL.\",\n    \"Verify that an HTTPS GET request to the books API endpoint returns a 200 status code and includes a Link header referencing the HTTPS docs.jsonld URL.\",\n    \"Verify that the 95th percentile of HTTP request durations is under 5000 milliseconds, the HTTP request failure rate is below 1%, and the check success rate is above 95%.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send an HTTP GET request to http://${target}/\",\n    \"Verify the response status is 301 or 308\",\n    \"Verify the response Location header starts with https://${target}\",\n    \"Send an HTTP GET request to https://${target}/books?page=1\",\n    \"Verify the response status is 200\",\n    \"Verify the response Link header matches https://${target}/docs.jsonld\",\n    \"Sleep for 1 second\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 736,
+          "output_tokens": 33,
+          "thinking_tokens": 383,
+          "seconds": 5.864,
+          "attempts": 1,
+          "wall_seconds": 10.864
+        },
+        {
+          "input_tokens": 698,
+          "output_tokens": 131,
+          "thinking_tokens": 1408,
+          "seconds": 17.227,
+          "attempts": 1,
+          "wall_seconds": 22.227
+        },
+        {
+          "input_tokens": 690,
+          "output_tokens": 116,
+          "thinking_tokens": 1152,
+          "seconds": 14.102,
+          "attempts": 1,
+          "wall_seconds": 19.102
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

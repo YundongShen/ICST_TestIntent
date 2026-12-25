@@ -1,0 +1,131 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "initial_intent": {
+        "objects": [
+          "myCode.build_url"
+        ],
+        "goals": [
+          "Verify that myCode.build_url returns the expected URL string when BASE_URL is patched to 'http://localhost/products' and called with minPrice=100, maxPrice=500, order='desc'"
+        ],
+        "activities": [
+          "Patch myCode.BASE_URL to 'http://localhost/products'",
+          "Call myCode.build_url with minPrice=100, maxPrice=500, order='desc'",
+          "Assert the result equals 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "myCode.build_url"
+        ],
+        "goals": [
+          "Verify that myCode.build_url returns the expected URL string when BASE_URL is patched to 'http://localhost/products' and called with minPrice=100, maxPrice=500, order='desc'"
+        ],
+        "activities": [
+          "Patch myCode.BASE_URL to 'http://localhost/products'",
+          "Call myCode.build_url with minPrice=100, maxPrice=500, order='desc'",
+          "Assert the result equals 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "test__1_2",
+      "initial_intent": {
+        "objects": [
+          "myCode.get_meaning_of_life",
+          "mockdemo.myCode.calculate_meaning_of_life"
+        ],
+        "goals": [
+          "Verify that myCode.get_meaning_of_life returns 'The meaning of life is wibble' when mockdemo.myCode.calculate_meaning_of_life returns 'wibble'"
+        ],
+        "activities": [
+          "Mock mockdemo.myCode.calculate_meaning_of_life to return 'wibble'",
+          "Call myCode.get_meaning_of_life and capture the result",
+          "Assert the result equals 'The meaning of life is wibble'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "myCode.get_meaning_of_life",
+          "mockdemo.myCode.calculate_meaning_of_life"
+        ],
+        "goals": [
+          "Verify that myCode.get_meaning_of_life returns 'The meaning of life is wibble' when mockdemo.myCode.calculate_meaning_of_life returns 'wibble'"
+        ],
+        "activities": [
+          "Mock mockdemo.myCode.calculate_meaning_of_life to return 'wibble'",
+          "Call myCode.get_meaning_of_life and capture the result",
+          "Assert the result equals 'The meaning of life is wibble'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "test__1_3",
+      "initial_intent": {
+        "objects": [
+          "myCode.get_product"
+        ],
+        "goals": [
+          "Verify that myCode.get_product returns 'Product is wibble' when DataLoader.load_product returns 'wibble'"
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+          "Invoke myCode.get_product and assign result to actual",
+          "Assert actual equals 'Product is wibble'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "myCode.get_product"
+        ],
+        "goals": [
+          "Verify that myCode.get_product returns 'Product is wibble' when DataLoader.load_product returns 'wibble'"
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+          "Invoke myCode.get_product and assign result to actual",
+          "Assert actual equals 'Product is wibble'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

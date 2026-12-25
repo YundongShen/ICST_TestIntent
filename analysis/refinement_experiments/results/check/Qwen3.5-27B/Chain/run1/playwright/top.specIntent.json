@@ -1,0 +1,142 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/playwright/top.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "intent": {
+        "objects": [
+          "/",
+          "navigation",
+          "Login"
+        ],
+        "goals": [
+          "Verify that the navigation element contains the text 'SPARQList' on the '/' page",
+          "Verify that the 'Login' link is visible on the '/' page"
+        ],
+        "activities": [
+          "Navigate to the '/' page",
+          "Verify that the navigation element contains the text 'SPARQList'",
+          "Verify that the 'Login' link is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 296,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 204,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.551
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "intent": {
+        "objects": [
+          "/",
+          "text=Login",
+          "/-login"
+        ],
+        "goals": [
+          "Verify that clicking the 'Login' text on the root page navigates to the URL '/-login'"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Click the text 'Login'",
+          "Verify the page URL is '/-login'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.567
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 188,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.518
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "intent": {
+        "objects": [
+          "/",
+          ".list-group a.list-group-item",
+          "input[type=search]"
+        ],
+        "goals": [
+          "Verify that the root page loads with more than one visible list item having a non-empty href identifier.",
+          "Verify that entering a list item identifier into the search input filters the list to exactly one matching item."
+        ],
+        "activities": [
+          "Navigate to the root page.",
+          "Verify the list contains more than one item.",
+          "Verify the first list item is visible.",
+          "Retrieve the href attribute of the first list item.",
+          "Verify the extracted identifier is not empty.",
+          "Fill the search input with the extracted identifier.",
+          "Verify the list count is exactly one.",
+          "Verify the first list item href matches the identifier."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 458,
+          "output_tokens": 17,
+          "seconds": 2.213,
+          "wall_seconds": 2.222
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.571
+        }
+      ]
+    }
+  ]
+}

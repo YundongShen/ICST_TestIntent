@@ -1,0 +1,86 @@
+{
+  "test_case_id": "tc_ContinentRepositoryTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:10:50.246325+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "objects": [
+        "ContinentRepository.findPopulationInContinentFiltered()",
+        "Continent.getContinent()",
+        "Continent.getTotalPopulation()",
+        "Continent.getCityPopulation()",
+        "Continent.getCityPercentage()",
+        "Continent.getRuralPopulation()",
+        "Continent.getRuralPercentage()"
+      ],
+      "goals": [
+        "Verify that findPopulationInContinentFiltered returns the correct list of continents with accurately calculated population statistics, including total population, city population, city percentage, rural population, and rural percentage."
+      ],
+      "activities": [
+        "Load test data from the '/test-data.sql' script",
+        "Execute findPopulationInContinentFiltered() on the continent repository",
+        "Assert that the returned result list is not null",
+        "Assert that the returned result list has a size of 3",
+        "Retrieve the first continent from the result list",
+        "Assert that the first continent's name is 'Asia'",
+        "Assert that the first continent's total population is 5400000000",
+        "Assert that the first continent's city population is 93000000",
+        "Assert that the first continent's city percentage is '66.67%'",
+        "Assert that the first continent's rural population is 900000000",
+        "Assert that the first continent's rural percentage is '33.33%'",
+        "Retrieve the second continent from the result list",
+        "Assert that the second continent's name is 'Europe'",
+        "Assert that the second continent's total population is 800000000",
+        "Assert that the second continent's city population is 500000000",
+        "Assert that the second continent's city percentage is '62.50%'",
+        "Assert that the second continent's rural population is 300000000",
+        "Assert that the second continent's rural percentage is '37.50%'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"ContinentRepository.findPopulationInContinentFiltered()\",\n    \"Continent.getContinent()\",\n    \"Continent.getTotalPopulation()\",\n    \"Continent.getCityPopulation()\",\n    \"Continent.getCityPercentage()\",\n    \"Continent.getRuralPopulation()\",\n    \"Continent.getRuralPercentage()\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that findPopulationInContinentFiltered returns the correct list of continents with accurately calculated population statistics, including total population, city population, city percentage, rural population, and rural percentage.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load test data from the '/test-data.sql' script\",\n    \"Execute findPopulationInContinentFiltered() on the continent repository\",\n    \"Assert that the returned result list is not null\",\n    \"Assert that the returned result list has a size of 3\",\n    \"Retrieve the first continent from the result list\",\n    \"Assert that the first continent's name is 'Asia'\",\n    \"Assert that the first continent's total population is 5400000000\",\n    \"Assert that the first continent's city population is 93000000\",\n    \"Assert that the first continent's city percentage is '66.67%'\",\n    \"Assert that the first continent's rural population is 900000000\",\n    \"Assert that the first continent's rural percentage is '33.33%'\",\n    \"Retrieve the second continent from the result list\",\n    \"Assert that the second continent's name is 'Europe'\",\n    \"Assert that the second continent's total population is 800000000\",\n    \"Assert that the second continent's city population is 500000000\",\n    \"Assert that the second continent's city percentage is '62.50%'\",\n    \"Assert that the second continent's rural population is 300000000\",\n    \"Assert that the second continent's rural percentage is '37.50%'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 922,
+          "output_tokens": 82,
+          "thinking_tokens": 444,
+          "seconds": 7.134,
+          "attempts": 1,
+          "wall_seconds": 12.134
+        },
+        {
+          "input_tokens": 884,
+          "output_tokens": 51,
+          "thinking_tokens": 355,
+          "seconds": 6.495,
+          "attempts": 1,
+          "wall_seconds": 11.495
+        },
+        {
+          "input_tokens": 876,
+          "output_tokens": 355,
+          "thinking_tokens": 2283,
+          "seconds": 29.531,
+          "attempts": 1,
+          "wall_seconds": 34.531
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

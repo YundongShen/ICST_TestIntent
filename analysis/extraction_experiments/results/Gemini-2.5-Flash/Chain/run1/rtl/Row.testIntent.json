@@ -1,0 +1,236 @@
+{
+  "test_case_id": "tc_Row.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Row.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:03:30.256339+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "objects": [
+        "Row component",
+        "spinbutton element",
+        "text element matching /232.0 g/i"
+      ],
+      "goals": [
+        "Verify that the Row component displays a text element matching /232.0 g/i after '2' is typed into the spinbutton element, when the Row component is rendered with scale={1}."
+      ],
+      "activities": [
+        "Render the Row component with scale={1}.",
+        "Get the spinbutton element.",
+        "Type '2' into the spinbutton element.",
+        "Find the text element matching /232.0 g/i.",
+        "Assert that the text element matching /232.0 g/i is present."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row component\", \"spinbutton element\", \"text element matching /232.0 g/i\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component displays a text element matching /232.0 g/i after '2' is typed into the spinbutton element, when the Row component is rendered with scale={1}.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with scale={1}.\", \"Get the spinbutton element.\", \"Type '2' into the spinbutton element.\", \"Find the text element matching /232.0 g/i.\", \"Assert that the text element matching /232.0 g/i is present.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 443,
+          "output_tokens": 26,
+          "thinking_tokens": 2455,
+          "seconds": 14.766,
+          "attempts": 1,
+          "wall_seconds": 19.766
+        },
+        {
+          "input_tokens": 436,
+          "output_tokens": 48,
+          "thinking_tokens": 847,
+          "seconds": 11.449,
+          "attempts": 1,
+          "wall_seconds": 16.449
+        },
+        {
+          "input_tokens": 480,
+          "output_tokens": 67,
+          "thinking_tokens": 1036,
+          "seconds": 5.916,
+          "attempts": 1,
+          "wall_seconds": 10.916
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify that the `Row` component calculates and displays \"116.0 g\" when '1' is entered into the spinbutton.",
+        "Verify that the `Row` component re-calculates and displays \"14.5 g\" after the unit is changed to 'Ounce' from a combobox, given an initial input of '1'."
+      ],
+      "activities": [
+        "Render the `Row` component with `scale` set to 1.",
+        "Locate the spinbutton element.",
+        "Type '1' into the spinbutton.",
+        "Verify that '116.0 g' is displayed.",
+        "Locate the unit selection combobox.",
+        "Click the unit selection combobox.",
+        "Click the 'Ounce' option.",
+        "Verify that '14.5 g' is displayed."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `Row` component calculates and displays \\\"116.0 g\\\" when '1' is entered into the spinbutton.\", \"Verify that the `Row` component re-calculates and displays \\\"14.5 g\\\" after the unit is changed to 'Ounce' from a combobox, given an initial input of '1'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the `Row` component with `scale` set to 1.\", \"Locate the spinbutton element.\", \"Type '1' into the spinbutton.\", \"Verify that '116.0 g' is displayed.\", \"Locate the unit selection combobox.\", \"Click the unit selection combobox.\", \"Click the 'Ounce' option.\", \"Verify that '14.5 g' is displayed.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 569,
+          "output_tokens": 6,
+          "thinking_tokens": 911,
+          "seconds": 7.078,
+          "attempts": 1,
+          "wall_seconds": 12.078
+        },
+        {
+          "input_tokens": 542,
+          "output_tokens": 78,
+          "thinking_tokens": 1834,
+          "seconds": 9.784,
+          "attempts": 1,
+          "wall_seconds": 14.784
+        },
+        {
+          "input_tokens": 617,
+          "output_tokens": 91,
+          "thinking_tokens": 993,
+          "seconds": 5.739,
+          "attempts": 1,
+          "wall_seconds": 10.739
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify that the Row component re-calculates and displays the updated result when the selected ingredient is changed."
+      ],
+      "activities": [
+        "Render the Row component with a scale of 1.",
+        "Locate the spinbutton input.",
+        "Type '1' into the spinbutton input.",
+        "Assert that the text '116.0 g' is displayed.",
+        "Locate the ingredient selection combobox.",
+        "Click the ingredient selection combobox.",
+        "Click the 'Agave syrup' option.",
+        "Assert that the text '336.0 g' is displayed."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component re-calculates and displays the updated result when the selected ingredient is changed.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with a scale of 1.\", \"Locate the spinbutton input.\", \"Type '1' into the spinbutton input.\", \"Assert that the text '116.0 g' is displayed.\", \"Locate the ingredient selection combobox.\", \"Click the ingredient selection combobox.\", \"Click the 'Agave syrup' option.\", \"Assert that the text '336.0 g' is displayed.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 564,
+          "output_tokens": 6,
+          "thinking_tokens": 522,
+          "seconds": 4.298,
+          "attempts": 1,
+          "wall_seconds": 9.298
+        },
+        {
+          "input_tokens": 537,
+          "output_tokens": 26,
+          "thinking_tokens": 1256,
+          "seconds": 7.796,
+          "attempts": 1,
+          "wall_seconds": 12.797
+        },
+        {
+          "input_tokens": 559,
+          "output_tokens": 94,
+          "thinking_tokens": 667,
+          "seconds": 4.878,
+          "attempts": 1,
+          "wall_seconds": 9.878
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "objects": [
+        "Row",
+        "spinbutton",
+        "text matching /232.0 g/i"
+      ],
+      "goals": [
+        "Verify that the Row component, when rendered with a `scale` prop of 2, displays text matching `/232.0 g/i` after the user types '1' into the `spinbutton`."
+      ],
+      "activities": [
+        "Render the Row component with a `scale` prop of 2.",
+        "Locate the spinbutton.",
+        "Type '1' into the spinbutton.",
+        "Verify that text matching /232.0 g/i is displayed."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\", \"spinbutton\", \"text matching /232.0 g/i\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Row component, when rendered with a `scale` prop of 2, displays text matching `/232.0 g/i` after the user types '1' into the `spinbutton`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the Row component with a `scale` prop of 2.\", \"Locate the spinbutton.\", \"Type '1' into the spinbutton.\", \"Verify that text matching /232.0 g/i is displayed.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 461,
+          "output_tokens": 23,
+          "thinking_tokens": 2198,
+          "seconds": 12.119,
+          "attempts": 1,
+          "wall_seconds": 17.119
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 50,
+          "thinking_tokens": 1096,
+          "seconds": 6.697,
+          "attempts": 1,
+          "wall_seconds": 11.697
+        },
+        {
+          "input_tokens": 497,
+          "output_tokens": 53,
+          "thinking_tokens": 569,
+          "seconds": 4.089,
+          "attempts": 1,
+          "wall_seconds": 9.089
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

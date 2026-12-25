@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "intent": {
+        "objects": [
+          "UserManagerImpl",
+          "UserDao",
+          "User"
+        ],
+        "goals": [
+          "Verify that `UserManagerImpl.getUser(500)` invokes `UserDao.load(500)` exactly once and returns the `User` object (`emptyUser`) that `UserDao.load` is configured to return."
+        ],
+        "activities": [
+          "Initialize manager with a new UserManagerImpl instance using dao and log.",
+          "Initialize emptyUser with a new User instance.",
+          "Set an expectation that dao.load(500) will be called exactly once.",
+          "Configure dao.load(500) to return emptyUser.",
+          "Call manager.getUser(500).",
+          "Assert that the object returned by manager.getUser(500) is the same instance as emptyUser."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 623,
+          "output_tokens": 15,
+          "seconds": 2.095,
+          "wall_seconds": 2.106
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 276,
+          "output_tokens": 17,
+          "seconds": 2.201,
+          "wall_seconds": 2.206
+        }
+      ]
+    }
+  ]
+}

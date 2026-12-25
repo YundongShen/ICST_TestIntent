@@ -1,0 +1,370 @@
+{
+  "test_case_id": "tc_opts.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/opts.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:41:00.827337+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "opts.spec_1",
+      "objects": [
+        "getSizes",
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that `getSizes()` returns its proper default values when no options are provided.",
+        "Verify that `getVariances()` returns its proper default values when no options are provided."
+      ],
+      "activities": [
+        "Call `getSizes()` without arguments and verify its return value matches a stored snapshot.",
+        "Call `getVariances()` without arguments and verify its return value matches a stored snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\", \"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getSizes()` returns its proper default values when no options are provided.\", \"Verify that `getVariances()` returns its proper default values when no options are provided.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getSizes()` without arguments and verify its return value matches a stored snapshot.\", \"Call `getVariances()` without arguments and verify its return value matches a stored snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 358,
+          "output_tokens": 12,
+          "thinking_tokens": 411,
+          "seconds": 3.708,
+          "attempts": 1,
+          "wall_seconds": 8.708
+        },
+        {
+          "input_tokens": 337,
+          "output_tokens": 41,
+          "thinking_tokens": 620,
+          "seconds": 4.322,
+          "attempts": 1,
+          "wall_seconds": 9.322
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 41,
+          "thinking_tokens": 1273,
+          "seconds": 6.953,
+          "attempts": 1,
+          "wall_seconds": 11.953
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_2",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "Verify that `getSizes` parses a single resolution option string like '200x200' into an array containing an object with `h` and `w` properties, specifically `[{ h: 200, w: 200 }]`."
+      ],
+      "activities": [
+        "Call `getSizes` with argument '200x200'",
+        "Verify that the result is `[{ h: 200, w: 200 }]`"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getSizes` parses a single resolution option string like '200x200' into an array containing an object with `h` and `w` properties, specifically `[{ h: 200, w: 200 }]`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getSizes` with argument '200x200'\", \"Verify that the result is `[{ h: 200, w: 200 }]`\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 367,
+          "output_tokens": 7,
+          "thinking_tokens": 461,
+          "seconds": 3.837,
+          "attempts": 1,
+          "wall_seconds": 8.837
+        },
+        {
+          "input_tokens": 341,
+          "output_tokens": 62,
+          "thinking_tokens": 1139,
+          "seconds": 6.597,
+          "attempts": 1,
+          "wall_seconds": 11.597
+        },
+        {
+          "input_tokens": 399,
+          "output_tokens": 44,
+          "thinking_tokens": 1004,
+          "seconds": 5.625,
+          "attempts": 1,
+          "wall_seconds": 10.625
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_3",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "Verify that the `getSizes` function correctly parses an array of multiple resolution strings (e.g., '100x200') into an array of objects, where each object contains `w` and `h` properties representing the parsed width and height."
+      ],
+      "activities": [
+        "Import the `getSizes` function.",
+        "Execute `getSizes` with input `['100x200', '300x400']`.",
+        "Assert that the returned value is strictly equal to `[{ w: 100, h: 200}, { w: 300, h: 400 }]`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getSizes` function correctly parses an array of multiple resolution strings (e.g., '100x200') into an array of objects, where each object contains `w` and `h` properties representing the parsed width and height.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the `getSizes` function.\", \"Execute `getSizes` with input `['100x200', '300x400']`.\", \"Assert that the returned value is strictly equal to `[{ w: 100, h: 200}, { w: 300, h: 400 }]`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 391,
+          "output_tokens": 7,
+          "thinking_tokens": 517,
+          "seconds": 4.307,
+          "attempts": 1,
+          "wall_seconds": 9.307
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 59,
+          "thinking_tokens": 768,
+          "seconds": 5.005,
+          "attempts": 1,
+          "wall_seconds": 10.005
+        },
+        {
+          "input_tokens": 421,
+          "output_tokens": 85,
+          "thinking_tokens": 1623,
+          "seconds": 8.686,
+          "attempts": 1,
+          "wall_seconds": 13.686
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_4",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "Verify that `getSizes` throws an error when given the malformed resolution option '100xFoo'."
+      ],
+      "activities": [
+        "Call `getSizes` with the input `'100xFoo'`.",
+        "Verify that the call to `getSizes` throws an error."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getSizes` throws an error when given the malformed resolution option '100xFoo'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getSizes` with the input `'100xFoo'`.\", \"Verify that the call to `getSizes` throws an error.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 357,
+          "output_tokens": 6,
+          "thinking_tokens": 407,
+          "seconds": 3.648,
+          "attempts": 1,
+          "wall_seconds": 8.648
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 28,
+          "thinking_tokens": 719,
+          "seconds": 4.84,
+          "attempts": 1,
+          "wall_seconds": 9.84
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 35,
+          "thinking_tokens": 1210,
+          "seconds": 7.779,
+          "attempts": 1,
+          "wall_seconds": 12.779
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_5",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that `getVariances` correctly parses a single numeric string input '0.61' into an array containing the number 0.61."
+      ],
+      "activities": [
+        "Call the `getVariances` function with the input string '0.61' and verify that its return value is strictly equal to the array `[0.61]`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getVariances` correctly parses a single numeric string input '0.61' into an array containing the number 0.61.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `getVariances` function with the input string '0.61' and verify that its return value is strictly equal to the array `[0.61]`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 356,
+          "output_tokens": 8,
+          "thinking_tokens": 470,
+          "seconds": 3.942,
+          "attempts": 1,
+          "wall_seconds": 8.942
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 37,
+          "thinking_tokens": 706,
+          "seconds": 5.019,
+          "attempts": 1,
+          "wall_seconds": 10.019
+        },
+        {
+          "input_tokens": 364,
+          "output_tokens": 43,
+          "thinking_tokens": 1024,
+          "seconds": 6.114,
+          "attempts": 1,
+          "wall_seconds": 11.114
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_6",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verifies that the `getVariances` function correctly parses an array of string-represented numerical variance options into an array of actual numbers."
+      ],
+      "activities": [
+        "Import `getSizes`, `getVariances`, and `getSeed` functions from `./opts`.",
+        "Define a test suite for 'themer-wallpaper-trianglify options'.",
+        "Define a test case to verify parsing of multiple variance options.",
+        "Call the `getVariances` function with the input `['0.333', '0.1', '1']`.",
+        "Assert that the result of `getVariances` is strictly equal to `[0.333, 0.1, 1]`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that the `getVariances` function correctly parses an array of string-represented numerical variance options into an array of actual numbers.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import `getSizes`, `getVariances`, and `getSeed` functions from `./opts`.\", \"Define a test suite for 'themer-wallpaper-trianglify options'.\", \"Define a test case to verify parsing of multiple variance options.\", \"Call the `getVariances` function with the input `['0.333', '0.1', '1']`.\", \"Assert that the result of `getVariances` is strictly equal to `[0.333, 0.1, 1]`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 374,
+          "output_tokens": 8,
+          "thinking_tokens": 475,
+          "seconds": 4.088,
+          "attempts": 1,
+          "wall_seconds": 9.088
+        },
+        {
+          "input_tokens": 349,
+          "output_tokens": 33,
+          "thinking_tokens": 514,
+          "seconds": 4.289,
+          "attempts": 1,
+          "wall_seconds": 9.289
+        },
+        {
+          "input_tokens": 378,
+          "output_tokens": 119,
+          "thinking_tokens": 1135,
+          "seconds": 6.803,
+          "attempts": 1,
+          "wall_seconds": 11.804
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_7",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that the `getVariances` function throws an error when an invalid variance option is provided, specifically when the input is '1.1', '-1', or 'foo'."
+      ],
+      "activities": [
+        "Call `getVariances` with '1.1' and assert that it throws an error.",
+        "Call `getVariances` with '-1' and assert that it throws an error.",
+        "Call `getVariances` with 'foo' and assert that it throws an error."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getVariances` function throws an error when an invalid variance option is provided, specifically when the input is '1.1', '-1', or 'foo'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getVariances` with '1.1' and assert that it throws an error.\", \"Call `getVariances` with '-1' and assert that it throws an error.\", \"Call `getVariances` with 'foo' and assert that it throws an error.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 8,
+          "thinking_tokens": 487,
+          "seconds": 3.934,
+          "attempts": 1,
+          "wall_seconds": 8.934
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 42,
+          "thinking_tokens": 524,
+          "seconds": 4.336,
+          "attempts": 1,
+          "wall_seconds": 9.336
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 62,
+          "thinking_tokens": 787,
+          "seconds": 5.114,
+          "attempts": 1,
+          "wall_seconds": 10.114
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

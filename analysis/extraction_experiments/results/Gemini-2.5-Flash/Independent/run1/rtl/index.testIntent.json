@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/index.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:08:30.521114+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "objects": [
+        "SimpleMdeReact"
+      ],
+      "goals": [
+        "Verify that the `SimpleMdeReact` component renders an editable textbox, accepts user input, and displays the typed text."
+      ],
+      "activities": [
+        "Mock Document.prototype.createRange to return a specific object",
+        "Render the Editor component",
+        "Find the textbox element by its role",
+        "Type 'hello' into the textbox element",
+        "Find the text 'hello' on the screen",
+        "Assert that the text 'hello' is present"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"SimpleMdeReact\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `SimpleMdeReact` component renders an editable textbox, accepts user input, and displays the typed text.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock Document.prototype.createRange to return a specific object\", \"Render the Editor component\", \"Find the textbox element by its role\", \"Type 'hello' into the textbox element\", \"Find the text 'hello' on the screen\", \"Assert that the text 'hello' is present\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 585,
+          "output_tokens": 9,
+          "thinking_tokens": 1370,
+          "seconds": 9.702,
+          "attempts": 1,
+          "wall_seconds": 14.702
+        },
+        {
+          "input_tokens": 547,
+          "output_tokens": 30,
+          "thinking_tokens": 1037,
+          "seconds": 6.532,
+          "attempts": 1,
+          "wall_seconds": 11.532
+        },
+        {
+          "input_tokens": 539,
+          "output_tokens": 64,
+          "thinking_tokens": 496,
+          "seconds": 4.474,
+          "attempts": 1,
+          "wall_seconds": 9.474
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_1",
+      "intent": {
+        "objects": [
+          "/",
+          "/api/translate"
+        ],
+        "goals": [
+          "Verify the availability and responsiveness of the application's root path (`/`).",
+          "Verify the availability and responsiveness of the `/api/translate` endpoint when processing translation requests for a fixed English text into various randomly selected target languages (e.g., 'ig', 'ml', 'bn', 'es', 'mr', 'hi', 'fi', 'he')."
+        ],
+        "activities": [
+          "Perform a GET request to the root URL '/'",
+          "Randomly select a target language from the list of supported languages (ig, ml, bn, es, mr, hi, fi, he)",
+          "Construct a JSON payload for translation, including the text, source language 'en', and a randomly selected target language",
+          "Perform a POST request to '/api/translate' with the constructed JSON payload"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 625,
+          "output_tokens": 11,
+          "seconds": 1.647,
+          "wall_seconds": 1.654
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 291,
+          "output_tokens": 17,
+          "seconds": 2.157,
+          "wall_seconds": 2.162
+        }
+      ]
+    }
+  ]
+}

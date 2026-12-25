@@ -1,0 +1,49 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:50:45.470734+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "objects": [
+        "BUTTER.BUTTER",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that the mean of the input sine wave is between 0.9 and 1.1.",
+        "Verify that the mean of the high-pass filtered sine wave output is approximately 0."
+      ],
+      "activities": [
+        "Import the BUTTER module.",
+        "Generate a time series `x` from 0.0 to 10.0 with 1000 points.",
+        "Generate a sine wave `y` with an offset (sin(2πx) + 1).",
+        "Assert that the mean of the generated sine wave `y` is greater than 0.9 and less than 1.1.",
+        "Create an `OrderedPair` object with `x` and `y`.",
+        "Apply a high-pass Butterworth filter using `BUTTER.BUTTER` with `filter_order=1`, `critical_frequency=12`, `btype=\"highpass\"`, and `sample_rate=25` to the `OrderedPair`.",
+        "Assert that the mean of the filtered output `y` component is approximately 0 with an absolute tolerance of 0.01."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"BUTTER.BUTTER\", \"OrderedPair\"], \"goals\": [\"Verify that the mean of the input sine wave is between 0.9 and 1.1.\", \"Verify that the mean of the high-pass filtered sine wave output is approximately 0.\"], \"activities\": [\"Import the BUTTER module.\", \"Generate a time series `x` from 0.0 to 10.0 with 1000 points.\", \"Generate a sine wave `y` with an offset (sin(2πx) + 1).\", \"Assert that the mean of the generated sine wave `y` is greater than 0.9 and less than 1.1.\", \"Create an `OrderedPair` object with `x` and `y`.\", \"Apply a high-pass Butterworth filter using `BUTTER.BUTTER` with `filter_order=1`, `critical_frequency=12`, `btype=\\\"highpass\\\"`, and `sample_rate=25` to the `OrderedPair`.\", \"Assert that the mean of the filtered output `y` component is approximately 0 with an absolute tolerance of 0.01.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 803,
+          "output_tokens": 248,
+          "thinking_tokens": 1956,
+          "seconds": 10.553,
+          "attempts": 1,
+          "wall_seconds": 15.553
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

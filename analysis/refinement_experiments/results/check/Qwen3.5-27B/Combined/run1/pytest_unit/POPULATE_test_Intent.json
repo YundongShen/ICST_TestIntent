@@ -1,0 +1,145 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE"
+        ],
+        "goals": [
+          "Verify that the result x attribute values match the input default vector values",
+          "Verify that the result y attribute values are strictly less than the upper bound",
+          "Verify that the result y attribute values are strictly greater than the lower bound"
+        ],
+        "activities": [
+          "Initialize a Vector object x with values from 0 to 98 with a step of 2",
+          "Invoke POPULATE.POPULATE with default=x, distribution=uniform, lower_bound=0, upper_bound=1",
+          "Assert that all values in res.x equal values in x.v",
+          "Assert that all values in res.y are less than 1",
+          "Assert that all values in res.y are greater than 0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 393,
+          "output_tokens": 17,
+          "seconds": 2.124,
+          "wall_seconds": 2.13
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 270,
+          "output_tokens": 17,
+          "seconds": 2.095,
+          "wall_seconds": 2.1
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE",
+          "x",
+          "res"
+        ],
+        "goals": [
+          "Verify res.x attribute matches input vector values x.v",
+          "Verify res.y attribute shape matches input vector shape x.v.shape",
+          "Verify res.y attribute mean is approximately 0",
+          "Verify res.y attribute standard deviation is approximately 1"
+        ],
+        "activities": [
+          "Create Vector x with values from 0 to 99999 using np.arange",
+          "Invoke POPULATE.POPULATE with default=x, distribution=normal, normal_mean=0, normal_standard_deviation=1",
+          "Assert res.x equals x.v",
+          "Assert res.y shape equals x.v shape",
+          "Assert absolute mean of res.y is less than 0.01",
+          "Assert absolute difference of res.y standard deviation from 1 is less than 0.01"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 456,
+          "output_tokens": 17,
+          "seconds": 2.157,
+          "wall_seconds": 2.163
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 291,
+          "output_tokens": 11,
+          "seconds": 1.512,
+          "wall_seconds": 1.518
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "intent": {
+        "objects": [
+          "POPULATE.POPULATE"
+        ],
+        "goals": [
+          "Verify that the result's x attribute values match the input vector's values",
+          "Verify that the result's y attribute shape matches the input vector's shape",
+          "Verify that the mean of the result's y attribute is approximately 1"
+        ],
+        "activities": [
+          "Create a Vector object x with values ranging from 0 to 99999",
+          "Invoke POPULATE.POPULATE with default=x, distribution='poisson', and poisson_events=1",
+          "Assert that all values in res.x equal x.v",
+          "Assert that res.y.shape equals x.v.shape",
+          "Assert that the absolute difference between the mean of res.y and 1 is less than 0.015"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 400,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.552
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 272,
+          "output_tokens": 11,
+          "seconds": 1.583,
+          "wall_seconds": 1.588
+        }
+      ]
+    }
+  ]
+}

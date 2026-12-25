@@ -1,0 +1,84 @@
+{
+  "test_case_id": "tc_configurationeditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:25:33.661245+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "objects": [
+        "configurationEditor directive",
+        "form element"
+      ],
+      "goals": [
+        "verify that the configurationEditor directive renders a form element"
+      ],
+      "activities": [
+        "load the 'polestar' module",
+        "mock the 'Config' service for the 'polestar' module",
+        "create a new Angular scope",
+        "instantiate the 'configuration-editor' directive",
+        "compile the 'configuration-editor' directive with the scope",
+        "trigger an Angular digest cycle",
+        "find 'form' elements within the compiled directive",
+        "assert that exactly one 'form' element is found"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"configurationEditor directive\", \"form element\"], \"goals\": [\"verify that the configurationEditor directive renders a form element\"], \"activities\": [\"load the 'polestar' module\", \"mock the 'Config' service for the 'polestar' module\", \"create a new Angular scope\", \"instantiate the 'configuration-editor' directive\", \"compile the 'configuration-editor' directive with the scope\", \"trigger an Angular digest cycle\", \"find 'form' elements within the compiled directive\", \"assert that exactly one 'form' element is found\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 771,
+          "output_tokens": 115,
+          "thinking_tokens": 1348,
+          "seconds": 6.814,
+          "attempts": 1,
+          "wall_seconds": 11.814
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "objects": [
+        "Directive: configurationEditor",
+        "Config service/value"
+      ],
+      "goals": [
+        "Verify that the 'configurationEditor' directive attaches the 'Config' service/value to its isolate scope."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Mock the 'Config' service/value for the 'polestar' module.",
+        "Create a new Angular scope.",
+        "Create an HTML element for the 'configuration-editor' directive.",
+        "Compile the 'configuration-editor' directive element with the scope.",
+        "Trigger an Angular digest cycle on the scope.",
+        "Retrieve the isolate scope of the 'configuration-editor' directive.",
+        "Assert that the 'Config' property on the directive's isolate scope is defined."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Directive: configurationEditor\", \"Config service/value\"], \"goals\": [\"Verify that the 'configurationEditor' directive attaches the 'Config' service/value to its isolate scope.\"], \"activities\": [\"Load the 'polestar' module.\", \"Mock the 'Config' service/value for the 'polestar' module.\", \"Create a new Angular scope.\", \"Create an HTML element for the 'configuration-editor' directive.\", \"Compile the 'configuration-editor' directive element with the scope.\", \"Trigger an Angular digest cycle on the scope.\", \"Retrieve the isolate scope of the 'configuration-editor' directive.\", \"Assert that the 'Config' property on the directive's isolate scope is defined.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 780,
+          "output_tokens": 147,
+          "thinking_tokens": 1519,
+          "seconds": 7.81,
+          "attempts": 1,
+          "wall_seconds": 12.81
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

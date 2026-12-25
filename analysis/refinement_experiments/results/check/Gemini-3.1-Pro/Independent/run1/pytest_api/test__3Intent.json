@@ -1,0 +1,59 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "intent": {
+        "objects": [
+          "GetWorkshop"
+        ],
+        "goals": [
+          "Verify that the Get Workshop API returns a 200 status code, application/json content type, and the correct workshop data matching the requested valid workshop ID."
+        ],
+        "activities": [
+          "Clean workshop test data",
+          "Insert a workshop with name 'qaRHR_name1'",
+          "Insert a workshop with name 'qaRHR_name2'",
+          "Construct a GET request URL using the ID of the first inserted workshop",
+          "Send a GET request to the constructed URL",
+          "Parse the response JSON into a response body object",
+          "Assert the response status code is 200",
+          "Assert the response 'Content-Type' header is 'application/json'",
+          "Assert the response body status is 200",
+          "Assert the response body message is the expected success message",
+          "Assert the response body data matches the expected data for the first inserted workshop",
+          "Assert 'detail' is not in the response body",
+          "Clean workshop test data during class teardown"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 639,
+          "output_tokens": 15,
+          "seconds": 1.997,
+          "wall_seconds": 2.003
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 321,
+          "output_tokens": 11,
+          "seconds": 1.54,
+          "wall_seconds": 1.545
+        }
+      ]
+    }
+  ]
+}

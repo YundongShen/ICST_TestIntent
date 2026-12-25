@@ -1,0 +1,77 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "Verify that find_data returns a non-None result when the search value exists in the mocked sheet data",
+          "Verify that the 'name' field in the result returned by find_data matches the search value"
+        ],
+        "activities": [
+          "Configure mock Google Sheets to return specific certificate records",
+          "Invoke find_data function with mock sheet and search value 'Иванов Иван Иванович'",
+          "Assert result is not None",
+          "Assert result name equals search value"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 433,
+          "output_tokens": 17,
+          "seconds": 2.683,
+          "wall_seconds": 28.327
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.579,
+          "wall_seconds": 1.585
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "intent": {
+        "objects": [],
+        "goals": [],
+        "activities": [
+          "Configure mock Google Sheets sheet to return specific records",
+          "Retrieve mocked sheet object from fixture",
+          "Set search value to 'Николай Николаев'",
+          "Invoke find_data function with mocked sheet and search value",
+          "Assert that the result is None"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions",
+          "goals must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "[data-key=\"2\"]",
+          "[data-key=\"+\"]",
+          "[data-key=\"3\"]",
+          "[data-key=\"=\"]",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that the display output text is '5' after adding 2 and 3"
+        ],
+        "activities": [
+          "Visit http://127.0.0.1:8080",
+          "Click element with data-key '2'",
+          "Click element with data-key '+'",
+          "Click element with data-key '3'",
+          "Click element with data-key '='",
+          "Assert element .display .output has text '5'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Calculator input controls",
+          "Display output area"
+        ],
+        "goals": [
+          "Verify the display shows the correct result of an addition operation"
+        ],
+        "activities": [
+          "Access the application",
+          "Enter the first number",
+          "Select the addition operation",
+          "Enter the second number",
+          "Execute the calculation",
+          "Confirm the displayed result matches the expected sum"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific verification values (inputs '2' and '3', expected result '5') were removed, changing the test from a specific validation to a generic one.; Specific target coverage (data-key attributes and exact URL) was lost, making the test non-executable without additional assumptions.; The rewritten version fails to preserve the specific verification claim regarding the sum of 2 and 3.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Calculator input controls\", \"Display output area\"],\n  \"goals\": [\"Verify the display shows the correct result of an addition operation\"],\n  \"activities\": [\"Access the application\", \"Enter the first number\", \"Select the addition operation\", \"Enter the second number\", \"Execute the calculation\", \"Confirm the displayed result matches the expected sum\"]\n}",
+          "input_tokens": 316,
+          "output_tokens": 80,
+          "seconds": 8.624,
+          "wall_seconds": 8.631
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Specific verification values (inputs '2' and '3', expected result '5') were removed, changing the test from a specific validation to a generic one.\",\n\"Specific target coverage (data-key attributes and exact URL) was lost, making the test non-executable without additional assumptions.\",\n\"The rewritten version fails to preserve the specific verification claim regarding the sum of 2 and 3.\"\n]\n}",
+          "input_tokens": 404,
+          "output_tokens": 99,
+          "seconds": 10.625,
+          "wall_seconds": 10.632
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Element [data-key=\"6\"]",
+          "Element [data-key=\"*\"]",
+          "Element [data-key=\"7\"]",
+          "Element [data-key=\"=\"]",
+          "Element .display .output"
+        ],
+        "goals": [
+          "Verify that the calculator displays 42 after multiplying 6 by 7"
+        ],
+        "activities": [
+          "Visit the application at http://127.0.0.1:8080",
+          "Click the button with data-key '6'",
+          "Click the button with data-key '*'",
+          "Click the button with data-key '7'",
+          "Click the button with data-key '='",
+          "Verify the display output text is '42'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Calculator input elements",
+          "Calculator output display"
+        ],
+        "goals": [
+          "Verify the calculator performs a multiplication operation correctly"
+        ],
+        "activities": [
+          "Access the application",
+          "Enter the first operand",
+          "Select the multiplication operation",
+          "Enter the second operand",
+          "Execute the calculation",
+          "Confirm the result is displayed"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific verification values (operands 6 and 7, result 42) were removed, changing the test from a specific case validation to a generic functional check.; The specific operation 'multiplication' was generalized to 'multiplication operation' without the concrete inputs required to verify the specific claim of '42'.; The URL 'http://127.0.0.1:8080' was generalized to 'Access the application', losing the specific target environment detail.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Calculator input elements\", \"Calculator output display\"],\n  \"goals\": [\"Verify the calculator performs a multiplication operation correctly\"],\n  \"activities\": [\"Access the application\", \"Enter the first operand\", \"Select the multiplication operation\", \"Enter the second operand\", \"Execute the calculation\", \"Confirm the result is displayed\"]\n}",
+          "input_tokens": 329,
+          "output_tokens": 74,
+          "seconds": 8.052,
+          "wall_seconds": 8.058
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Specific verification values (operands 6 and 7, result 42) were removed, changing the test from a specific case validation to a generic functional check.\",\n    \"The specific operation 'multiplication' was generalized to 'multiplication operation' without the concrete inputs required to verify the specific claim of '42'.\",\n    \"The URL 'http://127.0.0.1:8080' was generalized to 'Access the application', losing the specific target environment detail.\"\n  ]\n}",
+          "input_tokens": 411,
+          "output_tokens": 129,
+          "seconds": 13.683,
+          "wall_seconds": 13.696
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "[data-key=\"9\"]",
+          "[data-key=\"clear\"]",
+          ".display .input",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that clicking the clear key sets both the input and output display text to empty."
+        ],
+        "activities": [
+          "Visit the application URL http://127.0.0.1:8080",
+          "Click the element with data-key attribute 9",
+          "Click the element with data-key attribute clear",
+          "Verify the .display .input element text is empty",
+          "Verify the .display .output element text is empty"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "The application interface elements involved in data entry and clearing"
+        ],
+        "goals": [
+          "Verify that the clear function resets the display content"
+        ],
+        "activities": [
+          "Access the application",
+          "Interact with the input controls",
+          "Execute the clear operation",
+          "Confirm the display content is reset"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification condition: The original intent requires clicking the '9' key before clearing to establish a non-empty state, which is omitted in the rewritten version.; Missing target coverage: The original explicitly targets 'input' and 'output' displays separately, while the rewritten version generalizes this to 'display content', losing the distinction required for verification.; Unsupported detail removal: The specific URL and data-key attributes are replaced with broad descriptions, but the removal of the prerequisite action (clicking '9') changes the verification scenario from 'clearing existing data' to a generic reset check.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"The application interface elements involved in data entry and clearing\"],\n  \"goals\": [\"Verify that the clear function resets the display content\"],\n  \"activities\": [\"Access the application\", \"Interact with the input controls\", \"Execute the clear operation\", \"Confirm the display content is reset\"]\n}",
+          "input_tokens": 308,
+          "output_tokens": 69,
+          "seconds": 7.499,
+          "wall_seconds": 7.51
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification condition: The original intent requires clicking the '9' key before clearing to establish a non-empty state, which is omitted in the rewritten version.\",\n\"Missing target coverage: The original explicitly targets 'input' and 'output' displays separately, while the rewritten version generalizes this to 'display content', losing the distinction required for verification.\",\n\"Unsupported detail removal: The specific URL and data-key attributes are replaced with broad descriptions, but the removal of the prerequisite action (clicking '9') changes the verification scenario from 'clearing existing data' to a generic reset check.\"\n]\n}",
+          "input_tokens": 385,
+          "output_tokens": 140,
+          "seconds": 14.847,
+          "wall_seconds": 14.853
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "test_case_id": "tc_nav.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/nav.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:16:22.439412+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nav.cy",
+      "objects": [
+        "Nav component",
+        "navigation links within Nav component",
+        "browser URL"
+      ],
+      "goals": [
+        "Verify that clicking the 'Reading List' link in the Nav component navigates to the '/list' path.",
+        "Verify that clicking the 'Finished Books' link in the Nav component navigates to the '/finished' path.",
+        "Verify that clicking the 'Discover' link in the Nav component navigates to the '/discover' path."
+      ],
+      "activities": [
+        "Mount the Nav component.",
+        "Locate and click the 'Reading List' navigation link.",
+        "Assert that the browser URL contains '/list'.",
+        "Locate and click the 'Finished Books' navigation link.",
+        "Assert that the browser URL contains '/finished'.",
+        "Locate and click the 'Discover' navigation link.",
+        "Assert that the browser URL contains '/discover'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Nav component\", \"navigation links within Nav component\", \"browser URL\"], \"goals\": [\"Verify that clicking the 'Reading List' link in the Nav component navigates to the '/list' path.\", \"Verify that clicking the 'Finished Books' link in the Nav component navigates to the '/finished' path.\", \"Verify that clicking the 'Discover' link in the Nav component navigates to the '/discover' path.\"], \"activities\": [\"Mount the Nav component.\", \"Locate and click the 'Reading List' navigation link.\", \"Assert that the browser URL contains '/list'.\", \"Locate and click the 'Finished Books' navigation link.\", \"Assert that the browser URL contains '/finished'.\", \"Locate and click the 'Discover' navigation link.\", \"Assert that the browser URL contains '/discover'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 739,
+          "output_tokens": 169,
+          "thinking_tokens": 1435,
+          "seconds": 8.021,
+          "attempts": 1,
+          "wall_seconds": 13.021
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

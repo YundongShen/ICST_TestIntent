@@ -1,0 +1,125 @@
+{
+  "test_case_id": "tc_grid.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/grid.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:41:19.914189+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "objects": [
+        "Grid",
+        "Grid.create"
+      ],
+      "goals": [
+        "Verify that `Grid.create` throws an error matching a snapshot when provided with a seed string whose number of values does not match the product of the specified width and height."
+      ],
+      "activities": [
+        "Attempt to create a Grid instance with dimensions 3x3 and seed '1 0 0 1 1 0'.",
+        "Verify that the creation attempt throws an error matching a snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid\", \"Grid.create\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `Grid.create` throws an error matching a snapshot when provided with a seed string whose number of values does not match the product of the specified width and height.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Attempt to create a Grid instance with dimensions 3x3 and seed '1 0 0 1 1 0'.\", \"Verify that the creation attempt throws an error matching a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 369,
+          "output_tokens": 11,
+          "thinking_tokens": 1125,
+          "seconds": 6.733,
+          "attempts": 1,
+          "wall_seconds": 11.733
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 40,
+          "thinking_tokens": 909,
+          "seconds": 5.797,
+          "attempts": 1,
+          "wall_seconds": 10.797
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 46,
+          "thinking_tokens": 283,
+          "seconds": 3.364,
+          "attempts": 1,
+          "wall_seconds": 8.364
+        }
+      ]
+    },
+    {
+      "test_case": "grid.spec_2",
+      "objects": [
+        "Grid.create",
+        "grid.neighbors"
+      ],
+      "goals": [
+        "Verify the `Grid.neighbors` method correctly handles out-of-range cell indices (too high).",
+        "Verify the `Grid.neighbors` method correctly handles out-of-range cell indices (negative).",
+        "Verify the `Grid.neighbors` method correctly returns neighbors for a cell in the center of the grid.",
+        "Verify the `Grid.neighbors` method correctly returns neighbors for cells at the corners of the grid."
+      ],
+      "activities": [
+        "Create a 3x3 grid with specified cell values.",
+        "Call `neighbors` with input `7` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `-1` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `4` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `0` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `2` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `6` on the grid and verify the result against a snapshot.",
+        "Call `neighbors` with input `8` on the grid and verify the result against a snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid.create\", \"grid.neighbors\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the `Grid.neighbors` method correctly handles out-of-range cell indices (too high).\", \"Verify the `Grid.neighbors` method correctly handles out-of-range cell indices (negative).\", \"Verify the `Grid.neighbors` method correctly returns neighbors for a cell in the center of the grid.\", \"Verify the `Grid.neighbors` method correctly returns neighbors for cells at the corners of the grid.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a 3x3 grid with specified cell values.\", \"Call `neighbors` with input `7` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `-1` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `4` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `0` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `2` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `6` on the grid and verify the result against a snapshot.\", \"Call `neighbors` with input `8` on the grid and verify the result against a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 477,
+          "output_tokens": 13,
+          "thinking_tokens": 941,
+          "seconds": 6.177,
+          "attempts": 1,
+          "wall_seconds": 11.177
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 92,
+          "thinking_tokens": 1823,
+          "seconds": 10.002,
+          "attempts": 1,
+          "wall_seconds": 15.002
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 164,
+          "thinking_tokens": 923,
+          "seconds": 3.69,
+          "attempts": 1,
+          "wall_seconds": 8.69
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

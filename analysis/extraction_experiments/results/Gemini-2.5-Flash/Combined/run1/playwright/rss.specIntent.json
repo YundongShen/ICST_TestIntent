@@ -1,0 +1,112 @@
+{
+  "test_case_id": "tc_rss.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/rss.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:44:41.849515+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "rss.spec_1",
+      "objects": [
+        "web page",
+        "RSS link element"
+      ],
+      "goals": [
+        "Verify that the web page at the root URL contains an RSS feed link.",
+        "Verify the existence of an 'RSS' link on the web page."
+      ],
+      "activities": [
+        "Navigate the web page to the root URL.",
+        "Locate an element with the role 'link' and name 'RSS' on the page.",
+        "Assert that the located RSS link element exists."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"web page\", \"RSS link element\"], \"goals\": [\"Verify that the web page at the root URL contains an RSS feed link.\", \"Verify the existence of an 'RSS' link on the web page.\"], \"activities\": [\"Navigate the web page to the root URL.\", \"Locate an element with the role 'link' and name 'RSS' on the page.\", \"Assert that the located RSS link element exists.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 672,
+          "output_tokens": 90,
+          "thinking_tokens": 1289,
+          "seconds": 7.017,
+          "attempts": 1,
+          "wall_seconds": 12.017
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_2",
+      "objects": [
+        "initial browser page",
+        "browser context",
+        "RSS link element",
+        "new browser tab",
+        "/rss.xml URL"
+      ],
+      "goals": [
+        "Verify that clicking the 'RSS' link element opens a new browser tab and navigates it to the '/rss.xml' URL."
+      ],
+      "activities": [
+        "Navigate the initial browser page to the base URL (`/`).",
+        "Prepare to capture a new page opening event from the browser context.",
+        "Locate the 'RSS' link element with name 'RSS' on the initial browser page.",
+        "Click the 'RSS' link element.",
+        "Wait for the new page to open in the browser context.",
+        "Retrieve all open pages from the browser context.",
+        "Assert that the second page in the context has the URL '/rss.xml'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"initial browser page\", \"browser context\", \"RSS link element\", \"new browser tab\", \"/rss.xml URL\"], \"goals\": [\"Verify that clicking the 'RSS' link element opens a new browser tab and navigates it to the '/rss.xml' URL.\"], \"activities\": [\"Navigate the initial browser page to the base URL (`/`).\", \"Prepare to capture a new page opening event from the browser context.\", \"Locate the 'RSS' link element with name 'RSS' on the initial browser page.\", \"Click the 'RSS' link element.\", \"Wait for the new page to open in the browser context.\", \"Retrieve all open pages from the browser context.\", \"Assert that the second page in the context has the URL '/rss.xml'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 719,
+          "output_tokens": 160,
+          "thinking_tokens": 2134,
+          "seconds": 10.939,
+          "attempts": 1,
+          "wall_seconds": 15.939
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_3",
+      "objects": [
+        "RSS feed content served at /rss.xml"
+      ],
+      "goals": [
+        "Verify that the RSS feed content served at /rss.xml is valid XML."
+      ],
+      "activities": [
+        "Navigate to the /rss.xml endpoint",
+        "Retrieve the content of the /rss.xml page",
+        "Validate the retrieved content as XML",
+        "Assert that the XML validation result is true"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"RSS feed content served at /rss.xml\"], \"goals\": [\"Verify that the RSS feed content served at /rss.xml is valid XML.\"], \"activities\": [\"Navigate to the /rss.xml endpoint\", \"Retrieve the content of the /rss.xml page\", \"Validate the retrieved content as XML\", \"Assert that the XML validation result is true\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 678,
+          "output_tokens": 77,
+          "thinking_tokens": 1504,
+          "seconds": 7.769,
+          "attempts": 1,
+          "wall_seconds": 12.769
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

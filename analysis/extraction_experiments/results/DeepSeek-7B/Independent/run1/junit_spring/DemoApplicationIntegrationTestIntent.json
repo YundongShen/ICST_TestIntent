@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:22.303335+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "objects": [
+        "RestTemplate",
+        "http://localhost:"
+      ],
+      "goals": [
+        "Verifies that the application returns the expected greeting message"
+      ],
+      "activities": [
+        "Setup RestTemplate",
+        "Initialize port",
+        "Execute getForObject",
+        "Verify result"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"RestTemplate\",\n\"http://localhost:\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifies that the application returns the expected greeting message\"]\n}"
+        },
+        {
+          "response": "Based on the provided definition and procedure, here is the output for the given test artifact:\n\n{\n    \"activities\": [\n        \"Setup RestTemplate\",\n        \"Initialize port\",\n        \"Execute getForObject\",\n        \"Verify result\"\n    ]\n}\n\nExplanation:\n\n1. The first operation is \"Setup RestTemplate\", which sets up the RestTemplate object.\n2. The second operation is \"Initialize port\", which sets the port variable to the value of the @LocalServerPort annotation.\n3. The third operation is \"Execute getForObject\", which sends a GET request to the URL (\"http://localhost:\" + port) and retrieves the response.\n4. The fourth operation is \"Verify result\", which asserts that the response is equal to \"Hello world\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 537,
+          "output_tokens": 22,
+          "seconds": 0.568,
+          "wall_seconds": 0.571
+        },
+        {
+          "input_tokens": 499,
+          "output_tokens": 20,
+          "seconds": 0.52,
+          "wall_seconds": 0.524
+        },
+        {
+          "input_tokens": 490,
+          "output_tokens": 169,
+          "seconds": 4.211,
+          "wall_seconds": 4.215
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

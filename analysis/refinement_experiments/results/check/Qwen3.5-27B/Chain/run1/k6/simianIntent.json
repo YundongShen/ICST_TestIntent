@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/k6/simian.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "intent": {
+        "objects": [
+          "POST http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+        ],
+        "goals": [
+          "Verify that the HTTP POST request to the DNA Simian API returns a status code of 200",
+          "Verify that the requests count is less than 1200 during the test stages"
+        ],
+        "activities": [
+          "Configure test stages with VU targets and durations",
+          "Set threshold for requests count to be less than 1200",
+          "Construct JSON payload with DNA sequences",
+          "Set Content-Type header to application/json",
+          "Send HTTP POST request to http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian",
+          "Wait for 1 second",
+          "Verify response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 635,
+          "output_tokens": 11,
+          "seconds": 1.637,
+          "wall_seconds": 1.645
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 279,
+          "output_tokens": 17,
+          "seconds": 2.153,
+          "wall_seconds": 2.158
+        }
+      ]
+    }
+  ]
+}

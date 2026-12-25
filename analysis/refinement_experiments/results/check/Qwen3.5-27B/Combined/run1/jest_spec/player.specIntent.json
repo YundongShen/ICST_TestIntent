@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_spec/player.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "intent": {
+        "objects": [
+          "player.bet_request"
+        ],
+        "goals": [
+          "Verify that player.bet_request sends the message '0' to the response handler"
+        ],
+        "activities": [
+          "Create a mock response object that captures the message passed to its send method",
+          "Invoke player.bet_request with the state object and the mock response object",
+          "Assert that the captured message equals '0'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 347,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.568
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 194,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.539
+        }
+      ]
+    }
+  ]
+}

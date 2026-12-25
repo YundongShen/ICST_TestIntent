@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_soak",
+  "source_file": "Data/Test_Suite/k6/soak.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-25T00:37:44.391876+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "summary": "This k6 load test script defines a three-stage execution profile. The test ramps up to 5000 virtual users over 5 seconds, sustains that load for 1 minute, and then ramps down to 0 users over 5 seconds. During each iteration, the script sends an HTTP GET request to http://localhost:5249/urls/test. It asserts that the response status code equals 301. Finally, the script pauses for 1 second before repeating the iteration.",
+      "raw_responses": [
+        {
+          "response": "This k6 load test script defines a three-stage execution profile. The test ramps up to 5000 virtual users over 5 seconds, sustains that load for 1 minute, and then ramps down to 0 users over 5 seconds. During each iteration, the script sends an HTTP GET request to http://localhost:5249/urls/test. It asserts that the response status code equals 301. Finally, the script pauses for 1 second before repeating the iteration."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 228,
+          "output_tokens": 1018,
+          "seconds": 97.492,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case file (`soak.js`) written in JavaScript (specifically for k6, a load testing tool).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `http` from 'k6/http', `check`, `sleep` from 'k6'. This indicates it's a k6 load test.\n    *   **Options:**\n        *   `stages`: Defines a load profile.\n        *   Stage 1: 5 seconds duration, ramp up to 5000 virtual users (VUs).\n        *   Stage 2: 1 minute duration, hold at 5000 VUs.\n        *   Stage 3: 5 seconds duration, ramp down to 0 VUs.\n    *   **Default Function (Test Scenario):**\n        *   Sets `url` to `'http://localhost:5249/urls/test'`.\n        *   Makes an HTTP GET request to that URL.\n        *   Checks the response: Expects the status code to be 301 (Moved Permanently/Redirect).\n        *   Sleeps for 1 second between iterations.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does, the load profile, and the assertions.\n    *   *Draft 1:* This is a k6 load test. It has three stages. First, it ramps up to 5000 users in 5 seconds. Then it stays at 5000 users for 1 minute. Then it goes down to 0 in 5 seconds. The test function hits localhost:5249/urls/test with a GET request. It checks if the status is 301. Then it sleeps for 1 second.\n    *   *Refining for Flow and Constraints:* Make it sound natural but precise. Ensure no emojis. Ensure no invented behavior (e.g., don't say \"it tests stability\" explicitly, though \"soak\" implies it, stick to the code mechanics).\n\n    *   *Draft 2:* This test case is a load test configured for k6. It defines a load profile with three stages: ramping up to 5000 virtual users over 5 seconds, maintaining that load for 1 minute, and ramping down to 0 users over 5 seconds. The default function performs an HTTP GET request to http://localhost:5249/urls/test. It verifies that the response status code is 301. After the request, the test waits for 1 second before the next iteration.\n\n4.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes (URL, status 301, stages, sleep).\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:** The draft looks good. I will present it clearly.\n\n    *   *Self-Correction on \"soak.js\":* The filename suggests a soak test, but the instructions say \"Use only what the test shows\". I can mention the filename implies a soak test context, but the summary should focus on the code logic. I will stick to describing the code logic primarily.\n\n    *   *Revised Draft:* This k6 load test script defines a three-stage execution profile. The test ramps up to 5000 virtual users over 5 seconds, sustains that load for 1 minute, and then ramps down to 0 users over 5 seconds. During each iteration, the script sends an HTTP GET request to http://localhost:5249/urls/test. It asserts that the response status code equals 301. Finally, the script pauses for 1 second before repeating the iteration.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 97.499
+        }
+      ]
+    }
+  ],
+  "run": 5,
+  "seed": 5,
+  "task": "summary"
+}

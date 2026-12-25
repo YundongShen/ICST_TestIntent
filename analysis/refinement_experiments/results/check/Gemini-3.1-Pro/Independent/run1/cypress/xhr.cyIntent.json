@@ -1,0 +1,138 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/xhr.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify that an HTTP request to 'https://jsonplaceholder.cypress.io/comments' returns a 200 status code, a response body with a length of 500, and a 'content-type' header of 'application/json; charset=utf-8'."
+        ],
+        "activities": [
+          "Send a request to 'https://jsonplaceholder.cypress.io/comments'",
+          "Assert that the response status is 200",
+          "Assert that the response body has a length of 500",
+          "Assert that the response has a 'headers' property",
+          "Assert that the response header 'content-type' is 'application/json; charset=utf-8'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 397,
+          "output_tokens": 17,
+          "seconds": 2.132,
+          "wall_seconds": 2.138
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 269,
+          "output_tokens": 17,
+          "seconds": 2.102,
+          "wall_seconds": 2.107
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify that a GET request to the comments endpoint returns a 200 status code, a body containing 500 items, and an 'application/json; charset=utf-8' content-type header."
+        ],
+        "activities": [
+          "Send a GET request to 'https://jsonplaceholder.cypress.io/comments'",
+          "Verify that the response status is 200",
+          "Verify that the response body has a length of 500",
+          "Verify that the response has a 'headers' property",
+          "Verify that the response 'content-type' header is 'application/json; charset=utf-8'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 400,
+          "output_tokens": 17,
+          "seconds": 2.13,
+          "wall_seconds": 2.136
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 257,
+          "output_tokens": 15,
+          "seconds": 1.906,
+          "wall_seconds": 1.911
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify that an HTTP request to the comments endpoint returns a response with a content-type header including 'application/json'.",
+          "Verify that an HTTP request to the comments endpoint returns a response with a 200 status code."
+        ],
+        "activities": [
+          "Send a request to 'https://jsonplaceholder.cypress.io/comments'",
+          "Get the 'headers' property from the response",
+          "Get the 'content-type' property from the headers",
+          "Assert that the content-type includes 'application/json'",
+          "Send a request to 'https://jsonplaceholder.cypress.io/comments'",
+          "Get the 'status' property from the response",
+          "Assert that the status equals 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 390,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.557
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 270,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.525
+        }
+      ]
+    }
+  ]
+}

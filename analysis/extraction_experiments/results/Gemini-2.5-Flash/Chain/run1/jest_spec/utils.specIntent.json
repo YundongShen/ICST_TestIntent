@@ -1,0 +1,263 @@
+{
+  "test_case_id": "tc_utils.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/utils.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:46:03.929112+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "utils.spec_1",
+      "objects": [
+        "levenstein"
+      ],
+      "goals": [
+        "Verify that the `levenstein` function returns 0 when calculating the distance between two identical strings."
+      ],
+      "activities": [
+        "Call the `levenstein` function with 'aaa' and 'aaa' as arguments.",
+        "Assert that the returned value is equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"levenstein\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `levenstein` function returns 0 when calculating the distance between two identical strings.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Call the `levenstein` function with 'aaa' and 'aaa' as arguments.\",\n    \"Assert that the returned value is equal to 0.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 366,
+          "output_tokens": 7,
+          "thinking_tokens": 305,
+          "seconds": 3.417,
+          "attempts": 1,
+          "wall_seconds": 8.418
+        },
+        {
+          "input_tokens": 340,
+          "output_tokens": 25,
+          "thinking_tokens": 659,
+          "seconds": 4.934,
+          "attempts": 1,
+          "wall_seconds": 9.934
+        },
+        {
+          "input_tokens": 361,
+          "output_tokens": 52,
+          "thinking_tokens": 1259,
+          "seconds": 7.333,
+          "attempts": 1,
+          "wall_seconds": 12.334
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_2",
+      "objects": [
+        "levenstein"
+      ],
+      "goals": [
+        "Verify that the `levenstein` function calculates the Levenshtein distance between two different strings."
+      ],
+      "activities": [
+        "Call the `levenstein` function with 'abc' and 'def' as arguments and verify that the returned value is 3."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"levenstein\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `levenstein` function calculates the Levenshtein distance between two different strings.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `levenstein` function with 'abc' and 'def' as arguments and verify that the returned value is 3.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 366,
+          "output_tokens": 7,
+          "thinking_tokens": 331,
+          "seconds": 3.518,
+          "attempts": 1,
+          "wall_seconds": 8.518
+        },
+        {
+          "input_tokens": 340,
+          "output_tokens": 24,
+          "thinking_tokens": 1943,
+          "seconds": 11.029,
+          "attempts": 1,
+          "wall_seconds": 16.029
+        },
+        {
+          "input_tokens": 360,
+          "output_tokens": 32,
+          "thinking_tokens": 405,
+          "seconds": 3.881,
+          "attempts": 1,
+          "wall_seconds": 8.881
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_3",
+      "objects": [
+        "levenstein"
+      ],
+      "goals": [
+        "The levenstein function calculates the distance between two similar strings, specifically returning 1 for 'gmail.com' and 'gnail.com'."
+      ],
+      "activities": [
+        "Call the `levenstein` function with the arguments 'gmail.com' and 'gnail.com'.",
+        "Assert that the value returned by the `levenstein` function call is equal to 1."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"levenstein\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The levenstein function calculates the distance between two similar strings, specifically returning 1 for 'gmail.com' and 'gnail.com'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `levenstein` function with the arguments 'gmail.com' and 'gnail.com'.\", \"Assert that the value returned by the `levenstein` function call is equal to 1.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 371,
+          "output_tokens": 7,
+          "thinking_tokens": 546,
+          "seconds": 4.305,
+          "attempts": 1,
+          "wall_seconds": 9.306
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 34,
+          "thinking_tokens": 476,
+          "seconds": 4.119,
+          "attempts": 1,
+          "wall_seconds": 9.119
+        },
+        {
+          "input_tokens": 376,
+          "output_tokens": 48,
+          "thinking_tokens": 1120,
+          "seconds": 7.245,
+          "attempts": 1,
+          "wall_seconds": 12.245
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_4",
+      "objects": [
+        "levenstein"
+      ],
+      "goals": [
+        "Verify that the levenstein function calculates the distance between 'gmail.com' and 'gnaul.com' as 2."
+      ],
+      "activities": [
+        "Call the levenstein function with 'gmail.com' and 'gnaul.com' as arguments.",
+        "Assert that the result of the levenstein function call is equal to 2."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"levenstein\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the levenstein function calculates the distance between 'gmail.com' and 'gnaul.com' as 2.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the levenstein function with 'gmail.com' and 'gnaul.com' as arguments.\", \"Assert that the result of the levenstein function call is equal to 2.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 377,
+          "output_tokens": 7,
+          "thinking_tokens": 361,
+          "seconds": 4.342,
+          "attempts": 1,
+          "wall_seconds": 9.343
+        },
+        {
+          "input_tokens": 351,
+          "output_tokens": 31,
+          "thinking_tokens": 550,
+          "seconds": 4.607,
+          "attempts": 1,
+          "wall_seconds": 9.607
+        },
+        {
+          "input_tokens": 378,
+          "output_tokens": 43,
+          "thinking_tokens": 387,
+          "seconds": 4.568,
+          "attempts": 1,
+          "wall_seconds": 9.568
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_5",
+      "objects": [
+        "levenstein"
+      ],
+      "goals": [
+        "Verify that the `levenstein` function calculates the distance between 'mail.com' and 'gnaul.com' as 3."
+      ],
+      "activities": [
+        "Call the `levenstein` function with inputs 'mail.com' and 'gnaul.com'.",
+        "Assert that the result of the `levenstein` function call is equal to 3."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"levenstein\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `levenstein` function calculates the distance between 'mail.com' and 'gnaul.com' as 3.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `levenstein` function with inputs 'mail.com' and 'gnaul.com'.\", \"Assert that the result of the `levenstein` function call is equal to 3.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 377,
+          "output_tokens": 7,
+          "thinking_tokens": 359,
+          "seconds": 3.892,
+          "attempts": 1,
+          "wall_seconds": 8.893
+        },
+        {
+          "input_tokens": 351,
+          "output_tokens": 33,
+          "thinking_tokens": 456,
+          "seconds": 4.521,
+          "attempts": 1,
+          "wall_seconds": 9.521
+        },
+        {
+          "input_tokens": 380,
+          "output_tokens": 46,
+          "thinking_tokens": 716,
+          "seconds": 5.345,
+          "attempts": 1,
+          "wall_seconds": 10.345
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

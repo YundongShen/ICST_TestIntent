@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:27:02.037244+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "objects": [
+        "https://lol.com/",
+        "https://lol.com/api/hello"
+      ],
+      "goals": [
+        "Verify that the home page endpoint (https://lol.com/) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users.",
+        "Verify that the API endpoint (https://lol.com/api/hello) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users."
+      ],
+      "activities": [
+        "Configure load test stages: ramp-up to 10 users over 30 seconds, maintain 10 users for 1 minute, and ramp-down to 0 users over 10 seconds.",
+        "Send a GET request to the home page endpoint at https://lol.com/.",
+        "Verify the home page response status is 200 and the response time is less than 500ms.",
+        "Send a GET request to the API endpoint at https://lol.com/api/hello.",
+        "Verify the API response status is 200 and the response time is less than 500ms.",
+        "Pause execution for 1 second to simulate user wait time before the next iteration.",
+        "Generate an HTML report and text summary from the test execution data."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://lol.com/\",\n    \"https://lol.com/api/hello\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the home page endpoint (https://lol.com/) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users.\",\n    \"Verify that the API endpoint (https://lol.com/api/hello) returns a 200 HTTP status code and has a response time of less than 500ms under a simulated load of up to 10 concurrent users.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Configure load test stages: ramp-up to 10 users over 30 seconds, maintain 10 users for 1 minute, and ramp-down to 0 users over 10 seconds.\",\n    \"Send a GET request to the home page endpoint at https://lol.com/.\",\n    \"Verify the home page response status is 200 and the response time is less than 500ms.\",\n    \"Send a GET request to the API endpoint at https://lol.com/api/hello.\",\n    \"Verify the API response status is 200 and the response time is less than 500ms.\",\n    \"Pause execution for 1 second to simulate user wait time before the next iteration.\",\n    \"Generate an HTML report and text summary from the test execution data.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 750,
+          "output_tokens": 34,
+          "thinking_tokens": 191,
+          "seconds": 4.221,
+          "attempts": 1,
+          "wall_seconds": 9.221
+        },
+        {
+          "input_tokens": 712,
+          "output_tokens": 116,
+          "thinking_tokens": 635,
+          "seconds": 9.325,
+          "attempts": 1,
+          "wall_seconds": 14.326
+        },
+        {
+          "input_tokens": 704,
+          "output_tokens": 188,
+          "thinking_tokens": 1500,
+          "seconds": 18.59,
+          "attempts": 1,
+          "wall_seconds": 23.59
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

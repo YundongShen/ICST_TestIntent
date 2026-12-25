@@ -1,0 +1,124 @@
+{
+  "test_case_id": "tc_MapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/MapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:07:25.101787+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "objects": [
+        "TestModelMapper",
+        "TestModel"
+      ],
+      "goals": [
+        "Verify that the `insert` method of `TestModelMapper` can be executed without error when provided with a valid `TestModel` instance."
+      ],
+      "activities": [
+        "Create a new TestModel object.",
+        "Set the age attribute of the TestModel object to 1.",
+        "Set the createdAt attribute of the TestModel object to the current date.",
+        "Set the updatedAt attribute of the TestModel object to the current date.",
+        "Set the userName attribute of the TestModel object to \"lalal\".",
+        "Insert the TestModel object into the database using testModelMapper."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModelMapper\", \"TestModel\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `insert` method of `TestModelMapper` can be executed without error when provided with a valid `TestModel` instance.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a new TestModel object.\", \"Set the age attribute of the TestModel object to 1.\", \"Set the createdAt attribute of the TestModel object to the current date.\", \"Set the updatedAt attribute of the TestModel object to the current date.\", \"Set the userName attribute of the TestModel object to \\\"lalal\\\".\", \"Insert the TestModel object into the database using testModelMapper.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 612,
+          "output_tokens": 11,
+          "thinking_tokens": 1376,
+          "seconds": 8.32,
+          "attempts": 1,
+          "wall_seconds": 13.32
+        },
+        {
+          "input_tokens": 574,
+          "output_tokens": 34,
+          "thinking_tokens": 798,
+          "seconds": 5.665,
+          "attempts": 1,
+          "wall_seconds": 10.665
+        },
+        {
+          "input_tokens": 566,
+          "output_tokens": 86,
+          "thinking_tokens": 454,
+          "seconds": 4.03,
+          "attempts": 1,
+          "wall_seconds": 9.03
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "objects": [
+        "TestModel",
+        "TestModelMapper.insert",
+        "TestModelService.findByIdGreaterThanWithPage"
+      ],
+      "goals": [
+        "Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` reports a page size (`getPageSize()`) that is greater than or equal to 5.",
+        "Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` contains exactly 20 elements (`size()`)."
+      ],
+      "activities": [
+        "Populate the database with 100 TestModel records, each having age 1, current date for creation and update, and username 'lalal', by creating TestModel objects and inserting them using testModelMapper.insert.",
+        "Retrieve a paginated list of TestModel objects from the testModelService by calling findByIdGreaterThanWithPage with ID greater than 0, page number 1, and page size 20.",
+        "Assert that the pageSize of the retrieved paginated result is greater than or equal to 5.",
+        "Assert that the size (number of elements on the current page) of the retrieved paginated result is equal to 20."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModel\", \"TestModelMapper.insert\", \"TestModelService.findByIdGreaterThanWithPage\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` reports a page size (`getPageSize()`) that is greater than or equal to 5.\", \"Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` contains exactly 20 elements (`size()`).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Populate the database with 100 TestModel records, each having age 1, current date for creation and update, and username 'lalal', by creating TestModel objects and inserting them using testModelMapper.insert.\", \"Retrieve a paginated list of TestModel objects from the testModelService by calling findByIdGreaterThanWithPage with ID greater than 0, page number 1, and page size 20.\", \"Assert that the pageSize of the retrieved paginated result is greater than or equal to 5.\", \"Assert that the size (number of elements on the current page) of the retrieved paginated result is equal to 20.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 24,
+          "thinking_tokens": 2539,
+          "seconds": 13.779,
+          "attempts": 1,
+          "wall_seconds": 18.779
+        },
+        {
+          "input_tokens": 668,
+          "output_tokens": 79,
+          "thinking_tokens": 2213,
+          "seconds": 12.708,
+          "attempts": 1,
+          "wall_seconds": 17.708
+        },
+        {
+          "input_tokens": 660,
+          "output_tokens": 140,
+          "thinking_tokens": 2469,
+          "seconds": 11.805,
+          "attempts": 1,
+          "wall_seconds": 16.805
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

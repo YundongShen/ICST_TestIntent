@@ -1,0 +1,136 @@
+{
+  "test_case_id": "tc_US10",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US10.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:13:44.677202+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "objects": [
+        "cultivo",
+        "gasto",
+        "total invertido",
+        "Registro de gastos",
+        "Concepto de gasto",
+        "Monto de gasto"
+      ],
+      "goals": [
+        "Verify that a registered expense is associated with the specified crop.",
+        "Verify that the registered expense amount is added to the total invested."
+      ],
+      "activities": [
+        "User purchases fertilizer",
+        "User registers the expense 'Compra de fertilizante – S/ 150' for the crop 'papa'",
+        "Verify that the registered expense is associated with the crop 'papa'",
+        "Verify that the amount 'S/ 150' from the registered expense is added to the total invested"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cultivo\", \"gasto\", \"total invertido\", \"Registro de gastos\", \"Concepto de gasto\", \"Monto de gasto\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a registered expense is associated with the specified crop.\", \"Verify that the registered expense amount is added to the total invested.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"User purchases fertilizer\", \"User registers the expense 'Compra de fertilizante – S/ 150' for the crop 'papa'\", \"Verify that the registered expense is associated with the crop 'papa'\", \"Verify that the amount 'S/ 150' from the registered expense is added to the total invested\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 449,
+          "output_tokens": 33,
+          "thinking_tokens": 2325,
+          "seconds": 11.336,
+          "attempts": 1,
+          "wall_seconds": 16.336
+        },
+        {
+          "input_tokens": 449,
+          "output_tokens": 31,
+          "thinking_tokens": 996,
+          "seconds": 6.352,
+          "attempts": 1,
+          "wall_seconds": 11.352
+        },
+        {
+          "input_tokens": 476,
+          "output_tokens": 70,
+          "thinking_tokens": 1131,
+          "seconds": 6.617,
+          "attempts": 1,
+          "wall_seconds": 11.617
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "objects": [
+        "cultivo",
+        "panel financiero",
+        "resumen de gastos",
+        "gastos",
+        "fechas",
+        "Concepto de gasto",
+        "Monto del consepto",
+        "Inversión total"
+      ],
+      "goals": [
+        "Verify that the `panel financiero` displays a `resumen de gastos` for the selected `cultivo`.",
+        "Verify that the `resumen de gastos` includes `fechas`, `Concepto de gasto`, and `Monto del consepto`.",
+        "Verify that the `resumen de gastos` includes the `Inversión total`."
+      ],
+      "activities": [
+        "User selects a cultivo.",
+        "User accesses the panel financiero.",
+        "System displays a resumen de gastos.",
+        "Verify that the resumen de gastos includes fechas.",
+        "Verify that the resumen de gastos includes Concepto de gasto.",
+        "Verify that the resumen de gastos includes Monto del consepto.",
+        "Verify that the resumen de gastos includes Inversión total."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cultivo\", \"panel financiero\", \"resumen de gastos\", \"gastos\", \"fechas\", \"Concepto de gasto\", \"Monto del consepto\", \"Inversión total\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `panel financiero` displays a `resumen de gastos` for the selected `cultivo`.\", \"Verify that the `resumen de gastos` includes `fechas`, `Concepto de gasto`, and `Monto del consepto`.\", \"Verify that the `resumen de gastos` includes the `Inversión total`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"User selects a cultivo.\", \"User accesses the panel financiero.\", \"System displays a resumen de gastos.\", \"Verify that the resumen de gastos includes fechas.\", \"Verify that the resumen de gastos includes Concepto de gasto.\", \"Verify that the resumen de gastos includes Monto del consepto.\", \"Verify that the resumen de gastos includes Inversión total.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 481,
+          "output_tokens": 44,
+          "thinking_tokens": 3257,
+          "seconds": 15.156,
+          "attempts": 1,
+          "wall_seconds": 20.157
+        },
+        {
+          "input_tokens": 492,
+          "output_tokens": 77,
+          "thinking_tokens": 1360,
+          "seconds": 7.587,
+          "attempts": 1,
+          "wall_seconds": 12.588
+        },
+        {
+          "input_tokens": 565,
+          "output_tokens": 75,
+          "thinking_tokens": 1235,
+          "seconds": 7.346,
+          "attempts": 1,
+          "wall_seconds": 12.346
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

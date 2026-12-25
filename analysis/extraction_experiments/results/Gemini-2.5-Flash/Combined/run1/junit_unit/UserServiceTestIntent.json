@@ -1,0 +1,78 @@
+{
+  "test_case_id": "tc_UserServiceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/UserServiceTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:35:09.897063+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "UserServiceTest_1",
+      "objects": [
+        "UserService"
+      ],
+      "goals": [
+        "Verify that UserService.validateAge returns true when provided with the positive integer 18."
+      ],
+      "activities": [
+        "Initialize UserService with mocked Request and UserRepo.",
+        "Call userService.validateAge with the input 18.",
+        "Assert that the returned value is true."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"UserService\"], \"goals\": [\"Verify that UserService.validateAge returns true when provided with the positive integer 18.\"], \"activities\": [\"Initialize UserService with mocked Request and UserRepo.\", \"Call userService.validateAge with the input 18.\", \"Assert that the returned value is true.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 805,
+          "output_tokens": 64,
+          "thinking_tokens": 1157,
+          "seconds": 6.856,
+          "attempts": 1,
+          "wall_seconds": 11.856
+        }
+      ]
+    },
+    {
+      "test_case": "UserServiceTest_2",
+      "objects": [
+        "UserService",
+        "Request",
+        "User",
+        "UserRepo"
+      ],
+      "goals": [
+        "Verify that calling UserService.createUser with a User object results in Request.execute being called with the User and UserService instances."
+      ],
+      "activities": [
+        "Mock a Request object.",
+        "Mock a UserRepo object.",
+        "Mock a User object.",
+        "Initialize a UserService instance with the mocked Request and UserRepo objects.",
+        "Call the createUser method on the userService instance with the mocked user object.",
+        "Verify that the execute method of the mocked request object was invoked with the mocked user and the userService instance."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"UserService\", \"Request\", \"User\", \"UserRepo\"], \"goals\": [\"Verify that calling UserService.createUser with a User object results in Request.execute being called with the User and UserService instances.\"], \"activities\": [\"Mock a Request object.\", \"Mock a UserRepo object.\", \"Mock a User object.\", \"Initialize a UserService instance with the mocked Request and UserRepo objects.\", \"Call the createUser method on the userService instance with the mocked user object.\", \"Verify that the execute method of the mocked request object was invoked with the mocked user and the userService instance.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 799,
+          "output_tokens": 118,
+          "thinking_tokens": 949,
+          "seconds": 6.658,
+          "attempts": 1,
+          "wall_seconds": 11.659
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,60 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__11.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "intent": {
+        "objects": [
+          "PUT {Server.main_url}/{UpdateWorkshop.url}/{tc_id}"
+        ],
+        "goals": [
+          "Verify that the workshop update API successfully updates an existing workshop and returns a 200 status code with the updated data when the request payload contains valid update fields along with extra or invalid fields."
+        ],
+        "activities": [
+          "Clean workshop test data",
+          "Insert a workshop test record and retrieve its ID",
+          "Define an update request body containing valid fields, extra fields, and invalid fields",
+          "Send a PUT request to the update workshop endpoint with the workshop ID and request body",
+          "Update the local workshop object using the request body",
+          "Parse the response body",
+          "Assert that the response status code is 200",
+          "Assert that the response 'Content-Type' header is 'application/json'",
+          "Assert that the response body status is 200",
+          "Assert that the response body message indicates success",
+          "Assert that the response body data matches the expected updated workshop data",
+          "Assert that 'detail' is not present in the response body",
+          "Verify the updated workshop data in the database by its ID",
+          "Clean workshop test data during teardown"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 778,
+          "output_tokens": 17,
+          "seconds": 2.283,
+          "wall_seconds": 2.29
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 353,
+          "output_tokens": 17,
+          "seconds": 2.124,
+          "wall_seconds": 2.129
+        }
+      ]
+    }
+  ]
+}

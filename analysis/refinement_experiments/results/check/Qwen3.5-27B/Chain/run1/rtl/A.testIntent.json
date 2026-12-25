@@ -1,0 +1,114 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/rtl/A.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "intent": {
+        "objects": [
+          "A"
+        ],
+        "goals": [
+          "Verify that component A renders an element with data-testid 'a.link' containing 'Link'"
+        ],
+        "activities": [
+          "Render component A with data-testid 'a.link' and text 'Link'",
+          "Assert element with data-testid 'a.link' contains HTML 'Link'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 280,
+          "output_tokens": 11,
+          "seconds": 1.494,
+          "wall_seconds": 1.5
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 182,
+          "output_tokens": 11,
+          "seconds": 1.464,
+          "wall_seconds": 1.474
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "intent": {
+        "objects": [
+          "A"
+        ],
+        "goals": [],
+        "activities": [
+          "Override console.warn with a mock function that asserts the argument equals 'missing href'",
+          "Render component A with the text 'click link'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "goals must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "A.test_3",
+      "intent": {
+        "objects": [
+          "A"
+        ],
+        "goals": [
+          "Verify that clicking on component A triggers the onClick callback"
+        ],
+        "activities": [
+          "Render component A with onClick callback",
+          "Query element with testid 'a.clickme'",
+          "Click the queried element"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The intent claims the test verifies that the onClick callback is triggered, but the test lacks an assertion to confirm the callback was executed (the internal `expect(io).toBeTruthy()` is redundant and does not verify the side effect of `io` being set to 1 from the caller's perspective)."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The intent claims the test verifies that the onClick callback is triggered, but the test lacks an assertion to confirm the callback was executed (the internal `expect(io).toBeTruthy()` is redundant and does not verify the side effect of `io` being set to 1 from the caller's perspective).\"\n  ]\n}",
+          "input_tokens": 318,
+          "output_tokens": 81,
+          "seconds": 8.246,
+          "wall_seconds": 8.251
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 167,
+          "output_tokens": 11,
+          "seconds": 1.471,
+          "wall_seconds": 1.476
+        }
+      ]
+    }
+  ]
+}

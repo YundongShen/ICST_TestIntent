@@ -1,0 +1,183 @@
+{
+  "test_case_id": "tc_Login",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/Login.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:10:30.153370+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "objects": [
+        "/login",
+        "Username",
+        "Password",
+        "Login",
+        "/profile",
+        "Welcome, admin"
+      ],
+      "goals": [
+        "Verify that after navigating to '/login', filling 'Username' with 'admin' and 'Password' with 'admin123', and pressing 'Login', the user is redirected to '/profile'.",
+        "Verify that after navigating to '/login', filling 'Username' with 'admin' and 'Password' with 'admin123', and pressing 'Login', the user sees 'Welcome, admin'."
+      ],
+      "activities": [
+        "Navigate to the URL \"/login\"",
+        "Fill the \"Username\" field with \"admin\"",
+        "Fill the \"Password\" field with \"admin123\"",
+        "Press the \"Login\" button",
+        "Verify that the user is redirected to \"/profile\"",
+        "Verify that the user sees the text \"Welcome, admin\""
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"/login\", \"Username\", \"Password\", \"Login\", \"/profile\", \"Welcome, admin\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that after navigating to '/login', filling 'Username' with 'admin' and 'Password' with 'admin123', and pressing 'Login', the user is redirected to '/profile'.\", \"Verify that after navigating to '/login', filling 'Username' with 'admin' and 'Password' with 'admin123', and pressing 'Login', the user sees 'Welcome, admin'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL \\\"/login\\\"\", \"Fill the \\\"Username\\\" field with \\\"admin\\\"\", \"Fill the \\\"Password\\\" field with \\\"admin123\\\"\", \"Press the \\\"Login\\\" button\", \"Verify that the user is redirected to \\\"/profile\\\"\", \"Verify that the user sees the text \\\"Welcome, admin\\\"\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 364,
+          "output_tokens": 29,
+          "thinking_tokens": 3394,
+          "seconds": 17.547,
+          "attempts": 1,
+          "wall_seconds": 22.547
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 87,
+          "thinking_tokens": 1119,
+          "seconds": 7.63,
+          "attempts": 1,
+          "wall_seconds": 12.63
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 71,
+          "thinking_tokens": 387,
+          "seconds": 4.001,
+          "attempts": 1,
+          "wall_seconds": 9.001
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "objects": [
+        "/login",
+        "Username",
+        "Password",
+        "Login",
+        "Invalid credentials"
+      ],
+      "goals": [
+        "Verify that the system displays 'Invalid credentials' when attempting to log in with an incorrect password on the '/login' page."
+      ],
+      "activities": [
+        "Navigate to the '/login' page.",
+        "Enter 'admin' into the 'Username' field.",
+        "Enter 'wrongpassword' into the 'Password' field.",
+        "Click the 'Login' button.",
+        "Verify that 'Invalid credentials' is displayed."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/login\", \"Username\", \"Password\", \"Login\", \"Invalid credentials\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the system displays 'Invalid credentials' when attempting to log in with an incorrect password on the '/login' page.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the '/login' page.\", \"Enter 'admin' into the 'Username' field.\", \"Enter 'wrongpassword' into the 'Password' field.\", \"Click the 'Login' button.\", \"Verify that 'Invalid credentials' is displayed.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 349,
+          "output_tokens": 20,
+          "thinking_tokens": 645,
+          "seconds": 5.082,
+          "attempts": 1,
+          "wall_seconds": 10.082
+        },
+        {
+          "input_tokens": 336,
+          "output_tokens": 30,
+          "thinking_tokens": 557,
+          "seconds": 4.515,
+          "attempts": 1,
+          "wall_seconds": 9.515
+        },
+        {
+          "input_tokens": 362,
+          "output_tokens": 56,
+          "thinking_tokens": 494,
+          "seconds": 4.495,
+          "attempts": 1,
+          "wall_seconds": 9.495
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "objects": [
+        "Login system",
+        "Profile page"
+      ],
+      "goals": [
+        "Verify that the Profile page displays \"Please log in to access your profile.\" when a user is not logged in and attempts to access \"/profile\"."
+      ],
+      "activities": [
+        "Set the user's login state to not logged in.",
+        "Navigate the browser to the '/profile' URL.",
+        "Verify that the text 'Please log in to access your profile.' is visible on the page."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Login system\", \"Profile page\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Profile page displays \\\"Please log in to access your profile.\\\" when a user is not logged in and attempts to access \\\"/profile\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set the user's login state to not logged in.\", \"Navigate the browser to the '/profile' URL.\", \"Verify that the text 'Please log in to access your profile.' is visible on the page.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 330,
+          "output_tokens": 11,
+          "thinking_tokens": 2252,
+          "seconds": 14.802,
+          "attempts": 1,
+          "wall_seconds": 19.802
+        },
+        {
+          "input_tokens": 308,
+          "output_tokens": 36,
+          "thinking_tokens": 563,
+          "seconds": 5.007,
+          "attempts": 1,
+          "wall_seconds": 10.008
+        },
+        {
+          "input_tokens": 340,
+          "output_tokens": 48,
+          "thinking_tokens": 558,
+          "seconds": 4.482,
+          "attempts": 1,
+          "wall_seconds": 9.482
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

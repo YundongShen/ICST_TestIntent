@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_App.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/App.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:33:40.846122+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "App.spec_1",
+      "objects": [
+        "App"
+      ],
+      "goals": [
+        "The App component, when rendered, displays the text \"Click on the Vite and Vue logos to learn more\"."
+      ],
+      "activities": [
+        "Render the App component.",
+        "Locate an element displaying the text 'Click on the Vite and Vue logos to learn more' within the rendered App component.",
+        "Assert that the located element exists."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The App component, when rendered, displays the text \\\"Click on the Vite and Vue logos to learn more\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the App component.\", \"Locate an element displaying the text 'Click on the Vite and Vue logos to learn more' within the rendered App component.\", \"Assert that the located element exists.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 384,
+          "output_tokens": 5,
+          "thinking_tokens": 435,
+          "seconds": 3.925,
+          "attempts": 1,
+          "wall_seconds": 8.925
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 28,
+          "thinking_tokens": 498,
+          "seconds": 4.174,
+          "attempts": 1,
+          "wall_seconds": 9.174
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 44,
+          "thinking_tokens": 776,
+          "seconds": 5.011,
+          "attempts": 1,
+          "wall_seconds": 10.012
+        }
+      ]
+    },
+    {
+      "test_case": "App.spec_2",
+      "objects": [
+        "App",
+        "initialCountButton"
+      ],
+      "goals": [
+        "Verify that the initialCountButton is defined when the App component is rendered.",
+        "Verify that the initialCountButton initially displays 'count is 0'.",
+        "Verify that clicking the initialCountButton updates its displayed text from 'count is 0' to 'count is 1'."
+      ],
+      "activities": [
+        "Render the App component.",
+        "Find the first button element within the rendered App component.",
+        "Assert that the found button element is defined.",
+        "Assert that the inner HTML of the button element is 'count is 0'.",
+        "Simulate a click event on the button element.",
+        "Assert that the inner HTML of the button element is 'count is 1'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\", \"initialCountButton\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the initialCountButton is defined when the App component is rendered.\", \"Verify that the initialCountButton initially displays 'count is 0'.\", \"Verify that clicking the initialCountButton updates its displayed text from 'count is 0' to 'count is 1'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render the App component.\", \"Find the first button element within the rendered App component.\", \"Assert that the found button element is defined.\", \"Assert that the inner HTML of the button element is 'count is 0'.\", \"Simulate a click event on the button element.\", \"Assert that the inner HTML of the button element is 'count is 1'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 11,
+          "thinking_tokens": 919,
+          "seconds": 5.97,
+          "attempts": 1,
+          "wall_seconds": 10.97
+        },
+        {
+          "input_tokens": 412,
+          "output_tokens": 62,
+          "thinking_tokens": 1847,
+          "seconds": 10.077,
+          "attempts": 1,
+          "wall_seconds": 15.077
+        },
+        {
+          "input_tokens": 471,
+          "output_tokens": 78,
+          "thinking_tokens": 772,
+          "seconds": 4.743,
+          "attempts": 1,
+          "wall_seconds": 9.743
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

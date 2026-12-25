@@ -1,0 +1,83 @@
+{
+  "test_case_id": "tc_MapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/MapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:31:52.186456+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "objects": [
+        "TestModelMapper",
+        "TestModel"
+      ],
+      "goals": [
+        "Verify that TestModelMapper can successfully insert a TestModel object."
+      ],
+      "activities": [
+        "Create a new TestModel instance.",
+        "Set the `age` property of the TestModel to 1.",
+        "Set the `createdAt` property of the TestModel to the current date.",
+        "Set the `updatedAt` property of the TestModel to the current date.",
+        "Set the `userName` property of the TestModel to 'lalal'.",
+        "Call the `insert` method on TestModelMapper with the prepared TestModel."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModelMapper\", \"TestModel\"], \"goals\": [\"Verify that TestModelMapper can successfully insert a TestModel object.\"], \"activities\": [\"Create a new TestModel instance.\", \"Set the `age` property of the TestModel to 1.\", \"Set the `createdAt` property of the TestModel to the current date.\", \"Set the `updatedAt` property of the TestModel to the current date.\", \"Set the `userName` property of the TestModel to 'lalal'.\", \"Call the `insert` method on TestModelMapper with the prepared TestModel.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 918,
+          "output_tokens": 123,
+          "thinking_tokens": 1551,
+          "seconds": 9.227,
+          "attempts": 1,
+          "wall_seconds": 14.228
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "objects": [
+        "TestModel",
+        "TestModelMapper",
+        "TestModelService",
+        "Page"
+      ],
+      "goals": [
+        "Verify that TestModelService.findByIdGreaterThanWithPage retrieves a paginated list of TestModel instances.",
+        "Verify that the Page object returned by TestModelService.findByIdGreaterThanWithPage has a pageSize greater than or equal to 5.",
+        "Verify that the Page object returned by TestModelService.findByIdGreaterThanWithPage contains exactly 20 TestModel instances."
+      ],
+      "activities": [
+        "Create 100 TestModel instances with age 1, current date for createdAt and updatedAt, and username 'lalal'.",
+        "Insert 100 TestModel instances into the database using testModelMapper.insert.",
+        "Invoke testModelService.findByIdGreaterThanWithPage with ID greater than 0, page number 1, and page size 20.",
+        "Assert that the pageSize of the returned Page object is greater than or equal to 5.",
+        "Assert that the size of the returned Page object is equal to 20."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModel\", \"TestModelMapper\", \"TestModelService\", \"Page\"], \"goals\": [\"Verify that TestModelService.findByIdGreaterThanWithPage retrieves a paginated list of TestModel instances.\", \"Verify that the Page object returned by TestModelService.findByIdGreaterThanWithPage has a pageSize greater than or equal to 5.\", \"Verify that the Page object returned by TestModelService.findByIdGreaterThanWithPage contains exactly 20 TestModel instances.\"], \"activities\": [\"Create 100 TestModel instances with age 1, current date for createdAt and updatedAt, and username 'lalal'.\", \"Insert 100 TestModel instances into the database using testModelMapper.insert.\", \"Invoke testModelService.findByIdGreaterThanWithPage with ID greater than 0, page number 1, and page size 20.\", \"Assert that the pageSize of the returned Page object is greater than or equal to 5.\", \"Assert that the size of the returned Page object is equal to 20.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1012,
+          "output_tokens": 212,
+          "thinking_tokens": 2265,
+          "seconds": 10.14,
+          "attempts": 1,
+          "wall_seconds": 15.14
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

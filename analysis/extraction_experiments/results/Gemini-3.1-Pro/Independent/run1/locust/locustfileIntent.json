@@ -1,0 +1,76 @@
+{
+  "test_case_id": "tc_locustfile",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:30:09.529455+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile",
+      "objects": [
+        "GET /api/profile",
+        "GET /api/groups",
+        "GET /api/group/{group_id}",
+        "POST /api/split",
+        "POST /api/register",
+        "POST /api/group"
+      ],
+      "goals": [
+        "Load test the API by simulating random user traffic to fetch the user profile, fetch all groups, fetch specific group details, and create an expense split"
+      ],
+      "activities": [
+        "Send a POST request to '/api/register' with a random username and password.",
+        "Send a second POST request to '/api/register' with a random username and password.",
+        "Send a third POST request to '/api/register' with a random username and password, extracting the token and user ID from the response.",
+        "Send a POST request to '/api/group' with the user ID and two other member IDs to create a group, extracting the group ID from the response.",
+        "Generate a random action integer between 1 and 4.",
+        "If the action is 1, send a GET request to '/api/profile' with the authorization token.",
+        "If the action is 2, send a GET request to '/api/groups' with the authorization token.",
+        "If the action is 3, send a GET request to '/api/group/{group_id}' with the authorization token.",
+        "If the action is 4, send a POST request to '/api/split' with the group ID, an amount of 100, the user ID as lander, and two payer IDs, using the authorization token."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"GET /api/profile\", \"GET /api/groups\", \"GET /api/group/{group_id}\", \"POST /api/split\", \"POST /api/register\", \"POST /api/group\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Load test the API by simulating random user traffic to fetch the user profile, fetch all groups, fetch specific group details, and create an expense split\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a POST request to '/api/register' with a random username and password.\",\n    \"Send a second POST request to '/api/register' with a random username and password.\",\n    \"Send a third POST request to '/api/register' with a random username and password, extracting the token and user ID from the response.\",\n    \"Send a POST request to '/api/group' with the user ID and two other member IDs to create a group, extracting the group ID from the response.\",\n    \"Generate a random action integer between 1 and 4.\",\n    \"If the action is 1, send a GET request to '/api/profile' with the authorization token.\",\n    \"If the action is 2, send a GET request to '/api/groups' with the authorization token.\",\n    \"If the action is 3, send a GET request to '/api/group/{group_id}' with the authorization token.\",\n    \"If the action is 4, send a POST request to '/api/split' with the group ID, an amount of 100, the user ID as lander, and two payer IDs, using the authorization token.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 738,
+          "output_tokens": 49,
+          "thinking_tokens": 517,
+          "seconds": 7.267,
+          "attempts": 1,
+          "wall_seconds": 12.267
+        },
+        {
+          "input_tokens": 700,
+          "output_tokens": 45,
+          "thinking_tokens": 623,
+          "seconds": 9.109,
+          "attempts": 1,
+          "wall_seconds": 14.109
+        },
+        {
+          "input_tokens": 692,
+          "output_tokens": 263,
+          "thinking_tokens": 1555,
+          "seconds": 20.421,
+          "attempts": 1,
+          "wall_seconds": 25.421
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

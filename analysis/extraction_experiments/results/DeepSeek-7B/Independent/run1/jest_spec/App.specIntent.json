@@ -1,0 +1,108 @@
+{
+  "test_case_id": "tc_App.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/App.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:56:06.235373+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "App.spec_1",
+      "objects": [
+        "Vue",
+        "Vite",
+        "App"
+      ],
+      "goals": [
+        "renders correctly"
+      ],
+      "activities": [
+        "Render App component",
+        "Find and click on the Vite and Vue logos",
+        "Verify the text 'Click on the Vite and Vue logos to learn more' is displayed"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"Vue\", \"Vite\", \"App\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"renders correctly\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Render App component\",\n\"Find and click on the Vite and Vue logos\",\n\"Verify the text 'Click on the Vite and Vue logos to learn more' is displayed\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 412,
+          "output_tokens": 20,
+          "seconds": 0.518,
+          "wall_seconds": 0.522
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 13,
+          "seconds": 0.336,
+          "wall_seconds": 0.339
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 51,
+          "seconds": 1.29,
+          "wall_seconds": 1.293
+        }
+      ]
+    },
+    {
+      "test_case": "App.spec_2",
+      "objects": [
+        "count",
+        "initialCountButton"
+      ],
+      "goals": [
+        "verify that the count increments correctly"
+      ],
+      "activities": [
+        "describe App",
+        "it count increments correctly",
+        "click on count button",
+        "expect count to be 1"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"count\", \"initialCountButton\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following test goal can be extracted:\n\n{\"goals\": [\"verify that the count increments correctly\"]}"
+        },
+        {
+          "response": "[Output]\n{\"activities\": [\"describe App\", \"it count increments correctly\", \"click on count button\", \"expect count to be 1\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 461,
+          "output_tokens": 16,
+          "seconds": 0.42,
+          "wall_seconds": 0.423
+        },
+        {
+          "input_tokens": 423,
+          "output_tokens": 30,
+          "seconds": 0.77,
+          "wall_seconds": 0.773
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 33,
+          "seconds": 0.845,
+          "wall_seconds": 0.848
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

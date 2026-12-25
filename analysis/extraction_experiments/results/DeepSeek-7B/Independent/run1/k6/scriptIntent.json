@@ -1,0 +1,57 @@
+{
+  "test_case_id": "tc_script",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/script.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:02:09.740783+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "objects": [
+        "https_redirect",
+        "books_api_link_header"
+      ],
+      "goals": [],
+      "activities": [
+        "Check HTTPS redirect",
+        "Check API Link header"
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact, the following is the output of the extracted test intent:\n\n```json\n{\n  \"objects\": [\n    \"https_redirect\",\n    \"books_api_link_header\"\n  ]\n}\n```\n\nThe extracted test objects are \"https\\_redirect\" and \"books\\_api\\_link\\_header\". These are the entities that are inspected during the interactions with the system under test."
+        },
+        {
+          "response": "Based on the provided test artifact, the following is the extraction of the test goal:\n\n```json\n{\n  \"goals\": [\n    \"Verify the correct handling of HTTP redirects\",\n    \"Verify the presence of a link to the documentation JSONL"
+        },
+        {
+          "response": "Here's the output for the provided test artifact:\n\n```json\n{\n  \"activities\": [\n    \"Check HTTPS redirect\",\n    \"Check API Link header\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 765,
+          "output_tokens": 94,
+          "seconds": 2.399,
+          "wall_seconds": 2.405
+        },
+        {
+          "input_tokens": 727,
+          "output_tokens": 55,
+          "seconds": 1.417,
+          "wall_seconds": 1.422
+        },
+        {
+          "input_tokens": 718,
+          "output_tokens": 46,
+          "seconds": 1.187,
+          "wall_seconds": 1.192
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

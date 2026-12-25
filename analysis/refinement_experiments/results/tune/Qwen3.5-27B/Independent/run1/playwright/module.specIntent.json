@@ -1,0 +1,176 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/module.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "module.spec_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Modal"
+        ],
+        "goals": [
+          "Verify that there is exactly one element with the role 'dialog' on the page.",
+          "Verify that the element with the role 'dialog' has the 'aria-hidden' attribute set to 'true'."
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Locate the element with role 'dialog'",
+          "Retrieve the 'aria-hidden' attribute value",
+          "Verify the modal element count equals 1",
+          "Verify the 'aria-hidden' attribute value equals 'true'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "User interface component"
+        ],
+        "goals": [
+          "Verify the presence of a single accessible dialog element.",
+          "Verify the dialog element has the correct accessibility state."
+        ],
+        "activities": [
+          "Access the application page.",
+          "Identify the dialog element.",
+          "Check the dialog element count.",
+          "Inspect the dialog accessibility attribute.",
+          "Confirm the attribute value is correct."
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: The specific condition 'aria-hidden' set to 'true' in the original goals is lost in the rewritten version, which only mentions a generic 'correct accessibility state' without defining the expected value.; The specific target count 'exactly one' is generalized to 'single' (acceptable), but the lack of specific attribute verification ('aria-hidden') means the verification meaning is not fully preserved as the specific accessibility requirement is undefined in the rewrite.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"User interface component\"],\n  \"goals\": [\"Verify the presence of a single accessible dialog element.\", \"Verify the dialog element has the correct accessibility state.\"],\n  \"activities\": [\"Access the application page.\", \"Identify the dialog element.\", \"Check the dialog element count.\", \"Inspect the dialog accessibility attribute.\", \"Confirm the attribute value is correct.\"]\n}",
+          "input_tokens": 294,
+          "output_tokens": 82,
+          "seconds": 8.827,
+          "wall_seconds": 8.833
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"The specific condition 'aria-hidden' set to 'true' in the original goals is lost in the rewritten version, which only mentions a generic 'correct accessibility state' without defining the expected value.\",\n    \"The specific target count 'exactly one' is generalized to 'single' (acceptable), but the lack of specific attribute verification ('aria-hidden') means the verification meaning is not fully preserved as the specific accessibility requirement is undefined in the rewrite.\"\n  ]\n}",
+          "input_tokens": 385,
+          "output_tokens": 114,
+          "seconds": 12.028,
+          "wall_seconds": 12.039
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_5",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "button 'Launch demo modal'"
+        ],
+        "goals": [
+          "Verify the presence of a button with the text 'Launch demo modal' on the page"
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Locate the button element with text 'Launch demo modal'",
+          "Assert that the button locator is defined"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "UI element"
+        ],
+        "goals": [
+          "Verify the presence of a specific UI element on the page"
+        ],
+        "activities": [
+          "Access the page",
+          "Identify the target UI element",
+          "Confirm the element is found"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"objects\": [\"UI element\"], \"goals\": [\"Verify the presence of a specific UI element on the page\"], \"activities\": [\"Access the page\", \"Identify the target UI element\", \"Confirm the element is found\"]}",
+          "input_tokens": 253,
+          "output_tokens": 47,
+          "seconds": 5.179,
+          "wall_seconds": 5.189
+        },
+        {
+          "response": "{\"preserved\": true, \"issues\": []}",
+          "input_tokens": 317,
+          "output_tokens": 12,
+          "seconds": 1.67,
+          "wall_seconds": 1.683
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_6",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "modal ([role=\"dialog\"])",
+          "button (text=Launch demo modal)"
+        ],
+        "goals": [
+          "Verify that the modal element with role=\"dialog\" has the aria-hidden attribute set to 'false' after clicking the button with text \"Launch demo modal\""
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Locate the modal element by role dialog",
+          "Retrieve the aria-hidden attribute of the modal",
+          "Locate the button with text Launch demo modal",
+          "Click the launch button",
+          "Assert the aria-hidden attribute value is false"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "modal dialog element",
+          "launch button"
+        ],
+        "goals": [
+          "Verify the modal's visibility state updates correctly after interaction"
+        ],
+        "activities": [
+          "Navigate to the application",
+          "Interact with the launch button",
+          "Confirm the modal's visibility state"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification condition: The original intent explicitly checks for 'aria-hidden' being 'false', while the rewritten version only vaguely mentions 'visibility state' without specifying the attribute or expected value.; Missing execution order: The original intent specifies locating the modal and retrieving the attribute before clicking the button (pre-check or setup), whereas the rewritten version groups interactions without preserving this specific sequence.; Over-generalized goal: The specific goal of verifying the 'aria-hidden' attribute is lost in the broad description of 'visibility state', which could imply checking CSS properties or other attributes instead.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"modal dialog element\", \"launch button\"],\n  \"goals\": [\"Verify the modal's visibility state updates correctly after interaction\"],\n  \"activities\": [\"Navigate to the application\", \"Interact with the launch button\", \"Confirm the modal's visibility state\"]\n}",
+          "input_tokens": 302,
+          "output_tokens": 62,
+          "seconds": 6.756,
+          "wall_seconds": 6.762
+        },
+        {
+          "response": "{\"preserved\": false, \"issues\": [\"Missing specific verification condition: The original intent explicitly checks for 'aria-hidden' being 'false', while the rewritten version only vaguely mentions 'visibility state' without specifying the attribute or expected value.\", \"Missing execution order: The original intent specifies locating the modal and retrieving the attribute before clicking the button (pre-check or setup), whereas the rewritten version groups interactions without preserving this specific sequence.\", \"Over-generalized goal: The specific goal of verifying the 'aria-hidden' attribute is lost in the broad description of 'visibility state', which could imply checking CSS properties or other attributes instead.\"] }",
+          "input_tokens": 372,
+          "output_tokens": 127,
+          "seconds": 13.215,
+          "wall_seconds": 13.222
+        }
+      ]
+    }
+  ]
+}

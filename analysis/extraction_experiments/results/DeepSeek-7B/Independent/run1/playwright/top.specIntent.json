@@ -1,0 +1,162 @@
+{
+  "test_case_id": "tc_top.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/top.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:05:14.984743+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "objects": [
+        "SPARQList",
+        "Login"
+      ],
+      "goals": [
+        "Verify navigation to the SPARQList page"
+      ],
+      "activities": [
+        "Goto /",
+        "Expect navigation to contain SPARQList",
+        "Expect navigation to contain Login"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"SPARQList\", \"Login\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"Verify navigation to the SPARQList page\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Goto /\", \"Expect navigation to contain SPARQList\", \"Expect navigation to contain Login\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 402,
+          "output_tokens": 17,
+          "seconds": 0.443,
+          "wall_seconds": 0.447
+        },
+        {
+          "input_tokens": 364,
+          "output_tokens": 20,
+          "seconds": 0.512,
+          "wall_seconds": 0.515
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 30,
+          "seconds": 0.762,
+          "wall_seconds": 0.765
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "objects": [
+        "Login"
+      ],
+      "goals": [
+        "navigate to login"
+      ],
+      "activities": [
+        "Navigate to '/', click 'Login', verify URL '/-login'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Login\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"navigate to login\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\n  \"activities\": [\"Navigate to '/', click 'Login', verify URL '/-login'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 11,
+          "seconds": 0.286,
+          "wall_seconds": 0.29
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 13,
+          "seconds": 0.336,
+          "wall_seconds": 0.339
+        },
+        {
+          "input_tokens": 336,
+          "output_tokens": 29,
+          "seconds": 0.736,
+          "wall_seconds": 0.739
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "objects": [
+        "system",
+        "page",
+        "page.locator",
+        "page.goto",
+        "page.fill",
+        "items",
+        "items.count",
+        "items.first",
+        "items.first().getAttribute",
+        "items.toHaveCount",
+        "items.first().toHaveAttribute"
+      ],
+      "goals": [
+        "Verifying the search functionality and ensuring that the search results contain the specified item"
+      ],
+      "activities": [
+        "Navigate to /",
+        "Count items in the list",
+        "Expect the first item to be visible",
+        "Get the first item's href",
+        "Set the search text to the first item's id",
+        "Expect the list to have only one item",
+        "Expect the first item's href to include the search text and the item id"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"system\",\n\"page\",\n\"page.locator\",\n\"page.goto\",\n\"page.fill\",\n\"items\",\n\"items.count\",\n\"items.first\",\n\"items.first().getAttribute\",\n\"items.toHaveCount\",\n\"items.first().toHaveAttribute\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifying the search functionality and ensuring that the search results contain the specified item\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Navigate to /\",\n\"Count items in the list\",\n\"Expect the first item to be visible\",\n\"Get the first item's href\",\n\"Set the search text to the first item's id\",\n\"Expect the list to have only one item\",\n\"Expect the first item's href to include the search text and the item id\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 528,
+          "output_tokens": 77,
+          "seconds": 1.951,
+          "wall_seconds": 1.955
+        },
+        {
+          "input_tokens": 490,
+          "output_tokens": 25,
+          "seconds": 0.644,
+          "wall_seconds": 0.647
+        },
+        {
+          "input_tokens": 481,
+          "output_tokens": 89,
+          "seconds": 2.246,
+          "wall_seconds": 2.25
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

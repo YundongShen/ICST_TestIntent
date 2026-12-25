@@ -1,0 +1,169 @@
+{
+  "test_case_id": "tc_umd.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/umd.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:41:15.977355+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "objects": [
+        "document title",
+        "window.globus",
+        "window.globus.logger",
+        "window.globus.authorization",
+        "window.globus.auth",
+        "window.globus.transfer",
+        "window.globus.search",
+        "window.globus.flows",
+        "window.globus.gcs",
+        "window.globus.timers",
+        "window.globus.compute",
+        "window.globus.webapp"
+      ],
+      "goals": [
+        "Verify that the page loaded from the 'umd' path has the title '@globus/sdk'.",
+        "Verify that the `window.globus` object is defined after navigating to 'umd'.",
+        "Verify that `window.globus.logger` is defined.",
+        "Verify that `window.globus.authorization` is defined.",
+        "Verify that `window.globus.auth` is defined.",
+        "Verify that `window.globus.transfer` is defined.",
+        "Verify that `window.globus.search` is defined.",
+        "Verify that `window.globus.flows` is defined.",
+        "Verify that `window.globus.gcs` is defined.",
+        "Verify that `window.globus.timers` is defined.",
+        "Verify that `window.globus.compute` is defined.",
+        "Verify that `window.globus.webapp` is defined."
+      ],
+      "activities": [
+        "Navigate the page to the 'umd' URL.",
+        "Assert that the page title is '@globus/sdk'.",
+        "Assert that `window.globus.logger` is defined.",
+        "Assert that `window.globus.authorization` is defined.",
+        "Assert that `window.globus` is defined.",
+        "Assert that `window.globus.auth` is defined.",
+        "Assert that `window.globus.transfer` is defined.",
+        "Assert that `window.globus.search` is defined.",
+        "Assert that `window.globus.flows` is defined.",
+        "Assert that `window.globus.gcs` is defined.",
+        "Assert that `window.globus.timers` is defined.",
+        "Assert that `window.globus.compute` is defined.",
+        "Assert that `window.globus.webapp` is defined."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"document title\", \"window.globus\", \"window.globus.logger\", \"window.globus.authorization\", \"window.globus.auth\", \"window.globus.transfer\", \"window.globus.search\", \"window.globus.flows\", \"window.globus.gcs\", \"window.globus.timers\", \"window.globus.compute\", \"window.globus.webapp\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the page loaded from the 'umd' path has the title '@globus/sdk'.\", \"Verify that the `window.globus` object is defined after navigating to 'umd'.\", \"Verify that `window.globus.logger` is defined.\", \"Verify that `window.globus.authorization` is defined.\", \"Verify that `window.globus.auth` is defined.\", \"Verify that `window.globus.transfer` is defined.\", \"Verify that `window.globus.search` is defined.\", \"Verify that `window.globus.flows` is defined.\", \"Verify that `window.globus.gcs` is defined.\", \"Verify that `window.globus.timers` is defined.\", \"Verify that `window.globus.compute` is defined.\", \"Verify that `window.globus.webapp` is defined.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate the page to the 'umd' URL.\", \"Assert that the page title is '@globus/sdk'.\", \"Assert that `window.globus.logger` is defined.\", \"Assert that `window.globus.authorization` is defined.\", \"Assert that `window.globus` is defined.\", \"Assert that `window.globus.auth` is defined.\", \"Assert that `window.globus.transfer` is defined.\", \"Assert that `window.globus.search` is defined.\", \"Assert that `window.globus.flows` is defined.\", \"Assert that `window.globus.gcs` is defined.\", \"Assert that `window.globus.timers` is defined.\", \"Assert that `window.globus.compute` is defined.\", \"Assert that `window.globus.webapp` is defined.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 587,
+          "output_tokens": 94,
+          "thinking_tokens": 2181,
+          "seconds": 10.087,
+          "attempts": 1,
+          "wall_seconds": 15.087
+        },
+        {
+          "input_tokens": 549,
+          "output_tokens": 187,
+          "thinking_tokens": 2146,
+          "seconds": 9.848,
+          "attempts": 1,
+          "wall_seconds": 14.848
+        },
+        {
+          "input_tokens": 541,
+          "output_tokens": 182,
+          "thinking_tokens": 1192,
+          "seconds": 6.181,
+          "attempts": 1,
+          "wall_seconds": 11.181
+        }
+      ]
+    },
+    {
+      "test_case": "umd.spec_2",
+      "objects": [
+        "Application route 'umd-authorization'",
+        "Web page title",
+        "Button element with role 'button'",
+        "Text content of button element 'Sign In'",
+        "Current page URL",
+        "URL fragment 'response_type=code'",
+        "URL fragment 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'",
+        "URL fragment 'scope=openid+profile+email+offline_access'",
+        "URL fragment '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'"
+      ],
+      "goals": [
+        "Verify that the page at 'umd-authorization' loads with the title '@globus/sdk'.",
+        "Verify that a 'Sign In' button is present on the 'umd-authorization' page.",
+        "Verify that clicking the 'Sign In' button initiates a redirect to the Globus Auth login page.",
+        "Verify that the initiated OAuth flow redirect URL contains the 'response_type=code' parameter.",
+        "Verify that the initiated OAuth flow redirect URL contains the 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7' parameter.",
+        "Verify that the initiated OAuth flow redirect URL contains the 'scope=openid+profile+email+offline_access' parameter.",
+        "Verify that the initiated OAuth flow redirect URL contains the encoded 'redirect_uri=example://redirect' parameter."
+      ],
+      "activities": [
+        "Navigate the page to 'umd-authorization'.",
+        "Verify the page title is '@globus/sdk'.",
+        "Verify a button element with the text 'Sign In' exists.",
+        "Click the button element with the text 'Sign In'.",
+        "Wait for the page to navigate to a URL matching the pattern 'https://auth.globus.org/p/login?.*'.",
+        "Record the current page URL.",
+        "Verify the URL contains 'response_type=code'.",
+        "Verify the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'.",
+        "Verify the URL contains 'scope=openid+profile+email+offline_access'.",
+        "Verify the URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Application route 'umd-authorization'\", \"Web page title\", \"Button element with role 'button'\", \"Text content of button element 'Sign In'\", \"Current page URL\", \"URL fragment 'response_type=code'\", \"URL fragment 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'\", \"URL fragment 'scope=openid+profile+email+offline_access'\", \"URL fragment '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the page at 'umd-authorization' loads with the title '@globus/sdk'.\", \"Verify that a 'Sign In' button is present on the 'umd-authorization' page.\", \"Verify that clicking the 'Sign In' button initiates a redirect to the Globus Auth login page.\", \"Verify that the initiated OAuth flow redirect URL contains the 'response_type=code' parameter.\", \"Verify that the initiated OAuth flow redirect URL contains the 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7' parameter.\", \"Verify that the initiated OAuth flow redirect URL contains the 'scope=openid+profile+email+offline_access' parameter.\", \"Verify that the initiated OAuth flow redirect URL contains the encoded 'redirect_uri=example://redirect' parameter.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Navigate the page to 'umd-authorization'.\", \"Verify the page title is '@globus/sdk'.\", \"Verify a button element with the text 'Sign In' exists.\", \"Click the button element with the text 'Sign In'.\", \"Wait for the page to navigate to a URL matching the pattern 'https://auth.globus.org/p/login?.*'.\", \"Record the current page URL.\", \"Verify the URL contains 'response_type=code'.\", \"Verify the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'.\", \"Verify the URL contains 'scope=openid+profile+email+offline_access'.\", \"Verify the URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 548,
+          "output_tokens": 142,
+          "thinking_tokens": 3682,
+          "seconds": 16.285,
+          "attempts": 1,
+          "wall_seconds": 21.285
+        },
+        {
+          "input_tokens": 510,
+          "output_tokens": 189,
+          "thinking_tokens": 1137,
+          "seconds": 6.905,
+          "attempts": 1,
+          "wall_seconds": 11.905
+        },
+        {
+          "input_tokens": 502,
+          "output_tokens": 210,
+          "thinking_tokens": 1560,
+          "seconds": 7.977,
+          "attempts": 1,
+          "wall_seconds": 12.977
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,87 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "intent": {
+        "objects": [
+          "Concurrency.newDaemonThread"
+        ],
+        "goals": [
+          "Verify that Concurrency.newDaemonThread returns a thread where isDaemon() is true."
+        ],
+        "activities": [
+          "Invoke Concurrency.newDaemonThread with a thread name and a mock Runnable.",
+          "Assert that the returned thread's isDaemon() method returns true."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 406,
+          "output_tokens": 17,
+          "seconds": 2.179,
+          "wall_seconds": 2.185
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.508,
+          "wall_seconds": 1.514
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "intent": {
+        "objects": [
+          "Concurrency.newThread"
+        ],
+        "goals": [
+          "Verify that Concurrency.newThread creates a thread with a name matching the provided format string"
+        ],
+        "activities": [
+          "Invoke Concurrency.newThread with the format string \"test-%d\" and mockRunnable",
+          "Assert that the name of the created thread equals \"test-0\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 415,
+          "output_tokens": 17,
+          "seconds": 2.174,
+          "wall_seconds": 2.18
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 186,
+          "output_tokens": 11,
+          "seconds": 1.507,
+          "wall_seconds": 1.512
+        }
+      ]
+    }
+  ]
+}

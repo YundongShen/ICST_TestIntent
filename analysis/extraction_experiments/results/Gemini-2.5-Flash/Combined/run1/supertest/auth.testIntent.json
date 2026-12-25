@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_auth.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/auth.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:01:19.003212+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "objects": [
+        "app",
+        "/api/auth/register endpoint"
+      ],
+      "goals": [
+        "Verify that the /api/auth/register endpoint successfully registers a new user.",
+        "Verify that the /api/auth/register endpoint responds with a 201 status code upon successful registration.",
+        "Verify that the /api/auth/register endpoint's response body contains an authentication token."
+      ],
+      "activities": [
+        "Connect to the MongoDB database using the provided URI.",
+        "Send a POST request to the application's /api/auth/register endpoint with user registration data (username: 'testuser', email: 'test@example.com', password: 'password123').",
+        "Assert that the response status code is 201.",
+        "Assert that the response body contains a property named 'token'.",
+        "Close the MongoDB database connection."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"/api/auth/register endpoint\"], \"goals\": [\"Verify that the /api/auth/register endpoint successfully registers a new user.\", \"Verify that the /api/auth/register endpoint responds with a 201 status code upon successful registration.\", \"Verify that the /api/auth/register endpoint's response body contains an authentication token.\"], \"activities\": [\"Connect to the MongoDB database using the provided URI.\", \"Send a POST request to the application's /api/auth/register endpoint with user registration data (username: 'testuser', email: 'test@example.com', password: 'password123').\", \"Assert that the response status code is 201.\", \"Assert that the response body contains a property named 'token'.\", \"Close the MongoDB database connection.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 802,
+          "output_tokens": 173,
+          "thinking_tokens": 2393,
+          "seconds": 11.749,
+          "attempts": 1,
+          "wall_seconds": 16.749
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

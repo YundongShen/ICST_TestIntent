@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:02:04.711956+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "objects": [
+        "http",
+        "res1",
+        "res2",
+        "check"
+      ],
+      "goals": [
+        "Website performance verification",
+        "Response status and response time check"
+      ],
+      "activities": [
+        "Test the home page endpoint",
+        "Test the Api endpoint",
+        "Sleep 1 second before the next iteration"
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact and the definitions and rules, the following JSON object can be returned:\n\n```json\n{\n  \"objects\": [\n    \"http\",\n    \"res1\",\n    \"res2\",\n    \"check\"\n  ]\n}\n```\n\nExplanation:\n\n* `http`: This is a system method that prepares state for later assessed invocations of other system methods. It is part of the system under test and is subject to assessment.\n* `res1`: This is an invocation of the `http` method that is ultimately assessed. It is a Test Object.\n* `res2`: This is another invocation of the `http` method that is ultimately assessed. It is a Test Object.\n* `check`: This is an assertion API that is assessed. It is a Test Object.\n\nAll of these entities are part of the system under test and are subject to assessment, so they are included in the output array of Test Objects."
+        },
+        {
+          "response": "Based on the provided test artifact, the test appears to be verifying the performance of a website with multiple endpoints (home page and API endpoint). The test involves ramping up to 10 users over 30 seconds, staying at 10 users for 1 minute, and then ramping down to 0 users over 10 seconds. It also checks the response status and response time for each endpoint.\n\nThe test goals can be identified as:\n\n1. Verify the performance of the website with multiple endpoints (home page and API endpoint) under different user loads (ramping up, staying at 10 users, and ramping down).\n2. Check the response status and response time for each endpoint.\n\nTherefore, the supported verification purposes are:\n\n{\"goals\": [\"Website performance verification\", \"Response status and response time check\"]}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are as follows:\n\n{\"activities\": [\"Test the home page endpoint\", \"Test the Api endpoint\", \"Sleep 1 second before the next iteration\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 810,
+          "output_tokens": 209,
+          "seconds": 5.292,
+          "wall_seconds": 5.298
+        },
+        {
+          "input_tokens": 772,
+          "output_tokens": 179,
+          "seconds": 4.542,
+          "wall_seconds": 4.547
+        },
+        {
+          "input_tokens": 763,
+          "output_tokens": 45,
+          "seconds": 1.165,
+          "wall_seconds": 1.17
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

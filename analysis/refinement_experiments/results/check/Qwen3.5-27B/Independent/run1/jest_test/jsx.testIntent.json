@@ -1,0 +1,94 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/jsx.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "intent": {
+        "objects": [
+          "create",
+          "addonJsx",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that the nano object has a jsx property defined as a function"
+        ],
+        "activities": [
+          "Create nano instance with rule, cache, and jsx addons",
+          "Verify that nano.jsx is a function"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 341,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.548
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 176,
+          "output_tokens": 11,
+          "seconds": 1.489,
+          "wall_seconds": 1.494
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "intent": {
+        "objects": [
+          "create",
+          "addonRule",
+          "addonCache",
+          "addonJsx",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that the jsx method returns a function when invoked with a tag name and properties object"
+        ],
+        "activities": [
+          "Initialize nano instance with addons",
+          "Invoke jsx method with button tag and style object",
+          "Assert returned component is a function"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 374,
+          "output_tokens": 17,
+          "seconds": 2.145,
+          "wall_seconds": 2.151
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 192,
+          "output_tokens": 11,
+          "seconds": 1.496,
+          "wall_seconds": 1.501
+        }
+      ]
+    }
+  ]
+}

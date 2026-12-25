@@ -1,0 +1,89 @@
+{
+  "test_case_id": "tc_SampleSmokeTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:59.225801+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "objects": [
+        "uk.gov.hmcts.reform.controllers",
+        "uk.gov.hmcts.reform.controllers.SampleSmokeTest",
+        "io.restassured",
+        "org.junit.jupiter.api",
+        "org.junit.jupiter.api.extension.ExtendWith",
+        "org.springframework.boot.test.context.SpringBootTest",
+        "org.springframework.test.context.TestPropertySource",
+        "uk.gov.hmcts.reform.controllers.SampleSmokeTest",
+        "RestAssured",
+        "ContentType",
+        "org.junit.jupiter.api.Assertions",
+        "org.junit.jupiter.api.BeforeEach",
+        "org.junit.jupiter.api.Test",
+        "org.junit.jupiter.api.extension.ExtendWith",
+        "org.springframework.boot.test.context.SpringBootTest",
+        "org.springframework.test.context.TestPropertySource",
+        "io.restassured.http",
+        "org.springframework.beans.factory.annotation.Value",
+        "http",
+        "localhost",
+        "8080",
+        "application/json"
+      ],
+      "goals": [
+        "Verify the status code is 200",
+        "Verify the response body starts with 'Welcome'"
+      ],
+      "activities": [
+        "Set up the test environment with the specified test URL",
+        "Set up RestAssured with the base URI and relaxed HTTPS validation",
+        "Define the test URL as a property with a default value of http://localhost:8080",
+        "Extract the CONTENT_TYPE_VALUE as a constant with the value 'application/json'",
+        "Configure RestAssured to use the CONTENT_TYPE_VALUE",
+        "Set up the test environment with the specified test URL",
+        "Define the smokeTest method in the SampleSmokeTest class",
+        "Set up the response object with the given parameters",
+        "Check the status code of the response",
+        "Check if the response string starts with the string 'Welcome'",
+        "Extract the supported Test Activities as an array of strings"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"uk.gov.hmcts.reform.controllers\",\n\"uk.gov.hmcts.reform.controllers.SampleSmokeTest\",\n\"io.restassured\",\n\"org.junit.jupiter.api\",\n\"org.junit.jupiter.api.extension.ExtendWith\",\n\"org.springframework.boot.test.context.SpringBootTest\",\n\"org.springframework.test.context.TestPropertySource\",\n\"uk.gov.hmcts.reform.controllers.SampleSmokeTest\",\n\"RestAssured\",\n\"ContentType\",\n\"org.junit.jupiter.api.Assertions\",\n\"org.junit.jupiter.api.BeforeEach\",\n\"org.junit.jupiter.api.Test\",\n\"org.junit.jupiter.api.extension.ExtendWith\",\n\"org.springframework.boot.test.context.SpringBootTest\",\n\"org.springframework.test.context.TestPropertySource\",\n\"io.restassured.http\",\n\"org.springframework.beans.factory.annotation.Value\",\n\"http\",\n\"localhost\",\n\"8080\",\n\"application/json\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the status code is 200\",\n\"Verify the response body starts with 'Welcome'\"\n]\n}"
+        },
+        {
+          "response": "{\n    \"activities\": [\n        \"Set up the test environment with the specified test URL\",\n        \"Set up RestAssured with the base URI and relaxed HTTPS validation\",\n        \"Define the test URL as a property with a default value of http://localhost:8080\",\n        \"Extract the CONTENT_TYPE_VALUE as a constant with the value 'application/json'\",\n        \"Configure RestAssured to use the CONTENT_TYPE_VALUE\",\n        \"Set up the test environment with the specified test URL\",\n        \"Define the smokeTest method in the SampleSmokeTest class\",\n        \"Set up the response object with the given parameters\",\n        \"Check the status code of the response\",\n        \"Check if the response string starts with the string 'Welcome'\",\n        \"Extract the supported Test Activities as an array of strings\"\n    ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 721,
+          "output_tokens": 264,
+          "seconds": 6.636,
+          "wall_seconds": 6.641
+        },
+        {
+          "input_tokens": 683,
+          "output_tokens": 34,
+          "seconds": 0.885,
+          "wall_seconds": 0.89
+        },
+        {
+          "input_tokens": 674,
+          "output_tokens": 188,
+          "seconds": 4.753,
+          "wall_seconds": 4.758
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

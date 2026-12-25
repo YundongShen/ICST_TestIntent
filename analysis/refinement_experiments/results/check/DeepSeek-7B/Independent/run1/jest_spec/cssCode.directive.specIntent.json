@@ -1,0 +1,60 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "intent": {
+        "objects": [
+          "directive: cssCode",
+          "angular.element",
+          "angular.module",
+          "cssCode",
+          "directive",
+          "element",
+          "compile",
+          "scope",
+          "text"
+        ],
+        "goals": [
+          "Verify that the CSS Code directive is correctly linked to the HTML file",
+          "Verify that the text 'this is the cssCode directive' is displayed in the element when the directive is correctly linked"
+        ],
+        "activities": [
+          "load the directive's module and view",
+          "inject $rootScope",
+          "compile element",
+          "apply scope",
+          "check element text"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 382,
+          "output_tokens": 17,
+          "seconds": 2.154,
+          "wall_seconds": 2.16
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 227,
+          "output_tokens": 11,
+          "seconds": 1.529,
+          "wall_seconds": 1.534
+        }
+      ]
+    }
+  ]
+}

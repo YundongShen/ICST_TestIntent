@@ -1,0 +1,124 @@
+{
+  "test_case_id": "tc_send_message.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/send_message.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:09:38.659141+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "objects": [
+        "app",
+        "POST /send-message"
+      ],
+      "goals": [
+        "Verify that a POST request to `/send-message` with a body `{name: 'john'}` results in an HTTP 400 status code and a JSON `Content-Type` header."
+      ],
+      "activities": [
+        "Prepare to send an HTTP request to the application.",
+        "Trigger a POST request to the '/send-message' endpoint.",
+        "Include a JSON payload {\"name\": \"john\"} in the request body.",
+        "Set the 'Accept' header to 'application/json'.",
+        "Inspect the response to verify its 'Content-Type' header is 'json'.",
+        "Inspect the response to verify its status code is '400'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"POST /send-message\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a POST request to `/send-message` with a body `{name: 'john'}` results in an HTTP 400 status code and a JSON `Content-Type` header.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Prepare to send an HTTP request to the application.\", \"Trigger a POST request to the '/send-message' endpoint.\", \"Include a JSON payload {\\\"name\\\": \\\"john\\\"} in the request body.\", \"Set the 'Accept' header to 'application/json'.\", \"Inspect the response to verify its 'Content-Type' header is 'json'.\", \"Inspect the response to verify its status code is '400'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 400,
+          "output_tokens": 13,
+          "thinking_tokens": 1376,
+          "seconds": 8.734,
+          "attempts": 1,
+          "wall_seconds": 13.734
+        },
+        {
+          "input_tokens": 362,
+          "output_tokens": 46,
+          "thinking_tokens": 1020,
+          "seconds": 7.038,
+          "attempts": 1,
+          "wall_seconds": 12.038
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 94,
+          "thinking_tokens": 652,
+          "seconds": 5.024,
+          "attempts": 1,
+          "wall_seconds": 10.024
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "objects": [
+        "app",
+        "/send-message"
+      ],
+      "goals": [
+        "Verify that the POST /send-message endpoint responds with a 200 OK status and a JSON content type when a valid message payload is sent."
+      ],
+      "activities": [
+        "Initialize an HTTP request builder for the application.",
+        "Send a POST request to the '/send-message' endpoint.",
+        "Send a JSON payload containing sender 'testing', a specific registration ID, and data with topic 'com.whatever.test', mydata '12341234', and an 'aps' alert 'hello'.",
+        "Set the 'Accept' header to 'application/json'.",
+        "Assert that the response 'Content-Type' header is JSON.",
+        "Assert that the response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"/send-message\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the POST /send-message endpoint responds with a 200 OK status and a JSON content type when a valid message payload is sent.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize an HTTP request builder for the application.\", \"Send a POST request to the '/send-message' endpoint.\", \"Send a JSON payload containing sender 'testing', a specific registration ID, and data with topic 'com.whatever.test', mydata '12341234', and an 'aps' alert 'hello'.\", \"Set the 'Accept' header to 'application/json'.\", \"Assert that the response 'Content-Type' header is JSON.\", \"Assert that the response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 505,
+          "output_tokens": 11,
+          "thinking_tokens": 1300,
+          "seconds": 7.991,
+          "attempts": 1,
+          "wall_seconds": 12.991
+        },
+        {
+          "input_tokens": 467,
+          "output_tokens": 36,
+          "thinking_tokens": 672,
+          "seconds": 4.735,
+          "attempts": 1,
+          "wall_seconds": 9.735
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 117,
+          "thinking_tokens": 682,
+          "seconds": 4.604,
+          "attempts": 1,
+          "wall_seconds": 9.604
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

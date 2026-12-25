@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_GraphTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/GraphTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:22:51.919963+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "objects": [
+        "Graph.NumberOfIslands",
+        "NumberOfIslands.numIslands"
+      ],
+      "goals": [
+        "Verify that the numIslands method of Graph.NumberOfIslands correctly calculates and returns the number of islands for a given 2D grid."
+      ],
+      "activities": [
+        "Initialize a 2D character array grid with '1's and '0's and set the expected answer to 3",
+        "Instantiate the NumberOfIslands inner class using the mocked Graph object",
+        "Call numIslands on the NumberOfIslands instance with the grid as input",
+        "Assert that the returned result equals the expected answer of 3"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Graph.NumberOfIslands\", \"NumberOfIslands.numIslands\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the numIslands method of Graph.NumberOfIslands correctly calculates and returns the number of islands for a given 2D grid.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a 2D character array grid with '1's and '0's and set the expected answer to 3\",\n    \"Instantiate the NumberOfIslands inner class using the mocked Graph object\",\n    \"Call numIslands on the NumberOfIslands instance with the grid as input\",\n    \"Assert that the returned result equals the expected answer of 3\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 19,
+          "thinking_tokens": 520,
+          "seconds": 6.758,
+          "attempts": 1,
+          "wall_seconds": 11.758
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 44,
+          "thinking_tokens": 392,
+          "seconds": 6.189,
+          "attempts": 1,
+          "wall_seconds": 11.189
+        },
+        {
+          "input_tokens": 483,
+          "output_tokens": 96,
+          "thinking_tokens": 973,
+          "seconds": 12.329,
+          "attempts": 1,
+          "wall_seconds": 17.329
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

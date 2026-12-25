@@ -1,0 +1,62 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "intent": {
+        "objects": [
+          "{{ operation }}Handler",
+          "{{ operation }}Handler.handleRequest"
+        ],
+        "goals": [
+          "Verify {{ operation }}Handler.handleRequest returns a non-null ProgressEvent with status OperationStatus.SUCCESS",
+          "Verify {{ operation }}Handler.handleRequest returns a ProgressEvent where the resource model equals the request's desired resource state",
+          "Verify {{ operation }}Handler.handleRequest returns a ProgressEvent with null callback context, zero callback delay seconds, null resource models, null message, and null error code"
+        ],
+        "activities": [
+          "Mock AmazonWebServicesClientProxy and Logger",
+          "Instantiate {{ operation }}Handler",
+          "Build {{ pojo_name }} model",
+          "Build ResourceHandlerRequest with desired resource state",
+          "Invoke handleRequest with proxy, request, null context, and logger",
+          "Verify response is not null",
+          "Verify response status equals OperationStatus.SUCCESS",
+          "Verify response callback context is null",
+          "Verify response callback delay seconds equals 0",
+          "Verify response resource model equals request desired resource state",
+          "Verify response resource models is null",
+          "Verify response message is null",
+          "Verify response error code is null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 755,
+          "output_tokens": 17,
+          "seconds": 2.2,
+          "wall_seconds": 2.208
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 337,
+          "output_tokens": 11,
+          "seconds": 1.517,
+          "wall_seconds": 1.528
+        }
+      ]
+    }
+  ]
+}

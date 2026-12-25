@@ -1,0 +1,170 @@
+{
+  "test_case_id": "tc_A.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/A.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:00:11.011896+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "objects": [
+        "A"
+      ],
+      "goals": [
+        "Verify that component 'A' renders the text 'Link' as HTML content."
+      ],
+      "activities": [
+        "Render component 'A' with `data-testid` attribute set to 'a.link' and text content 'Link'.",
+        "Verify that the rendered component 'A' identified by `data-testid='a.link'` contains the HTML content 'Link'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that component 'A' renders the text 'Link' as HTML content.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Render component 'A' with `data-testid` attribute set to 'a.link' and text content 'Link'.\", \"Verify that the rendered component 'A' identified by `data-testid='a.link'` contains the HTML content 'Link'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 380,
+          "output_tokens": 6,
+          "thinking_tokens": 579,
+          "seconds": 4.417,
+          "attempts": 1,
+          "wall_seconds": 9.417
+        },
+        {
+          "input_tokens": 353,
+          "output_tokens": 21,
+          "thinking_tokens": 721,
+          "seconds": 5.241,
+          "attempts": 1,
+          "wall_seconds": 10.241
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 58,
+          "thinking_tokens": 452,
+          "seconds": 4.147,
+          "attempts": 1,
+          "wall_seconds": 9.147
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "objects": [
+        "A"
+      ],
+      "goals": [
+        "Verifies that the A component issues a 'missing href' warning when rendered without an href prop."
+      ],
+      "activities": [
+        "Configure console.warn to be a mock function that asserts its received argument is 'missing href'.",
+        "Render the A component with 'click link' as children and no href prop."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that the A component issues a 'missing href' warning when rendered without an href prop.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Configure console.warn to be a mock function that asserts its received argument is 'missing href'.\", \"Render the A component with 'click link' as children and no href prop.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 398,
+          "output_tokens": 6,
+          "thinking_tokens": 1217,
+          "seconds": 7.473,
+          "attempts": 1,
+          "wall_seconds": 12.473
+        },
+        {
+          "input_tokens": 371,
+          "output_tokens": 25,
+          "thinking_tokens": 541,
+          "seconds": 4.181,
+          "attempts": 1,
+          "wall_seconds": 9.181
+        },
+        {
+          "input_tokens": 392,
+          "output_tokens": 47,
+          "thinking_tokens": 1276,
+          "seconds": 6.979,
+          "attempts": 1,
+          "wall_seconds": 11.979
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_3",
+      "objects": [
+        "A.onClick"
+      ],
+      "goals": [
+        "Verify that the `onClick` handler is executed when the `A` component is clicked."
+      ],
+      "activities": [
+        "Initialize a variable `io` to `0`.",
+        "Define an `onClick` handler that sets `io` to `1` and asserts `io` is truthy.",
+        "Render the `A` component with `data-testid='a.clickme'` and the defined `onClick` handler.",
+        "Locate the `A` component by `data-testid='a.clickme'`.",
+        "Simulate a user click on the located `A` component.",
+        "Execute the `onClick` handler of the `A` component.",
+        "Set the `io` variable to `1` within the `onClick` handler.",
+        "Assert that the `io` variable is truthy within the `onClick` handler."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A.onClick\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `onClick` handler is executed when the `A` component is clicked.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a variable `io` to `0`.\", \"Define an `onClick` handler that sets `io` to `1` and asserts `io` is truthy.\", \"Render the `A` component with `data-testid='a.clickme'` and the defined `onClick` handler.\", \"Locate the `A` component by `data-testid='a.clickme'`.\", \"Simulate a user click on the located `A` component.\", \"Execute the `onClick` handler of the `A` component.\", \"Set the `io` variable to `1` within the `onClick` handler.\", \"Assert that the `io` variable is truthy within the `onClick` handler.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 436,
+          "output_tokens": 8,
+          "thinking_tokens": 2423,
+          "seconds": 12.947,
+          "attempts": 1,
+          "wall_seconds": 17.947
+        },
+        {
+          "input_tokens": 411,
+          "output_tokens": 23,
+          "thinking_tokens": 741,
+          "seconds": 4.956,
+          "attempts": 1,
+          "wall_seconds": 9.956
+        },
+        {
+          "input_tokens": 430,
+          "output_tokens": 151,
+          "thinking_tokens": 1239,
+          "seconds": 6.318,
+          "attempts": 1,
+          "wall_seconds": 11.318
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

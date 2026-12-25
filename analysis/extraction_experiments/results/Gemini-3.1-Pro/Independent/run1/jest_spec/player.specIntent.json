@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_player.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/player.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:51:27.789998+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "objects": [
+        "player.bet_request"
+      ],
+      "goals": [
+        "Verify that player.bet_request sends a response message of \"0\" when provided with a given state"
+      ],
+      "activities": [
+        "Create a response mock object that captures the message passed to its send method",
+        "Call player.bet_request with the state and the response mock",
+        "Assert that the captured response message is equal to '0'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"player.bet_request\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that player.bet_request sends a response message of \\\"0\\\" when provided with a given state\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Create a response mock object that captures the message passed to its send method\",\n    \"Call player.bet_request with the state and the response mock\",\n    \"Assert that the captured response message is equal to '0'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 436,
+          "output_tokens": 10,
+          "thinking_tokens": 351,
+          "seconds": 5.335,
+          "attempts": 1,
+          "wall_seconds": 10.335
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 37,
+          "thinking_tokens": 376,
+          "seconds": 6.26,
+          "attempts": 1,
+          "wall_seconds": 11.26
+        },
+        {
+          "input_tokens": 390,
+          "output_tokens": 62,
+          "thinking_tokens": 748,
+          "seconds": 29.841,
+          "attempts": 1,
+          "wall_seconds": 34.841
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

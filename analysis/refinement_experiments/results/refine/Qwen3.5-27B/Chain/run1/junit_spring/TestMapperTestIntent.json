@@ -1,0 +1,47 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "initial_intent": {
+        "objects": [
+          "TestMapper"
+        ],
+        "goals": [
+          "Verify that TestMapper.version() returns the string 5.7.21"
+        ],
+        "activities": [
+          "Invoke the version method on the TestMapper instance",
+          "Assert the returned version string equals 5.7.21"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "TestMapper"
+        ],
+        "goals": [
+          "Verify that TestMapper.version() returns the string 5.7.21"
+        ],
+        "activities": [
+          "Invoke the version method on the TestMapper instance",
+          "Assert the returned version string equals 5.7.21"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

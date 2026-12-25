@@ -1,0 +1,112 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_spec/server.spec_1.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "intent": {
+        "objects": [
+          "server"
+        ],
+        "goals": [
+          "Verify that the server returns a 200 status code for a GET request to the index route"
+        ],
+        "activities": [
+          "Send a GET request to the root path '/' on the server",
+          "Assert that the response status equals 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.504,
+          "wall_seconds": 1.509
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 178,
+          "output_tokens": 11,
+          "seconds": 1.488,
+          "wall_seconds": 1.493
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that a GET request to the server.js index route returns a response with type text/html"
+        ],
+        "activities": [
+          "Send a GET request to the server instance at the root path",
+          "Assert that the response type property equals text/html"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "intent": {
+        "objects": [
+          "server"
+        ],
+        "goals": [
+          "Verify that the server returns a response text matching 'Hello City' for a GET request to the index route"
+        ],
+        "activities": [
+          "Set expected value to 'Hello City'",
+          "Send GET request to server at '/'",
+          "Assert response text matches expected value"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 270,
+          "output_tokens": 11,
+          "seconds": 1.505,
+          "wall_seconds": 1.517
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 179,
+          "output_tokens": 11,
+          "seconds": 1.472,
+          "wall_seconds": 1.477
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_lyraexport.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/lyraexport.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:59:29.902224+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "objects": [
+        "vgSpec",
+        "<supported description>"
+      ],
+      "goals": [
+        "verify the visibility of the 'Export to lyra' text"
+      ],
+      "activities": [
+        "describe 'Directive: lyraExport'",
+        "load the directive's module",
+        "beforeEach(module('polestar'))",
+        "beforeEach(module('polestar', function($provide) { var mock = {vgSpec: {}}; $provide.value('Spec', mock);}))",
+        "inject(function($rootScope) { scope = $rootScope.$new(); })",
+        "it('should make hidden element visible', inject(function($compile) { element = angular.element('<lyra-export></lyra-export>'); element = $compile(element)(scope); expect(element.text()).to.eql('Export to lyra'); })"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here is the output JSON object with the required fields:\n\n```json\n{\n  \"objects\": [\n    \"vgSpec\",\n    \"<supported description>\"\n  ]\n}\n```\n\nExplanation:\n\n1. The first Test Object identified is \"vgSpec\". This is because it's part of the system under test (polestar) and is being assessed in the test.\n\n2. The second Test Object identified is \"<supported description>\". This is because the test is checking if the element text is \"Export to lyra\", which implies that the directive 'lyraExport' is working as expected.\n\n3. The output JSON object contains two fields: \"objects\" and \"objects[0]\", \"objects[1]\". The first field contains the identified Test Objects, and the second field contains the description for each Test Object."
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the visibility of the 'Export to lyra' text\"]\n}"
+        },
+        {
+          "response": "Here is the output based on the provided definitions and rules:\n\n{\"activities\": [\"describe 'Directive: lyraExport'\", \"load the directive's module\", \"beforeEach(module('polestar'))\", \"beforeEach(module('polestar', function($provide) { var mock = {vgSpec: {}}; $provide.value('Spec', mock);}))\", \"inject(function($rootScope) { scope = $rootScope.$new(); })\", \"it('should make hidden element visible', inject(function($compile) { element = angular.element('<lyra-export></lyra-export>'); element = $compile(element)(scope); expect(element.text()).to.eql('Export to lyra'); })\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 490,
+          "output_tokens": 180,
+          "seconds": 4.484,
+          "wall_seconds": 4.488
+        },
+        {
+          "input_tokens": 452,
+          "output_tokens": 22,
+          "seconds": 0.564,
+          "wall_seconds": 0.568
+        },
+        {
+          "input_tokens": 443,
+          "output_tokens": 156,
+          "seconds": 3.881,
+          "wall_seconds": 3.885
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

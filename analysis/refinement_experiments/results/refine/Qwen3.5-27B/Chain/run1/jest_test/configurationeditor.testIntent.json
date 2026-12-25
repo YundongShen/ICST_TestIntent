@@ -1,0 +1,109 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "initial_intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts exactly one form element"
+        ],
+        "activities": [
+          "Load module 'polestar'",
+          "Mock 'Config' service",
+          "Inject $rootScope and $compile",
+          "Create new scope",
+          "Create element with 'configuration-editor' tag",
+          "Compile element with scope",
+          "Trigger scope digest",
+          "Find 'form' elements in element",
+          "Assert 'form' element count equals 1"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts exactly one form element"
+        ],
+        "activities": [
+          "Load module 'polestar'",
+          "Mock 'Config' service",
+          "Inject $rootScope and $compile",
+          "Create new scope",
+          "Create element with 'configuration-editor' tag",
+          "Compile element with scope",
+          "Trigger scope digest",
+          "Find 'form' elements in element",
+          "Assert 'form' element count equals 1"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "initial_intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches Config to its isolate scope"
+        ],
+        "activities": [
+          "Mock the Config service",
+          "Create a new scope",
+          "Create the configuration-editor element",
+          "Compile the element with the scope",
+          "Trigger the scope digest cycle",
+          "Retrieve the isolate scope from the element",
+          "Assert that Config is defined on the isolate scope"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches Config to its isolate scope"
+        ],
+        "activities": [
+          "Mock the Config service",
+          "Create a new scope",
+          "Create the configuration-editor element",
+          "Compile the element with the scope",
+          "Trigger the scope digest cycle",
+          "Retrieve the isolate scope from the element",
+          "Assert that Config is defined on the isolate scope"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

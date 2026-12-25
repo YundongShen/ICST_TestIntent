@@ -1,0 +1,60 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__2.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "intent": {
+        "objects": [
+          "compose.cli.main.TopLevelCommand",
+          "self.compose.up",
+          "self.compose.down",
+          "self.compose.project",
+          "Web service at http://0.0.0.0:5000/"
+        ],
+        "goals": [
+          "Verify the web service started by `docker-compose` is accessible at `http://0.0.0.0:5000/` and returns 'Hello World! I have been seen 1 times.\\n' on the initial GET request.",
+          "Verify the web service started by `docker-compose` remains accessible at `http://0.0.0.0:5000/` and returns 'Hello World! I have been seen 2 times.\\n' on a subsequent GET request after a 1-second delay."
+        ],
+        "activities": [
+          "Initialize Docker Compose project configuration.",
+          "Start Docker Compose services in detached mode.",
+          "Wait for 1 second.",
+          "Send an HTTP GET request to 'http://0.0.0.0:5000/'.",
+          "Verify the HTTP response text is 'Hello World! I have been seen 1 times.\\n'.",
+          "Wait for 1 second.",
+          "Send an HTTP GET request to 'http://0.0.0.0:5000/'.",
+          "Verify the HTTP response text is 'Hello World! I have been seen 2 times.\\n'.",
+          "Stop and remove Docker Compose services."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 804,
+          "output_tokens": 17,
+          "seconds": 2.306,
+          "wall_seconds": 2.314
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 421,
+          "output_tokens": 15,
+          "seconds": 1.983,
+          "wall_seconds": 1.989
+        }
+      ]
+    }
+  ]
+}

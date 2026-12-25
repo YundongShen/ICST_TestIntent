@@ -1,0 +1,100 @@
+{
+  "test_case_id": "tc_ConcurrencyTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:09.407536+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "objects": [
+        "mockRunnable"
+      ],
+      "goals": [
+        "Test the behavior of the Concurrency.newDaemonThread method"
+      ],
+      "activities": [
+        "Identify and describe each discrete action in the test, preserving their execution order"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mockRunnable\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test the behavior of the Concurrency.newDaemonThread method\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify and describe each discrete action in the test, preserving their execution order\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 561,
+          "output_tokens": 12,
+          "seconds": 0.32,
+          "wall_seconds": 0.324
+        },
+        {
+          "input_tokens": 523,
+          "output_tokens": 26,
+          "seconds": 0.673,
+          "wall_seconds": 0.677
+        },
+        {
+          "input_tokens": 514,
+          "output_tokens": 24,
+          "seconds": 0.621,
+          "wall_seconds": 0.625
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "objects": [
+        "mockRunnable",
+        "Concurrency",
+        "ConcurrencyTest"
+      ],
+      "goals": [
+        "Test the creation of a new thread using a specific name format"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"mockRunnable\",\n\"Concurrency\",\n\"ConcurrencyTest\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test the creation of a new thread using a specific name format\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Identified the following discrete actions in the test artifact:\n- Identify the semantic meaning of the actions in concise natural language\n- Preserve the execution order of the actions\n- Keep the specific operations separate by default\n- Aggregate adjacent operations only when a more general description is explicitly requested\n- Preserve the verification meaning of the operations\n- Output the supported Test Activities as an array of strings\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 566,
+          "output_tokens": 27,
+          "seconds": 0.693,
+          "wall_seconds": 0.697
+        },
+        {
+          "input_tokens": 528,
+          "output_tokens": 26,
+          "seconds": 0.673,
+          "wall_seconds": 0.676
+        },
+        {
+          "input_tokens": 519,
+          "output_tokens": 91,
+          "seconds": 2.305,
+          "wall_seconds": 2.309
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

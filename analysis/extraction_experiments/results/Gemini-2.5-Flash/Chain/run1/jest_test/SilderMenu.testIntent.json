@@ -1,0 +1,267 @@
+{
+  "test_case_id": "tc_SilderMenu.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/SilderMenu.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:48:36.128897+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SilderMenu.test_1",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` returns an array containing the exact matching simple path when the input path is a simple, non-parameterized string that exists in the provided menu list."
+      ],
+      "activities": [
+        "Define a menu list `meun` as `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.",
+        "Call the `getMeunMatcheys` function with the `meun` list and the path `'/dashboard'`.",
+        "Assert that the value returned by `getMeunMatcheys` is `['/dashboard']`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getMeunMatcheys` returns an array containing the exact matching simple path when the input path is a simple, non-parameterized string that exists in the provided menu list.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Define a menu list `meun` as `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.\", \"Call the `getMeunMatcheys` function with the `meun` list and the path `'/dashboard'`.\", \"Assert that the value returned by `getMeunMatcheys` is `['/dashboard']`.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 379,
+          "output_tokens": 11,
+          "thinking_tokens": 363,
+          "seconds": 3.91,
+          "attempts": 1,
+          "wall_seconds": 8.911
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 45,
+          "thinking_tokens": 608,
+          "seconds": 5.37,
+          "attempts": 1,
+          "wall_seconds": 10.37
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 99,
+          "thinking_tokens": 1103,
+          "seconds": 6.562,
+          "attempts": 1,
+          "wall_seconds": 11.562
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_2",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` returns an empty array when the input path `'/dashboardname'` does not match any of the provided menu paths."
+      ],
+      "activities": [
+        "Call `getMeunMatcheys` with the `meun` array and the path `'/dashboardname'`, then assert that the returned value is an empty array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getMeunMatcheys` returns an empty array when the input path `'/dashboardname'` does not match any of the provided menu paths.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getMeunMatcheys` with the `meun` array and the path `'/dashboardname'`, then assert that the returned value is an empty array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 377,
+          "output_tokens": 11,
+          "thinking_tokens": 536,
+          "seconds": 4.671,
+          "attempts": 1,
+          "wall_seconds": 9.672
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 38,
+          "thinking_tokens": 550,
+          "seconds": 5.189,
+          "attempts": 1,
+          "wall_seconds": 10.189
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 40,
+          "thinking_tokens": 436,
+          "seconds": 3.982,
+          "attempts": 1,
+          "wall_seconds": 8.982
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_3",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` returns an array containing the exact matching path `/dashboard/name` when provided with `meun` and `/dashboard/name`."
+      ],
+      "activities": [
+        "Import the `getMeunMatcheys` function.",
+        "Define a constant `meun` array initialized with `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.",
+        "Call `getMeunMatcheys` with the `meun` array and the string `'/dashboard/name'`.",
+        "Verify that the result of the `getMeunMatcheys` call is strictly equal to the array `['/dashboard/name']`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getMeunMatcheys` returns an array containing the exact matching path `/dashboard/name` when provided with `meun` and `/dashboard/name`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the `getMeunMatcheys` function.\", \"Define a constant `meun` array initialized with `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.\", \"Call `getMeunMatcheys` with the `meun` array and the string `'/dashboard/name'`.\", \"Verify that the result of the `getMeunMatcheys` call is strictly equal to the array `['/dashboard/name']`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 11,
+          "thinking_tokens": 387,
+          "seconds": 3.713,
+          "attempts": 1,
+          "wall_seconds": 8.713
+        },
+        {
+          "input_tokens": 361,
+          "output_tokens": 42,
+          "thinking_tokens": 709,
+          "seconds": 3.249,
+          "attempts": 1,
+          "wall_seconds": 8.249
+        },
+        {
+          "input_tokens": 399,
+          "output_tokens": 116,
+          "thinking_tokens": 1074,
+          "seconds": 6.356,
+          "attempts": 1,
+          "wall_seconds": 11.357
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_4",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "The test verifies that getMeunMatcheys correctly identifies the parameterized menu path (`/userinfo/:id`) that matches a concrete input path (`/userinfo/2144`) from the provided list of menu paths."
+      ],
+      "activities": [
+        "Call the `getMeunMatcheys` function with the predefined menu paths `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']` and the input path `/userinfo/2144`.",
+        "Assert that the returned matching menu path is `['/userinfo/:id']`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that getMeunMatcheys correctly identifies the parameterized menu path (`/userinfo/:id`) that matches a concrete input path (`/userinfo/2144`) from the provided list of menu paths.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `getMeunMatcheys` function with the predefined menu paths `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']` and the input path `/userinfo/2144`.\", \"Assert that the returned matching menu path is `['/userinfo/:id']`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 388,
+          "output_tokens": 11,
+          "thinking_tokens": 349,
+          "seconds": 3.5,
+          "attempts": 1,
+          "wall_seconds": 8.5
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 52,
+          "thinking_tokens": 724,
+          "seconds": 5.053,
+          "attempts": 1,
+          "wall_seconds": 10.053
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 83,
+          "thinking_tokens": 347,
+          "seconds": 3.555,
+          "attempts": 1,
+          "wall_seconds": 8.556
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_5",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` correctly identifies `/userinfo/:id/info` as the matching menu path for the input path `/userinfo/2144/info`, specifically for a three-segment path scenario."
+      ],
+      "activities": [
+        "Define the `meun` array with path patterns: `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.",
+        "Call `getMeunMatcheys` with the `meun` array and the input path `'/userinfo/2144/info'`.",
+        "Assert that the returned value is `['/userinfo/:id/info']`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getMeunMatcheys` correctly identifies `/userinfo/:id/info` as the matching menu path for the input path `/userinfo/2144/info`, specifically for a three-segment path scenario.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define the `meun` array with path patterns: `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.\", \"Call `getMeunMatcheys` with the `meun` array and the input path `'/userinfo/2144/info'`.\", \"Assert that the returned value is `['/userinfo/:id/info']`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 393,
+          "output_tokens": 11,
+          "thinking_tokens": 1620,
+          "seconds": 9.359,
+          "attempts": 1,
+          "wall_seconds": 14.359
+        },
+        {
+          "input_tokens": 371,
+          "output_tokens": 54,
+          "thinking_tokens": 1086,
+          "seconds": 7.539,
+          "attempts": 1,
+          "wall_seconds": 12.539
+        },
+        {
+          "input_tokens": 421,
+          "output_tokens": 99,
+          "thinking_tokens": 728,
+          "seconds": 5.173,
+          "attempts": 1,
+          "wall_seconds": 10.173
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

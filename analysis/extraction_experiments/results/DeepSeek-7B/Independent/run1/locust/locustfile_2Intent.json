@@ -1,0 +1,74 @@
+{
+  "test_case_id": "tc_locustfile_2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_2.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-24T16:03:08.455954+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_2",
+      "objects": [
+        "User",
+        "WebsiteUser",
+        "default_headers",
+        "HttpUser",
+        "hello_world",
+        "get_random_page",
+        "choose_random_page",
+        "time",
+        "between",
+        "Lib",
+        "example_functions",
+        "client",
+        "catch_response",
+        "response",
+        "status_code",
+        "text",
+        "elapsed",
+        "total_seconds"
+      ],
+      "goals": [
+        "To verify the correct response of the website when a GET request is made to the root URL",
+        "To verify the correct response of the website when a GET request is made to a randomly chosen page",
+        "To verify the response time of the website within 0.5 seconds"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"WebsiteUser\", \"default_headers\", \"HttpUser\", \"hello_world\", \"get_random_page\", \"choose_random_page\", \"time\", \"between\", \"Lib\", \"example_functions\", \"client\", \"catch_response\", \"response\", \"status_code\", \"text\", \"elapsed\", \"total_seconds\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"To verify the correct response of the website when a GET request is made to the root URL\",\n\"To verify the correct response of the website when a GET request is made to a randomly chosen page\",\n\"To verify the response time of the website within 0.5 seconds\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"wait_time = between(1, 2.5)\",\n\"hello_world\",\n\"get_random_page(3)\",\n\"with self.client.get(\"/\", catch_response=True as response:\",\n\"print('Response status code:', response.status_code)\",\n\"print('Response text:', response.text)\",\n\"if response.text != 'Hello, World!':\",\n\"response.failure('Got wrong response')\",\n\"elif response.elapsed.total_seconds() > 0.5:\",\n\"response.failure('Request took too long')\",\n\"def on_start():\",\n\"pass\"\n]\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 591,
+          "output_tokens": 84,
+          "seconds": 2.127,
+          "wall_seconds": 2.131
+        },
+        {
+          "input_tokens": 553,
+          "output_tokens": 71,
+          "seconds": 1.801,
+          "wall_seconds": 1.805
+        },
+        {
+          "input_tokens": 544,
+          "output_tokens": 153,
+          "seconds": 3.857,
+          "wall_seconds": 3.861
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

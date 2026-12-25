@@ -1,0 +1,105 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/spec.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify successful login"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions",
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "spec.cy_2",
+      "intent": {
+        "objects": [
+          "username",
+          "invalidUser",
+          "password",
+          "invalidPassword",
+          "button",
+          "submit",
+          "Your username is invalid!",
+          "flash",
+          "error"
+        ],
+        "goals": [
+          "Verify that the user can't log in with incorrect credentials"
+        ],
+        "activities": [
+          "Visits URL",
+          "Fills username field with invalid value",
+          "Fills password field with invalid value",
+          "Submits login form",
+          "Checks for error message"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 376,
+          "output_tokens": 17,
+          "seconds": 2.165,
+          "wall_seconds": 2.171
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 207,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.535
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "intent": {
+        "objects": [
+          "button[type=\"submit\"]",
+          "cy.get('.flash.error']"
+        ],
+        "goals": [
+          "Validação de Campos Obrigatórios"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

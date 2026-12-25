@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_top.spec",
+  "source_file": "Data/Test_Suite/playwright/top.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T23:24:25.575747+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "summary": "This test case validates the navigation elements on the homepage. It navigates to the root URL and verifies that the navigation element contains the text \"SPARQList\" and that a link labeled \"Login\" is visible.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the navigation elements on the homepage. It navigates to the root URL and verifies that the navigation element contains the text \"SPARQList\" and that a link labeled \"Login\" is visible."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 156,
+          "output_tokens": 805,
+          "seconds": 78.904,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a file named `top.spec.ts` (written in TypeScript using Playwright).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invention).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the provided code snippet.\n\n2.  **Analyze the Code:**\n    *   `import { test, expect } from \"@playwright/test\";`: Standard Playwright imports.\n    *   `test.describe(\"/\", () => { ... });`: Defines a test suite describing the root path \"/\".\n    *   `test(\"navigation\", async ({ page }) => { ... });`: Defines a specific test named \"navigation\".\n    *   `await page.goto(\"/\");`: Navigates the browser to the root URL.\n    *   `await expect(page.getByRole(\"navigation\")).toContainText(\"SPARQList\");`: Asserts that the element with the role \"navigation\" contains the text \"SPARQList\".\n    *   `await expect(page.getByRole(\"link\", { name: \"Login\" })).toBeVisible();`: Asserts that a link with the name \"Login\" is visible.\n\n3.  **Draft the Summary:**\n    *   *Subject:* This test verifies the navigation elements on the homepage.\n    *   *Action:* It navigates to the root URL (\"/\").\n    *   *Assertions:* It checks that the navigation bar contains the text \"SPARQList\" and that a \"Login\" link is visible.\n\n4.  **Refine the Summary (adhering to constraints):**\n    *   Ensure no invented behavior (e.g., don't say it logs in, don't say it checks the footer).\n    *   Ensure natural language.\n    *   Ensure no emoji.\n\n    *Draft 1:* This test case checks the navigation on the homepage. It goes to the root path. It expects the navigation role to have the text SPARQList. It also expects a Login link to be visible.\n\n    *Draft 2 (More professional):* This test verifies the navigation components on the root page. After navigating to the homepage, it asserts that the navigation element contains the text \"SPARQList\" and that a link labeled \"Login\" is visible.\n\n5.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (goto \"/\", check navigation text, check Login link visibility).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation** (similar to Draft 2).\n\n    *Revised:* This test verifies the navigation elements on the root page. It navigates to the homepage and asserts that the navigation section contains the text \"SPARQList\" and that a link named \"Login\" is visible.\n\n    *Wait, let's make it slightly more concise and direct.*\n\n    *Final Plan:*\n    1. Mention the test suite context (root path).\n    2. Mention the action (navigate to root).\n    3. Mention the expectations (navigation text, login link visibility).\n\n    *Final Text:* This test case validates the navigation on the homepage. It navigates to the root URL and verifies that the navigation element contains the text \"SPARQList\" and that a link labeled \"Login\" is visible.cw",
+          "thinking_finished": true,
+          "wall_seconds": 78.91
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "summary": "This test verifies navigation to the login route. It navigates the browser to the root URL, clicks on the element containing the text \"Login\", and asserts that the page URL updates to \"/-login\".",
+      "raw_responses": [
+        {
+          "response": "This test verifies navigation to the login route. It navigates the browser to the root URL, clicks on the element containing the text \"Login\", and asserts that the page URL updates to \"/-login\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 142,
+          "output_tokens": 745,
+          "seconds": 73.089,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a file `top.spec.ts` (written in TypeScript using Playwright).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invention).\n        *   Write in English.\n        *   No emoji.\n        *   Focus on the specific test provided.\n\n2.  **Analyze the Test Code:**\n    *   Framework: Playwright (`@playwright/test`).\n    *   Test Suite: `test.describe(\"/\")` (indicates tests related to the root path).\n    *   Test Name: `\"navigate to login\"`.\n    *   Steps:\n        1.  `await page.goto(\"/\");` -> Navigates the browser to the root URL.\n        2.  `await page.click(\"text=Login\");` -> Clicks on an element containing the text \"Login\".\n        3.  `await expect(page).toHaveURL(\"/-login\");` -> Asserts that the current URL becomes `/-login`.\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks if clicking Login goes to the login page. It goes to /, clicks Login, and expects the URL to be /-login.\n    *   *Draft 2:* The test verifies navigation to the login page. It starts by navigating to the root path, clicks the element with the text \"Login\", and then asserts that the page URL is updated to \"/-login\".\n    *   *Refinement for constraints:* Ensure no extra assumptions (e.g., don't say \"login page\" if the URL is just `/-login`, though \"login\" is implied by the text click, the assertion is about the URL). Keep it concise and accurate.\n\n4.  **Final Polish:**\n    *   The test describes a scenario where the user navigates to the root URL, clicks a link or button labeled \"Login\", and verifies that the browser's URL changes to \"/-login\".\n\n5.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what the test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Construct Output:** (Selecting the polished version)\n    This test verifies that clicking the Login link from the root page navigates to the correct URL. It navigates to the root path, clicks the element containing the text \"Login\", and asserts that the page URL becomes \"/-login\".\n\n    *Self-Correction:* Keep it even simpler and strictly based on the code flow.\n\n    *Revised:* This test case verifies navigation to the login route. It navigates the browser to the root URL, clicks on the text \"Login\", and asserts that the page URL updates to \"/-login\".\n\n    *Final Check:* Does it invent behavior? No. Does it capture the assertions? Yes.\n\n    *Final Output Generation:*\n    This test verifies navigation to the login route. It navigates the browser to the root URL, clicks on the element containing the text \"Login\", and asserts that the page URL updates to \"/-login\".",
+          "thinking_finished": true,
+          "wall_seconds": 73.095
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "summary": "This test validates the search feature on the root page. It navigates to the home URL and verifies that the initial list contains more than one visible item. The test extracts an ID from the first item's link and enters it into the search input field. Finally, it asserts that the list count becomes exactly one and that the remaining item's link matches the searched ID.",
+      "raw_responses": [
+        {
+          "response": "This test validates the search feature on the root page. It navigates to the home URL and verifies that the initial list contains more than one visible item. The test extracts an ID from the first item's link and enters it into the search input field. Finally, it asserts that the list count becomes exactly one and that the remaining item's link matches the searched ID."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 258,
+          "output_tokens": 1203,
+          "seconds": 116.706,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a file `top.spec.ts` using Playwright (`@playwright/test`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Framework:** Playwright (`test`, `expect`, `page`).\n    *   **Test Suite:** `test.describe(\"/\")` indicates tests related to the root path.\n    *   **Test Name:** `test(\"search\", ...)` indicates the functionality being tested is search.\n    *   **Steps:**\n        1.  `await page.goto(\"/\")`: Navigates to the home page.\n        2.  `const items = page.locator(\".list-group a.list-group-item\")`: Locates list items (links).\n        3.  `const initialCount = await items.count()`: Counts initial items.\n        4.  `expect(initialCount).toBeGreaterThan(1)`: Asserts there are more than 1 item initially.\n        5.  `await expect(items.first()).toBeVisible()`: Asserts the first item is visible.\n        6.  `const firstItemHref = await items.first().getAttribute(\"href\")`: Gets the href of the first item.\n        7.  `const firstItemId = ...`: Extracts the ID from the href (removing leading slash).\n        8.  `expect(firstItemId).not.toBe(\"\")`: Asserts the ID is not empty.\n        9.  `const searchText = firstItemId`: Sets the search text to this ID.\n        10. `await page.fill(\"input[type=search]\", searchText)`: Fills the search input with the ID.\n        11. `await expect(items).toHaveCount(1)`: Asserts the list now contains exactly 1 item.\n        12. `await expect(items.first()).toHaveAttribute(\"href\", `/${firstItemId}`)`: Asserts the remaining item's href matches the searched ID.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Key actions:* Navigate to home, verify list exists, get an ID from the first item, search for that ID, verify only that item remains.\n    *   *Draft 1:* This test navigates to the root URL. It checks that there are more than one list items. It gets the ID from the first item's link. Then it types that ID into the search box. Finally, it checks that only one item is left and it matches the ID.\n    *   *Refining for flow and constraints:* Ensure no invented behavior (e.g., don't say \"searches the database\" or \"filters the UI\" unless implied by the count change, but \"filters\" is a safe inference from count changing after fill). Stick to what the code asserts.\n    *   *Draft 2:* The test navigates to the home page and verifies that the list group contains more than one visible item. It retrieves the ID from the href attribute of the first item. The test then enters this ID into the search input field. Finally, it asserts that the list count reduces to exactly one item and that the remaining item's href matches the searched ID.\n\n4.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (navigation, locators, assertions, fill action).\n    *   No invented behavior? Yes (didn't say \"backend search\" or \"debounce\").\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test verifies the search functionality on the home page. It starts by navigating to the root URL and confirming that the list of items contains more than one visible entry. The test extracts the identifier from the first item's link and uses it as the search query. After filling the search input with this identifier, the test asserts that the list count reduces to exactly one item and that the remaining item corresponds to the searched identifier.\n\n    *Self-Correction:* Keep it concise.\n    \"This test verifies the search functionality on the home page. It navigates to the root URL and confirms there are multiple list items initially. It retrieves the ID from the first item's link, enters it into the search input, and asserts that the list filters down to exactly one matching item with the correct href.\"\n\n    Let's make sure I don't assume \"filters\" too strongly, though `toHaveCount(1)` after `fill` implies filtering. \"Reduces to\" is safer.\n\n    *Revised:*\n    This test validates the search feature on the root page. It navigates to the home URL and verifies that the initial list contains more than one visible item. The test extracts an ID from the first item's link and enters it into the search input field. Finally, it asserts that the list count becomes exactly one and that the remaining item's link matches the searched ID.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 116.719
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

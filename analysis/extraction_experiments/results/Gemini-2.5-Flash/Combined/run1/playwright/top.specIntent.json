@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_top.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/top.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:45:27.680710+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "objects": [
+        "the web application's root URL",
+        "the web application's navigation element",
+        "the web application's 'Login' link"
+      ],
+      "goals": [
+        "Verify that the navigation element on the root page contains the text 'SPARQList'.",
+        "Verify that the 'Login' link on the root page is visible."
+      ],
+      "activities": [
+        "Navigate the browser to the root URL of the application.",
+        "Assert that the navigation element contains the text 'SPARQList'.",
+        "Assert that the 'Login' link is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the web application's root URL\", \"the web application's navigation element\", \"the web application's 'Login' link\"], \"goals\": [\"Verify that the navigation element on the root page contains the text 'SPARQList'.\", \"Verify that the 'Login' link on the root page is visible.\"], \"activities\": [\"Navigate the browser to the root URL of the application.\", \"Assert that the navigation element contains the text 'SPARQList'.\", \"Assert that the 'Login' link is visible.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 678,
+          "output_tokens": 113,
+          "thinking_tokens": 1220,
+          "seconds": 6.835,
+          "attempts": 1,
+          "wall_seconds": 11.835
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "objects": [
+        "Web application's root path",
+        "Web application's 'Login' UI element",
+        "Web application's login path"
+      ],
+      "goals": [
+        "Verify that clicking the 'Login' UI element on the web application's root path successfully navigates the application to the login path (`/-login`)."
+      ],
+      "activities": [
+        "Navigate the web application to its root path (`/`).",
+        "Click the 'Login' UI element on the current page.",
+        "Assert that the web application's current URL is `/-login`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Web application's root path\", \"Web application's 'Login' UI element\", \"Web application's login path\"], \"goals\": [\"Verify that clicking the 'Login' UI element on the web application's root path successfully navigates the application to the login path (`/-login`).\"], \"activities\": [\"Navigate the web application to its root path (`/`).\", \"Click the 'Login' UI element on the current page.\", \"Assert that the web application's current URL is `/-login`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 111,
+          "thinking_tokens": 2404,
+          "seconds": 12.859,
+          "attempts": 1,
+          "wall_seconds": 17.859
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "objects": [
+        "The web application at the root URL (\"/\")",
+        "List group items identified by \".list-group a.list-group-item\"",
+        "The first list group item identified by \".list-group a.list-group-item\"",
+        "The `href` attribute of the first list group item",
+        "The search input field identified by \"input[type=search]\""
+      ],
+      "goals": [
+        "Verify that the initial page load displays multiple list items.",
+        "Verify that the first list item is visible on initial load.",
+        "Verify that the first list item has a non-empty ID derived from its `href` attribute.",
+        "Verify that searching by an item's ID filters the list to show only that specific item.",
+        "Verify that the filtered item's `href` attribute matches the expected ID."
+      ],
+      "activities": [
+        "Navigate to the root URL.",
+        "Locate all list group items.",
+        "Get the initial count of located list group items.",
+        "Assert that the initial count of list group items is greater than 1.",
+        "Assert that the first list group item is visible.",
+        "Get the `href` attribute of the first list group item.",
+        "Extract an ID from the `href` attribute of the first list group item.",
+        "Assert that the extracted ID is not empty.",
+        "Fill the search input field with the extracted ID.",
+        "Assert that the count of list group items is 1 after the search.",
+        "Assert that the remaining list group item's `href` attribute matches the extracted ID."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"The web application at the root URL (\\\"/\\\")\", \"List group items identified by \\\".list-group a.list-group-item\\\"\", \"The first list group item identified by \\\".list-group a.list-group-item\\\"\", \"The `href` attribute of the first list group item\", \"The search input field identified by \\\"input[type=search]\\\"\"], \"goals\": [\"Verify that the initial page load displays multiple list items.\", \"Verify that the first list item is visible on initial load.\", \"Verify that the first list item has a non-empty ID derived from its `href` attribute.\", \"Verify that searching by an item's ID filters the list to show only that specific item.\", \"Verify that the filtered item's `href` attribute matches the expected ID.\"], \"activities\": [\"Navigate to the root URL.\", \"Locate all list group items.\", \"Get the initial count of located list group items.\", \"Assert that the initial count of list group items is greater than 1.\", \"Assert that the first list group item is visible.\", \"Get the `href` attribute of the first list group item.\", \"Extract an ID from the `href` attribute of the first list group item.\", \"Assert that the extracted ID is not empty.\", \"Fill the search input field with the extracted ID.\", \"Assert that the count of list group items is 1 after the search.\", \"Assert that the remaining list group item's `href` attribute matches the extracted ID.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 792,
+          "output_tokens": 314,
+          "thinking_tokens": 1929,
+          "seconds": 11.124,
+          "attempts": 1,
+          "wall_seconds": 16.124
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,147 @@
+{
+  "test_case_id": "tc_umd.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/umd.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:53:04.313573+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "objects": [
+        "window.globus",
+        "window.globus.logger",
+        "window.globus.authorization",
+        "window.globus.auth",
+        "window.globus.transfer",
+        "window.globus.search",
+        "window.globus.flows",
+        "window.globus.gcs",
+        "window.globus.timers",
+        "window.globus.compute",
+        "window.globus.webapp"
+      ],
+      "goals": [
+        "Verify that the SDK is exported globally as window.globus in the UMD build and that its expected modules are defined."
+      ],
+      "activities": [
+        "Navigate to 'umd'",
+        "Assert that the page title is '@globus/sdk'",
+        "Assert that window.globus.logger is defined",
+        "Assert that window.globus.authorization is defined",
+        "Assert that window.globus is defined",
+        "Assert that window.globus.auth is defined",
+        "Assert that window.globus.transfer is defined",
+        "Assert that window.globus.search is defined",
+        "Assert that window.globus.flows is defined",
+        "Assert that window.globus.gcs is defined",
+        "Assert that window.globus.timers is defined",
+        "Assert that window.globus.compute is defined",
+        "Assert that window.globus.webapp is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"window.globus\", \"window.globus.logger\", \"window.globus.authorization\", \"window.globus.auth\", \"window.globus.transfer\", \"window.globus.search\", \"window.globus.flows\", \"window.globus.gcs\", \"window.globus.timers\", \"window.globus.compute\", \"window.globus.webapp\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the SDK is exported globally as window.globus in the UMD build and that its expected modules are defined.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to 'umd'\",\n    \"Assert that the page title is '@globus/sdk'\",\n    \"Assert that window.globus.logger is defined\",\n    \"Assert that window.globus.authorization is defined\",\n    \"Assert that window.globus is defined\",\n    \"Assert that window.globus.auth is defined\",\n    \"Assert that window.globus.transfer is defined\",\n    \"Assert that window.globus.search is defined\",\n    \"Assert that window.globus.flows is defined\",\n    \"Assert that window.globus.gcs is defined\",\n    \"Assert that window.globus.timers is defined\",\n    \"Assert that window.globus.compute is defined\",\n    \"Assert that window.globus.webapp is defined\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 587,
+          "output_tokens": 90,
+          "thinking_tokens": 655,
+          "seconds": 9.04,
+          "attempts": 1,
+          "wall_seconds": 14.04
+        },
+        {
+          "input_tokens": 549,
+          "output_tokens": 40,
+          "thinking_tokens": 657,
+          "seconds": 8.742,
+          "attempts": 1,
+          "wall_seconds": 13.742
+        },
+        {
+          "input_tokens": 541,
+          "output_tokens": 188,
+          "thinking_tokens": 1662,
+          "seconds": 19.86,
+          "attempts": 1,
+          "wall_seconds": 24.86
+        }
+      ]
+    },
+    {
+      "test_case": "umd.spec_2",
+      "objects": [
+        "AuthorizationManager",
+        "OAuth flow",
+        "Sign In button",
+        "umd-authorization",
+        "url"
+      ],
+      "goals": [
+        "Verify that clicking the Sign In button initiates the OAuth flow by redirecting to the Globus login URL with the correct query parameters including response_type, client_id, scope, and redirect_uri."
+      ],
+      "activities": [
+        "Navigate to the 'umd-authorization' page",
+        "Assert that the page title is '@globus/sdk'",
+        "Assert that the button has the text 'Sign In'",
+        "Click the button",
+        "Wait for the URL to match the Globus auth login pattern",
+        "Get the current URL",
+        "Assert that the URL contains 'response_type=code'",
+        "Assert that the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'",
+        "Assert that the URL contains 'scope=openid+profile+email+offline_access'",
+        "Assert that the URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"AuthorizationManager\", \"OAuth flow\", \"Sign In button\", \"umd-authorization\", \"url\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the Sign In button initiates the OAuth flow by redirecting to the Globus login URL with the correct query parameters including response_type, client_id, scope, and redirect_uri.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the 'umd-authorization' page\",\n    \"Assert that the page title is '@globus/sdk'\",\n    \"Assert that the button has the text 'Sign In'\",\n    \"Click the button\",\n    \"Wait for the URL to match the Globus auth login pattern\",\n    \"Get the current URL\",\n    \"Assert that the URL contains 'response_type=code'\",\n    \"Assert that the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'\",\n    \"Assert that the URL contains 'scope=openid+profile+email+offline_access'\",\n    \"Assert that the URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 548,
+          "output_tokens": 24,
+          "thinking_tokens": 838,
+          "seconds": 10.171,
+          "attempts": 1,
+          "wall_seconds": 15.172
+        },
+        {
+          "input_tokens": 510,
+          "output_tokens": 56,
+          "thinking_tokens": 323,
+          "seconds": 5.071,
+          "attempts": 1,
+          "wall_seconds": 10.072
+        },
+        {
+          "input_tokens": 502,
+          "output_tokens": 207,
+          "thinking_tokens": 749,
+          "seconds": 11.029,
+          "attempts": 1,
+          "wall_seconds": 16.029
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

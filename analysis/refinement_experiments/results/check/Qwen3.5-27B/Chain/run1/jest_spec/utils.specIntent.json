@@ -1,0 +1,189 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_spec/utils.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "utils.spec_1",
+      "intent": {
+        "objects": [
+          "levenstein"
+        ],
+        "goals": [
+          "Verify that the levenstein function calculates a distance of 0 between two identical strings"
+        ],
+        "activities": [
+          "Invoke the levenstein function with arguments 'aaa' and 'aaa'",
+          "Assert that the result equals 0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.506,
+          "wall_seconds": 1.511
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 173,
+          "output_tokens": 11,
+          "seconds": 1.479,
+          "wall_seconds": 1.489
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_2",
+      "intent": {
+        "objects": [
+          "levenstein"
+        ],
+        "goals": [
+          "Verify that the levenstein function calculates the distance between two different strings 'abc' and 'def' as 3"
+        ],
+        "activities": [
+          "Invoke levenstein function with arguments 'abc' and 'def'",
+          "Assert that the returned value equals 3"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 273,
+          "output_tokens": 17,
+          "seconds": 2.09,
+          "wall_seconds": 2.099
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 180,
+          "output_tokens": 11,
+          "seconds": 1.475,
+          "wall_seconds": 1.48
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_3",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the levenstein function returns 1 for the input strings 'gmail.com' and 'gnail.com'"
+        ],
+        "activities": [
+          "Call the levenstein function with arguments 'gmail.com' and 'gnail.com'",
+          "Assert that the result equals 1"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "utils.spec_4",
+      "intent": {
+        "objects": [
+          "levenstein"
+        ],
+        "goals": [
+          "Verify that the levenstein function calculates the distance between 'gmail.com' and 'gnaul.com' as 2"
+        ],
+        "activities": [
+          "Invoke the levenstein function with 'gmail.com' and 'gnaul.com'",
+          "Assert the result equals 2"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 284,
+          "output_tokens": 17,
+          "seconds": 2.09,
+          "wall_seconds": 2.099
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.484,
+          "wall_seconds": 1.489
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_5",
+      "intent": {
+        "objects": [
+          "levenstein"
+        ],
+        "goals": [
+          "Verify that the levenstein function calculates the distance between 'mail.com' and 'gnaul.com' as 3"
+        ],
+        "activities": [
+          "Invoke the levenstein function with arguments 'mail.com' and 'gnaul.com'",
+          "Assert that the result equals 3"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 286,
+          "output_tokens": 11,
+          "seconds": 1.51,
+          "wall_seconds": 1.518
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 185,
+          "output_tokens": 11,
+          "seconds": 1.473,
+          "wall_seconds": 1.478
+        }
+      ]
+    }
+  ]
+}

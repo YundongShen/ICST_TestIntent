@@ -1,0 +1,67 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "lyraExport"
+        ],
+        "goals": [
+          "Verify that the lyraExport directive compiles to an element with text 'Export to lyra'"
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Spec' service with an empty 'vgSpec' object",
+          "Create a new scope from the root scope",
+          "Create an angular element with the 'lyra-export' tag",
+          "Compile the element with the scope",
+          "Assert the element text equals 'Export to lyra'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "the export functionality"
+        ],
+        "goals": [
+          "Verify the export feature produces the expected output"
+        ],
+        "activities": [
+          "Prepare the testing environment",
+          "Configure the necessary services",
+          "Initialize the application context",
+          "Set up the component under test",
+          "Execute the compilation process",
+          "Validate the resulting output"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification target: 'lyraExport' directive replaced with vague 'export functionality'.; Missing specific expected result: 'Export to lyra' text assertion replaced with generic 'expected output'.; Missing critical setup details: Specific module 'polestar', service 'Spec', and mock data 'vgSpec' are omitted.; Missing specific implementation details: 'angular element' and 'lyra-export' tag are generalized to 'component under test'.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"the export functionality\"],\n  \"goals\": [\"Verify the export feature produces the expected output\"],\n  \"activities\": [\"Prepare the testing environment\", \"Configure the necessary services\", \"Initialize the application context\", \"Set up the component under test\", \"Execute the compilation process\", \"Validate the resulting output\"]\n}",
+          "input_tokens": 294,
+          "output_tokens": 72,
+          "seconds": 8.096,
+          "wall_seconds": 36.328
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification target: 'lyraExport' directive replaced with vague 'export functionality'.\",\n\"Missing specific expected result: 'Export to lyra' text assertion replaced with generic 'expected output'.\",\n\"Missing critical setup details: Specific module 'polestar', service 'Spec', and mock data 'vgSpec' are omitted.\",\n\"Missing specific implementation details: 'angular element' and 'lyra-export' tag are generalized to 'component under test'.\"\n]\n}",
+          "input_tokens": 374,
+          "output_tokens": 116,
+          "seconds": 11.832,
+          "wall_seconds": 11.841
+        }
+      ]
+    }
+  ]
+}

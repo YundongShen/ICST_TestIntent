@@ -1,0 +1,59 @@
+{
+  "test_case_id": "tc_TestMapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:01:00.561880+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "objects": [
+        "TestMapper",
+        "testMapper",
+        "version"
+      ],
+      "goals": [
+        "verify version information"
+      ],
+      "activities": [
+        "TestMapperTest.version"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"TestMapper\",\n\"testMapper\",\n\"version\"\n]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"verify version information\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\"TestMapperTest.version\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 25,
+          "seconds": 0.651,
+          "wall_seconds": 0.655
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 10,
+          "seconds": 0.27,
+          "wall_seconds": 0.273
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 15,
+          "seconds": 0.394,
+          "wall_seconds": 0.397
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

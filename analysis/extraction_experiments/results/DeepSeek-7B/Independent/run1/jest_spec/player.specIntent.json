@@ -1,0 +1,64 @@
+{
+  "test_case_id": "tc_player.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/player.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:57:30.134611+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "objects": [
+        "player",
+        "state"
+      ],
+      "goals": [
+        "verify player stability during bet request",
+        "verify player stability in response handling"
+      ],
+      "activities": [
+        "Identify the test artifact containing the Player stability test case.",
+        "Analyze the test artifact to extract the relevant test activities.",
+        "Extract the test activities from the Player stability test case: 'bet_request', 'expect', and 'send'.",
+        "Describe the semantic meaning of the extracted test activities: 'triggers', 'observes', 'records', and 'inspects'.",
+        "Preserve the execution order of the test activities: 'bet_request', 'expect', and 'send'.",
+        "Preserve relevant inputs and checks: 'state' and 'responseMock'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"player\",\n    \"state\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"verify player stability during bet request\",\n    \"verify player stability in response handling\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Identify the test artifact containing the Player stability test case.\",\n    \"Analyze the test artifact to extract the relevant test activities.\",\n    \"Extract the test activities from the Player stability test case: 'bet_request', 'expect', and 'send'.\",\n    \"Describe the semantic meaning of the extracted test activities: 'triggers', 'observes', 'records', and 'inspects'.\",\n    \"Preserve the execution order of the test activities: 'bet_request', 'expect', and 'send'.\",\n    \"Preserve relevant inputs and checks: 'state' and 'responseMock'.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 23,
+          "seconds": 0.595,
+          "wall_seconds": 0.599
+        },
+        {
+          "input_tokens": 427,
+          "output_tokens": 33,
+          "seconds": 0.847,
+          "wall_seconds": 0.85
+        },
+        {
+          "input_tokens": 418,
+          "output_tokens": 143,
+          "seconds": 3.603,
+          "wall_seconds": 3.606
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

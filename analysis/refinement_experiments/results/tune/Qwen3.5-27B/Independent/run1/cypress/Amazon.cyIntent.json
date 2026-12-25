@@ -1,0 +1,80 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "#twotabsearchtextbox",
+          "#nav-search-submit-button",
+          "//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']",
+          "#add-to-cart-button",
+          "//span[@class='a-button-inner']//input[@value='Proceed to checkout']"
+        ],
+        "goals": [
+          "Verify searching for \"T-shirt\" on the Amazon homepage",
+          "Verify selecting a product from the search results",
+          "Verify adding the product to the cart",
+          "Verify proceeding to checkout"
+        ],
+        "activities": [
+          "Navigate to the Amazon homepage",
+          "Type 'T-shirt' into the search textbox",
+          "Click the search submit button",
+          "Click on a search result link",
+          "Click the add to cart button",
+          "Click the proceed to checkout button"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "search interface elements",
+          "search result links",
+          "cart interaction controls",
+          "checkout navigation controls"
+        ],
+        "goals": [
+          "Verify performing a product search",
+          "Verify selecting an item from results",
+          "Verify adding an item to the cart",
+          "Verify initiating the checkout process"
+        ],
+        "activities": [
+          "Access the main page",
+          "Enter search terms",
+          "Execute the search",
+          "Select a search result",
+          "Add the selected item to the cart",
+          "Navigate to the checkout"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\n    \"search interface elements\",\n    \"search result links\",\n    \"cart interaction controls\",\n    \"checkout navigation controls\"\n  ],\n  \"goals\": [\n    \"Verify performing a product search\",\n    \"Verify selecting an item from results\",\n    \"Verify adding an item to the cart\",\n    \"Verify initiating the checkout process\"\n  ],\n  \"activities\": [\n    \"Access the main page\",\n    \"Enter search terms\",\n    \"Execute the search\",\n    \"Select a search result\",\n    \"Add the selected item to the cart\",\n    \"Navigate to the checkout\"\n  ]\n}",
+          "input_tokens": 379,
+          "output_tokens": 147,
+          "seconds": 14.806,
+          "wall_seconds": 14.814
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 494,
+          "output_tokens": 18,
+          "seconds": 2.271,
+          "wall_seconds": 2.277
+        }
+      ]
+    }
+  ]
+}

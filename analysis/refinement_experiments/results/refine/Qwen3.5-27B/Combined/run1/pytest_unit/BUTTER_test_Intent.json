@@ -1,0 +1,57 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "initial_intent": {
+        "objects": [
+          "BUTTER.BUTTER",
+          "res.y"
+        ],
+        "goals": [
+          "Verify that the input signal y has a mean between 0.9 and 1.1",
+          "Verify that the mean of the filtered output signal res.y is close to 0"
+        ],
+        "activities": [
+          "Generate input signal x and y using numpy linspace and sin",
+          "Assert that the mean of y is greater than 0.9 and less than 1.1",
+          "Create an OrderedPair element with x and y",
+          "Invoke BUTTER.BUTTER with element, filter_order=1, critical_frequency=12, btype=\"highpass\", sample_rate=25",
+          "Assert that the mean of res.y is close to 0 with atol=0.01"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "BUTTER.BUTTER",
+          "res.y"
+        ],
+        "goals": [
+          "Verify that the input signal y has a mean between 0.9 and 1.1",
+          "Verify that the mean of the filtered output signal res.y is close to 0"
+        ],
+        "activities": [
+          "Generate input signal x and y using numpy linspace and sin",
+          "Assert that the mean of y is greater than 0.9 and less than 1.1",
+          "Create an OrderedPair element with x and y",
+          "Invoke BUTTER.BUTTER with element, filter_order=1, critical_frequency=12, btype=\"highpass\", sample_rate=25",
+          "Assert that the mean of res.y is close to 0 with atol=0.01"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that the initial page rendered by the application has the title 'Heroic Games Launcher'."
+        ],
+        "activities": [
+          "Verify that the page title is 'Heroic Games Launcher'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 263,
+          "output_tokens": 11,
+          "seconds": 1.567,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 166,
+          "output_tokens": 11,
+          "seconds": 1.526,
+          "wall_seconds": 1.536
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "intent": {
+        "objects": [
+          "window.api.getHeroicVersion",
+          "window.api.getLegendaryVersion",
+          "window.api.getGogdlVersion"
+        ],
+        "goals": [
+          "Verify that the version returned by `window.api.getHeroicVersion()` is greater than or equal to '2.6.3'.",
+          "Verify that the version returned by `window.api.getLegendaryVersion()`, after trimming and splitting, is greater than or equal to '0.20.32'.",
+          "Verify that the version returned by `window.api.getGogdlVersion()` is greater than or equal to '0.7.1'."
+        ],
+        "activities": [
+          "Get the heroic version using `window.api.getHeroicVersion()` and verify it is greater than or equal to '2.6.3'.",
+          "Get the legendary version using `window.api.getLegendaryVersion()`, process the result by trimming and splitting, and verify it is greater than or equal to '0.20.32'.",
+          "Get the gogdl version using `window.api.getGogdlVersion()` and verify it is greater than or equal to '0.7.1'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 679,
+          "output_tokens": 17,
+          "seconds": 2.272,
+          "wall_seconds": 2.283
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 354,
+          "output_tokens": 17,
+          "seconds": 2.183,
+          "wall_seconds": 2.192
+        }
+      ]
+    }
+  ]
+}

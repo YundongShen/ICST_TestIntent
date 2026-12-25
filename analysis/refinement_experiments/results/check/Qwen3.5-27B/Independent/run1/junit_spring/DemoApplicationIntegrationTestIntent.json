@@ -1,0 +1,48 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "intent": {
+        "objects": [
+          "DemoApplication"
+        ],
+        "goals": [
+          "Verify that the root endpoint of the DemoApplication returns 'Hello world' when accessed via HTTP GET"
+        ],
+        "activities": [
+          "Execute a GET request to the local server root endpoint using RestTemplate and capture the response string",
+          "Assert that the response string equals 'Hello world'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 372,
+          "output_tokens": 17,
+          "seconds": 2.76,
+          "wall_seconds": 30.009
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 184,
+          "output_tokens": 11,
+          "seconds": 1.555,
+          "wall_seconds": 1.561
+        }
+      ]
+    }
+  ]
+}

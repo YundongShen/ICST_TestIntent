@@ -1,0 +1,69 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "POPULATE.POPULATE"
+        ],
+        "goals": [
+          "Verify that the POPULATE function returns a result where the x attribute matches the input Vector values when the distribution is set to poisson",
+          "Verify that the POPULATE function returns a result where the y attribute has the same shape as the input Vector when the distribution is set to poisson",
+          "Verify that the POPULATE function returns a result where the mean of the y values is approximately 1 when the distribution is set to poisson and poisson_events is 1"
+        ],
+        "activities": [
+          "Initialize a Vector object x with values from np.arange(0, 100000, 1)",
+          "Invoke POPULATE.POPULATE with default=x, distribution=\"poisson\", and poisson_events=1",
+          "Assert that all elements of res.x equal x.v",
+          "Assert that the shape of res.y equals the shape of x.v",
+          "Assert that the absolute difference between the mean of res.y and 1 is less than 0.015"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "The target function"
+        ],
+        "goals": [
+          "Verify the function returns results consistent with the input data and specified distribution settings",
+          "Verify the function output dimensions match the input dimensions",
+          "Verify the statistical properties of the output align with the configured distribution parameters"
+        ],
+        "activities": [
+          "Prepare the input data structure",
+          "Execute the function with the specified configuration",
+          "Validate the output data values against the input",
+          "Validate the output dimensions against the input dimensions",
+          "Validate the statistical mean of the output against the expected value"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific distribution type 'poisson' in goals and activities, making the test applicable to any distribution rather than the specific case intended.; Missing specific parameter 'poisson_events=1' which is critical for the statistical mean assertion.; Missing specific tolerance value '0.015' for the mean assertion, rendering the verification criteria undefined.; Missing specific input range '0 to 100000' and step '1', altering the test data scope.; Missing explicit assertion that output 'x' must exactly match input 'x', replaced by vague 'consistent with' wording.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"The target function\"],\n  \"goals\": [\"Verify the function returns results consistent with the input data and specified distribution settings\", \"Verify the function output dimensions match the input dimensions\", \"Verify the statistical properties of the output align with the configured distribution parameters\"],\n  \"activities\": [\"Prepare the input data structure\", \"Execute the function with the specified configuration\", \"Validate the output data values against the input\", \"Validate the output dimensions against the input dimensions\", \"Validate the statistical mean of the output against the expected value\"]\n}",
+          "input_tokens": 395,
+          "output_tokens": 115,
+          "seconds": 11.992,
+          "wall_seconds": 12.0
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific distribution type 'poisson' in goals and activities, making the test applicable to any distribution rather than the specific case intended.\",\n\"Missing specific parameter 'poisson_events=1' which is critical for the statistical mean assertion.\",\n\"Missing specific tolerance value '0.015' for the mean assertion, rendering the verification criteria undefined.\",\n\"Missing specific input range '0 to 100000' and step '1', altering the test data scope.\",\n\"Missing explicit assertion that output 'x' must exactly match input 'x', replaced by vague 'consistent with' wording.\"\n]\n}",
+          "input_tokens": 518,
+          "output_tokens": 146,
+          "seconds": 15.141,
+          "wall_seconds": 15.151
+        }
+      ]
+    }
+  ]
+}

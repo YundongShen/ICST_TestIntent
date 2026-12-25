@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "intent": {
+        "objects": [
+          "UserManagerImpl.getUser"
+        ],
+        "goals": [
+          "Verify that UserManagerImpl.getUser returns the same User object retrieved from the UserDao.load method for a given user ID."
+        ],
+        "activities": [
+          "Initialize the UserManagerImpl with the mock UserDao and stub Logger",
+          "Initialize an empty User object",
+          "Set an expectation for the mock UserDao to return the empty User object when load is called with 500",
+          "Assert that calling getUser with 500 on the UserManagerImpl returns the exact same instance as the empty User object"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 573,
+          "output_tokens": 17,
+          "seconds": 2.193,
+          "wall_seconds": 2.201
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 226,
+          "output_tokens": 11,
+          "seconds": 1.516,
+          "wall_seconds": 1.521
+        }
+      ]
+    }
+  ]
+}

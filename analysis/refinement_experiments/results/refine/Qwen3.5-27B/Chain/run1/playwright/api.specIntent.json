@@ -1,0 +1,101 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "initial_intent": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify the page title is 'Heroic Games Launcher'"
+        ],
+        "activities": [
+          "Assert page title is 'Heroic Games Launcher'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify the page title is 'Heroic Games Launcher'"
+        ],
+        "activities": [
+          "Assert page title is 'Heroic Games Launcher'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "api.spec_2",
+      "initial_intent": {
+        "objects": [
+          "window.api.getHeroicVersion",
+          "window.api.getLegendaryVersion",
+          "window.api.getGogdlVersion"
+        ],
+        "goals": [
+          "Verify that window.api.getHeroicVersion returns a version greater than or equal to 2.6.3",
+          "Verify that window.api.getLegendaryVersion returns a version greater than or equal to 0.20.32",
+          "Verify that window.api.getGogdlVersion returns a version greater than or equal to 0.7.1"
+        ],
+        "activities": [
+          "Retrieve heroic version using window.api.getHeroicVersion",
+          "Assert heroic version is greater than or equal to 2.6.3",
+          "Retrieve legendary version using window.api.getLegendaryVersion",
+          "Process legendary version string by trimming and splitting",
+          "Assert legendary version is greater than or equal to 0.20.32",
+          "Retrieve gogdl version using window.api.getGogdlVersion",
+          "Assert gogdl version is greater than or equal to 0.7.1"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "window.api.getHeroicVersion",
+          "window.api.getLegendaryVersion",
+          "window.api.getGogdlVersion"
+        ],
+        "goals": [
+          "Verify that window.api.getHeroicVersion returns a version greater than or equal to 2.6.3",
+          "Verify that window.api.getLegendaryVersion returns a version greater than or equal to 0.20.32",
+          "Verify that window.api.getGogdlVersion returns a version greater than or equal to 0.7.1"
+        ],
+        "activities": [
+          "Retrieve heroic version using window.api.getHeroicVersion",
+          "Assert heroic version is greater than or equal to 2.6.3",
+          "Retrieve legendary version using window.api.getLegendaryVersion",
+          "Process legendary version string by trimming and splitting",
+          "Assert legendary version is greater than or equal to 0.20.32",
+          "Retrieve gogdl version using window.api.getGogdlVersion",
+          "Assert gogdl version is greater than or equal to 0.7.1"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/rtl/basic.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "initial_intent": {
+        "objects": [
+          "App component",
+          "list items",
+          "no items message",
+          "Add Item button"
+        ],
+        "goals": [
+          "Verify initial state shows zero list items and the 'no items yet' message is visible",
+          "Verify clicking the 'Add Item' button adds one list item with text 'Item 1'",
+          "Verify the 'no items yet' message is removed from the document after adding an item"
+        ],
+        "activities": [
+          "Render the App component",
+          "Assert initial list items count is 0",
+          "Assert 'no items yet' message is visible",
+          "Locate the 'Add Item' button",
+          "Click the 'Add Item' button",
+          "Assert list items count is 1",
+          "Assert first list item text content equals 'Item 1'",
+          "Assert 'no items yet' message is not in document"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "App component",
+          "list items",
+          "no items message",
+          "Add Item button"
+        ],
+        "goals": [
+          "Verify initial state shows zero list items and the 'no items yet' message is visible",
+          "Verify clicking the 'Add Item' button adds one list item with text 'Item 1'",
+          "Verify the 'no items yet' message is removed from the document after adding an item"
+        ],
+        "activities": [
+          "Render the App component",
+          "Assert initial list items count is 0",
+          "Assert 'no items yet' message is visible",
+          "Locate the 'Add Item' button",
+          "Click the 'Add Item' button",
+          "Assert list items count is 1",
+          "Assert first list item text content equals 'Item 1'",
+          "Assert 'no items yet' message is not in document"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

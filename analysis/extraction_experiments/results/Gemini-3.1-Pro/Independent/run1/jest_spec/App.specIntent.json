@@ -1,0 +1,119 @@
+{
+  "test_case_id": "tc_App.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/App.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:42:08.420222+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "App.spec_1",
+      "objects": [
+        "App"
+      ],
+      "goals": [
+        "Verify that the App component renders correctly and displays the expected instructional text"
+      ],
+      "activities": [
+        "Render the App component",
+        "Verify that the text 'Click on the Vite and Vue logos to learn more' is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the App component renders correctly and displays the expected instructional text\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render the App component\",\n    \"Verify that the text 'Click on the Vite and Vue logos to learn more' is defined\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 384,
+          "output_tokens": 6,
+          "thinking_tokens": 251,
+          "seconds": 4.69,
+          "attempts": 1,
+          "wall_seconds": 9.69
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 29,
+          "thinking_tokens": 213,
+          "seconds": 4.337,
+          "attempts": 1,
+          "wall_seconds": 9.337
+        },
+        {
+          "input_tokens": 338,
+          "output_tokens": 42,
+          "thinking_tokens": 320,
+          "seconds": 5.133,
+          "attempts": 1,
+          "wall_seconds": 10.133
+        }
+      ]
+    },
+    {
+      "test_case": "App.spec_2",
+      "objects": [
+        "App",
+        "initialCountButton"
+      ],
+      "goals": [
+        "Verify that clicking the counter button increments the displayed count from 0 to 1."
+      ],
+      "activities": [
+        "Render the App component",
+        "Retrieve the first button element",
+        "Assert that the button is defined",
+        "Assert that the button's innerHTML equals 'count is 0'",
+        "Click the button",
+        "Assert that the button's innerHTML equals 'count is 1'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\", \"initialCountButton\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the counter button increments the displayed count from 0 to 1.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render the App component\",\n    \"Retrieve the first button element\",\n    \"Assert that the button is defined\",\n    \"Assert that the button's innerHTML equals 'count is 0'\",\n    \"Click the button\",\n    \"Assert that the button's innerHTML equals 'count is 1'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 11,
+          "thinking_tokens": 471,
+          "seconds": 6.072,
+          "attempts": 1,
+          "wall_seconds": 11.073
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 32,
+          "thinking_tokens": 306,
+          "seconds": 5.639,
+          "attempts": 1,
+          "wall_seconds": 10.639
+        },
+        {
+          "input_tokens": 388,
+          "output_tokens": 82,
+          "thinking_tokens": 713,
+          "seconds": 9.503,
+          "attempts": 1,
+          "wall_seconds": 14.503
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

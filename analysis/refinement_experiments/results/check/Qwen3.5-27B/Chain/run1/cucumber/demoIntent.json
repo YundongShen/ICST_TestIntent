@@ -1,0 +1,95 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/demo.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "intent": {
+        "objects": [
+          "Calculator",
+          "Service"
+        ],
+        "goals": [
+          "Verify that the Calculator adds two numbers correctly when the Service is healthy"
+        ],
+        "activities": [
+          "Set mode to calc",
+          "Ensure service is healthy",
+          "Set input numbers to 2 and 3",
+          "Add the numbers",
+          "Verify result is 5"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 270,
+          "output_tokens": 17,
+          "seconds": 2.093,
+          "wall_seconds": 2.099
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.482,
+          "wall_seconds": 1.487
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify that the calculator service returns the expected result when subtracting two numbers in calc mode while the service is healthy"
+        ],
+        "activities": [
+          "Set mode to calc",
+          "Verify service is healthy",
+          "Set input numbers to a and b",
+          "Execute subtraction operation",
+          "Assert result equals expected value"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 325,
+          "output_tokens": 17,
+          "seconds": 2.122,
+          "wall_seconds": 2.127
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 190,
+          "output_tokens": 11,
+          "seconds": 1.485,
+          "wall_seconds": 1.49
+        }
+      ]
+    }
+  ]
+}

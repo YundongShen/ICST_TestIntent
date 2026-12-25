@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_Game.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Game.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:54:57.453939+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Game.cy",
+      "objects": [
+        "Game",
+        "SudokuProvider",
+        "WinProvider",
+        "App",
+        "starting",
+        "solved"
+      ],
+      "goals": [
+        "Verify the Sudoku game's initial state and its relation to the provided starting array",
+        "Verify the Sudoku game's solution state and its relation to the provided solved array",
+        "Verify the Sudoku game's UI elements and their interactions with the user"
+      ],
+      "activities": [
+        "plays the game",
+        "mounts the component",
+        "fills unfilled cells",
+        "checks the solution",
+        "displays the overlay"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Game\",\n    \"SudokuProvider\",\n    \"WinProvider\",\n    \"App\",\n    \"starting\",\n    \"solved\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the Sudoku game's initial state and its relation to the provided starting array\",\n\"Verify the Sudoku game's solution state and its relation to the provided solved array\",\n\"Verify the Sudoku game's UI elements and their interactions with the user\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"plays the game\", \"mounts the component\", \"fills unfilled cells\", \"checks the solution\", \"displays the overlay\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 699,
+          "output_tokens": 47,
+          "seconds": 1.205,
+          "wall_seconds": 1.21
+        },
+        {
+          "input_tokens": 661,
+          "output_tokens": 69,
+          "seconds": 1.761,
+          "wall_seconds": 1.765
+        },
+        {
+          "input_tokens": 652,
+          "output_tokens": 37,
+          "seconds": 0.954,
+          "wall_seconds": 0.958
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,170 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Row.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify the correct calculation of the conversion based on the input value",
+          "Ensure the result is displayed correctly after input change"
+        ],
+        "activities": [
+          "Calculates the conversion correctly on input change"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 323,
+          "output_tokens": 11,
+          "seconds": 1.553,
+          "wall_seconds": 1.559
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 165,
+          "output_tokens": 11,
+          "seconds": 1.617,
+          "wall_seconds": 1.622
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "intent": {
+        "objects": [
+          "Row",
+          "scale"
+        ],
+        "goals": [
+          "verify the calculation of mass when the unit is changed"
+        ],
+        "activities": [
+          "Change the unit to Ounce",
+          "Type 1 into the input field",
+          "Verify the result"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 441,
+          "output_tokens": 17,
+          "seconds": 2.173,
+          "wall_seconds": 2.179
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 167,
+          "output_tokens": 11,
+          "seconds": 1.511,
+          "wall_seconds": 1.516
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "intent": {
+        "objects": [
+          "Row",
+          "scale",
+          "ingredientSelect",
+          "Agave syrup"
+        ],
+        "goals": [
+          "Verify the calculation of ingredient weights when the scale value is changed",
+          "Verify the recalculation of ingredient weights when the ingredient is changed"
+        ],
+        "activities": [
+          "Render <Row scale=1>",
+          "Execute userEvent.type on input",
+          "Check initial result",
+          "Change ingredient to Agave syrup",
+          "Execute userEvent.click on ingredientSelect",
+          "Execute userEvent.click on Agave syrup",
+          "Check new result"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: Verify the calculation of ingredient weights when the scale value is changed: The test artifact only changes the ingredient type and inputs a value into the quantity field; it never modifies the 'scale' prop (which remains fixed at 1) or verifies behavior based on scale changes.",
+          "inconsistent: Goal 1 requires changing the scale value, but no activity modifies the 'scale' object or input.",
+          "inconsistent: Activities include 'Execute userEvent.type on input' without specifying the target, making it unclear if it targets the scale or ingredient.",
+          "inconsistent: Activity 'Render <Row scale=1>' sets a static scale, contradicting the goal of verifying changes to the scale value."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Verify the calculation of ingredient weights when the scale value is changed: The test artifact only changes the ingredient type and inputs a value into the quantity field; it never modifies the 'scale' prop (which remains fixed at 1) or verifies behavior based on scale changes.\"\n  ]\n}",
+          "input_tokens": 494,
+          "output_tokens": 77,
+          "seconds": 8.148,
+          "wall_seconds": 8.154
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal 1 requires changing the scale value, but no activity modifies the 'scale' object or input.\",\n\"Activities include 'Execute userEvent.type on input' without specifying the target, making it unclear if it targets the scale or ingredient.\",\n\"Activity 'Render <Row scale=1>' sets a static scale, contradicting the goal of verifying changes to the scale value.\"\n]\n}",
+          "input_tokens": 224,
+          "output_tokens": 96,
+          "seconds": 9.959,
+          "wall_seconds": 9.964
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "intent": {
+        "objects": [
+          "Row",
+          "scale",
+          "input",
+          "1",
+          "116.0",
+          "2"
+        ],
+        "goals": [
+          "apply scale prop correctly"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

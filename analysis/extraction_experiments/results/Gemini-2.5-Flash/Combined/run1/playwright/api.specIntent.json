@@ -1,0 +1,79 @@
+{
+  "test_case_id": "tc_api.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/api.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:39:00.718896+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "objects": [
+        "app",
+        "page"
+      ],
+      "goals": [
+        "Verify that the rendered page has the title 'Heroic Games Launcher'."
+      ],
+      "activities": [
+        "Assert that the page's title is 'Heroic Games Launcher'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"page\"], \"goals\": [\"Verify that the rendered page has the title 'Heroic Games Launcher'.\"], \"activities\": [\"Assert that the page's title is 'Heroic Games Launcher'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 679,
+          "output_tokens": 47,
+          "thinking_tokens": 2016,
+          "seconds": 11.365,
+          "attempts": 1,
+          "wall_seconds": 16.365
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "objects": [
+        "window.api.getHeroicVersion",
+        "window.api.getLegendaryVersion",
+        "window.api.getGogdlVersion"
+      ],
+      "goals": [
+        "Verify that window.api.getHeroicVersion returns a version string greater than or equal to '2.6.3'.",
+        "Verify that window.api.getLegendaryVersion returns a version string greater than or equal to '0.20.32' after processing.",
+        "Verify that window.api.getGogdlVersion returns a version string greater than or equal to '0.7.1'."
+      ],
+      "activities": [
+        "Invoke window.api.getHeroicVersion.",
+        "Assert that the retrieved heroic version is greater than or equal to '2.6.3'.",
+        "Invoke window.api.getLegendaryVersion.",
+        "Process the legendary version string by trimming and taking the first part.",
+        "Assert that the processed legendary version is greater than or equal to '0.20.32'.",
+        "Invoke window.api.getGogdlVersion.",
+        "Assert that the retrieved gogdl version is greater than or equal to '0.7.1'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"window.api.getHeroicVersion\", \"window.api.getLegendaryVersion\", \"window.api.getGogdlVersion\"], \"goals\": [\"Verify that window.api.getHeroicVersion returns a version string greater than or equal to '2.6.3'.\", \"Verify that window.api.getLegendaryVersion returns a version string greater than or equal to '0.20.32' after processing.\", \"Verify that window.api.getGogdlVersion returns a version string greater than or equal to '0.7.1'.\"], \"activities\": [\"Invoke window.api.getHeroicVersion.\", \"Assert that the retrieved heroic version is greater than or equal to '2.6.3'.\", \"Invoke window.api.getLegendaryVersion.\", \"Process the legendary version string by trimming and taking the first part.\", \"Assert that the processed legendary version is greater than or equal to '0.20.32'.\", \"Invoke window.api.getGogdlVersion.\", \"Assert that the retrieved gogdl version is greater than or equal to '0.7.1'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 928,
+          "output_tokens": 244,
+          "thinking_tokens": 1758,
+          "seconds": 8.305,
+          "attempts": 1,
+          "wall_seconds": 13.305
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

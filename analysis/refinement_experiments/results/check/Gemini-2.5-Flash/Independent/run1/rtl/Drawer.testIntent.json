@@ -1,0 +1,58 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "intent": {
+        "objects": [
+          "Drawer",
+          "Toggle button"
+        ],
+        "goals": [
+          "Verify that the Drawer component is initially hidden.",
+          "Verify that clicking an external toggle button shows the Drawer component.",
+          "Verify that clicking an external toggle button again hides the Drawer component."
+        ],
+        "activities": [
+          "Initialize user event simulation",
+          "Render the DrawerTest component",
+          "Locate the toggle button",
+          "Locate the drawer dialog",
+          "Verify the drawer has the class '-translate-x-full'",
+          "Simulate clicking the toggle button",
+          "Verify the drawer has the class 'transform-none'",
+          "Simulate clicking the toggle button",
+          "Verify the drawer has the class '-translate-x-full'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 682,
+          "output_tokens": 17,
+          "seconds": 2.256,
+          "wall_seconds": 2.266
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 251,
+          "output_tokens": 15,
+          "seconds": 1.928,
+          "wall_seconds": 1.934
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_test/jsx.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "intent": {
+        "objects": [
+          "create",
+          "addonJsx",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that nano.jsx is a function"
+        ],
+        "activities": [
+          "Call createNano to initialize nano object",
+          "Assert that nano.jsx is a function"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 331,
+          "output_tokens": 17,
+          "seconds": 2.106,
+          "wall_seconds": 2.111
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 166,
+          "output_tokens": 11,
+          "seconds": 1.476,
+          "wall_seconds": 1.481
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "intent": {
+        "objects": [
+          "create",
+          "addonRule",
+          "addonCache",
+          "addonJsx",
+          "nano.jsx"
+        ],
+        "goals": [
+          "Verify that nano.jsx returns a function when called with a tag name and attributes"
+        ],
+        "activities": [
+          "Initialize nano instance using createNano helper",
+          "Invoke nano.jsx with tag name 'button' and attributes {color: 'red'}",
+          "Assert that the returned value is of type function"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 385,
+          "output_tokens": 11,
+          "seconds": 1.555,
+          "wall_seconds": 1.561
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 203,
+          "output_tokens": 11,
+          "seconds": 1.504,
+          "wall_seconds": 1.509
+        }
+      ]
+    }
+  ]
+}

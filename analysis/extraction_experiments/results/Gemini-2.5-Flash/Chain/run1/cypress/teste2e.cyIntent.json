@@ -1,0 +1,208 @@
+{
+  "test_case_id": "tc_teste2e.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/teste2e.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:31:06.322583+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "objects": [
+        "http://localhost:3000",
+        ".ml-auto.items-center > .flex",
+        "#user",
+        "#password",
+        ".z-0"
+      ],
+      "goals": [
+        "Verify the existence of the user input field (#user) after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element.",
+        "Verify the existence of the password input field (#password) after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element.",
+        "Verify the visibility of the '.z-0' element after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element."
+      ],
+      "activities": [
+        "Navigate to 'http://localhost:3000'.",
+        "Click the element identified by the CSS selector '.ml-auto.items-center > .flex'.",
+        "Verify that the element identified by the ID '#user' exists.",
+        "Verify that the element identified by the ID '#password' exists.",
+        "Verify that the element identified by the CSS selector '.z-0' is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://localhost:3000\", \".ml-auto.items-center > .flex\", \"#user\", \"#password\", \".z-0\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the existence of the user input field (#user) after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element.\", \"Verify the existence of the password input field (#password) after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element.\", \"Verify the visibility of the '.z-0' element after navigating to 'http://localhost:3000' and clicking the '.ml-auto.items-center > .flex' element.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to 'http://localhost:3000'.\", \"Click the element identified by the CSS selector '.ml-auto.items-center > .flex'.\", \"Verify that the element identified by the ID '#user' exists.\", \"Verify that the element identified by the ID '#password' exists.\", \"Verify that the element identified by the CSS selector '.z-0' is visible.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 391,
+          "output_tokens": 36,
+          "thinking_tokens": 740,
+          "seconds": 5.05,
+          "attempts": 1,
+          "wall_seconds": 10.05
+        },
+        {
+          "input_tokens": 394,
+          "output_tokens": 130,
+          "thinking_tokens": 2151,
+          "seconds": 11.655,
+          "attempts": 1,
+          "wall_seconds": 16.655
+        },
+        {
+          "input_tokens": 520,
+          "output_tokens": 86,
+          "thinking_tokens": 352,
+          "seconds": 3.781,
+          "attempts": 1,
+          "wall_seconds": 8.781
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_2",
+      "objects": [
+        ".ml-auto.items-center > .flex",
+        "#user",
+        "#password",
+        ".z-0",
+        "[data-content=\"\"] > div"
+      ],
+      "goals": [
+        "Verify that the element `[data-content=\"\"] > div` is visible after attempting an 'UnhappyPath' login scenario by entering '9999999' into `#user` and '9999' into `#password` and submitting the form."
+      ],
+      "activities": [
+        "Navigate to the URL 'http://localhost:3000'.",
+        "Click the element '.ml-auto.items-center > .flex'.",
+        "Type '9999999' into the element '#user'.",
+        "Type '9999' into the element '#password'.",
+        "Click the element '.z-0'.",
+        "Assert that the element '[data-content=\"\"] > div' is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\".ml-auto.items-center > .flex\", \"#user\", \"#password\", \".z-0\", \"[data-content=\\\"\\\"] > div\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the element `[data-content=\\\"\\\"] > div` is visible after attempting an 'UnhappyPath' login scenario by entering '9999999' into `#user` and '9999' into `#password` and submitting the form.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL 'http://localhost:3000'.\", \"Click the element '.ml-auto.items-center > .flex'.\", \"Type '9999999' into the element '#user'.\", \"Type '9999' into the element '#password'.\", \"Click the element '.z-0'.\", \"Assert that the element '[data-content=\\\"\\\"] > div' is visible.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 422,
+          "output_tokens": 36,
+          "thinking_tokens": 825,
+          "seconds": 5.596,
+          "attempts": 1,
+          "wall_seconds": 10.596
+        },
+        {
+          "input_tokens": 425,
+          "output_tokens": 62,
+          "thinking_tokens": 2207,
+          "seconds": 12.209,
+          "attempts": 1,
+          "wall_seconds": 17.21
+        },
+        {
+          "input_tokens": 483,
+          "output_tokens": 97,
+          "thinking_tokens": 528,
+          "seconds": 3.913,
+          "attempts": 1,
+          "wall_seconds": 8.913
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_3",
+      "objects": [
+        "The input field identified by '#user'",
+        "The input field identified by '#password'",
+        "The button identified by '.z-0' (for login)",
+        "The navigation link identified by '[href=\"/finos/v1/11/management\"] > .gap-2'",
+        "The UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent'",
+        "The UI element identified by '.sm\\\\:flex-col > .z-0' (to open new role form)",
+        "The input field identified by 'form > :nth-child(1) > .group > .relative' (for role name)",
+        "The input field identified by ':nth-child(2) > .group > .relative' (for role description)",
+        "The button identified by 'form > .flex-row > .z-0' (to save new role)"
+      ],
+      "goals": [
+        "Verify the ability to log into the application using the input field identified by '#user', the input field identified by '#password', and the button identified by '.z-0' (for login).",
+        "Verify the ability to navigate to the management section by clicking the navigation link identified by '[href=\"/finos/v1/11/management\"] > .gap-2'.",
+        "Verify the ability to access the new role creation form by interacting with the UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent' and the UI element identified by '.sm\\\\:flex-col > .z-0' (to open new role form).",
+        "Verify the ability to input a role name into the input field identified by 'form > :nth-child(1) > .group > .relative' (for role name) and a role description into the input field identified by ':nth-child(2) > .group > .relative' (for role description).",
+        "Verify the ability to initiate the saving of a new role by clicking the button identified by 'form > .flex-row > .z-0' (to save new role)."
+      ],
+      "activities": [
+        "Navigate to the URL 'http://localhost:3000'.",
+        "Click the UI element identified by '.ml-auto.items-center > .flex'.",
+        "Type '99999999' into the input field identified by '#user'.",
+        "Type '99999999' into the input field identified by '#password'.",
+        "Click the button identified by '.z-0' (for login).",
+        "Wait for 3000 milliseconds.",
+        "Click the navigation link identified by '[href=\"/finos/v1/11/management\"] > .gap-2'.",
+        "Wait for 3000 milliseconds.",
+        "Click the UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent'.",
+        "Wait for 3000 milliseconds.",
+        "Click the UI element identified by '.sm\\\\:flex-col > .z-0' (to open new role form).",
+        "Wait for 3000 milliseconds.",
+        "Type 'Administrador' into the input field identified by 'form > :nth-child(1) > .group > .relative' (for role name).",
+        "Type 'Se encarga de dar permisos' into the input field identified by ':nth-child(2) > .group > .relative' (for role description).",
+        "Wait for 3000 milliseconds.",
+        "Click the button identified by 'form > .flex-row > .z-0' (to save new role).",
+        "Wait for 3000 milliseconds."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"The input field identified by '#user'\", \"The input field identified by '#password'\", \"The button identified by '.z-0' (for login)\", \"The navigation link identified by '[href=\\\"/finos/v1/11/management\\\"] > .gap-2'\", \"The UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent'\", \"The UI element identified by '.sm\\\\\\\\:flex-col > .z-0' (to open new role form)\", \"The input field identified by 'form > :nth-child(1) > .group > .relative' (for role name)\", \"The input field identified by ':nth-child(2) > .group > .relative' (for role description)\", \"The button identified by 'form > .flex-row > .z-0' (to save new role)\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the ability to log into the application using the input field identified by '#user', the input field identified by '#password', and the button identified by '.z-0' (for login).\", \"Verify the ability to navigate to the management section by clicking the navigation link identified by '[href=\\\"/finos/v1/11/management\\\"] > .gap-2'.\", \"Verify the ability to access the new role creation form by interacting with the UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent' and the UI element identified by '.sm\\\\\\\\:flex-col > .z-0' (to open new role form).\", \"Verify the ability to input a role name into the input field identified by 'form > :nth-child(1) > .group > .relative' (for role name) and a role description into the input field identified by ':nth-child(2) > .group > .relative' (for role description).\", \"Verify the ability to initiate the saving of a new role by clicking the button identified by 'form > .flex-row > .z-0' (to save new role).\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Navigate to the URL 'http://localhost:3000'.\", \"Click the UI element identified by '.ml-auto.items-center > .flex'.\", \"Type '99999999' into the input field identified by '#user'.\", \"Type '99999999' into the input field identified by '#password'.\", \"Click the button identified by '.z-0' (for login).\", \"Wait for 3000 milliseconds.\", \"Click the navigation link identified by '[href=\\\"/finos/v1/11/management\\\"] > .gap-2'.\", \"Wait for 3000 milliseconds.\", \"Click the UI element identified by ':nth-child(2) > .h-auto > .tap-highlight-transparent'.\", \"Wait for 3000 milliseconds.\", \"Click the UI element identified by '.sm\\\\\\\\:flex-col > .z-0' (to open new role form).\", \"Wait for 3000 milliseconds.\", \"Type 'Administrador' into the input field identified by 'form > :nth-child(1) > .group > .relative' (for role name).\", \"Type 'Se encarga de dar permisos' into the input field identified by ':nth-child(2) > .group > .relative' (for role description).\", \"Wait for 3000 milliseconds.\", \"Click the button identified by 'form > .flex-row > .z-0' (to save new role).\", \"Wait for 3000 milliseconds.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 638,
+          "output_tokens": 197,
+          "thinking_tokens": 3733,
+          "seconds": 16.283,
+          "attempts": 1,
+          "wall_seconds": 21.283
+        },
+        {
+          "input_tokens": 797,
+          "output_tokens": 254,
+          "thinking_tokens": 3513,
+          "seconds": 16.159,
+          "attempts": 1,
+          "wall_seconds": 21.159
+        },
+        {
+          "input_tokens": 1048,
+          "output_tokens": 347,
+          "thinking_tokens": 1697,
+          "seconds": 8.781,
+          "attempts": 1,
+          "wall_seconds": 13.782
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

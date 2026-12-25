@@ -1,0 +1,172 @@
+{
+  "test_case_id": "tc_rss.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/rss.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:49:32.712720+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "rss.spec_1",
+      "objects": [
+        "link with name 'RSS'"
+      ],
+      "goals": [
+        "Verify that the homepage contains a link to the RSS feed"
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Locate the link element with the name 'RSS'",
+        "Assert that the RSS link element exists"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"link with name 'RSS'\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the homepage contains a link to the RSS feed\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Locate the link element with the name 'RSS'\",\n    \"Assert that the RSS link element exists\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 366,
+          "output_tokens": 11,
+          "thinking_tokens": 476,
+          "seconds": 7.519,
+          "attempts": 1,
+          "wall_seconds": 12.519
+        },
+        {
+          "input_tokens": 328,
+          "output_tokens": 27,
+          "thinking_tokens": 504,
+          "seconds": 6.693,
+          "attempts": 1,
+          "wall_seconds": 11.693
+        },
+        {
+          "input_tokens": 320,
+          "output_tokens": 47,
+          "thinking_tokens": 751,
+          "seconds": 9.596,
+          "attempts": 1,
+          "wall_seconds": 14.596
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_2",
+      "objects": [
+        "page.getByRole(\"link\", { name: \"RSS\" })",
+        "pages[1]"
+      ],
+      "goals": [
+        "Verify that clicking the RSS link opens the RSS feed (/rss.xml) in a new tab"
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Set up a wait for a new page event in the browser context",
+        "Click the link with the name 'RSS'",
+        "Wait for the new page event to resolve",
+        "Retrieve the list of all open pages in the browser context",
+        "Verify that the URL of the second page is '/rss.xml'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page.getByRole(\\\"link\\\", { name: \\\"RSS\\\" })\", \"pages[1]\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the RSS link opens the RSS feed (/rss.xml) in a new tab\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Set up a wait for a new page event in the browser context\",\n    \"Click the link with the name 'RSS'\",\n    \"Wait for the new page event to resolve\",\n    \"Retrieve the list of all open pages in the browser context\",\n    \"Verify that the URL of the second page is '/rss.xml'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 413,
+          "output_tokens": 26,
+          "thinking_tokens": 914,
+          "seconds": 10.961,
+          "attempts": 1,
+          "wall_seconds": 15.961
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 35,
+          "thinking_tokens": 282,
+          "seconds": 4.808,
+          "attempts": 1,
+          "wall_seconds": 9.808
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 95,
+          "thinking_tokens": 981,
+          "seconds": 12.523,
+          "attempts": 1,
+          "wall_seconds": 17.523
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_3",
+      "objects": [
+        "/rss.xml"
+      ],
+      "goals": [
+        "Verify that the /rss.xml endpoint returns a valid XML document."
+      ],
+      "activities": [
+        "Navigate to '/rss.xml'",
+        "Retrieve the page content",
+        "Validate the retrieved content using XMLValidator",
+        "Assert that the XML validation result is true"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/rss.xml\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the /rss.xml endpoint returns a valid XML document.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/rss.xml'\",\n    \"Retrieve the page content\",\n    \"Validate the retrieved content using XMLValidator\",\n    \"Assert that the XML validation result is true\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 372,
+          "output_tokens": 9,
+          "thinking_tokens": 584,
+          "seconds": 8.429,
+          "attempts": 1,
+          "wall_seconds": 13.429
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 29,
+          "thinking_tokens": 340,
+          "seconds": 5.102,
+          "attempts": 1,
+          "wall_seconds": 10.102
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 53,
+          "thinking_tokens": 585,
+          "seconds": 8.225,
+          "attempts": 1,
+          "wall_seconds": 13.225
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "intent": {
+        "objects": [
+          "TestMapper",
+          "testMapper",
+          "version"
+        ],
+        "goals": [
+          "verify version information"
+        ],
+        "activities": [
+          "TestMapperTest.version"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 323,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.549
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 149,
+          "output_tokens": 11,
+          "seconds": 1.487,
+          "wall_seconds": 1.492
+        }
+      ]
+    }
+  ]
+}

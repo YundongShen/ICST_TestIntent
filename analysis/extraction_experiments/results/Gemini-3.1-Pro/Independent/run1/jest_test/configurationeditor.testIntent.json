@@ -1,0 +1,126 @@
+{
+  "test_case_id": "tc_configurationeditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:00:29.273978+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "objects": [
+        "configuration-editor"
+      ],
+      "goals": [
+        "Verify that the configurationEditor directive inserts a form element"
+      ],
+      "activities": [
+        "Load the 'polestar' module",
+        "Mock the 'Config' service and provide it to the module",
+        "Create a new scope",
+        "Create a '<configuration-editor></configuration-editor>' element",
+        "Compile the element with the scope",
+        "Trigger a digest cycle on the scope",
+        "Assert that the compiled element contains exactly 1 'form' element"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"configuration-editor\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the configurationEditor directive inserts a form element\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the 'polestar' module\",\n    \"Mock the 'Config' service and provide it to the module\",\n    \"Create a new scope\",\n    \"Create a '<configuration-editor></configuration-editor>' element\",\n    \"Compile the element with the scope\",\n    \"Trigger a digest cycle on the scope\",\n    \"Assert that the compiled element contains exactly 1 'form' element\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 8,
+          "thinking_tokens": 417,
+          "seconds": 7.286,
+          "attempts": 1,
+          "wall_seconds": 12.286
+        },
+        {
+          "input_tokens": 427,
+          "output_tokens": 26,
+          "thinking_tokens": 116,
+          "seconds": 4.799,
+          "attempts": 1,
+          "wall_seconds": 9.799
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 101,
+          "thinking_tokens": 632,
+          "seconds": 10.27,
+          "attempts": 1,
+          "wall_seconds": 15.27
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "objects": [
+        "configuration-editor",
+        "isolateScope()",
+        "Config"
+      ],
+      "goals": [
+        "Verify that the configurationEditor directive attaches the Config property to its isolated scope."
+      ],
+      "activities": [
+        "Load the 'polestar' module",
+        "Mock the 'Config' service and provide it to the module",
+        "Create a new scope",
+        "Compile the '<configuration-editor></configuration-editor>' element with the scope",
+        "Trigger a digest cycle on the scope",
+        "Retrieve the isolate scope from the compiled element",
+        "Verify that 'Config' is defined on the isolate scope"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"configuration-editor\", \"isolateScope()\", \"Config\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the configurationEditor directive attaches the Config property to its isolated scope.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the 'polestar' module\",\n    \"Mock the 'Config' service and provide it to the module\",\n    \"Create a new scope\",\n    \"Compile the '<configuration-editor></configuration-editor>' element with the scope\",\n    \"Trigger a digest cycle on the scope\",\n    \"Retrieve the isolate scope from the compiled element\",\n    \"Verify that 'Config' is defined on the isolate scope\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 474,
+          "output_tokens": 16,
+          "thinking_tokens": 517,
+          "seconds": 8.904,
+          "attempts": 1,
+          "wall_seconds": 13.904
+        },
+        {
+          "input_tokens": 436,
+          "output_tokens": 30,
+          "thinking_tokens": 650,
+          "seconds": 9.593,
+          "attempts": 1,
+          "wall_seconds": 14.593
+        },
+        {
+          "input_tokens": 428,
+          "output_tokens": 104,
+          "thinking_tokens": 608,
+          "seconds": 8.715,
+          "attempts": 1,
+          "wall_seconds": 13.715
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

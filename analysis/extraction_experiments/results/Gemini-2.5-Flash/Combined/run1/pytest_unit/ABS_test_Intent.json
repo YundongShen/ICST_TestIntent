@@ -1,0 +1,115 @@
+{
+  "test_case_id": "tc_ABS_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ABS_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:49:40.460051+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ABS_test__1",
+      "objects": [
+        "ABS.ABS",
+        "flojoy.Scalar"
+      ],
+      "goals": [
+        "Verify that the `ABS.ABS` function processes a `flojoy.Scalar` input with a negative value.",
+        "Verify that the `y` attribute of the `flojoy.Scalar` object returned by `ABS.ABS` is the absolute value of the input `c` attribute.",
+        "Verify that the `x` attribute of the `flojoy.Scalar` object returned by `ABS.ABS` is the original input `c` attribute."
+      ],
+      "activities": [
+        "Import the `ABS` module.",
+        "Instantiate a `flojoy.Scalar` object with `c=-1.0`.",
+        "Invoke `ABS.ABS` with the `flojoy.Scalar` object as the `default` argument.",
+        "Assign the result of `ABS.ABS` to the variable `res`.",
+        "Assert that the `x` attribute of `res` is equal to -1.0.",
+        "Assert that the `y` attribute of `res` is equal to 1.0."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ABS.ABS\", \"flojoy.Scalar\"], \"goals\": [\"Verify that the `ABS.ABS` function processes a `flojoy.Scalar` input with a negative value.\", \"Verify that the `y` attribute of the `flojoy.Scalar` object returned by `ABS.ABS` is the absolute value of the input `c` attribute.\", \"Verify that the `x` attribute of the `flojoy.Scalar` object returned by `ABS.ABS` is the original input `c` attribute.\"], \"activities\": [\"Import the `ABS` module.\", \"Instantiate a `flojoy.Scalar` object with `c=-1.0`.\", \"Invoke `ABS.ABS` with the `flojoy.Scalar` object as the `default` argument.\", \"Assign the result of `ABS.ABS` to the variable `res`.\", \"Assert that the `x` attribute of `res` is equal to -1.0.\", \"Assert that the `y` attribute of `res` is equal to 1.0.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 674,
+          "output_tokens": 227,
+          "thinking_tokens": 1814,
+          "seconds": 9.412,
+          "attempts": 1,
+          "wall_seconds": 14.412
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__2",
+      "objects": [
+        "ABS.ABS",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that ABS.ABS processes a Vector input by preserving its original values in the output's x attribute and storing the absolute values of its components in the output's y attribute."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Create a Vector instance 'x' with values from -10 to 9.",
+        "Call ABS.ABS with 'x' as input and store the result in 'res'.",
+        "Assert that 'res.x' is approximately equal to 'x.v'.",
+        "Assert that 'res.y' is approximately equal to the absolute values of 'x.v'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ABS.ABS\", \"Vector\"], \"goals\": [\"Verify that ABS.ABS processes a Vector input by preserving its original values in the output's x attribute and storing the absolute values of its components in the output's y attribute.\"], \"activities\": [\"Import the ABS module.\", \"Create a Vector instance 'x' with values from -10 to 9.\", \"Call ABS.ABS with 'x' as input and store the result in 'res'.\", \"Assert that 'res.x' is approximately equal to 'x.v'.\", \"Assert that 'res.y' is approximately equal to the absolute values of 'x.v'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 710,
+          "output_tokens": 139,
+          "thinking_tokens": 1608,
+          "seconds": 9.196,
+          "attempts": 1,
+          "wall_seconds": 14.196
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__3",
+      "objects": [
+        "ABS.ABS",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify ABS.ABS correctly processes OrderedPair inputs.",
+        "Verify ABS.ABS preserves the x component of an OrderedPair.",
+        "Verify ABS.ABS applies the absolute value operation to the y component of an OrderedPair."
+      ],
+      "activities": [
+        "Initialize a numpy array 'x' from -10 to 9.",
+        "Initialize a numpy array 'y' from -20 to 19.",
+        "Invoke the ABS.ABS function with an OrderedPair object containing 'x' and 'y'.",
+        "Assert that the 'x' component of the returned OrderedPair is approximately equal to the input 'x'.",
+        "Assert that the 'y' component of the returned OrderedPair is approximately equal to the absolute value of the input 'y'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ABS.ABS\", \"OrderedPair\"], \"goals\": [\"Verify ABS.ABS correctly processes OrderedPair inputs.\", \"Verify ABS.ABS preserves the x component of an OrderedPair.\", \"Verify ABS.ABS applies the absolute value operation to the y component of an OrderedPair.\"], \"activities\": [\"Initialize a numpy array 'x' from -10 to 9.\", \"Initialize a numpy array 'y' from -20 to 19.\", \"Invoke the ABS.ABS function with an OrderedPair object containing 'x' and 'y'.\", \"Assert that the 'x' component of the returned OrderedPair is approximately equal to the input 'x'.\", \"Assert that the 'y' component of the returned OrderedPair is approximately equal to the absolute value of the input 'y'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 730,
+          "output_tokens": 166,
+          "thinking_tokens": 1740,
+          "seconds": 9.459,
+          "attempts": 1,
+          "wall_seconds": 14.459
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

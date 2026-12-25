@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_CountryResourceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:16.981788+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "objects": [
+        "Brasil",
+        "Brazil"
+      ],
+      "goals": [
+        "Verify that the CountryResource returns the country 'Brasil' when requesting the list of countries"
+      ],
+      "activities": [
+        "Identify test artifact from package com.github.andrelugomes.countries.resources",
+        "Find and execute the @Test annotation",
+        "Use the TestRestTemplate to get the response from the URL",
+        "Verify the response contains 'Brasil' or 'Brazil'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Brasil\", \"Brazil\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the CountryResource returns the country 'Brasil' when requesting the list of countries\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Identify test artifact from package com.github.andrelugomes.countries.resources\",\n\"Find and execute the @Test annotation\",\n\"Use the TestRestTemplate to get the response from the URL\",\n\"Verify the response contains 'Brasil' or 'Brazil'\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 548,
+          "output_tokens": 14,
+          "seconds": 0.369,
+          "wall_seconds": 0.373
+        },
+        {
+          "input_tokens": 510,
+          "output_tokens": 31,
+          "seconds": 0.789,
+          "wall_seconds": 0.792
+        },
+        {
+          "input_tokens": 501,
+          "output_tokens": 69,
+          "seconds": 1.731,
+          "wall_seconds": 1.735
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

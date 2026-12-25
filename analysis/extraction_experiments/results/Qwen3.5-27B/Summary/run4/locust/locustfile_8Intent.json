@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-25T00:20:21.174835+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "summary": "This test case defines a Locust load testing script that simulates user behavior through the `UsuarioSimulado` class. The script configures a wait time between 1 and 3 seconds between requests to simulate realistic usage. It defines five tasks with specific weights that determine their relative frequency:\n\n1.  `cargar_home` (weight 3): Sends a GET request to the root path.\n2.  `cargar_login` (weight 2): Sends a GET request to the login page.\n3.  `cargar_nosotros` (weight 1): Sends a GET request to the about page.\n4.  `ver_apunte` (weight 2): Sends a GET request to a note endpoint using a random ID between 1 and 10.\n5.  `ver_perfil` (weight 1): Sends a GET request to a profile endpoint using a random ID between 1 and 10.",
+      "raw_responses": [
+        {
+          "response": "This test case defines a Locust load testing script that simulates user behavior through the `UsuarioSimulado` class. The script configures a wait time between 1 and 3 seconds between requests to simulate realistic usage. It defines five tasks with specific weights that determine their relative frequency:\n\n1.  `cargar_home` (weight 3): Sends a GET request to the root path.\n2.  `cargar_login` (weight 2): Sends a GET request to the login page.\n3.  `cargar_nosotros` (weight 1): Sends a GET request to the about page.\n4.  `ver_apunte` (weight 2): Sends a GET request to a note endpoint using a random ID between 1 and 10.\n5.  `ver_perfil` (weight 1): Sends a GET request to a profile endpoint using a random ID between 1 and 10."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 297,
+          "output_tokens": 1364,
+          "seconds": 130.575,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case file (`locustfile_8.py`) containing a Locust load testing script.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the provided code snippet.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `random`, `locust` (HttpUser, task, between).\n    *   **Class:** `UsuarioSimulado` inheriting from `HttpUser`.\n    *   **Wait Time:** `between(1, 3)` seconds between requests.\n    *   **Tasks (Methods decorated with `@task`):**\n        1.  `cargar_home` (Weight: 3): GET request to `/`.\n        2.  `cargar_login` (Weight: 2): GET request to `/login/`.\n        3.  `cargar_nosotros` (Weight: 1): GET request to `/nosotros/`.\n        4.  `ver_apunte` (Weight: 2): GET request to `/apunte/{id}/` where `id` is a random integer between 1 and 10.\n        5.  `ver_perfil` (Weight: 1): GET request to `/perfil/{id}/` where `id` is a random integer between 1 and 10.\n    *   **Context:** This is a load testing script using Locust, simulating user behavior on a web application.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the script does without adding external assumptions (e.g., don't say \"tests performance\" explicitly if not stated, though it's implied by Locust, better to say \"defines user behavior for load testing\").\n    *   *Structure:*\n        *   Identify the tool/framework (Locust).\n        *   Identify the user class (`UsuarioSimulado`).\n        *   Describe the wait time.\n        *   List the simulated actions (tasks) and their relative frequencies (weights).\n        *   Mention the dynamic parameters (random IDs).\n\n    *   *Draft 1 (Mental):* This is a Locust file. It defines a user class called UsuarioSimulado. Users wait 1 to 3 seconds between requests. There are five tasks. Home page is weight 3. Login is weight 2. Nosotros is weight 1. View apunte is weight 2 with random ID 1-10. View profile is weight 1 with random ID 1-10.\n\n    *   *Refining for Natural Language & Constraints:*\n        *   Ensure English.\n        *   Ensure no emoji.\n        *   Ensure accuracy based *only* on the code.\n\n    *   *Draft 2:* The test case defines a Locust load testing scenario using the `UsuarioSimulado` user class. It simulates user behavior with a wait time between 1 and 3 seconds between requests. The script includes five tasks with specific weights determining their frequency. The `cargar_home` task performs a GET request to the root path with a weight of 3. The `cargar_login` task requests the login page with a weight of 2. The `cargar_nosotros` task requests the about page with a weight of 1. The `ver_apunte` task makes a GET request to a specific note endpoint using a random ID between 1 and 10, with a weight of 2. Finally, the `ver_perfil` task requests a user profile endpoint using a random ID between 1 and 10, with a weight of 1.\n\n4.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes (didn't assume authentication logic, just the GET requests).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:** Make it concise and flow well.\n\n    *   *Revised:* This Locust test script defines a simulated user class named `UsuarioSimulado` to model web traffic. The configuration sets a wait time between 1 and 3 seconds between requests. Five specific tasks are defined with assigned weights to determine execution frequency. The highest frequency task, `cargar_home`, sends a GET request to the root URL. The `cargar_login` task requests the login page. The `cargar_nosotros` task requests the about page. The `ver_apunte` task sends a GET request to a note detail endpoint using a randomly generated ID between 1 and 10. The `ver_perfil` task sends a GET request to a profile endpoint using a randomly generated ID between 1 and 10.\n\n6.  **Final Check:** Does it mention the weights accurately?\n    *   Home: 3\n    *   Login: 2\n    *   Nosotros: 1\n    *   Apunte: 2\n    *   Perfil: 1\n    *   Wait time: 1-3s.\n    *   Random IDs: 1-10.\n\n    Looks good. I will formulate the final output based on this analysis.cw",
+          "thinking_finished": true,
+          "wall_seconds": 130.582
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

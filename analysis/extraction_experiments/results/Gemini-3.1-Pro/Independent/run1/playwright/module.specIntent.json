@@ -1,0 +1,328 @@
+{
+  "test_case_id": "tc_module.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/module.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:44:59.348130+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "module.spec_1",
+      "objects": [
+        "body"
+      ],
+      "goals": [
+        "Verify that the page content (body) is initially hidden"
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Assert that the 'body' element is hidden"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"body\"\n  ]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the page content (body) is initially hidden\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Assert that the 'body' element is hidden\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 365,
+          "output_tokens": 17,
+          "thinking_tokens": 408,
+          "seconds": 6.464,
+          "attempts": 1,
+          "wall_seconds": 11.464
+        },
+        {
+          "input_tokens": 327,
+          "output_tokens": 16,
+          "thinking_tokens": 131,
+          "seconds": 4.345,
+          "attempts": 1,
+          "wall_seconds": 9.345
+        },
+        {
+          "input_tokens": 319,
+          "output_tokens": 35,
+          "thinking_tokens": 529,
+          "seconds": 7.137,
+          "attempts": 1,
+          "wall_seconds": 12.137
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_2",
+      "objects": [
+        "page.goto('/')",
+        "page.locator('body')"
+      ],
+      "goals": [
+        "Verify that the page body becomes visible after navigating to the root URL."
+      ],
+      "activities": [
+        "Navigate to '/'",
+        "Assert that the 'body' locator is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page.goto('/')\", \"page.locator('body')\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the page body becomes visible after navigating to the root URL.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/'\",\n    \"Assert that the 'body' locator is visible\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 365,
+          "output_tokens": 17,
+          "thinking_tokens": 660,
+          "seconds": 7.925,
+          "attempts": 1,
+          "wall_seconds": 12.925
+        },
+        {
+          "input_tokens": 327,
+          "output_tokens": 19,
+          "thinking_tokens": 291,
+          "seconds": 4.647,
+          "attempts": 1,
+          "wall_seconds": 9.647
+        },
+        {
+          "input_tokens": 319,
+          "output_tokens": 32,
+          "thinking_tokens": 493,
+          "seconds": 6.78,
+          "attempts": 1,
+          "wall_seconds": 11.781
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_3",
+      "objects": [
+        ".alert-primary",
+        "backgroundColor"
+      ],
+      "goals": [
+        "Verify that the background color of a '.alert-primary' element changes after the Bootstrap 4 CSS stylesheet is loaded."
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Get the initial background color of the first '.alert-primary' element",
+        "Wait for the network response from 'https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css'",
+        "Get the styled background color of the first '.alert-primary' element",
+        "Assert that the styled background color is not equal to the initial background color"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \".alert-primary\",\n    \"backgroundColor\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the background color of a '.alert-primary' element changes after the Bootstrap 4 CSS stylesheet is loaded.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Get the initial background color of the first '.alert-primary' element\",\n    \"Wait for the network response from 'https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css'\",\n    \"Get the styled background color of the first '.alert-primary' element\",\n    \"Assert that the styled background color is not equal to the initial background color\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 468,
+          "output_tokens": 24,
+          "thinking_tokens": 689,
+          "seconds": 8.8,
+          "attempts": 1,
+          "wall_seconds": 13.8
+        },
+        {
+          "input_tokens": 430,
+          "output_tokens": 39,
+          "thinking_tokens": 849,
+          "seconds": 10.283,
+          "attempts": 1,
+          "wall_seconds": 15.283
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 114,
+          "thinking_tokens": 728,
+          "seconds": 9.875,
+          "attempts": 1,
+          "wall_seconds": 14.875
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_4",
+      "objects": [
+        "[role=\"dialog\"]"
+      ],
+      "goals": [
+        "Verify that exactly one modal element exists and its aria-hidden attribute is set to true."
+      ],
+      "activities": [
+        "Navigate to '/'",
+        "Locate the modal element with role 'dialog'",
+        "Get the 'aria-hidden' attribute of the modal",
+        "Assert that the count of modal elements is 1",
+        "Assert that the 'aria-hidden' attribute is 'true'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"[role=\\\"dialog\\\"]\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that exactly one modal element exists and its aria-hidden attribute is set to true.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/'\",\n    \"Locate the modal element with role 'dialog'\",\n    \"Get the 'aria-hidden' attribute of the modal\",\n    \"Assert that the count of modal elements is 1\",\n    \"Assert that the 'aria-hidden' attribute is 'true'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 19,
+          "thinking_tokens": 609,
+          "seconds": 7.799,
+          "attempts": 1,
+          "wall_seconds": 12.799
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 33,
+          "thinking_tokens": 439,
+          "seconds": 6.308,
+          "attempts": 1,
+          "wall_seconds": 11.308
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 77,
+          "thinking_tokens": 769,
+          "seconds": 10.077,
+          "attempts": 1,
+          "wall_seconds": 15.077
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_5",
+      "objects": [
+        "button"
+      ],
+      "goals": [
+        "Verify that a button to launch the demo modal is defined on the page"
+      ],
+      "activities": [
+        "Navigate to '/'",
+        "Locate the element with text 'Launch demo modal'",
+        "Verify that the located element is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"button\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a button to launch the demo modal is defined on the page\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/'\",\n    \"Locate the element with text 'Launch demo modal'\",\n    \"Verify that the located element is defined\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 390,
+          "output_tokens": 5,
+          "thinking_tokens": 435,
+          "seconds": 6.6,
+          "attempts": 1,
+          "wall_seconds": 11.601
+        },
+        {
+          "input_tokens": 352,
+          "output_tokens": 30,
+          "thinking_tokens": 331,
+          "seconds": 5.964,
+          "attempts": 1,
+          "wall_seconds": 10.964
+        },
+        {
+          "input_tokens": 344,
+          "output_tokens": 44,
+          "thinking_tokens": 487,
+          "seconds": 6.731,
+          "attempts": 1,
+          "wall_seconds": 11.732
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_6",
+      "objects": [
+        "page.locator('[role=\"dialog\"]')",
+        "getAttribute('aria-hidden')",
+        "page.locator('text=Launch demo modal')",
+        "click()"
+      ],
+      "goals": [
+        "Verify that clicking the 'Launch demo modal' button launches the modal."
+      ],
+      "activities": [
+        "Navigate to '/'",
+        "Get the 'aria-hidden' attribute of the modal dialog",
+        "Click the 'Launch demo modal' button",
+        "Assert that the retrieved 'aria-hidden' attribute value is 'false'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page.locator('[role=\\\"dialog\\\"]')\", \"getAttribute('aria-hidden')\", \"page.locator('text=Launch demo modal')\", \"click()\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the 'Launch demo modal' button launches the modal.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/'\",\n    \"Get the 'aria-hidden' attribute of the modal dialog\",\n    \"Click the 'Launch demo modal' button\",\n    \"Assert that the retrieved 'aria-hidden' attribute value is 'false'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 429,
+          "output_tokens": 35,
+          "thinking_tokens": 729,
+          "seconds": 9.199,
+          "attempts": 1,
+          "wall_seconds": 14.199
+        },
+        {
+          "input_tokens": 391,
+          "output_tokens": 29,
+          "thinking_tokens": 508,
+          "seconds": 7.187,
+          "attempts": 1,
+          "wall_seconds": 12.187
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 65,
+          "thinking_tokens": 851,
+          "seconds": 10.739,
+          "attempts": 1,
+          "wall_seconds": 15.739
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

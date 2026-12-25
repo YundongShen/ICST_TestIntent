@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_6.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_6",
+      "intent": {
+        "objects": [
+          "Website homepage endpoint",
+          "Wallet dashboard endpoint"
+        ],
+        "goals": [
+          "Verify the website homepage is accessible",
+          "Verify the wallet dashboard returns a 200 status code"
+        ],
+        "activities": [
+          "Initialize SigmaWalletReader and retrieve miner list",
+          "Send GET request to homepage",
+          "Select random wallet address from list",
+          "Send GET request to wallet dashboard with address",
+          "Verify response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 528,
+          "output_tokens": 17,
+          "seconds": 2.187,
+          "wall_seconds": 2.194
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 205,
+          "output_tokens": 15,
+          "seconds": 1.912,
+          "wall_seconds": 1.917
+        }
+      ]
+    }
+  ]
+}

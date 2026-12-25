@@ -1,0 +1,34 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/player.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that player.bet_request sends the message '0' via the response mock when invoked with the state."
+        ],
+        "activities": [
+          "Initialize a response mock object that captures the message argument in a variable",
+          "Invoke player.bet_request with the state and the response mock",
+          "Assert that the captured message equals '0'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

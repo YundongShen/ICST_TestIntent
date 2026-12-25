@@ -1,0 +1,166 @@
+{
+  "test_case_id": "tc_A.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/A.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:17:34.769420+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "objects": [
+        "A"
+      ],
+      "goals": [
+        "Verify that the A component renders the provided text content"
+      ],
+      "activities": [
+        "Render the A component with text 'Link' and data-testid 'a.link'",
+        "Verify the element with data-testid 'a.link' contains the HTML 'Link'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the A component renders the provided text content\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render the A component with text 'Link' and data-testid 'a.link'\",\n    \"Verify the element with data-testid 'a.link' contains the HTML 'Link'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 380,
+          "output_tokens": 6,
+          "thinking_tokens": 242,
+          "seconds": 4.113,
+          "attempts": 1,
+          "wall_seconds": 9.113
+        },
+        {
+          "input_tokens": 342,
+          "output_tokens": 25,
+          "thinking_tokens": 374,
+          "seconds": 6.044,
+          "attempts": 1,
+          "wall_seconds": 11.044
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 53,
+          "thinking_tokens": 722,
+          "seconds": 9.642,
+          "attempts": 1,
+          "wall_seconds": 14.642
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "objects": [
+        "A"
+      ],
+      "goals": [
+        "Verify that the A component logs a 'missing href' warning when rendered without an href property"
+      ],
+      "activities": [
+        "Mock `console.warn` to assert that the received argument equals 'missing href'",
+        "Render the `A` component with the text 'click link'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the A component logs a 'missing href' warning when rendered without an href property\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock `console.warn` to assert that the received argument equals 'missing href'\",\n    \"Render the `A` component with the text 'click link'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 398,
+          "output_tokens": 6,
+          "thinking_tokens": 372,
+          "seconds": 5.54,
+          "attempts": 1,
+          "wall_seconds": 10.54
+        },
+        {
+          "input_tokens": 360,
+          "output_tokens": 34,
+          "thinking_tokens": 165,
+          "seconds": 3.859,
+          "attempts": 1,
+          "wall_seconds": 8.859
+        },
+        {
+          "input_tokens": 352,
+          "output_tokens": 48,
+          "thinking_tokens": 540,
+          "seconds": 7.496,
+          "attempts": 1,
+          "wall_seconds": 12.496
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_3",
+      "objects": [
+        "A"
+      ],
+      "goals": [
+        "Verify that clicking the A component triggers the provided onClick handler."
+      ],
+      "activities": [
+        "Initialize a local variable io to 0",
+        "Define an onClick callback that sets io to 1 and asserts that io is truthy",
+        "Render component A with test ID 'a.clickme' and the onClick callback",
+        "Click the element with test ID 'a.clickme'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"A\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the A component triggers the provided onClick handler.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a local variable io to 0\",\n    \"Define an onClick callback that sets io to 1 and asserts that io is truthy\",\n    \"Render component A with test ID 'a.clickme' and the onClick callback\",\n    \"Click the element with test ID 'a.clickme'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 436,
+          "output_tokens": 17,
+          "thinking_tokens": 592,
+          "seconds": 8.281,
+          "attempts": 1,
+          "wall_seconds": 13.281
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 27,
+          "thinking_tokens": 262,
+          "seconds": 4.502,
+          "attempts": 1,
+          "wall_seconds": 9.502
+        },
+        {
+          "input_tokens": 390,
+          "output_tokens": 80,
+          "thinking_tokens": 959,
+          "seconds": 11.953,
+          "attempts": 1,
+          "wall_seconds": 16.953
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

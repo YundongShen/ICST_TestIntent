@@ -1,0 +1,205 @@
+{
+  "test_case_id": "tc_paths.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/paths.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:59:46.501950+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "paths.test_1",
+      "objects": [
+        "foo",
+        "bar"
+      ],
+      "goals": [
+        "verify that the treeviewString function returns a string containing the path of the repository"
+      ],
+      "activities": [
+        "describe('treeviewString', () => {",
+        "  it('returns a string', () => {",
+        "    expect(treeviewString({ owner: 'foo', repo: 'bar' })).toBe('foo/bar/tree')",
+        "  })",
+        "})"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"foo\",\n    \"bar\"\n  ]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n```json\n{\n  \"goals\": [\n    \"verify that the treeviewString function returns a string containing the path of the repository\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"describe('treeviewString', () => {\",\n    \"  it('returns a string', () => {\",\n    \"    expect(treeviewString({ owner: 'foo', repo: 'bar' })).toBe('foo/bar/tree')\",\n    \"  })\",\n    \"})\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 23,
+          "seconds": 0.594,
+          "wall_seconds": 0.598
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 52,
+          "seconds": 1.301,
+          "wall_seconds": 1.304
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 82,
+          "seconds": 2.04,
+          "wall_seconds": 2.043
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_2",
+      "objects": [
+        "foo",
+        "bar"
+      ],
+      "goals": [
+        "verifies that the fileviewString function returns a string representing the file path of a specific blob in a repository"
+      ],
+      "activities": [
+        "tests 'fileviewString' with inputs: { owner: 'foo', repo: 'bar' }",
+        "verifies that fileviewString returns a string",
+        "compares the returned string to 'foo/bar/blob'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"foo\", \"bar\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n```json\n{\n  \"goals\": [\n    \"verifies that the fileviewString function returns a string representing the file path of a specific blob in a repository\"\n  ]\n}\n```"
+        },
+        {
+          "response": "Here is the output based on the provided definitions and rules:\n```json\n{\n  \"activities\": [\n    \"tests 'fileviewString' with inputs: { owner: 'foo', repo: 'bar' }\",\n    \"verifies that fileviewString returns a string\",\n    \"compares the returned string to 'foo/bar/blob'\"\n  ]\n}\n```\nI have extracted the test intent from the provided test artifact by identifying the discrete actions defined in the test (i.e., the test case) and describing the semantic meaning of each action in concise natural language. I have also preserved the execution order of the actions and relevant inputs and checks. Finally, I have output only one JSON object with the required fields and an array of string descriptions of the supported test activities."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 14,
+          "seconds": 0.367,
+          "wall_seconds": 0.37
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 58,
+          "seconds": 1.461,
+          "wall_seconds": 1.464
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 169,
+          "seconds": 4.238,
+          "wall_seconds": 4.241
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_3",
+      "objects": [
+        "fileviewString",
+        "pullTreeviewString"
+      ],
+      "goals": [
+        "verify that the pullTreeviewString function returns a string"
+      ],
+      "activities": [
+        "import",
+        "describe",
+        "it",
+        "expect",
+        "pullTreeviewString",
+        "toBe"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"fileviewString\", \"pullTreeviewString\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n```json\n{\n  \"goals\": [\"verify that the pullTreeviewString function returns a string\"]\n}\n```\n\nExplanation:\n\n1. The primary Test Objects in this test are the `pullTreeviewString` function and its inputs.\n2. The expected behavior of the function is to return a string.\n3. The verification purpose is clearly described as \"verify that the pullTreeviewString function returns a string.\""
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"import\",\n    \"describe\",\n    \"it\",\n    \"expect\",\n    \"pullTreeviewString\",\n    \"toBe\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 414,
+          "output_tokens": 20,
+          "seconds": 0.517,
+          "wall_seconds": 0.521
+        },
+        {
+          "input_tokens": 376,
+          "output_tokens": 108,
+          "seconds": 2.712,
+          "wall_seconds": 2.716
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 46,
+          "seconds": 1.157,
+          "wall_seconds": 1.16
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_4",
+      "objects": [
+        "foo",
+        "bar",
+        "pull/123"
+      ],
+      "goals": [
+        "verifies the correctness of the pullFileviewString function"
+      ],
+      "activities": [
+        "describe 'pullFileviewString'",
+        "import",
+        "describe 'pullFileviewString'",
+        "it"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"foo\",\n    \"bar\",\n    \"pull/123\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\"verifies the correctness of the pullFileviewString function\"]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"describe 'pullFileviewString'\", \"import\", \"describe 'pullFileviewString'\", \"it\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 414,
+          "output_tokens": 32,
+          "seconds": 0.817,
+          "wall_seconds": 0.82
+        },
+        {
+          "input_tokens": 376,
+          "output_tokens": 22,
+          "seconds": 0.56,
+          "wall_seconds": 0.564
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 31,
+          "seconds": 0.785,
+          "wall_seconds": 0.788
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

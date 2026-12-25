@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_test__2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__2.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:05:49.141457+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "objects": [
+        "http",
+        "http://0.0.0.0:5000"
+      ],
+      "goals": [
+        "verify the existence of the web service",
+        "check the number of visits to the web service"
+      ],
+      "activities": [
+        "Create and configure docker-compose project",
+        "Initialize and start the docker containers",
+        "Wait for the server to be ready",
+        "Test if the compose webservice exists",
+        "Check the number of times the message has been seen"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"http\", \"http://0.0.0.0:5000\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the existence of the web service\", \"check the number of visits to the web service\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Create and configure docker-compose project\",\n\"Initialize and start the docker containers\",\n\"Wait for the server to be ready\",\n\"Test if the compose webservice exists\",\n\"Check the number of times the message has been seen\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 733,
+          "output_tokens": 27,
+          "seconds": 0.707,
+          "wall_seconds": 0.711
+        },
+        {
+          "input_tokens": 695,
+          "output_tokens": 28,
+          "seconds": 0.731,
+          "wall_seconds": 0.735
+        },
+        {
+          "input_tokens": 686,
+          "output_tokens": 63,
+          "seconds": 1.609,
+          "wall_seconds": 1.614
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

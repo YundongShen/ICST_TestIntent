@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/index.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "intent": {
+        "objects": [
+          "SimpleMdeReact"
+        ],
+        "goals": [
+          "Verify that the SimpleMdeReact component renders and exposes a textbox role",
+          "Verify that typing text into the editor results in the text appearing in the DOM"
+        ],
+        "activities": [
+          "Render the Editor component",
+          "Find the textbox element by role",
+          "Type the text 'hello' into the editor element",
+          "Assert that the text 'hello' is defined in the screen"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 507,
+          "output_tokens": 17,
+          "seconds": 2.635,
+          "wall_seconds": 29.569
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 206,
+          "output_tokens": 11,
+          "seconds": 1.506,
+          "wall_seconds": 1.511
+        }
+      ]
+    }
+  ]
+}

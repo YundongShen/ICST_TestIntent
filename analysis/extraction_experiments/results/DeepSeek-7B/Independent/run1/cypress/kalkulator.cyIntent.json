@@ -1,0 +1,163 @@
+{
+  "test_case_id": "tc_kalkulator.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/kalkulator.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:55:11.247591+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "objects": [
+        "2",
+        "3",
+        "1",
+        "5",
+        "=",
+        "<",
+        ".display",
+        "output"
+      ],
+      "goals": [
+        "Verify that the Kalkulator application correctly performs addition operation",
+        "Verify that the Kalkulator application displays the correct result after addition operation"
+      ],
+      "activities": [
+        "Before each",
+        "Visits URL http://127.0.0.1:8080",
+        "Clicks on element with data-key '2'",
+        "Clicks on element with data-key '+'",
+        "Clicks on element with data-key '3'",
+        "Clicks on element with data-key '='",
+        "Checks if element with class 'output' has text '5'",
+        "Dodawanie 2 + 3 = 5"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"2\", \"3\", \"1\", \"5\", \"=\", \"<\", \".display\", \"output\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the Kalkulator application correctly performs addition operation\",\n\"Verify that the Kalkulator application displays the correct result after addition operation\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Before each\", \"Visits URL http://127.0.0.1:8080\", \"Clicks on element with data-key '2'\", \"Clicks on element with data-key '+'\", \"Clicks on element with data-key '3'\", \"Clicks on element with data-key '='\", \"Checks if element with class 'output' has text '5'\", \"Dodawanie 2 + 3 = 5\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 452,
+          "output_tokens": 31,
+          "seconds": 0.793,
+          "wall_seconds": 0.797
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 42,
+          "seconds": 1.072,
+          "wall_seconds": 1.076
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 108,
+          "seconds": 2.721,
+          "wall_seconds": 2.724
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "objects": [
+        "6",
+        "7",
+        "*",
+        "=",
+        "42"
+      ],
+      "goals": [
+        "Mnożenie 6 × 7 = 42"
+      ],
+      "activities": [
+        "Before all tests: navigate to URL http://127.0.0.1:8080",
+        "Execute test action 1: click on element with data-key '6'",
+        "Execute test action 2: click on element with data-key '*'",
+        "Execute test action 3: click on element with data-key '7'",
+        "Execute test action 4: click on element with data-key '='",
+        "Execute test action 5: check if element with class 'display' and class 'output' has text '42'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"6\", \"7\", \"*\", \"=\", \"42\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Mnożenie 6 × 7 = 42\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Before all tests: navigate to URL http://127.0.0.1:8080\",\n\"Execute test action 1: click on element with data-key '6'\",\n\"Execute test action 2: click on element with data-key '*'\",\n\"Execute test action 3: click on element with data-key '7'\",\n\"Execute test action 4: click on element with data-key '='\",\n\"Execute test action 5: check if element with class 'display' and class 'output' has text '42'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 23,
+          "seconds": 0.595,
+          "wall_seconds": 0.599
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 23,
+          "seconds": 0.592,
+          "wall_seconds": 0.595
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 132,
+          "seconds": 3.326,
+          "wall_seconds": 3.329
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "objects": [],
+      "goals": [
+        "Czyszczenie ekranu"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"cy.get('[data-key=\"9\"]'\",\n\"cy.get('[data-key=\"clear\"]'\",\n\"cy.get('.display .input')\",\n\"cy.get('.display .output')\"\n]\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Czyszczenie ekranu\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Identify test object: Kalkulatora\",\n\"Setup test environment: visit http://127.0.0.1:8080\",\n\"Execute test action: click on element '[data-key=\"9\"]'\",\n\"Execute test action: click on element '[data-key=\"clear\"]'\",\n\"Observe test result: check if display has text\",\n\"Observe test result: check if display has text\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 435,
+          "output_tokens": 60,
+          "seconds": 1.527,
+          "wall_seconds": 1.531
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 19,
+          "seconds": 0.495,
+          "wall_seconds": 0.498
+        },
+        {
+          "input_tokens": 388,
+          "output_tokens": 104,
+          "seconds": 2.631,
+          "wall_seconds": 2.634
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,127 @@
+{
+  "test_case_id": "tc_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:53:32.926985+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1",
+      "objects": [
+        "client",
+        "client.call_client",
+        "client.call_client.requests",
+        "req",
+        "response"
+      ],
+      "goals": [
+        "Verify that `client.call_client.requests` is initially empty.",
+        "Verify that a GET request to `/foo` through `client` results in a recorded request in `client.call_client.requests`.",
+        "Verify that the recorded request's 'service' attribute is 'localhost:8080'.",
+        "Verify that the response content from `client.get('/foo')` is `b'mock'`."
+      ],
+      "activities": [
+        "Assert that the length of `client.call_client.requests` is 0.",
+        "Perform a GET request to `/foo` using `client` and store the response.",
+        "Assert that the length of `client.call_client.requests` is not 0.",
+        "Retrieve the last request from `client.call_client.requests`.",
+        "Assert that the 'service' attribute of `req` is 'localhost:8080'.",
+        "Assert that the content of `response` is `b'mock'`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"client\", \"client.call_client\", \"client.call_client.requests\", \"req\", \"response\"], \"goals\": [\"Verify that `client.call_client.requests` is initially empty.\", \"Verify that a GET request to `/foo` through `client` results in a recorded request in `client.call_client.requests`.\", \"Verify that the recorded request's 'service' attribute is 'localhost:8080'.\", \"Verify that the response content from `client.get('/foo')` is `b'mock'`.\"], \"activities\": [\"Assert that the length of `client.call_client.requests` is 0.\", \"Perform a GET request to `/foo` using `client` and store the response.\", \"Assert that the length of `client.call_client.requests` is not 0.\", \"Retrieve the last request from `client.call_client.requests`.\", \"Assert that the 'service' attribute of `req` is 'localhost:8080'.\", \"Assert that the content of `response` is `b'mock'`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 700,
+          "output_tokens": 235,
+          "thinking_tokens": 1931,
+          "seconds": 13.377,
+          "attempts": 1,
+          "wall_seconds": 18.377
+        }
+      ]
+    },
+    {
+      "test_case": "test__2",
+      "objects": [
+        "client.call_client",
+        "client.call_client.requests",
+        "req",
+        "req[\"path\"]",
+        "req[\"service\"]"
+      ],
+      "goals": [
+        "Verify that client.call_client records exactly one new request after a GET operation.",
+        "Verify that the recorded request's \"path\" attribute is \"/adminer/foo\".",
+        "Verify that the recorded request's \"service\" attribute is \"localhost:8080\"."
+      ],
+      "activities": [
+        "Record the initial count of requests in client.call_client.requests.",
+        "Perform a GET request to the path \"/adminer/foo\" using the client.",
+        "Verify that the count of requests in client.call_client.requests has increased by one.",
+        "Retrieve the last recorded request from client.call_client.requests.",
+        "Verify that the \"path\" attribute of the retrieved request is \"/adminer/foo\".",
+        "Verify that the \"service\" attribute of the retrieved request is \"localhost:8080\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"client.call_client\", \"client.call_client.requests\", \"req\", \"req[\\\"path\\\"]\", \"req[\\\"service\\\"]\"], \"goals\": [\"Verify that client.call_client records exactly one new request after a GET operation.\", \"Verify that the recorded request's \\\"path\\\" attribute is \\\"/adminer/foo\\\".\", \"Verify that the recorded request's \\\"service\\\" attribute is \\\"localhost:8080\\\".\"], \"activities\": [\"Record the initial count of requests in client.call_client.requests.\", \"Perform a GET request to the path \\\"/adminer/foo\\\" using the client.\", \"Verify that the count of requests in client.call_client.requests has increased by one.\", \"Retrieve the last recorded request from client.call_client.requests.\", \"Verify that the \\\"path\\\" attribute of the retrieved request is \\\"/adminer/foo\\\".\", \"Verify that the \\\"service\\\" attribute of the retrieved request is \\\"localhost:8080\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 707,
+          "output_tokens": 217,
+          "thinking_tokens": 2293,
+          "seconds": 13.927,
+          "attempts": 1,
+          "wall_seconds": 18.927
+        }
+      ]
+    },
+    {
+      "test_case": "test__3",
+      "objects": [
+        "response.headers",
+        "client.call_client.requests[-1][\"headers\"]"
+      ],
+      "goals": [
+        "Verify that the recorded request contains a \"headers\" field.",
+        "Verify that the \"headers\" field in the recorded request contains \"here\" with value \"There\".",
+        "Verify that the response headers contain \"here\".",
+        "Verify that the response headers contain \"here\" with value \"There\"."
+      ],
+      "activities": [
+        "Make a GET request to \"/foo\" with headers {\"here\":\"There\"} and store the response.",
+        "Retrieve the last recorded request from the client's internal call client.",
+        "Assert that the recorded request contains a \"headers\" field.",
+        "Assert that the \"headers\" field in the recorded request contains \"here\" with value \"There\".",
+        "Assert that the response headers contain \"here\".",
+        "Assert that the response headers contain \"here\" with value \"There\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"response.headers\",\n    \"client.call_client.requests[-1][\\\"headers\\\"]\"\n  ],\n  \"goals\": [\n    \"Verify that the recorded request contains a \\\"headers\\\" field.\",\n    \"Verify that the \\\"headers\\\" field in the recorded request contains \\\"here\\\" with value \\\"There\\\".\",\n    \"Verify that the response headers contain \\\"here\\\".\",\n    \"Verify that the response headers contain \\\"here\\\" with value \\\"There\\\".\"\n  ],\n  \"activities\": [\n    \"Make a GET request to \\\"/foo\\\" with headers {\\\"here\\\":\\\"There\\\"} and store the response.\",\n    \"Retrieve the last recorded request from the client's internal call client.\",\n    \"Assert that the recorded request contains a \\\"headers\\\" field.\",\n    \"Assert that the \\\"headers\\\" field in the recorded request contains \\\"here\\\" with value \\\"There\\\".\",\n    \"Assert that the response headers contain \\\"here\\\".\",\n    \"Assert that the response headers contain \\\"here\\\" with value \\\"There\\\".\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 704,
+          "output_tokens": 242,
+          "thinking_tokens": 2894,
+          "seconds": 14.235,
+          "attempts": 1,
+          "wall_seconds": 19.235
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

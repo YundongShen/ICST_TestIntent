@@ -1,0 +1,109 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/server.spec_1.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "intent": {
+        "objects": [
+          "server"
+        ],
+        "goals": [
+          "Verify that the server index route returns a 200 status code"
+        ],
+        "activities": [
+          "Send a GET request to the server at path /",
+          "Assert the response status code equals 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 256,
+          "output_tokens": 11,
+          "seconds": 1.518,
+          "wall_seconds": 1.524
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 170,
+          "output_tokens": 11,
+          "seconds": 1.497,
+          "wall_seconds": 1.502
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "intent": {
+        "objects": [
+          "server"
+        ],
+        "goals": [
+          "Verify that the server.js index route returns a response with type text/html"
+        ],
+        "activities": [
+          "Send a GET request to the root path '/' on the server",
+          "Assert that the response type equals 'text/html'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 256,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.524
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 172,
+          "output_tokens": 11,
+          "seconds": 1.507,
+          "wall_seconds": 1.512
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that a GET request to the root path '/' returns a response text matching 'Hello City'."
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions",
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/get_output.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "intent": {
+        "objects": [
+          "mocha"
+        ],
+        "goals": [],
+        "activities": [
+          "Test activities description"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "goals must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "get_output.test_2",
+      "intent": {
+        "objects": [
+          "mocha"
+        ],
+        "goals": [
+          "testing Mocha as a part of Lint tools"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

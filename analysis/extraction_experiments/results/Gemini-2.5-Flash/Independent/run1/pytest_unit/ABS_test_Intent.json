@@ -1,0 +1,177 @@
+{
+  "test_case_id": "tc_ABS_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ABS_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:49:36.283982+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ABS_test__1",
+      "objects": [
+        "ABS.ABS",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that the `ABS` function, when provided with a `Scalar` object initialized with `c=-1.0`, returns an object `res` such that `res.x` is -1.0 and `res.y` is 1.0."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Execute the ABS function with a Scalar input of -1.0.",
+        "Verify that the x attribute of the result is -1.0.",
+        "Verify that the y attribute of the result is 1.0."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ABS.ABS\", \"Scalar\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `ABS` function, when provided with a `Scalar` object initialized with `c=-1.0`, returns an object `res` such that `res.x` is -1.0 and `res.y` is 1.0.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ABS module.\", \"Execute the ABS function with a Scalar input of -1.0.\", \"Verify that the x attribute of the result is -1.0.\", \"Verify that the y attribute of the result is 1.0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 368,
+          "output_tokens": 16,
+          "thinking_tokens": 4386,
+          "seconds": 21.053,
+          "attempts": 1,
+          "wall_seconds": 26.053
+        },
+        {
+          "input_tokens": 330,
+          "output_tokens": 60,
+          "thinking_tokens": 2329,
+          "seconds": 12.021,
+          "attempts": 1,
+          "wall_seconds": 17.021
+        },
+        {
+          "input_tokens": 322,
+          "output_tokens": 55,
+          "thinking_tokens": 504,
+          "seconds": 4.201,
+          "attempts": 1,
+          "wall_seconds": 9.201
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__2",
+      "objects": [
+        "ABS.ABS",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that applying the ABS function to a Vector input results in an object whose x component is equivalent to the original input vector's values.",
+        "Verify that applying the ABS function to a Vector input results in an object whose y component is equivalent to the absolute values of the original input vector's components."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Create a Vector object 'x' containing a sequence of integers from -10 to 9.",
+        "Execute the ABS function from the ABS module, providing the created Vector 'x' as input.",
+        "Verify that the 'x' component of the result 'res' is approximately equal to the original values of the input Vector 'x'.",
+        "Verify that the 'y' component of the result 'res' is approximately equal to the element-wise absolute values of the input Vector 'x'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ABS.ABS\", \"Vector\"]}"
+        },
+        {
+          "response": "```json\n{\"goals\": [\"Verify that applying the ABS function to a Vector input results in an object whose x component is equivalent to the original input vector's values.\", \"Verify that applying the ABS function to a Vector input results in an object whose y component is equivalent to the absolute values of the original input vector's components.\"]}\n```"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ABS module.\", \"Create a Vector object 'x' containing a sequence of integers from -10 to 9.\", \"Execute the ABS function from the ABS module, providing the created Vector 'x' as input.\", \"Verify that the 'x' component of the result 'res' is approximately equal to the original values of the input Vector 'x'.\", \"Verify that the 'y' component of the result 'res' is approximately equal to the element-wise absolute values of the input Vector 'x'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 404,
+          "output_tokens": 11,
+          "thinking_tokens": 932,
+          "seconds": 6.912,
+          "attempts": 1,
+          "wall_seconds": 11.912
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 71,
+          "thinking_tokens": 1187,
+          "seconds": 6.926,
+          "attempts": 1,
+          "wall_seconds": 11.926
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 111,
+          "thinking_tokens": 593,
+          "seconds": 4.641,
+          "attempts": 1,
+          "wall_seconds": 9.641
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__3",
+      "objects": [
+        "ABS.ABS",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that the ABS function, when applied to an OrderedPair object, returns an OrderedPair where the x component remains unchanged and the y component is the element-wise absolute value of the original y component."
+      ],
+      "activities": [
+        "Import the ABS module.",
+        "Create a NumPy array 'x' with values from -10 to 9.",
+        "Create a NumPy array 'y' with values from -20 to 19.",
+        "Call the ABS function with an OrderedPair object constructed from 'x' and 'y' as input.",
+        "Assert that the 'x' component of the result is close to the original 'x' array.",
+        "Assert that the 'y' component of the result is close to the absolute values of the original 'y' array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ABS.ABS\", \"OrderedPair\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the ABS function, when applied to an OrderedPair object, returns an OrderedPair where the x component remains unchanged and the y component is the element-wise absolute value of the original y component.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ABS module.\", \"Create a NumPy array 'x' with values from -10 to 9.\", \"Create a NumPy array 'y' with values from -20 to 19.\", \"Call the ABS function with an OrderedPair object constructed from 'x' and 'y' as input.\", \"Assert that the 'x' component of the result is close to the original 'x' array.\", \"Assert that the 'y' component of the result is close to the absolute values of the original 'y' array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 424,
+          "output_tokens": 12,
+          "thinking_tokens": 782,
+          "seconds": 5.369,
+          "attempts": 1,
+          "wall_seconds": 10.369
+        },
+        {
+          "input_tokens": 386,
+          "output_tokens": 46,
+          "thinking_tokens": 1272,
+          "seconds": 7.15,
+          "attempts": 1,
+          "wall_seconds": 12.15
+        },
+        {
+          "input_tokens": 378,
+          "output_tokens": 114,
+          "thinking_tokens": 641,
+          "seconds": 4.451,
+          "attempts": 1,
+          "wall_seconds": 9.451
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

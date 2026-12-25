@@ -1,0 +1,53 @@
+{
+  "test_case_id": "tc_test__2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__2.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T20:47:40.581839+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "objects": [
+        "The web service running at http://0.0.0.0:5000/",
+        "The Docker Compose project instance"
+      ],
+      "goals": [
+        "Verify that the web service at http://0.0.0.0:5000/ initially responds with 'Hello World! I have been seen 1 times.'",
+        "Verify that the web service at http://0.0.0.0:5000/ responds with 'Hello World! I have been seen 2 times.' on a subsequent request, demonstrating state persistence."
+      ],
+      "activities": [
+        "Prepare Docker Compose configuration options.",
+        "Initialize a Docker Compose project instance.",
+        "Start Docker Compose services using the prepared options.",
+        "Wait for 1 second for services to initialize.",
+        "Send an HTTP GET request to http://0.0.0.0:5000/.",
+        "Print the dictionary representation of the Docker Compose project.",
+        "Assert that the HTTP response text is 'Hello World! I have been seen 1 times.\\n'.",
+        "Wait for 1 second.",
+        "Send another HTTP GET request to http://0.0.0.0:5000/.",
+        "Assert that the HTTP response text is 'Hello World! I have been seen 2 times.\\n'.",
+        "Stop and remove Docker Compose services."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"The web service running at http://0.0.0.0:5000/\", \"The Docker Compose project instance\"], \"goals\": [\"Verify that the web service at http://0.0.0.0:5000/ initially responds with 'Hello World! I have been seen 1 times.'\", \"Verify that the web service at http://0.0.0.0:5000/ responds with 'Hello World! I have been seen 2 times.' on a subsequent request, demonstrating state persistence.\"], \"activities\": [\"Prepare Docker Compose configuration options.\", \"Initialize a Docker Compose project instance.\", \"Start Docker Compose services using the prepared options.\", \"Wait for 1 second for services to initialize.\", \"Send an HTTP GET request to http://0.0.0.0:5000/.\", \"Print the dictionary representation of the Docker Compose project.\", \"Assert that the HTTP response text is 'Hello World! I have been seen 1 times.\\\\n'.\", \"Wait for 1 second.\", \"Send another HTTP GET request to http://0.0.0.0:5000/.\", \"Assert that the HTTP response text is 'Hello World! I have been seen 2 times.\\\\n'.\", \"Stop and remove Docker Compose services.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1010,
+          "output_tokens": 275,
+          "thinking_tokens": 2127,
+          "seconds": 10.681,
+          "attempts": 1,
+          "wall_seconds": 15.681
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vlSpecEditor"
+        ],
+        "goals": [
+          "Verify that the vlSpecEditor directive displays the source code by rendering the cleanSpec and shorthand values from the Spec service in the corresponding elements."
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Provide the 'vl' constant and a mock 'uiZeroclipDirective' factory",
+          "Provide a mock 'Spec' value containing a chart object with an empty 'cleanSpec' and a 'point.' 'shorthand'",
+          "Create a new scope from the root scope",
+          "Create and compile a '<vl-spec-editor></vl-spec-editor>' element with the scope",
+          "Trigger a digest cycle on the scope",
+          "Assert that the value of the '.vlspec' element is '{}'",
+          "Assert that the value of the '.shorthand' element is 'point.'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 586,
+          "output_tokens": 17,
+          "seconds": 2.222,
+          "wall_seconds": 2.229
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 290,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.55
+        }
+      ]
+    }
+  ]
+}

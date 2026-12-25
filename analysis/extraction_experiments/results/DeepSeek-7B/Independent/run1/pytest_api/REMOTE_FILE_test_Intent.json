@@ -1,0 +1,163 @@
+{
+  "test_case_id": "tc_REMOTE_FILE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/REMOTE_FILE_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:05:44.030109+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "REMOTE_FILE_test__1",
+      "objects": [
+        "Image",
+        "Grayscale",
+        "DataFrame",
+        "DataFrame",
+        "DataFrame"
+      ],
+      "goals": [
+        "Verify that the remote file can be loaded and converted to the specified file type",
+        "Verify that the loaded image file has the correct dimensions",
+        "Verify that the grayscale image has the correct number of pixels",
+        "Verify that the CSV file has the correct number of columns",
+        "Verify that the JSON file has the correct number of records",
+        "Verify that the XML file has the correct number of elements"
+      ],
+      "activities": [
+        "Load assets from FLOJOY_LOCAL_FILE_SYSTEM_ASSETS_URL",
+        "Test Image with ImageLoader",
+        "Test Grayscale with GrayscaleLoader",
+        "Test CSV with DataFrameLoader",
+        "Test JSON with DataFrameLoader",
+        "Test XML with DataFrameLoader"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Image\", \"Grayscale\", \"DataFrame\", \"DataFrame\", \"DataFrame\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the remote file can be loaded and converted to the specified file type\",\n\"Verify that the loaded image file has the correct dimensions\",\n\"Verify that the grayscale image has the correct number of pixels\",\n\"Verify that the CSV file has the correct number of columns\",\n\"Verify that the JSON file has the correct number of records\",\n\"Verify that the XML file has the correct number of elements\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extraction of test activities is as follows:\n\n```json\n{\n  \"activities\": [\n    \"Load assets from FLOJOY_LOCAL_FILE_SYSTEM_ASSETS_URL\",\n    \"Test Image with ImageLoader\",\n    \"Test Grayscale with GrayscaleLoader\",\n    \"Test CSV with DataFrameLoader\",\n    \"Test JSON with DataFrameLoader\",\n    \"Test XML with DataFrameLoader\"\n  ]\n}\n```\n\nThis output is based on the given test artifact and the provided definitions and extraction procedure."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 696,
+          "output_tokens": 24,
+          "seconds": 0.631,
+          "wall_seconds": 0.636
+        },
+        {
+          "input_tokens": 658,
+          "output_tokens": 98,
+          "seconds": 2.482,
+          "wall_seconds": 2.486
+        },
+        {
+          "input_tokens": 649,
+          "output_tokens": 124,
+          "seconds": 3.131,
+          "wall_seconds": 3.135
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__2",
+      "objects": [
+        "REMOTE_FILE",
+        "Image",
+        "Grayscale"
+      ],
+      "goals": [
+        "verify the validity of a remote file URL for the REMOTE_FILE module"
+      ],
+      "activities": [
+        "test_REMOTE_FILE_not_valid",
+        "pytest.mark.parametrize",
+        "file_url"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"REMOTE_FILE\", \"Image\", \"Grayscale\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the validity of a remote file URL for the REMOTE_FILE module\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"test_REMOTE_FILE_not_valid\", \"pytest.mark.parametrize\", \"file_url\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 549,
+          "output_tokens": 21,
+          "seconds": 0.548,
+          "wall_seconds": 0.551
+        },
+        {
+          "input_tokens": 511,
+          "output_tokens": 25,
+          "seconds": 0.646,
+          "wall_seconds": 0.649
+        },
+        {
+          "input_tokens": 502,
+          "output_tokens": 33,
+          "seconds": 0.846,
+          "wall_seconds": 0.85
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__3",
+      "objects": [
+        "REMOTE_FILE",
+        "Image",
+        "Image",
+        "DataFrame",
+        "Grayscale"
+      ],
+      "goals": [
+        "verify that remote file loaders can handle unsupported file types"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"REMOTE_FILE\", \"Image\", \"Image\", \"DataFrame\", \"Grayscale\"]\n}"
+        },
+        {
+          "response": "Here is an example of how you could extract the test goal from the given test artifact using the definitions and procedures provided:\n```\n{\"goals\": [\"verify that remote file loaders can handle unsupported file types\"]}\n```\nThis is based on the fact that the test case `test_REMOTE_FILE_not_yet_supported` is verifying that the `REMOTE_FILE` module can handle unsupported file types (specifically, `gcp` and `s3` file URLs) by raising an `InvalidSchema` error."
+        },
+        {
+          "response": "{\n\"activities\": [\n\"import pytest\",\n\"import requests.exceptions\",\n\"from flojoy import Image, DataFrame, Grayscale\",\n\"FLOJOY_LOCAL_FILE_SYSTEM_ASSETS_URL = \\\"https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets\\\"\" \n,\n\"@pytest.mark.parametrize(\\\"file_url\\\", [\\[\"gcp://not_yet_supported\\\", \\\"s3://not_yet_supported\\\"]\"])\",\n\"def test_REMOTE_FILE_not_yet_supported(file_url):\",\n\"    import REMOTE_FILE\",\n\"    error_msg = f\\\"No connection adapters were found for '{file_url}'\\\"\",\n\"    with pytest.raises(requests.exceptions.InvalidSchema, match=error_msg)\",\n\"        REMOTE_FILE.REMOTE_FILE(file_url=file_url, file_type=\\\"Image\\\")\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 556,
+          "output_tokens": 27,
+          "seconds": 0.697,
+          "wall_seconds": 0.701
+        },
+        {
+          "input_tokens": 518,
+          "output_tokens": 112,
+          "seconds": 2.823,
+          "wall_seconds": 2.827
+        },
+        {
+          "input_tokens": 509,
+          "output_tokens": 270,
+          "seconds": 6.771,
+          "wall_seconds": 6.775
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

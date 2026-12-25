@@ -1,0 +1,172 @@
+{
+  "test_case_id": "tc_ADD_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:04:31.613226+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "objects": [
+        "ADD.ADD",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that ADD.ADD correctly computes the element-wise sum of two Vector objects."
+      ],
+      "activities": [
+        "Initialize Vector x with a numpy array range from -10 to 10 with a step of 1",
+        "Initialize Vector y with a numpy array range from -20 to 20 with a step of 2",
+        "Execute ADD.ADD with a=x and b=[y]",
+        "Assert that the result values are all close to the sum of the x and y values"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"Vector\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that ADD.ADD correctly computes the element-wise sum of two Vector objects.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize Vector x with a numpy array range from -10 to 10 with a step of 1\",\n    \"Initialize Vector y with a numpy array range from -20 to 20 with a step of 2\",\n    \"Execute ADD.ADD with a=x and b=[y]\",\n    \"Assert that the result values are all close to the sum of the x and y values\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 403,
+          "output_tokens": 11,
+          "thinking_tokens": 778,
+          "seconds": 9.887,
+          "attempts": 1,
+          "wall_seconds": 14.887
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 32,
+          "thinking_tokens": 397,
+          "seconds": 5.953,
+          "attempts": 1,
+          "wall_seconds": 10.953
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 101,
+          "thinking_tokens": 1253,
+          "seconds": 14.963,
+          "attempts": 1,
+          "wall_seconds": 19.963
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__2",
+      "objects": [
+        "ADD.ADD"
+      ],
+      "goals": [
+        "Verify that the ADD function correctly adds a list of Scalar objects to a Vector object."
+      ],
+      "activities": [
+        "Initialize a Vector x with a numpy array ranging from -10 to 9",
+        "Call ADD.ADD with a=x and b as a list of two Scalar objects with values 2 and 3",
+        "Assert using np.testing.assert_allclose that the resulting vector values are equal to x.v + 2 + 3"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"ADD.ADD\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the ADD function correctly adds a list of Scalar objects to a Vector object.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a Vector x with a numpy array ranging from -10 to 9\",\n    \"Call ADD.ADD with a=x and b as a list of two Scalar objects with values 2 and 3\",\n    \"Assert using np.testing.assert_allclose that the resulting vector values are equal to x.v + 2 + 3\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 393,
+          "output_tokens": 19,
+          "thinking_tokens": 378,
+          "seconds": 9.849,
+          "attempts": 1,
+          "wall_seconds": 14.849
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 32,
+          "thinking_tokens": 346,
+          "seconds": 5.346,
+          "attempts": 1,
+          "wall_seconds": 10.346
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 91,
+          "thinking_tokens": 1074,
+          "seconds": 13.084,
+          "attempts": 1,
+          "wall_seconds": 18.084
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "objects": [
+        "ADD.ADD"
+      ],
+      "goals": [
+        "Verify that the ADD function correctly adds a Vector to an OrderedPair by preserving the x values and computing the element-wise sum of the OrderedPair's y values and the Vector's values."
+      ],
+      "activities": [
+        "Initialize numpy array x with values from -10 to 10 with step 1",
+        "Initialize numpy array y with values from -20 to 20 with step 2",
+        "Initialize numpy array z with values from -30 to 30 with step 3",
+        "Call ADD.ADD with argument a set to an OrderedPair of x and y, and argument b set to a list containing a Vector of z",
+        "Assert that the x attribute of the result is all close to x",
+        "Assert that the y attribute of the result is all close to the sum of y and z"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the ADD function correctly adds a Vector to an OrderedPair by preserving the x values and computing the element-wise sum of the OrderedPair's y values and the Vector's values.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize numpy array x with values from -10 to 10 with step 1\",\n    \"Initialize numpy array y with values from -20 to 20 with step 2\",\n    \"Initialize numpy array z with values from -30 to 30 with step 3\",\n    \"Call ADD.ADD with argument a set to an OrderedPair of x and y, and argument b set to a list containing a Vector of z\",\n    \"Assert that the x attribute of the result is all close to x\",\n    \"Assert that the y attribute of the result is all close to the sum of y and z\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 440,
+          "output_tokens": 8,
+          "thinking_tokens": 520,
+          "seconds": 7.216,
+          "attempts": 1,
+          "wall_seconds": 12.216
+        },
+        {
+          "input_tokens": 402,
+          "output_tokens": 55,
+          "thinking_tokens": 459,
+          "seconds": 6.793,
+          "attempts": 1,
+          "wall_seconds": 11.793
+        },
+        {
+          "input_tokens": 394,
+          "output_tokens": 150,
+          "thinking_tokens": 1721,
+          "seconds": 21.179,
+          "attempts": 1,
+          "wall_seconds": 26.179
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

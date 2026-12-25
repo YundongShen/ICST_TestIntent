@@ -1,0 +1,84 @@
+{
+  "test_case_id": "tc_test__6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__6.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:46:06.029379+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "objects": [
+        "WorkshopTest",
+        "DeleteWorkshop",
+        "DeleteWorkshopRepBody"
+      ],
+      "goals": [
+        "Verify that the DeleteWorkshop API endpoint successfully deletes an existing workshop from the system.",
+        "Verify that the DeleteWorkshop API endpoint returns an HTTP 200 status code upon successful deletion.",
+        "Verify that the DeleteWorkshop API endpoint returns a JSON response with 'Content-Type: application/json' upon successful deletion.",
+        "Verify that the DeleteWorkshop API endpoint's response body for a successful deletion includes a status of 200, the expected success message, and the data of the deleted workshop.",
+        "Verify that the DeleteWorkshop API endpoint's response body for a successful deletion does not contain an error 'detail' field.",
+        "Verify that the DeleteWorkshop API endpoint only deletes the specified workshop and does not affect other existing workshops."
+      ],
+      "activities": [
+        "Clean up all workshop data.",
+        "Insert a workshop named \"qaRHR_name1\" into the database.",
+        "Insert a workshop named \"qaRHR_name2\" into the database.",
+        "Get the ID of the first inserted workshop.",
+        "Construct the API URL for deleting the workshop with the obtained ID.",
+        "Send a DELETE request to the constructed URL to delete the workshop.",
+        "Parse the JSON response body.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response Content-Type header is \"application/json\".",
+        "Assert that the status field in the response body is 200.",
+        "Assert that the message field in the response body indicates success.",
+        "Assert that the data field in the response body matches the expected data for the deleted workshop.",
+        "Assert that the response body does not contain a \"detail\" field.",
+        "Verify that the first workshop no longer exists in the database by its ID.",
+        "Verify that the second workshop still exists in the database by its ID and its data is correct."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"WorkshopTest\", \"DeleteWorkshop\", \"DeleteWorkshopRepBody\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the DeleteWorkshop API endpoint successfully deletes an existing workshop from the system.\", \"Verify that the DeleteWorkshop API endpoint returns an HTTP 200 status code upon successful deletion.\", \"Verify that the DeleteWorkshop API endpoint returns a JSON response with 'Content-Type: application/json' upon successful deletion.\", \"Verify that the DeleteWorkshop API endpoint's response body for a successful deletion includes a status of 200, the expected success message, and the data of the deleted workshop.\", \"Verify that the DeleteWorkshop API endpoint's response body for a successful deletion does not contain an error 'detail' field.\", \"Verify that the DeleteWorkshop API endpoint only deletes the specified workshop and does not affect other existing workshops.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Clean up all workshop data.\", \"Insert a workshop named \\\"qaRHR_name1\\\" into the database.\", \"Insert a workshop named \\\"qaRHR_name2\\\" into the database.\", \"Get the ID of the first inserted workshop.\", \"Construct the API URL for deleting the workshop with the obtained ID.\", \"Send a DELETE request to the constructed URL to delete the workshop.\", \"Parse the JSON response body.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response Content-Type header is \\\"application/json\\\".\", \"Assert that the status field in the response body is 200.\", \"Assert that the message field in the response body indicates success.\", \"Assert that the data field in the response body matches the expected data for the deleted workshop.\", \"Assert that the response body does not contain a \\\"detail\\\" field.\", \"Verify that the first workshop no longer exists in the database by its ID.\", \"Verify that the second workshop still exists in the database by its ID and its data is correct.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 680,
+          "output_tokens": 17,
+          "thinking_tokens": 1318,
+          "seconds": 6.945,
+          "attempts": 1,
+          "wall_seconds": 11.945
+        },
+        {
+          "input_tokens": 642,
+          "output_tokens": 153,
+          "thinking_tokens": 1527,
+          "seconds": 7.901,
+          "attempts": 1,
+          "wall_seconds": 12.901
+        },
+        {
+          "input_tokens": 634,
+          "output_tokens": 220,
+          "thinking_tokens": 1202,
+          "seconds": 5.806,
+          "attempts": 1,
+          "wall_seconds": 10.806
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

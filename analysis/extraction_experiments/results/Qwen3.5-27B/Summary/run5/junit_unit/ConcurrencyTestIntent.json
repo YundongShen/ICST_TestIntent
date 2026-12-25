@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_ConcurrencyTest",
+  "source_file": "Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T20:35:39.095600+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "summary": "This test case verifies that the `Concurrency.newDaemonThread` method correctly creates a daemon thread. It initializes a mock `Runnable` object, passes it to the method along with a thread name, and asserts that the resulting `Thread` object returns true for the `isDaemon` check.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies that the `Concurrency.newDaemonThread` method correctly creates a daemon thread. It initializes a mock `Runnable` object, passes it to the method along with a thread name, and asserts that the resulting `Thread` object returns true for the `isDaemon` check."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 288,
+          "output_tokens": 702,
+          "seconds": 70.551,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`ConcurrencyTest.java`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Class Name:** `ConcurrencyTest`\n    *   **Package:** `org.sosy_lab.common`\n    *   **Dependencies:** JUnit, Mockito, Google Truth (`com.google.common.truth.Truth`).\n    *   **Setup:**\n        *   `@Rule public MockitoRule mockito = MockitoJUnit.rule();` (Enables Mockito mocking).\n        *   `@Mock private Runnable mockRunnable;` (Creates a mock object implementing `Runnable`).\n    *   **Test Method:** `shouldSetDaemon`\n        *   **Action:** Calls `Concurrency.newDaemonThread(\"t\", mockRunnable)`.\n        *   **Assertion:** Checks if the returned `Thread` object `t` is a daemon thread using `assertThat(t.isDaemon()).isTrue()`.\n    *   **Purpose:** To verify that the `Concurrency.newDaemonThread` method creates a thread that is marked as a daemon thread.\n\n3.  **Drafting the Summary:**\n    *   *Draft 1:* This test checks the Concurrency class. It creates a mock Runnable. Then it calls Concurrency.newDaemonThread with a name \"t\" and the mock. It asserts that the resulting thread is a daemon.\n    *   *Refinement (More natural):* The test case verifies the behavior of the `Concurrency.newDaemonThread` method. It sets up a mock `Runnable` object and passes it to the method along with a thread name. The test then asserts that the returned `Thread` instance is correctly configured as a daemon thread.\n    *   *Checking Constraints:* English? Yes. No emoji? Yes. Only what the test shows? Yes (doesn't claim anything about non-daemon threads or exceptions unless shown).\n\n4.  **Final Polish:**\n    *   Make it concise and clear.\n    *   Mention the specific method being tested (`Concurrency.newDaemonThread`).\n    *   Mention the specific condition being verified (`isDaemon()` returns true).\n\n    *Revised Draft:* This test case verifies that the `Concurrency.newDaemonThread` method correctly creates a daemon thread. It initializes a mock `Runnable` object, passes it to the method along with a thread name, and asserts that the resulting `Thread` object returns true for the `isDaemon` check.\n\n5.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 70.559
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "summary": "This test case verifies that the `Concurrency.newThread` method correctly formats the name of a newly created thread. It instantiates a thread using the format string \"test-%d\" and a mocked `Runnable` object. The test asserts that the resulting thread's name is exactly \"test-0\".",
+      "raw_responses": [
+        {
+          "response": "This test case verifies that the `Concurrency.newThread` method correctly formats the name of a newly created thread. It instantiates a thread using the format string \"test-%d\" and a mocked `Runnable` object. The test asserts that the resulting thread's name is exactly \"test-0\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 294,
+          "output_tokens": 1145,
+          "seconds": 116.206,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`ConcurrencyTest.java`) including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Class:** `ConcurrencyTest`\n    *   **Package:** `org.sosy_lab.common`\n    *   **Dependencies:** JUnit, Mockito, Google Truth.\n    *   **Setup:**\n        *   `@Rule public MockitoRule mockito = MockitoJUnit.rule();` (Standard Mockito setup)\n        *   `@Mock private Runnable mockRunnable;` (A mock object implementing `Runnable`)\n    *   **Test Method:** `shouldUseNameFormat`\n    *   **Test Logic:**\n        1.  Calls `Concurrency.newThread(\"test-%d\", mockRunnable)`.\n        2.  Stores the result in `Thread t1`.\n        3.  Asserts that `t1.getName()` equals `\"test-0\"`.\n    *   **Goal:** Verify that the `Concurrency.newThread` method formats the thread name correctly based on the provided format string.\n\n3.  **Drafting the Summary:**\n    *   *Attempt 1:* This test checks the Concurrency.newThread method. It creates a thread with a format string \"test-%d\" and a mock runnable. It expects the thread name to be \"test-0\".\n    *   *Attempt 2 (More formal):* The test case `shouldUseNameFormat` verifies the behavior of the `Concurrency.newThread` method. It instantiates a new thread using a format string of \"test-%d\" and a mocked `Runnable` object. The test asserts that the resulting thread's name is set to \"test-0\", confirming that the format string is applied correctly with an index starting at 0.\n    *   *Refining for constraints:* \"Use only what the test shows.\" I shouldn't assume it's an index starting at 0 necessarily, though \"test-0\" implies it. I should stick to the assertion.\n    *   *Refining for constraints:* \"Do not invent behavior.\" I know `Concurrency.newThread` exists because it's called. I know it returns a `Thread`. I know it takes a format string and a `Runnable`.\n\n4.  **Final Polish:**\n    *   The test verifies that the `Concurrency.newThread` method correctly formats thread names.\n    *   It creates a thread using the format string \"test-%d\" and a mock `Runnable`.\n    *   It asserts that the name of the created thread is \"test-0\".\n\n5.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Constructing the Output:**\n    This test case verifies that the `Concurrency.newThread` method correctly applies a format string to the name of a newly created thread. It initializes a thread using the format string \"test-%d\" and a mocked `Runnable` object. The test then asserts that the resulting thread's name is exactly \"test-0\".\n\n    *Self-Correction:* Keep it concise.\n\n    *Revised:* This test verifies the thread naming behavior of the `Concurrency.newThread` method. It creates a new thread using the format string \"test-%d\" and a mocked `Runnable` instance. The test asserts that the name of the created thread is set to \"test-0\".\n\n    *Wait, one more check:* Does the test show that it's the *first* thread? The code says `test-0`. It implies an internal counter or index. I should mention the specific assertion value.\n\n    *Final Version:*\n    This test case verifies that the `Concurrency.newThread` method correctly formats the name of a created thread. It calls `Concurrency.newThread` with the format string \"test-%d\" and a mocked `Runnable` object. The test asserts that the name of the resulting thread is equal to \"test-0\".\n\n    *Simpler:*\n    The test checks that the `Concurrency.newThread` method sets the thread name according to the provided format string. It creates a thread with the format \"test-%d\" and a mock runnable, then asserts that the thread's name is \"test-0\".\n\n    Let's go with a clear, descriptive paragraph.\n\n    \"This test case verifies that the `Concurrency.newThread` method correctly formats the name of a newly created thread. It instantiates a thread using the format string \"test-%d\" and a mocked `Runnable` object. The test asserts that the resulting thread's name is exactly \"test-0\".\"\n\n    Looks good.\n\n7.  **Final Output Generation** (matching the thought process).",
+          "thinking_finished": true,
+          "wall_seconds": 116.215
+        }
+      ]
+    }
+  ],
+  "run": 5,
+  "seed": 5,
+  "task": "summary"
+}

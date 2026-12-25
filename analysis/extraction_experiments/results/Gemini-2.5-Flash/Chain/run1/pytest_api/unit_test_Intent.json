@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_unit_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/unit_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:44:48.891649+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "objects": [
+        "server.obtainUserNameEmail",
+        "http://localhost:5000/login",
+        "http://localhost:5000/obtainUserNameEmail"
+      ],
+      "goals": [
+        "Verify that the `http://localhost:5000/obtainUserNameEmail` endpoint successfully retrieves the first name, last name, and email for an authenticated user."
+      ],
+      "activities": [
+        "Define test input data for 'first_name', 'last_name', 'email', 'password', and 'expected_output'.",
+        "Send a POST request to 'http://localhost:5000/login' with the defined email and password.",
+        "Extract the 'session_token' from the JSON response of the login request.",
+        "Prepare authorization headers using the extracted 'session_token'.",
+        "Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the prepared authorization headers.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the JSON response body matches the defined 'expected_output'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server.obtainUserNameEmail\", \"http://localhost:5000/login\", \"http://localhost:5000/obtainUserNameEmail\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `http://localhost:5000/obtainUserNameEmail` endpoint successfully retrieves the first name, last name, and email for an authenticated user.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define test input data for 'first_name', 'last_name', 'email', 'password', and 'expected_output'.\", \"Send a POST request to 'http://localhost:5000/login' with the defined email and password.\", \"Extract the 'session_token' from the JSON response of the login request.\", \"Prepare authorization headers using the extracted 'session_token'.\", \"Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the prepared authorization headers.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the JSON response body matches the defined 'expected_output'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 727,
+          "output_tokens": 36,
+          "thinking_tokens": 4021,
+          "seconds": 22.143,
+          "attempts": 1,
+          "wall_seconds": 27.143
+        },
+        {
+          "input_tokens": 730,
+          "output_tokens": 39,
+          "thinking_tokens": 1869,
+          "seconds": 10.37,
+          "attempts": 1,
+          "wall_seconds": 15.371
+        },
+        {
+          "input_tokens": 765,
+          "output_tokens": 143,
+          "thinking_tokens": 644,
+          "seconds": 4.799,
+          "attempts": 1,
+          "wall_seconds": 9.799
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

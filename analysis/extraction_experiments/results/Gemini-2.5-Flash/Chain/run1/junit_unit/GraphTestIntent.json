@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_GraphTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/GraphTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:10:41.946323+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "objects": [
+        "src.Graph.NumberOfIslands",
+        "src.Graph.NumberOfIslands.numIslands"
+      ],
+      "goals": [
+        "Verify that `src.Graph.NumberOfIslands.numIslands` calculates the number of islands as `3` for the input 2D character grid `{{'1','1','0','0','0'}, {'1','1','0','0','0'}, {'0','0','1','0','0'}, {'0','0','0','1','1'}}`."
+      ],
+      "activities": [
+        "Define a 2D character array `grid` with the value `{{'1','1','0','0','0'}, {'1','1','0','0','0'}, {'0','0','1','0','0'}, {'0','0','0','1','1'}}`.",
+        "Define an integer variable `ans` with the value `3`.",
+        "Create an instance `o1` of the `src.Graph.NumberOfIslands` class.",
+        "Call the `numIslands` method on `o1` with `grid` as input and store its integer return value in `result`.",
+        "Assert that `ans` is equal to `result`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"src.Graph.NumberOfIslands\", \"src.Graph.NumberOfIslands.numIslands\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `src.Graph.NumberOfIslands.numIslands` calculates the number of islands as `3` for the input 2D character grid `{{'1','1','0','0','0'}, {'1','1','0','0','0'}, {'0','0','1','0','0'}, {'0','0','0','1','1'}}`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define a 2D character array `grid` with the value `{{'1','1','0','0','0'}, {'1','1','0','0','0'}, {'0','0','1','0','0'}, {'0','0','0','1','1'}}`.\", \"Define an integer variable `ans` with the value `3`.\", \"Create an instance `o1` of the `src.Graph.NumberOfIslands` class.\", \"Call the `numIslands` method on `o1` with `grid` as input and store its integer return value in `result`.\", \"Assert that `ans` is equal to `result`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 25,
+          "thinking_tokens": 2492,
+          "seconds": 13.549,
+          "attempts": 1,
+          "wall_seconds": 18.549
+        },
+        {
+          "input_tokens": 521,
+          "output_tokens": 85,
+          "thinking_tokens": 1167,
+          "seconds": 6.19,
+          "attempts": 1,
+          "wall_seconds": 11.191
+        },
+        {
+          "input_tokens": 602,
+          "output_tokens": 146,
+          "thinking_tokens": 995,
+          "seconds": 6.27,
+          "attempts": 1,
+          "wall_seconds": 11.27
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

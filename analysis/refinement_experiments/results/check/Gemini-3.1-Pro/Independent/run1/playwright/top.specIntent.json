@@ -1,0 +1,138 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/top.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "intent": {
+        "objects": [
+          "page.getByRole(\"navigation\")",
+          "page.getByRole(\"link\", { name: \"Login\" })"
+        ],
+        "goals": [
+          "Verify that navigating to the root page displays a navigation element containing the text 'SPARQList'",
+          "Verify that navigating to the root page displays a visible 'Login' link"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Verify that the navigation element contains the text 'SPARQList'",
+          "Verify that the 'Login' link is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 313,
+          "output_tokens": 11,
+          "seconds": 1.521,
+          "wall_seconds": 1.527
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 221,
+          "output_tokens": 11,
+          "seconds": 1.509,
+          "wall_seconds": 1.514
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "intent": {
+        "objects": [
+          "page.goto",
+          "page.click"
+        ],
+        "goals": [
+          "Verify that clicking the 'Login' element on the root page navigates to the '/-login' URL."
+        ],
+        "activities": [
+          "Navigate to '/'",
+          "Click on the 'Login' text",
+          "Assert that the page URL is '/-login'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 263,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.567
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 185,
+          "output_tokens": 11,
+          "seconds": 1.496,
+          "wall_seconds": 1.501
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "intent": {
+        "objects": [
+          "/",
+          ".list-group a.list-group-item",
+          "input[type=search]"
+        ],
+        "goals": [
+          "Verify that searching for an item by its ID filters the list to display only the matching item"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Verify that the initial count of list items is greater than 1",
+          "Verify that the first list item is visible",
+          "Extract the ID from the 'href' attribute of the first list item and verify it is not empty",
+          "Fill the search input with the extracted ID",
+          "Verify that the count of list items is exactly 1",
+          "Verify that the 'href' attribute of the first list item matches the searched ID"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 454,
+          "output_tokens": 11,
+          "seconds": 1.581,
+          "wall_seconds": 1.587
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 260,
+          "output_tokens": 17,
+          "seconds": 2.11,
+          "wall_seconds": 2.115
+        }
+      ]
+    }
+  ]
+}

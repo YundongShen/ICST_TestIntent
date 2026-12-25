@@ -1,0 +1,72 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:18:12.904697+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "objects": [
+        "../routes/indexRouter.js",
+        "../db/prisma.js",
+        "app"
+      ],
+      "goals": [
+        "Verify that the `app`'s `GET /posts` endpoint returns an HTTP 200 status code and an empty array as the response body when the mocked `../db/prisma.js` indicates no posts exist."
+      ],
+      "activities": [
+        "Mock the `../db/prisma.js` module.",
+        "Configure the mocked `prisma.post.findMany` method to return an empty array.",
+        "Initialize an Express application.",
+        "Configure the Express application to use JSON body parsing.",
+        "Mount the `../routes/indexRouter.js` router to the Express application at the root path.",
+        "Send a GET request to the `/posts` endpoint of the application.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response body is an empty array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"../routes/indexRouter.js\", \"../db/prisma.js\", \"app\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `app`'s `GET /posts` endpoint returns an HTTP 200 status code and an empty array as the response body when the mocked `../db/prisma.js` indicates no posts exist.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock the `../db/prisma.js` module.\", \"Configure the mocked `prisma.post.findMany` method to return an empty array.\", \"Initialize an Express application.\", \"Configure the Express application to use JSON body parsing.\", \"Mount the `../routes/indexRouter.js` router to the Express application at the root path.\", \"Send a GET request to the `/posts` endpoint of the application.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response body is an empty array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 557,
+          "output_tokens": 22,
+          "thinking_tokens": 2148,
+          "seconds": 14.736,
+          "attempts": 1,
+          "wall_seconds": 19.736
+        },
+        {
+          "input_tokens": 546,
+          "output_tokens": 52,
+          "thinking_tokens": 1702,
+          "seconds": 9.367,
+          "attempts": 1,
+          "wall_seconds": 14.367
+        },
+        {
+          "input_tokens": 594,
+          "output_tokens": 116,
+          "thinking_tokens": 973,
+          "seconds": 5.595,
+          "attempts": 1,
+          "wall_seconds": 10.595
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

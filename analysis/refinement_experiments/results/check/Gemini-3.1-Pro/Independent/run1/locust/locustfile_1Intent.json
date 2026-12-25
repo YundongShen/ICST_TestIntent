@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_1",
+      "intent": {
+        "objects": [
+          "/",
+          "/api/translate"
+        ],
+        "goals": [
+          "Verify the performance and availability of the index endpoint ('/') under simulated user load.",
+          "Verify the performance and availability of the translation API endpoint ('/api/translate') under simulated user load when submitting text translation requests from English to randomly selected target languages."
+        ],
+        "activities": [
+          "Wait between 5 and 15 seconds between tasks.",
+          "Send a GET request to '/'.",
+          "Define a text string about Jazz.",
+          "Set the source language to 'en'.",
+          "Select a random target language from a predefined list of languages.",
+          "Construct a JSON payload with the format, text content, source language, and target language.",
+          "Send a POST request to '/api/translate' with the JSON payload."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 610,
+          "output_tokens": 17,
+          "seconds": 2.207,
+          "wall_seconds": 2.214
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 276,
+          "output_tokens": 17,
+          "seconds": 2.123,
+          "wall_seconds": 2.129
+        }
+      ]
+    }
+  ]
+}

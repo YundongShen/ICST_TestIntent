@@ -1,0 +1,57 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_api/unit_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "intent": {
+        "objects": [
+          "obtainUserNameEmail",
+          "login"
+        ],
+        "goals": [
+          "Verify that the obtainUserNameEmail endpoint returns a 200 status code when accessed with a session token obtained from the login endpoint.",
+          "Verify that the obtainUserNameEmail endpoint returns the expected first_name, last_name, and email in the response body when accessed with a session token obtained from the login endpoint."
+        ],
+        "activities": [
+          "Define test input variables with first name 'John', last name 'Doe', email 'jared@gmail.com', password 'password123', and expected output.",
+          "Send a POST request to the login endpoint with the defined email and password.",
+          "Extract the session token from the login response.",
+          "Send a POST request to the obtainUserNameEmail endpoint with the session token in the Authorization header.",
+          "Verify that the response status code is 200.",
+          "Verify that the response body matches the expected output."
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify that the obtainUserNameEmail endpoint returns the expected first_name, last_name, and email in the response body when accessed with a session token obtained from the login endpoint.",
+          "not supported by the artifact: Send a POST request to the login endpoint with the defined email and password."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify that the obtainUserNameEmail endpoint returns the expected first_name, last_name, and email in the response body when accessed with a session token obtained from the login endpoint.\",\n\"Send a POST request to the login endpoint with the defined email and password.\"\n]\n}",
+          "input_tokens": 715,
+          "output_tokens": 70,
+          "seconds": 7.43,
+          "wall_seconds": 7.438
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 306,
+          "output_tokens": 11,
+          "seconds": 1.526,
+          "wall_seconds": 1.531
+        }
+      ]
+    }
+  ]
+}

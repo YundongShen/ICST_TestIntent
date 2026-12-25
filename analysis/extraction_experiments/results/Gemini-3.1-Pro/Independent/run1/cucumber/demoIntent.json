@@ -1,0 +1,125 @@
+{
+  "test_case_id": "tc_demo",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/demo.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:24:47.342920+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "objects": [
+        "calc mode",
+        "service",
+        "add",
+        "result"
+      ],
+      "goals": [
+        "Verify that the calculator correctly adds two numbers (2 and 3) to produce the expected result (5) when in calc mode and the service is healthy."
+      ],
+      "activities": [
+        "Enter calc mode",
+        "Ensure the service is healthy",
+        "Provide numbers 2 and 3",
+        "Add the numbers",
+        "Verify the result is 5"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"calc mode\",\n    \"service\",\n    \"add\",\n    \"result\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the calculator correctly adds two numbers (2 and 3) to produce the expected result (5) when in calc mode and the service is healthy.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Enter calc mode\",\n    \"Ensure the service is healthy\",\n    \"Provide numbers 2 and 3\",\n    \"Add the numbers\",\n    \"Verify the result is 5\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 359,
+          "output_tokens": 33,
+          "thinking_tokens": 475,
+          "seconds": 7.29,
+          "attempts": 1,
+          "wall_seconds": 12.291
+        },
+        {
+          "input_tokens": 321,
+          "output_tokens": 47,
+          "thinking_tokens": 430,
+          "seconds": 6.231,
+          "attempts": 1,
+          "wall_seconds": 11.231
+        },
+        {
+          "input_tokens": 313,
+          "output_tokens": 56,
+          "thinking_tokens": 591,
+          "seconds": 7.962,
+          "attempts": 1,
+          "wall_seconds": 12.962
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "objects": [
+        "Calculator",
+        "service",
+        "subtract"
+      ],
+      "goals": [
+        "Verify that subtracting two numbers yields the expected result when in calc mode and the service is healthy."
+      ],
+      "activities": [
+        "Set to calc mode",
+        "Ensure the service is healthy",
+        "Provide numbers <a> and <b>",
+        "Subtract the numbers",
+        "Verify the result is <expected>"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Calculator\",\n    \"service\",\n    \"subtract\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that subtracting two numbers yields the expected result when in calc mode and the service is healthy.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set to calc mode\",\n    \"Ensure the service is healthy\",\n    \"Provide numbers <a> and <b>\",\n    \"Subtract the numbers\",\n    \"Verify the result is <expected>\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 405,
+          "output_tokens": 27,
+          "thinking_tokens": 483,
+          "seconds": 7.196,
+          "attempts": 1,
+          "wall_seconds": 12.197
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 34,
+          "thinking_tokens": 404,
+          "seconds": 6.446,
+          "attempts": 1,
+          "wall_seconds": 11.446
+        },
+        {
+          "input_tokens": 359,
+          "output_tokens": 57,
+          "thinking_tokens": 1163,
+          "seconds": 14.011,
+          "attempts": 1,
+          "wall_seconds": 19.011
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

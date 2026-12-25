@@ -1,0 +1,55 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "initial_intent": {
+        "objects": [
+          "Application root HTTP GET endpoint"
+        ],
+        "goals": [
+          "Verify application root HTTP GET endpoint returns status code 200",
+          "Verify application root HTTP GET endpoint response body starts with \"Welcome\""
+        ],
+        "activities": [
+          "Set request content type to JSON",
+          "Send HTTP GET request to application base URI",
+          "Capture HTTP response",
+          "Assert response status code equals 200",
+          "Assert response body starts with \"Welcome\""
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Application root HTTP GET endpoint"
+        ],
+        "goals": [
+          "Verify application root HTTP GET endpoint returns status code 200",
+          "Verify application root HTTP GET endpoint response body starts with \"Welcome\""
+        ],
+        "activities": [
+          "Set request content type to JSON",
+          "Send HTTP GET request to application base URI",
+          "Capture HTTP response",
+          "Assert response status code equals 200",
+          "Assert response body starts with \"Welcome\""
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

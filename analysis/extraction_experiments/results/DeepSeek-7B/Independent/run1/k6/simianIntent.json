@@ -1,0 +1,58 @@
+{
+  "test_case_id": "tc_simian",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/simian.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:02:14.309628+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "objects": [
+        "http",
+        "requests",
+        "res",
+        "params"
+      ],
+      "goals": [
+        "Verify the functionality of the DNA simulation API"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"http\",\n\"requests\",\n\"res\",\n\"params\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test intent is:\n\n```json\n{\n  \"goals\": [\"Verify the functionality of the DNA simulation API\"]\n}\n```\n\nI used the definition and extraction procedure provided to identify the primary Test Objects as the DNA simulation API, and the expected behavior as verifying that the API returns a 200 status code with the correct response."
+        },
+        {
+          "response": "Based on the provided test artifact, here's the extraction of test activities:\n\n[activities]: [\"Execute test\", \"Setup test environment\", \"Set test options\", \"Set up HTTP request\", \"Send HTTP POST request\", \"Wait for response\", \"Check response status\", \"Verify response status is 200\"]"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 671,
+          "output_tokens": 27,
+          "seconds": 0.71,
+          "wall_seconds": 0.715
+        },
+        {
+          "input_tokens": 633,
+          "output_tokens": 83,
+          "seconds": 2.106,
+          "wall_seconds": 2.11
+        },
+        {
+          "input_tokens": 624,
+          "output_tokens": 68,
+          "seconds": 1.73,
+          "wall_seconds": 1.734
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

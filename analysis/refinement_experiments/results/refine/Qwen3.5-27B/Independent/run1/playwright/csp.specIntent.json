@@ -1,0 +1,235 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/csp.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "initial_intent": {
+        "objects": [
+          "response",
+          "headers",
+          "content-security-policy"
+        ],
+        "goals": [
+          "Verify the server response for the root path contains a defined Content Security Policy header with specific directives including default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none'"
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Verify the response is not null",
+          "Retrieve the response headers",
+          "Extract the content-security-policy header",
+          "Verify the content-security-policy header is defined",
+          "Verify the content-security-policy contains default-src 'none'",
+          "Verify the content-security-policy contains script-src 'self'",
+          "Verify the content-security-policy contains style-src 'self'",
+          "Verify the content-security-policy contains img-src 'self' data:",
+          "Verify the content-security-policy contains frame-src blob:",
+          "Verify the content-security-policy contains object-src blob:",
+          "Verify the content-security-policy contains form-action 'none'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "response",
+          "headers",
+          "content-security-policy"
+        ],
+        "goals": [
+          "Verify the server response for the root path contains a defined Content Security Policy header with specific directives including default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none'"
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Verify the response is not null",
+          "Retrieve the response headers",
+          "Extract the content-security-policy header",
+          "Verify the content-security-policy header is defined",
+          "Verify the content-security-policy contains default-src 'none'",
+          "Verify the content-security-policy contains script-src 'self'",
+          "Verify the content-security-policy contains style-src 'self'",
+          "Verify the content-security-policy contains img-src 'self' data:",
+          "Verify the content-security-policy contains frame-src blob:",
+          "Verify the content-security-policy contains object-src blob:",
+          "Verify the content-security-policy contains form-action 'none'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "csp.spec_2",
+      "initial_intent": {
+        "objects": [
+          "Root path '/'",
+          "HTTP Response",
+          "x-content-type-options header",
+          "x-frame-options header",
+          "referrer-policy header",
+          "permissions-policy header"
+        ],
+        "goals": [
+          "Verify the HTTP response for the root path is not null",
+          "Verify the x-content-type-options header is set to nosniff",
+          "Verify the x-frame-options header is set to DENY",
+          "Verify the referrer-policy header is set to strict-origin-when-cross-origin",
+          "Verify the permissions-policy header contains camera=()"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Assert the response object is not null",
+          "Retrieve headers from the response",
+          "Assert 'x-content-type-options' header equals 'nosniff'",
+          "Assert 'x-frame-options' header equals 'DENY'",
+          "Assert 'referrer-policy' header equals 'strict-origin-when-cross-origin'",
+          "Assert 'permissions-policy' header contains 'camera=()'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Root path '/'",
+          "HTTP Response",
+          "x-content-type-options header",
+          "x-frame-options header",
+          "referrer-policy header",
+          "permissions-policy header"
+        ],
+        "goals": [
+          "Verify the HTTP response for the root path is not null",
+          "Verify the x-content-type-options header is set to nosniff",
+          "Verify the x-frame-options header is set to DENY",
+          "Verify the referrer-policy header is set to strict-origin-when-cross-origin",
+          "Verify the permissions-policy header contains camera=()"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Assert the response object is not null",
+          "Retrieve headers from the response",
+          "Assert 'x-content-type-options' header equals 'nosniff'",
+          "Assert 'x-frame-options' header equals 'DENY'",
+          "Assert 'referrer-policy' header equals 'strict-origin-when-cross-origin'",
+          "Assert 'permissions-policy' header contains 'camera=()'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "csp.spec_3",
+      "initial_intent": {
+        "objects": [
+          "items-container",
+          "Content Security Policy",
+          "Web Page"
+        ],
+        "goals": [
+          "Verify that loading the root page does not result in Content Security Policy violations"
+        ],
+        "activities": [
+          "Set up console listener to record messages containing 'Content-Security-Policy' or 'CSP'",
+          "Set up page error listener to record error messages",
+          "Navigate to the root path '/'",
+          "Wait for the selector '[data-testid=\"items-container\"]' to load",
+          "Wait for 500 milliseconds",
+          "Assert that the violations array has a length of 0"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "items-container",
+          "Content Security Policy",
+          "Web Page"
+        ],
+        "goals": [
+          "Verify that loading the root page does not result in Content Security Policy violations"
+        ],
+        "activities": [
+          "Set up console listener to record messages containing 'Content-Security-Policy' or 'CSP'",
+          "Set up page error listener to record error messages",
+          "Navigate to the root path '/'",
+          "Wait for the selector '[data-testid=\"items-container\"]' to load",
+          "Wait for 500 milliseconds",
+          "Assert that the violations array has a length of 0"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "csp.spec_4",
+      "initial_intent": {
+        "objects": [
+          "/",
+          "HTML <body> content",
+          "style attribute"
+        ],
+        "goals": [
+          "Verify that the HTML body content served at the root path does not contain inline style attributes"
+        ],
+        "activities": [
+          "Send HTTP GET request to the root path",
+          "Retrieve the response body as text",
+          "Extract the HTML body content from the response text",
+          "Search for inline style attributes within the body content",
+          "Assert that the inline style search result is null"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "/",
+          "HTML <body> content",
+          "style attribute"
+        ],
+        "goals": [
+          "Verify that the HTML body content served at the root path does not contain inline style attributes"
+        ],
+        "activities": [
+          "Send HTTP GET request to the root path",
+          "Retrieve the response body as text",
+          "Extract the HTML body content from the response text",
+          "Search for inline style attributes within the body content",
+          "Assert that the inline style search result is null"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

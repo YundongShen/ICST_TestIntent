@@ -1,0 +1,176 @@
+{
+  "test_case_id": "tc_POPULATE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:10:01.787056+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "objects": [
+        "POPULATE.POPULATE",
+        "flojoy.Vector"
+      ],
+      "goals": [
+        "Verify that POPULATE with a 'uniform' distribution generates y values strictly between the specified lower_bound and upper_bound, and assigns the input vector to the result's x values."
+      ],
+      "activities": [
+        "Initialize a Vector x with v set to an array from 0 to 99 with a step of 2",
+        "Call POPULATE with default=x, distribution='uniform', lower_bound=0, and upper_bound=1",
+        "Assert that all values in res.x are equal to x.v",
+        "Assert that all values in res.y are less than 1",
+        "Assert that all values in res.y are greater than 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"POPULATE.POPULATE\",\n    \"flojoy.Vector\"\n  ]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that POPULATE with a 'uniform' distribution generates y values strictly between the specified lower_bound and upper_bound, and assigns the input vector to the result's x values.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a Vector x with v set to an array from 0 to 99 with a step of 2\",\n    \"Call POPULATE with default=x, distribution='uniform', lower_bound=0, and upper_bound=1\",\n    \"Assert that all values in res.x are equal to x.v\",\n    \"Assert that all values in res.y are less than 1\",\n    \"Assert that all values in res.y are greater than 0\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 30,
+          "thinking_tokens": 444,
+          "seconds": 6.0,
+          "attempts": 1,
+          "wall_seconds": 11.0
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 44,
+          "thinking_tokens": 527,
+          "seconds": 7.375,
+          "attempts": 1,
+          "wall_seconds": 12.375
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 120,
+          "thinking_tokens": 1239,
+          "seconds": 14.874,
+          "attempts": 1,
+          "wall_seconds": 19.874
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "objects": [
+        "POPULATE.POPULATE"
+      ],
+      "goals": [
+        "Verify that POPULATE with a 'normal' distribution returns an object where the x values match the input vector, the y values have the same shape as the input vector, and the mean and standard deviation of the y values are within 0.01 of the specified normal_mean and normal_standard_deviation."
+      ],
+      "activities": [
+        "Initialize a Vector x with an array of values from 0 to 99999",
+        "Call POPULATE.POPULATE with the Vector as default, distribution set to 'normal', normal_mean set to 0, and normal_standard_deviation set to 1",
+        "Assert that all values in res.x are equal to x.v",
+        "Assert that the shape of res.y is equal to the shape of x.v",
+        "Assert that the absolute mean of res.y is less than 0.01",
+        "Assert that the absolute difference between the standard deviation of res.y and 1 is less than 0.01"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"POPULATE.POPULATE\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that POPULATE with a 'normal' distribution returns an object where the x values match the input vector, the y values have the same shape as the input vector, and the mean and standard deviation of the y values are within 0.01 of the specified normal_mean and normal_standard_deviation.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a Vector x with an array of values from 0 to 99999\",\n    \"Call POPULATE.POPULATE with the Vector as default, distribution set to 'normal', normal_mean set to 0, and normal_standard_deviation set to 1\",\n    \"Assert that all values in res.x are equal to x.v\",\n    \"Assert that the shape of res.y is equal to the shape of x.v\",\n    \"Assert that the absolute mean of res.y is less than 0.01\",\n    \"Assert that the absolute difference between the standard deviation of res.y and 1 is less than 0.01\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 469,
+          "output_tokens": 12,
+          "thinking_tokens": 484,
+          "seconds": 6.721,
+          "attempts": 1,
+          "wall_seconds": 11.721
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 80,
+          "thinking_tokens": 665,
+          "seconds": 8.622,
+          "attempts": 1,
+          "wall_seconds": 13.622
+        },
+        {
+          "input_tokens": 423,
+          "output_tokens": 165,
+          "thinking_tokens": 973,
+          "seconds": 13.16,
+          "attempts": 1,
+          "wall_seconds": 18.161
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "objects": [
+        "POPULATE.POPULATE"
+      ],
+      "goals": [
+        "Verify that POPULATE with a 'poisson' distribution returns an object where the x values match the input vector, the y values have the same shape as the input vector, and the mean of the y values is approximately equal to the specified poisson_events."
+      ],
+      "activities": [
+        "Import the POPULATE module",
+        "Initialize a Vector x with a numpy array ranging from 0 to 99999",
+        "Call POPULATE with default set to x, distribution set to 'poisson', and poisson_events set to 1",
+        "Assert that all values in the result's x attribute are equal to the values in the input Vector's v attribute",
+        "Assert that the shape of the result's y attribute is equal to the shape of the input Vector's v attribute",
+        "Assert that the absolute difference between the mean of the result's y attribute and 1 is less than 0.015"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"POPULATE.POPULATE\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that POPULATE with a 'poisson' distribution returns an object where the x values match the input vector, the y values have the same shape as the input vector, and the mean of the y values is approximately equal to the specified poisson_events.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Import the POPULATE module\",\n    \"Initialize a Vector x with a numpy array ranging from 0 to 99999\",\n    \"Call POPULATE with default set to x, distribution set to 'poisson', and poisson_events set to 1\",\n    \"Assert that all values in the result's x attribute are equal to the values in the input Vector's v attribute\",\n    \"Assert that the shape of the result's y attribute is equal to the shape of the input Vector's v attribute\",\n    \"Assert that the absolute difference between the mean of the result's y attribute and 1 is less than 0.015\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 12,
+          "thinking_tokens": 473,
+          "seconds": 6.408,
+          "attempts": 1,
+          "wall_seconds": 11.408
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 58,
+          "thinking_tokens": 660,
+          "seconds": 8.403,
+          "attempts": 1,
+          "wall_seconds": 13.403
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 161,
+          "thinking_tokens": 548,
+          "seconds": 9.2,
+          "attempts": 1,
+          "wall_seconds": 14.2
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

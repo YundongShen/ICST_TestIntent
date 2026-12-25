@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:03:30.920204+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "objects": [
+        "the /posts endpoint of the router",
+        "the findMany method of the prisma.post object"
+      ],
+      "goals": [
+        "verify that the GET /posts endpoint returns a 200 status code and an empty array when no posts exist in the database"
+      ],
+      "activities": [
+        "mock the prisma module",
+        "configure the prisma.post.findMany method to return an empty array",
+        "initialize an Express application",
+        "mount the indexRouter to the Express application at the root path",
+        "send a GET request to the /posts endpoint of the application",
+        "assert that the response status code is 200",
+        "assert that the response body is an empty array"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the /posts endpoint of the router\", \"the findMany method of the prisma.post object\"], \"goals\": [\"verify that the GET /posts endpoint returns a 200 status code and an empty array when no posts exist in the database\"], \"activities\": [\"mock the prisma module\", \"configure the prisma.post.findMany method to return an empty array\", \"initialize an Express application\", \"mount the indexRouter to the Express application at the root path\", \"send a GET request to the /posts endpoint of the application\", \"assert that the response status code is 200\", \"assert that the response body is an empty array\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 863,
+          "output_tokens": 137,
+          "thinking_tokens": 2352,
+          "seconds": 12.878,
+          "attempts": 1,
+          "wall_seconds": 17.878
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

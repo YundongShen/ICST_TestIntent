@@ -1,0 +1,64 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__6.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "intent": {
+        "objects": [
+          "DeleteWorkshop",
+          "DeleteWorkshopRepBody",
+          "WorkshopTest.check_data_by_id",
+          "WorkshopTest.check_doesnt_exist_by_id",
+          "WorkshopTest.insert"
+        ],
+        "goals": [
+          "Verify that the Delete Workshop API successfully deletes a specified workshop by its ID, returns a 200 status code with the expected JSON response, and does not delete other existing workshops."
+        ],
+        "activities": [
+          "Clean workshops",
+          "Insert a workshop named 'qaRHR_name1'",
+          "Insert a workshop named 'qaRHR_name2'",
+          "Send a DELETE request to the delete workshop endpoint with the ID of the first workshop",
+          "Parse the response JSON into a DeleteWorkshopRepBody object",
+          "Assert the response status code is 200",
+          "Assert the response header 'Content-Type' is 'application/json'",
+          "Assert the response body status is 200",
+          "Assert the response body message is the expected success message",
+          "Assert the response body data matches the expected data for the first workshop",
+          "Assert 'detail' is not in the response body",
+          "Check that the first workshop does not exist by ID",
+          "Check that the second workshop data exists by ID",
+          "Clean workshops"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 722,
+          "output_tokens": 17,
+          "seconds": 2.241,
+          "wall_seconds": 2.247
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 368,
+          "output_tokens": 17,
+          "seconds": 2.134,
+          "wall_seconds": 2.14
+        }
+      ]
+    }
+  ]
+}

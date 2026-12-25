@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_Auth",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/Auth.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T20:35:24.535614+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "objects": [
+        "https://dummyjson.com/auth/login",
+        "HTTP response"
+      ],
+      "goals": [
+        "Verify that an HTTP POST request to https://dummyjson.com/auth/login returns an HTTP status code of 200."
+      ],
+      "activities": [
+        "Prepare an HTTP POST request to https://dummyjson.com/auth/login with a JSON payload for username \"kminchelle\" and password \"0lelplR\", and a 'Content-Type: application/json' header.",
+        "Send the HTTP POST request.",
+        "Log the body of the HTTP response.",
+        "Assert that the HTTP response status code is 200.",
+        "Pause execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://dummyjson.com/auth/login\", \"HTTP response\"], \"goals\": [\"Verify that an HTTP POST request to https://dummyjson.com/auth/login returns an HTTP status code of 200.\"], \"activities\": [\"Prepare an HTTP POST request to https://dummyjson.com/auth/login with a JSON payload for username \\\"kminchelle\\\" and password \\\"0lelplR\\\", and a 'Content-Type: application/json' header.\", \"Send the HTTP POST request.\", \"Log the body of the HTTP response.\", \"Assert that the HTTP response status code is 200.\", \"Pause execution for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 836,
+          "output_tokens": 142,
+          "thinking_tokens": 1636,
+          "seconds": 9.618,
+          "attempts": 1,
+          "wall_seconds": 14.618
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

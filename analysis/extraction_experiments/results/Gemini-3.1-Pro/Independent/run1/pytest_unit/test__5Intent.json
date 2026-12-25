@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_test__5",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__5.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:15:48.329028+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "objects": [
+        "CustomerManager",
+        "CustomerManager.add_customer"
+      ],
+      "goals": [
+        "Verify that CustomerManager.add_customer returns a customer information object containing the keys 'name', 'email', 'age', 'country', and 'id'."
+      ],
+      "activities": [
+        "Set up a mock TinyDB database instance",
+        "Instantiate the CustomerManager",
+        "Add a customer with name 'John Doe', email 'john@example.com', age 30, and country 'USA'",
+        "Verify that 'name' is present in the returned customer information",
+        "Verify that 'email' is present in the returned customer information",
+        "Verify that 'age' is present in the returned customer information",
+        "Verify that 'country' is present in the returned customer information",
+        "Verify that 'id' is present in the returned customer information"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"CustomerManager\", \"CustomerManager.add_customer\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that CustomerManager.add_customer returns a customer information object containing the keys 'name', 'email', 'age', 'country', and 'id'.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set up a mock TinyDB database instance\",\n    \"Instantiate the CustomerManager\",\n    \"Add a customer with name 'John Doe', email 'john@example.com', age 30, and country 'USA'\",\n    \"Verify that 'name' is present in the returned customer information\",\n    \"Verify that 'email' is present in the returned customer information\",\n    \"Verify that 'age' is present in the returned customer information\",\n    \"Verify that 'country' is present in the returned customer information\",\n    \"Verify that 'id' is present in the returned customer information\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 15,
+          "thinking_tokens": 418,
+          "seconds": 5.933,
+          "attempts": 1,
+          "wall_seconds": 10.933
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 47,
+          "thinking_tokens": 252,
+          "seconds": 4.945,
+          "attempts": 1,
+          "wall_seconds": 9.945
+        },
+        {
+          "input_tokens": 573,
+          "output_tokens": 143,
+          "thinking_tokens": 998,
+          "seconds": 12.916,
+          "attempts": 1,
+          "wall_seconds": 17.916
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

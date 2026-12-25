@@ -1,0 +1,102 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__3.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:07:47.936573+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "objects": [
+        "Иванов Иван Иванович",
+        "Мария Петрова"
+      ],
+      "goals": [
+        "Verifying that the 'find_data' function can search for data in a Google Sheets spreadsheet"
+      ],
+      "activities": [
+        "Тестируем функцию поиска данных find_data"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Иванов Иван Иванович\", \"Мария Петрова\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to verify that the `find_data` function can correctly search for data in a Google Sheets spreadsheet. The output constraint requires that the output be a JSON object with a single field \"goals\" containing an array of strings describing the supported verification purposes.\n\nHere's the output JSON object:\n\n```json\n{\n    \"goals\": [\"Verifying that the 'find_data' function can search for data in a Google Sheets spreadsheet\"]\n}\n```\n\nThe test artifact involves two test cases:\n\n1. Test case 1: Verifying that the 'find_data' function can search for data in a Google Sheets spreadsheet with the search value 'Иванов Иван Иванович'.\n2. Test case 2: Verifying that the 'find_data' function can search for data in a Google Sheets spreadsheet with the search value 'Maria Petrov'.\n\nThe test goal for both test cases is to verify that the 'find_data' function can correctly search for data in a Google Sheets spreadsheet."
+        },
+        {
+          "response": "[Test Artifact]\n\nimport pytest\nfrom unittest.mock import MagicMock\nfrom certificates_cmd import find_data\n\ndef test_find_data(mock_google_sheets):\n    search_value = 'Иванов Иван Иванович'\n    result = find_data(mock_google_sheets[1], search_value)\n    assert result is not None\n    assert result['name'] == search_value\n\n\nOutput:\n\n{\"activities\": [\"Тестируем функцию поиска данных find_data\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 564,
+          "output_tokens": 22,
+          "seconds": 0.573,
+          "wall_seconds": 0.577
+        },
+        {
+          "input_tokens": 526,
+          "output_tokens": 224,
+          "seconds": 5.632,
+          "wall_seconds": 5.636
+        },
+        {
+          "input_tokens": 517,
+          "output_tokens": 121,
+          "seconds": 3.045,
+          "wall_seconds": 3.049
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "objects": [
+        "Иванов Иван Иванович",
+        "Мария Петрова"
+      ],
+      "goals": [
+        "Verify the existence of a certificate for a specific person in Google Sheets"
+      ],
+      "activities": [
+        "Тестируем отсутствие данных"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Иванов Иван Иванович\", \"Мария Петрова\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\n\"goals\": [\n\"Verify the existence of a certificate for a specific person in Google Sheets\"\n]\n}"
+        },
+        {
+          "response": "[Output]\n{\n\"activities\": [\"Тестируем отсутствие данных\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 565,
+          "output_tokens": 22,
+          "seconds": 0.572,
+          "wall_seconds": 0.576
+        },
+        {
+          "input_tokens": 527,
+          "output_tokens": 31,
+          "seconds": 0.796,
+          "wall_seconds": 0.8
+        },
+        {
+          "input_tokens": 518,
+          "output_tokens": 24,
+          "seconds": 0.622,
+          "wall_seconds": 0.625
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

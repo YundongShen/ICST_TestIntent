@@ -1,0 +1,59 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "intent": {
+        "objects": [
+          "{{ operation }}Handler.handleRequest"
+        ],
+        "goals": [
+          "Verify that {{ operation }}Handler.handleRequest successfully processes a simple ResourceHandlerRequest, returning a ProgressEvent with an OperationStatus of SUCCESS, the requested desired resource state, and no callback context, delay, error code, or message."
+        ],
+        "activities": [
+          "Mock the AmazonWebServicesClientProxy and Logger",
+          "Instantiate the {{ operation }}Handler",
+          "Build an empty {{ pojo_name }} model",
+          "Build a ResourceHandlerRequest with the {{ pojo_name }} model as the desired resource state",
+          "Invoke handleRequest on the handler using the mocked proxy, the created request, a null callback context, and the mocked logger to capture the ProgressEvent response",
+          "Assert that the response is not null",
+          "Assert that the response status is SUCCESS",
+          "Assert that the response callback context is null",
+          "Assert that the response callback delay seconds is 0",
+          "Assert that the response resource model equals the desired resource state from the request",
+          "Assert that the response resource models collection is null",
+          "Assert that the response message is null",
+          "Assert that the response error code is null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 769,
+          "output_tokens": 17,
+          "seconds": 2.272,
+          "wall_seconds": 2.28
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 351,
+          "output_tokens": 11,
+          "seconds": 1.547,
+          "wall_seconds": 1.553
+        }
+      ]
+    }
+  ]
+}

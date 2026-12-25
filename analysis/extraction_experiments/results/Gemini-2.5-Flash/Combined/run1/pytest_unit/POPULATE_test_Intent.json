@@ -1,0 +1,126 @@
+{
+  "test_case_id": "tc_POPULATE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:52:36.374216+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "objects": [
+        "POPULATE.POPULATE",
+        "Vector",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that the `x` component of the result from `POPULATE.POPULATE` matches the input `x.v`.",
+        "Verify that all values in the `y` component of the result from `POPULATE.POPULATE` are less than 1.",
+        "Verify that all values in the `y` component of the result from `POPULATE.POPULATE` are greater than 0."
+      ],
+      "activities": [
+        "Create a `Vector` object `x` with an array of even numbers from 0 to 98.",
+        "Invoke `POPULATE.POPULATE` with `x` as default, `distribution='uniform'`, `lower_bound=0`, and `upper_bound=1`.",
+        "Assert that `res.x` is equal to `x.v`.",
+        "Assert that all values in `res.y` are less than 1.",
+        "Assert that all values in `res.y` are greater than 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"POPULATE.POPULATE\",\n    \"Vector\",\n    \"res.x\",\n    \"res.y\"\n  ],\n  \"goals\": [\n    \"Verify that the `x` component of the result from `POPULATE.POPULATE` matches the input `x.v`.\",\n    \"Verify that all values in the `y` component of the result from `POPULATE.POPULATE` are less than 1.\",\n    \"Verify that all values in the `y` component of the result from `POPULATE.POPULATE` are greater than 0.\"\n  ],\n  \"activities\": [\n    \"Create a `Vector` object `x` with an array of even numbers from 0 to 98.\",\n    \"Invoke `POPULATE.POPULATE` with `x` as default, `distribution='uniform'`, `lower_bound=0`, and `upper_bound=1`.\",\n    \"Assert that `res.x` is equal to `x.v`.\",\n    \"Assert that all values in `res.y` are less than 1.\",\n    \"Assert that all values in `res.y` are greater than 0.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 727,
+          "output_tokens": 285,
+          "thinking_tokens": 1274,
+          "seconds": 8.349,
+          "attempts": 1,
+          "wall_seconds": 13.349
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "objects": [
+        "flojoy.Vector",
+        "POPULATE.POPULATE",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that the POPULATE.POPULATE function preserves the input vector 'x.v' in the output 'res.x'.",
+        "Verify that the POPULATE.POPULATE function generates 'y' values with the same shape as the input 'x.v'.",
+        "Verify that the POPULATE.POPULATE function, when configured for a normal distribution with mean 0, produces 'res.y' with a mean approximately 0.",
+        "Verify that the POPULATE.POPULATE function, when configured for a normal distribution with standard deviation 1, produces 'res.y' with a standard deviation approximately 1."
+      ],
+      "activities": [
+        "Import the POPULATE module.",
+        "Create a flojoy.Vector instance 'x' containing a numpy array from 0 to 99999.",
+        "Call the POPULATE.POPULATE function with 'x' as default, 'distribution' set to 'normal', 'normal_mean' set to 0, and 'normal_standard_deviation' set to 1, storing the result in 'res'.",
+        "Assert that all elements of 'res.x' are equal to 'x.v'.",
+        "Assert that the shape of 'res.y' is equal to the shape of 'x.v'.",
+        "Assert that the absolute mean of 'res.y' is less than 0.01.",
+        "Assert that the absolute difference between the standard deviation of 'res.y' and 1 is less than 0.01."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"flojoy.Vector\", \"POPULATE.POPULATE\", \"res.x\", \"res.y\"], \"goals\": [\"Verify that the POPULATE.POPULATE function preserves the input vector 'x.v' in the output 'res.x'.\", \"Verify that the POPULATE.POPULATE function generates 'y' values with the same shape as the input 'x.v'.\", \"Verify that the POPULATE.POPULATE function, when configured for a normal distribution with mean 0, produces 'res.y' with a mean approximately 0.\", \"Verify that the POPULATE.POPULATE function, when configured for a normal distribution with standard deviation 1, produces 'res.y' with a standard deviation approximately 1.\"], \"activities\": [\"Import the POPULATE module.\", \"Create a flojoy.Vector instance 'x' containing a numpy array from 0 to 99999.\", \"Call the POPULATE.POPULATE function with 'x' as default, 'distribution' set to 'normal', 'normal_mean' set to 0, and 'normal_standard_deviation' set to 1, storing the result in 'res'.\", \"Assert that all elements of 'res.x' are equal to 'x.v'.\", \"Assert that the shape of 'res.y' is equal to the shape of 'x.v'.\", \"Assert that the absolute mean of 'res.y' is less than 0.01.\", \"Assert that the absolute difference between the standard deviation of 'res.y' and 1 is less than 0.01.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 775,
+          "output_tokens": 354,
+          "thinking_tokens": 1467,
+          "seconds": 8.858,
+          "attempts": 1,
+          "wall_seconds": 13.858
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "objects": [
+        "flojoy.Vector",
+        "POPULATE.POPULATE",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that POPULATE.POPULATE returns an object where the 'x' attribute matches the input 'x.v'.",
+        "Verify that POPULATE.POPULATE returns an object where the 'y' attribute has the same shape as the input 'x.v'.",
+        "Verify that POPULATE.POPULATE returns an object where the 'y' attribute contains Poisson-distributed values with a mean of approximately 1."
+      ],
+      "activities": [
+        "Import the POPULATE module.",
+        "Instantiate flojoy.Vector with 'v' set to np.arange(0, 100000, 1).",
+        "Invoke POPULATE.POPULATE with default=x, distribution=\"poisson\", and poisson_events=1.",
+        "Inspect res.x to confirm it equals x.v.",
+        "Inspect res.y.shape to confirm it equals x.v.shape.",
+        "Inspect np.mean(res.y) to confirm it is approximately 1."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"flojoy.Vector\", \"POPULATE.POPULATE\", \"res.x\", \"res.y\"], \"goals\": [\"Verify that POPULATE.POPULATE returns an object where the 'x' attribute matches the input 'x.v'.\", \"Verify that POPULATE.POPULATE returns an object where the 'y' attribute has the same shape as the input 'x.v'.\", \"Verify that POPULATE.POPULATE returns an object where the 'y' attribute contains Poisson-distributed values with a mean of approximately 1.\"], \"activities\": [\"Import the POPULATE module.\", \"Instantiate flojoy.Vector with 'v' set to np.arange(0, 100000, 1).\", \"Invoke POPULATE.POPULATE with default=x, distribution=\\\"poisson\\\", and poisson_events=1.\", \"Inspect res.x to confirm it equals x.v.\", \"Inspect res.y.shape to confirm it equals x.v.shape.\", \"Inspect np.mean(res.y) to confirm it is approximately 1.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 733,
+          "output_tokens": 245,
+          "thinking_tokens": 1816,
+          "seconds": 9.378,
+          "attempts": 1,
+          "wall_seconds": 14.378
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

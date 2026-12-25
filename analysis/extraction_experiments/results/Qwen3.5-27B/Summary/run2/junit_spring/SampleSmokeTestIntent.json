@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_SampleSmokeTest",
+  "source_file": "Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T20:36:46.766493+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "summary": "The SampleSmokeTest class is a Spring Boot integration test configured to load a specific smoke test property file. During the setup phase, it configures RestAssured to use a base URI defined by the TEST_URL property, which defaults to http://localhost:8080, and enables relaxed HTTPS validation. The smokeTest method executes an HTTP GET request against the root endpoint with a JSON content type. It asserts that the response status code is 200 and that the response body string begins with the word \"Welcome\".",
+      "raw_responses": [
+        {
+          "response": "The SampleSmokeTest class is a Spring Boot integration test configured to load a specific smoke test property file. During the setup phase, it configures RestAssured to use a base URI defined by the TEST_URL property, which defaults to http://localhost:8080, and enables relaxed HTTPS validation. The smokeTest method executes an HTTP GET request against the root endpoint with a JSON content type. It asserts that the response status code is 200 and that the response body string begins with the word \"Welcome\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 401,
+          "output_tokens": 1077,
+          "seconds": 106.198,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`SampleSmokeTest.java`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Class Name:** `SampleSmokeTest`\n    *   **Annotations:**\n        *   `@ExtendWith(SpringExtension.class)`: Uses JUnit 5 Spring Extension.\n        *   `@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.DEFINED_PORT)`: Runs a Spring Boot application on a defined port.\n        *   `@TestPropertySource(properties = { \"spring.config.location=classpath:application-smoke-test.yaml\" })`: Loads specific configuration for smoke tests.\n    *   **Fields:**\n        *   `CONTENT_TYPE_VALUE`: Constant string \"application/json\".\n        *   `testUrl`: Injected value from property `TEST_URL`, defaults to `http://localhost:8080`.\n    *   **Setup (`@BeforeEach`):**\n        *   `setUp()`: Sets `RestAssured.baseURI` to `testUrl` and enables relaxed HTTPS validation.\n    *   **Test Method (`@Test`):**\n        *   `smokeTest()`:\n            *   Uses RestAssured (`given()`).\n            *   Sets content type to JSON (`contentType(ContentType.JSON)`).\n            *   Performs a `GET` request to the base URI (root path, since no specific path is appended).\n            *   Extracts the response.\n            *   **Assertions:**\n                1.  Status code must be 200 (`Assertions.assertEquals(200, response.statusCode())`).\n                2.  Response body string must start with \"Welcome\" (`Assertions.assertTrue(response.asString().startsWith(\"Welcome\"))`).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Context:* It's a smoke test for a Spring Boot application.\n    *   *Action:* It sends a GET request to the root endpoint.\n    *   *Expectation:* It expects a 200 OK status and a response body starting with \"Welcome\".\n    *   *Configuration:* It uses a specific property file and connects to a configured URL (defaulting to localhost:8080).\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No invented behavior. (e.g., don't say \"it checks the health endpoint\" because the code just does `.get()` on the base URI). Don't say \"it verifies the server is up\" (though implied, stick to the assertions).\n    *   *Draft:* This test class, SampleSmokeTest, is a Spring Boot integration test configured to run against a specific property file. Before each test, it sets the base URI for RestAssured to a configured test URL, defaulting to localhost on port 8080. The smokeTest method performs an HTTP GET request to the root path with a JSON content type. It asserts that the HTTP response status code is 200 and that the response body string begins with the word \"Welcome\".\n\n5.  **Final Polish:**\n    *   Make it concise and flow well.\n    *   Ensure no emojis.\n    *   Ensure English.\n\n    *Revised Draft:*\n    The SampleSmokeTest class is a Spring Boot integration test configured to use a specific smoke test property file. During setup, it initializes RestAssured with a base URI defined by the TEST_URL property, defaulting to http://localhost:8080, and enables relaxed HTTPS validation. The smokeTest method sends an HTTP GET request to the root endpoint with a JSON content type. It verifies that the server responds with a 200 status code and that the response body starts with the text \"Welcome\".\n\n6.  **Final Review against constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what test shows? Yes (GET, root, 200, \"Welcome\", config).\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (matches the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 106.212
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

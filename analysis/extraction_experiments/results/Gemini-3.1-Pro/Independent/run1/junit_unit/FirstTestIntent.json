@@ -1,0 +1,120 @@
+{
+  "test_case_id": "tc_FirstTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/FirstTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:22:11.629951+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "FirstTest_1",
+      "objects": [
+        "TaskDaoImpl.create"
+      ],
+      "goals": [
+        "Verify that the create method of TaskDaoImpl returns the expected key."
+      ],
+      "activities": [
+        "Initialize Mockito mocks for the test class",
+        "Stub mockDao.create to return 'a_key' for any string and any integer",
+        "Stub mockDao.get to return the mock task for 'a_key'",
+        "Call mockDao.create with arguments 'hi' and 12",
+        "Assert that the returned key is equal to 'a_key'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TaskDaoImpl.create\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the create method of TaskDaoImpl returns the expected key.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize Mockito mocks for the test class\",\n    \"Stub mockDao.create to return 'a_key' for any string and any integer\",\n    \"Stub mockDao.get to return the mock task for 'a_key'\",\n    \"Call mockDao.create with arguments 'hi' and 12\",\n    \"Assert that the returned key is equal to 'a_key'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 514,
+          "output_tokens": 10,
+          "thinking_tokens": 387,
+          "seconds": 5.308,
+          "attempts": 1,
+          "wall_seconds": 10.308
+        },
+        {
+          "input_tokens": 476,
+          "output_tokens": 29,
+          "thinking_tokens": 394,
+          "seconds": 5.825,
+          "attempts": 1,
+          "wall_seconds": 10.825
+        },
+        {
+          "input_tokens": 468,
+          "output_tokens": 99,
+          "thinking_tokens": 820,
+          "seconds": 11.271,
+          "attempts": 1,
+          "wall_seconds": 16.272
+        }
+      ]
+    },
+    {
+      "test_case": "FirstTest_2",
+      "objects": [
+        "TaskDaoImpl.get"
+      ],
+      "goals": [
+        "Verify that calling get on TaskDaoImpl with a specific key returns the expected Task object."
+      ],
+      "activities": [
+        "Initialize Mockito mocks",
+        "Configure the mocked TaskDaoImpl to return 'a_key' when create is called with any string and any integer",
+        "Configure the mocked TaskDaoImpl to return the mocked Task when get is called with 'a_key'",
+        "Call get on the mocked TaskDaoImpl with the key 'a_key'",
+        "Assert that the retrieved task is equal to the expected mocked Task"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TaskDaoImpl.get\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that calling get on TaskDaoImpl with a specific key returns the expected Task object.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize Mockito mocks\",\n    \"Configure the mocked TaskDaoImpl to return 'a_key' when create is called with any string and any integer\",\n    \"Configure the mocked TaskDaoImpl to return the mocked Task when get is called with 'a_key'\",\n    \"Call get on the mocked TaskDaoImpl with the key 'a_key'\",\n    \"Assert that the retrieved task is equal to the expected mocked Task\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 507,
+          "output_tokens": 10,
+          "thinking_tokens": 507,
+          "seconds": 8.508,
+          "attempts": 1,
+          "wall_seconds": 13.508
+        },
+        {
+          "input_tokens": 469,
+          "output_tokens": 33,
+          "thinking_tokens": 533,
+          "seconds": 20.544,
+          "attempts": 1,
+          "wall_seconds": 25.544
+        },
+        {
+          "input_tokens": 461,
+          "output_tokens": 106,
+          "thinking_tokens": 1074,
+          "seconds": 13.191,
+          "attempts": 1,
+          "wall_seconds": 18.191
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

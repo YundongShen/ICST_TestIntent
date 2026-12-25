@@ -1,0 +1,73 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/rss.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "rss.spec_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "link with name RSS",
+          "new page",
+          "/rss.xml"
+        ],
+        "goals": [
+          "Verify that clicking the RSS link opens a new tab with the URL /rss.xml"
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Set up a wait for a new page event",
+          "Locate the RSS link element",
+          "Click the RSS link",
+          "Wait for the new page event to resolve",
+          "Retrieve the list of open pages",
+          "Assert the second page URL is /rss.xml"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "a link",
+          "a new page",
+          "a target URL"
+        ],
+        "goals": [
+          "Verify that interacting with the link opens a new page with the expected URL"
+        ],
+        "activities": [
+          "Navigate to the starting location",
+          "Prepare to detect a new page",
+          "Find the link",
+          "Interact with the link",
+          "Wait for the new page to load",
+          "Get the list of open pages",
+          "Confirm the new page has the correct URL"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"a link\", \"a new page\", \"a target URL\"],\n  \"goals\": [\"Verify that interacting with the link opens a new page with the expected URL\"],\n  \"activities\": [\"Navigate to the starting location\", \"Prepare to detect a new page\", \"Find the link\", \"Interact with the link\", \"Wait for the new page to load\", \"Get the list of open pages\", \"Confirm the new page has the correct URL\"]\n}",
+          "input_tokens": 290,
+          "output_tokens": 103,
+          "seconds": 11.3,
+          "wall_seconds": 41.427
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 401,
+          "output_tokens": 18,
+          "seconds": 2.411,
+          "wall_seconds": 2.419
+        }
+      ]
+    }
+  ]
+}

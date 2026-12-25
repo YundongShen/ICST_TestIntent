@@ -1,0 +1,117 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "intent": {
+        "objects": [
+          "https://www.amazon.in/",
+          "#nav-link-accountList",
+          "[type=email",
+          ".a-button-input",
+          "#ap_password",
+          "#signInSubmit"
+        ],
+        "goals": [
+          "Verify the email login process on the Amazon website"
+        ],
+        "activities": [
+          "Visit https://www.amazon.in/",
+          "Trigger mouseover on #nav-link-accountList",
+          "Click #nav-link-accountList",
+          "Type grewal.pukhraj@gmail.com into [type=email",
+          "Click .a-button-input",
+          "Type Password@1 into #ap_password",
+          "Click #signInSubmit"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Activity 'Click .a-button-input' is invalid; the element '.a-button-input' is a text input field, not a button, and should not be clicked to proceed.",
+          "inconsistent: The activity sequence is illogical; clicking the input field after typing an email is unnecessary and disrupts the flow before entering the password.",
+          "inconsistent: The goal specifies verifying the login process, but the activities lack any verification step (assertion) to confirm success or failure after clicking '#signInSubmit'."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 356,
+          "output_tokens": 15,
+          "seconds": 1.963,
+          "wall_seconds": 1.969
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Activity 'Click .a-button-input' is invalid; the element '.a-button-input' is a text input field, not a button, and should not be clicked to proceed.\", \"The activity sequence is illogical; clicking the input field after typing an email is unnecessary and disrupts the flow before entering the password.\", \"The goal specifies verifying the login process, but the activities lack any verification step (assertion) to confirm success or failure after clicking '#signInSubmit'.\"]}",
+          "input_tokens": 233,
+          "output_tokens": 106,
+          "seconds": 10.997,
+          "wall_seconds": 11.002
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "intent": {
+        "objects": [
+          "#twotabsearchtextbox",
+          "#nav-search-submit-button",
+          "//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']",
+          "#add-to-cart-button",
+          "//span[@class='a-button-inner']//input[@value='Proceed to checkout']"
+        ],
+        "goals": [
+          "Verify searching for \"T-shirt\" on the Amazon homepage",
+          "Verify selecting a product from the search results",
+          "Verify adding the product to the cart",
+          "Verify proceeding to checkout"
+        ],
+        "activities": [
+          "Navigate to the Amazon homepage",
+          "Type 'T-shirt' into the search textbox",
+          "Click the search submit button",
+          "Click on a search result link",
+          "Click the add to cart button",
+          "Click the proceed to checkout button"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify searching for \"T-shirt\" on the Amazon homepage: The code types and clicks but contains no assertions to verify the search action was successful or the results page loaded.",
+          "not supported by the artifact: Verify selecting a product from the search results: The code clicks a link but contains no assertions to verify the product detail page loaded or the correct product was selected.",
+          "not supported by the artifact: Verify adding the product to the cart: The code clicks the add-to-cart button but contains no assertions to verify the item was actually added to the cart (e.g., checking cart count or confirmation message).",
+          "not supported by the artifact: Verify proceeding to checkout: The code clicks the checkout button but contains no assertions to verify the checkout page loaded or the transition was successful."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify searching for \\\"T-shirt\\\" on the Amazon homepage: The code types and clicks but contains no assertions to verify the search action was successful or the results page loaded.\",\n\"Verify selecting a product from the search results: The code clicks a link but contains no assertions to verify the product detail page loaded or the correct product was selected.\",\n\"Verify adding the product to the cart: The code clicks the add-to-cart button but contains no assertions to verify the item was actually added to the cart (e.g., checking cart count or confirmation message).\",\n\"Verify proceeding to checkout: The code clicks the checkout button but contains no assertions to verify the checkout page loaded or the transition was successful.\"\n]\n}",
+          "input_tokens": 492,
+          "output_tokens": 160,
+          "seconds": 16.404,
+          "wall_seconds": 16.411
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 309,
+          "output_tokens": 17,
+          "seconds": 2.144,
+          "wall_seconds": 2.149
+        }
+      ]
+    }
+  ]
+}

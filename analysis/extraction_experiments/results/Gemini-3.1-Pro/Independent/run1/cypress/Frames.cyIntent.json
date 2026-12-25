@@ -1,0 +1,178 @@
+{
+  "test_case_id": "tc_Frames.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Frames.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:30:55.392347+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "objects": [
+        "https://the-internet.herokuapp.com/iframe",
+        "#mce_0_ifr",
+        "0.contentDocument.body",
+        "[aria-label='Bold']"
+      ],
+      "goals": [
+        "Verify that the iframe body is visible.",
+        "Verify that text can be typed into the iframe body and the bold button can be clicked."
+      ],
+      "activities": [
+        "Visit 'https://the-internet.herokuapp.com/iframe'",
+        "Locate the iframe '#mce_0_ifr' and access its document body",
+        "Assert that the iframe document body is visible",
+        "Type 'Hello {cmd+a}' into the iframe document body",
+        "Click the element with aria-label 'Bold'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://the-internet.herokuapp.com/iframe\",\n    \"#mce_0_ifr\",\n    \"0.contentDocument.body\",\n    \"[aria-label='Bold']\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the iframe body is visible.\",\n    \"Verify that text can be typed into the iframe body and the bold button can be clicked.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Visit 'https://the-internet.herokuapp.com/iframe'\",\n    \"Locate the iframe '#mce_0_ifr' and access its document body\",\n    \"Assert that the iframe document body is visible\",\n    \"Type 'Hello {cmd+a}' into the iframe document body\",\n    \"Click the element with aria-label 'Bold'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 56,
+          "thinking_tokens": 692,
+          "seconds": 8.715,
+          "attempts": 1,
+          "wall_seconds": 13.715
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 44,
+          "thinking_tokens": 978,
+          "seconds": 20.978,
+          "attempts": 1,
+          "wall_seconds": 25.978
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 91,
+          "thinking_tokens": 913,
+          "seconds": 11.849,
+          "attempts": 1,
+          "wall_seconds": 16.849
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "objects": [
+        "https://the-internet.herokuapp.com/iframe",
+        "#mce_0_ifr",
+        "[aria-label='Bold']"
+      ],
+      "goals": [
+        "Verify the ability to interact with an iframe using a custom command to input and select text, and subsequently interact with a formatting control."
+      ],
+      "activities": [
+        "Navigate to 'https://the-internet.herokuapp.com/iframe'",
+        "Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'",
+        "Click the element matching '[aria-label='Bold']'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://the-internet.herokuapp.com/iframe\",\n    \"#mce_0_ifr\",\n    \"[aria-label='Bold']\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the ability to interact with an iframe using a custom command to input and select text, and subsequently interact with a formatting control.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to 'https://the-internet.herokuapp.com/iframe'\",\n    \"Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'\",\n    \"Click the element matching '[aria-label='Bold']'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 361,
+          "output_tokens": 46,
+          "thinking_tokens": 719,
+          "seconds": 9.126,
+          "attempts": 1,
+          "wall_seconds": 14.126
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 41,
+          "thinking_tokens": 466,
+          "seconds": 7.087,
+          "attempts": 1,
+          "wall_seconds": 12.087
+        },
+        {
+          "input_tokens": 315,
+          "output_tokens": 66,
+          "thinking_tokens": 514,
+          "seconds": 7.275,
+          "attempts": 1,
+          "wall_seconds": 12.276
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "objects": [
+        "https://the-internet.herokuapp.com/iframe",
+        "#mce_0_ifr",
+        "[aria-label='Bold']"
+      ],
+      "goals": [
+        "Verify the ability to load an iframe, type and select text within it using the Iframe plugin, and click the Bold button"
+      ],
+      "activities": [
+        "Visit 'https://the-internet.herokuapp.com/iframe'",
+        "Load the frame '#mce_0_ifr'",
+        "Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'",
+        "Click the element with aria-label 'Bold'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://the-internet.herokuapp.com/iframe\", \"#mce_0_ifr\", \"[aria-label='Bold']\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the ability to load an iframe, type and select text within it using the Iframe plugin, and click the Bold button\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Visit 'https://the-internet.herokuapp.com/iframe'\",\n    \"Load the frame '#mce_0_ifr'\",\n    \"Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'\",\n    \"Click the element with aria-label 'Bold'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 375,
+          "output_tokens": 31,
+          "thinking_tokens": 508,
+          "seconds": 7.11,
+          "attempts": 1,
+          "wall_seconds": 12.11
+        },
+        {
+          "input_tokens": 337,
+          "output_tokens": 41,
+          "thinking_tokens": 479,
+          "seconds": 7.02,
+          "attempts": 1,
+          "wall_seconds": 12.02
+        },
+        {
+          "input_tokens": 329,
+          "output_tokens": 76,
+          "thinking_tokens": 587,
+          "seconds": 8.193,
+          "attempts": 1,
+          "wall_seconds": 13.193
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

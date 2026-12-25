@@ -1,0 +1,153 @@
+{
+  "test_case_id": "tc_qa.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/qa.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:44:01.113255+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_1",
+      "objects": [
+        "QA View",
+        "QA View URL",
+        "QA View body element"
+      ],
+      "goals": [
+        "Verify that the QA View renders.",
+        "Verify that the page URL is '/qa'.",
+        "Verify that the body element of the page is visible."
+      ],
+      "activities": [
+        "Mock API routes for the page.",
+        "Navigate the browser page to the '/qa' route.",
+        "Wait for the application on the page to be ready.",
+        "Assert that the current page URL is '/qa'.",
+        "Assert that the main content body of the page is visible."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\", \"QA View URL\", \"QA View body element\"], \"goals\": [\"Verify that the QA View renders.\", \"Verify that the page URL is '/qa'.\", \"Verify that the body element of the page is visible.\"], \"activities\": [\"Mock API routes for the page.\", \"Navigate the browser page to the '/qa' route.\", \"Wait for the application on the page to be ready.\", \"Assert that the current page URL is '/qa'.\", \"Assert that the main content body of the page is visible.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 761,
+          "output_tokens": 113,
+          "thinking_tokens": 2223,
+          "seconds": 11.515,
+          "attempts": 1,
+          "wall_seconds": 16.515
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_2",
+      "objects": [
+        "QA View",
+        "QA metrics or cards"
+      ],
+      "goals": [
+        "Verify that the QA View renders elements identifiable as QA metrics or cards, and that the count of these elements is a non-negative value."
+      ],
+      "activities": [
+        "Mock API routes.",
+        "Navigate to the '/qa' page.",
+        "Wait for the application to load.",
+        "Locate elements on the page identified as QA metrics or cards using specific CSS selectors.",
+        "Retrieve the count of the located QA metrics or cards.",
+        "Assert that the count of QA metrics or cards is greater than or equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\", \"QA metrics or cards\"], \"goals\": [\"Verify that the QA View renders elements identifiable as QA metrics or cards, and that the count of these elements is a non-negative value.\"], \"activities\": [\"Mock API routes.\", \"Navigate to the '/qa' page.\", \"Wait for the application to load.\", \"Locate elements on the page identified as QA metrics or cards using specific CSS selectors.\", \"Retrieve the count of the located QA metrics or cards.\", \"Assert that the count of QA metrics or cards is greater than or equal to 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 799,
+          "output_tokens": 120,
+          "thinking_tokens": 4071,
+          "seconds": 22.539,
+          "attempts": 1,
+          "wall_seconds": 27.539
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_3",
+      "objects": [
+        "'/qa' page",
+        "UI elements on the '/qa' page matching the locator '[class*=\"test\"], [class*=\"result\"], [class*=\"status\"], [class*=\"gate\"]'"
+      ],
+      "goals": [
+        "Verify that the count of UI elements on the '/qa' page matching the locator '[class*=\"test\"], [class*=\"result\"], [class*=\"status\"], [class*=\"gate\"]' is greater than or equal to 0."
+      ],
+      "activities": [
+        "Mock API routes for the page.",
+        "Navigate the page to the '/qa' route.",
+        "Wait for the application on the page to load.",
+        "Locate UI elements on the page matching the locator '[class*=\"test\"], [class*=\"result\"], [class*=\"status\"], [class*=\"gate\"]'.",
+        "Count the number of located UI elements.",
+        "Assert that the count of located UI elements is greater than or equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"'/qa' page\", \"UI elements on the '/qa' page matching the locator '[class*=\\\"test\\\"], [class*=\\\"result\\\"], [class*=\\\"status\\\"], [class*=\\\"gate\\\"]'\"], \"goals\": [\"Verify that the count of UI elements on the '/qa' page matching the locator '[class*=\\\"test\\\"], [class*=\\\"result\\\"], [class*=\\\"status\\\"], [class*=\\\"gate\\\"]' is greater than or equal to 0.\"], \"activities\": [\"Mock API routes for the page.\", \"Navigate the page to the '/qa' route.\", \"Wait for the application on the page to load.\", \"Locate UI elements on the page matching the locator '[class*=\\\"test\\\"], [class*=\\\"result\\\"], [class*=\\\"status\\\"], [class*=\\\"gate\\\"]'.\", \"Count the number of located UI elements.\", \"Assert that the count of located UI elements is greater than or equal to 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 799,
+          "output_tokens": 208,
+          "thinking_tokens": 3900,
+          "seconds": 18.346,
+          "attempts": 1,
+          "wall_seconds": 23.346
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_4",
+      "objects": [
+        "QA View",
+        "`/qa` route",
+        "UI elements matching `svg` selector",
+        "UI elements matching `canvas` selector",
+        "UI elements with `chart` in their class attribute",
+        "UI elements with `coverage` in their class attribute",
+        "UI elements with `progress` in their class attribute"
+      ],
+      "goals": [
+        "Verify that the count of UI elements matching selectors `svg`, `canvas`, `[class*=\"chart\"]`, `[class*=\"coverage\"]`, or `[class*=\"progress\"]` on the QA View is a non-negative number."
+      ],
+      "activities": [
+        "Mock API routes for the test page.",
+        "Navigate the test page to the `/qa` route.",
+        "Wait for the application on the test page to be ready.",
+        "Locate UI elements on the page matching `svg, canvas, [class*=\"chart\"], [class*=\"coverage\"], [class*=\"progress\"]`.",
+        "Retrieve the count of the located UI elements.",
+        "Assert that the retrieved count is greater than or equal to 0."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\", \"`/qa` route\", \"UI elements matching `svg` selector\", \"UI elements matching `canvas` selector\", \"UI elements with `chart` in their class attribute\", \"UI elements with `coverage` in their class attribute\", \"UI elements with `progress` in their class attribute\"], \"goals\": [\"Verify that the count of UI elements matching selectors `svg`, `canvas`, `[class*=\\\"chart\\\"]`, `[class*=\\\"coverage\\\"]`, or `[class*=\\\"progress\\\"]` on the QA View is a non-negative number.\"], \"activities\": [\"Mock API routes for the test page.\", \"Navigate the test page to the `/qa` route.\", \"Wait for the application on the test page to be ready.\", \"Locate UI elements on the page matching `svg, canvas, [class*=\\\"chart\\\"], [class*=\\\"coverage\\\"], [class*=\\\"progress\\\"]`.\", \"Retrieve the count of the located UI elements.\", \"Assert that the retrieved count is greater than or equal to 0.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 798,
+          "output_tokens": 221,
+          "thinking_tokens": 4887,
+          "seconds": 23.296,
+          "attempts": 1,
+          "wall_seconds": 28.296
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

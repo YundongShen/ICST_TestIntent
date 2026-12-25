@@ -1,0 +1,167 @@
+{
+  "test_case_id": "tc_test__1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__1.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:13:59.154924+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "objects": [
+        "myCode.build_url"
+      ],
+      "goals": [
+        "Verify that build_url constructs the correct URL string by appending the provided query parameters to the BASE_URL"
+      ],
+      "activities": [
+        "Patch the BASE_URL object in myCode to 'http://localhost/products'",
+        "Call myCode.build_url with minPrice=100, maxPrice=500, and order='desc'",
+        "Assert that the actual result equals the expected URL 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"myCode.build_url\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that build_url constructs the correct URL string by appending the provided query parameters to the BASE_URL\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Patch the BASE_URL object in myCode to 'http://localhost/products'\",\n    \"Call myCode.build_url with minPrice=100, maxPrice=500, and order='desc'\",\n    \"Assert that the actual result equals the expected URL 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 11,
+          "thinking_tokens": 268,
+          "seconds": 4.532,
+          "attempts": 1,
+          "wall_seconds": 9.532
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 37,
+          "thinking_tokens": 319,
+          "seconds": 5.204,
+          "attempts": 1,
+          "wall_seconds": 10.204
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 99,
+          "thinking_tokens": 769,
+          "seconds": 10.635,
+          "attempts": 1,
+          "wall_seconds": 15.635
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "objects": [
+        "myCode.get_meaning_of_life"
+      ],
+      "goals": [
+        "Verify that get_meaning_of_life returns 'The meaning of life is wibble' when calculate_meaning_of_life returns 'wibble'"
+      ],
+      "activities": [
+        "Patch 'mockdemo.myCode.calculate_meaning_of_life' to return 'wibble'",
+        "Execute 'myCode.get_meaning_of_life()' and record the actual result",
+        "Assert that the actual result equals 'The meaning of life is wibble'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"myCode.get_meaning_of_life\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that get_meaning_of_life returns 'The meaning of life is wibble' when calculate_meaning_of_life returns 'wibble'\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Patch 'mockdemo.myCode.calculate_meaning_of_life' to return 'wibble'\",\n    \"Execute 'myCode.get_meaning_of_life()' and record the actual result\",\n    \"Assert that the actual result equals 'The meaning of life is wibble'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 379,
+          "output_tokens": 26,
+          "thinking_tokens": 455,
+          "seconds": 8.999,
+          "attempts": 1,
+          "wall_seconds": 14.0
+        },
+        {
+          "input_tokens": 341,
+          "output_tokens": 49,
+          "thinking_tokens": 281,
+          "seconds": 5.247,
+          "attempts": 1,
+          "wall_seconds": 10.247
+        },
+        {
+          "input_tokens": 333,
+          "output_tokens": 79,
+          "thinking_tokens": 955,
+          "seconds": 12.644,
+          "attempts": 1,
+          "wall_seconds": 17.644
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "objects": [
+        "myCode.get_product"
+      ],
+      "goals": [
+        "Verify that get_product returns a formatted string containing the product value loaded by DataLoader.load_product."
+      ],
+      "activities": [
+        "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+        "Call myCode.get_product()",
+        "Assert that the actual result equals 'Product is wibble'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"myCode.get_product\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that get_product returns a formatted string containing the product value loaded by DataLoader.load_product.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'\",\n    \"Call myCode.get_product()\",\n    \"Assert that the actual result equals 'Product is wibble'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 367,
+          "output_tokens": 11,
+          "thinking_tokens": 318,
+          "seconds": 5.364,
+          "attempts": 1,
+          "wall_seconds": 10.364
+        },
+        {
+          "input_tokens": 329,
+          "output_tokens": 36,
+          "thinking_tokens": 709,
+          "seconds": 9.243,
+          "attempts": 1,
+          "wall_seconds": 14.243
+        },
+        {
+          "input_tokens": 321,
+          "output_tokens": 62,
+          "thinking_tokens": 498,
+          "seconds": 7.934,
+          "attempts": 1,
+          "wall_seconds": 12.934
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

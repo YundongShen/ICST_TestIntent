@@ -1,0 +1,58 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/k6/script.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "intent": {
+        "objects": [
+          "http://${target}/",
+          "https://${target}/books?page=1"
+        ],
+        "goals": [
+          "Verify that the HTTP root endpoint returns a 301 or 308 status code and the Location header redirects to the HTTPS target",
+          "Verify that the books API endpoint returns a 200 status code and the Link header matches the JSON-LD documentation URL",
+          "Verify that the 95th percentile request duration is under 5000ms, the failure rate is under 1%, and the check success rate is over 95%"
+        ],
+        "activities": [
+          "Send HTTP GET request to http://${target}/",
+          "Verify response status is 301 or 308",
+          "Verify response Location header starts with https://${target}",
+          "Send HTTP GET request to https://${target}/books?page=1",
+          "Verify response status is 200",
+          "Verify response Link header matches https://${target}/docs.jsonld"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Goal includes performance metrics (95th percentile, failure rate) but no activities measure request duration or failure rates.",
+          "inconsistent: Goal requires verifying check success rate but no activity performs this calculation or assertion."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 755,
+          "output_tokens": 17,
+          "seconds": 2.281,
+          "wall_seconds": 2.288
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Goal includes performance metrics (95th percentile, failure rate) but no activities measure request duration or failure rates.\", \"Goal requires verifying check success rate but no activity performs this calculation or assertion.\"]}",
+          "input_tokens": 316,
+          "output_tokens": 50,
+          "seconds": 5.439,
+          "wall_seconds": 5.445
+        }
+      ]
+    }
+  ]
+}

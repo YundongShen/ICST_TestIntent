@@ -1,0 +1,95 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/index.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "intent": {
+        "objects": [
+          "index",
+          "GET /"
+        ],
+        "goals": [
+          "Verify that a GET request to the '/' route returns a 200 status code, a JSON content type, and a response body containing { name: 'frodo' }"
+        ],
+        "activities": [
+          "Initialize an express application",
+          "Configure the application to use urlencoded middleware",
+          "Mount the index router at the '/' route",
+          "Send a GET request to the '/' route",
+          "Verify the response 'Content-Type' header matches /json/",
+          "Verify the response body matches { name: 'frodo' }",
+          "Verify the response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 365,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.55
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 248,
+          "output_tokens": 17,
+          "seconds": 2.092,
+          "wall_seconds": 2.097
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "intent": {
+        "objects": [
+          "POST /test",
+          "GET /test"
+        ],
+        "goals": [
+          "Verify that a GET request to the '/test' route returns an array containing an item that was previously submitted via a POST request to the same route."
+        ],
+        "activities": [
+          "Send a POST request to '/test' with form data { item: 'hey' }",
+          "Send a GET request to '/test'",
+          "Verify the response matches { array: ['hey'] }"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 349,
+          "output_tokens": 11,
+          "seconds": 1.537,
+          "wall_seconds": 1.543
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 211,
+          "output_tokens": 11,
+          "seconds": 1.504,
+          "wall_seconds": 1.509
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "test_case_id": "tc_curl",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/curl.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:38.674342+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "curl_1",
+      "objects": [
+        "curl"
+      ],
+      "goals": [
+        "verify the performance of the system under HTTP attacks"
+      ],
+      "activities": [
+        "Identify the attack files",
+        "Copy attack files from examples/curl folder",
+        "Verify the existence of attack files",
+        "Run gauntlt simple.attack"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"curl\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the performance of the system under HTTP attacks\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify the attack files\", \"Copy attack files from examples/curl folder\", \"Verify the existence of attack files\", \"Run gauntlt simple.attack\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 422,
+          "output_tokens": 11,
+          "seconds": 0.294,
+          "wall_seconds": 0.298
+        },
+        {
+          "input_tokens": 384,
+          "output_tokens": 19,
+          "seconds": 0.487,
+          "wall_seconds": 0.49
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 40,
+          "seconds": 1.015,
+          "wall_seconds": 1.019
+        }
+      ]
+    },
+    {
+      "test_case": "curl_2",
+      "objects": [
+        "curl",
+        "examples/curl",
+        "simple.attack",
+        "cookies.attack",
+        "verbs.attack",
+        "gauntlt"
+      ],
+      "goals": [
+        "verify the ability of cookies.attack to test the handling of cookies by an HTTP server"
+      ],
+      "activities": [
+        "Given an attack 'curl' exists",
+        "I copy the attack files from the 'examples/curl' folder",
+        "And the following attack files exist:",
+        "  | filename       |",
+        "  | simple.attack  |",
+        "  | cookies.attack |",
+        "  | verbs.attack   |"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"curl\",\n\"examples/curl\",\n\"simple.attack\",\n\"cookies.attack\",\n\"verbs.attack\",\n\"gauntlt\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the ability of cookies.attack to test the handling of cookies by an HTTP server\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Given an attack 'curl' exists\",\n\"I copy the attack files from the 'examples/curl' folder\",\n\"And the following attack files exist:\",\n\"  | filename       |\",\n\"  | simple.attack  |\",\n\"  | cookies.attack |\",\n\"  | verbs.attack   |\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 45,
+          "seconds": 1.147,
+          "wall_seconds": 1.15
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 27,
+          "seconds": 0.689,
+          "wall_seconds": 0.692
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 83,
+          "seconds": 2.097,
+          "wall_seconds": 2.1
+        }
+      ]
+    },
+    {
+      "test_case": "curl_3",
+      "objects": [
+        "curl"
+      ],
+      "goals": [
+        "verify the performance of HTTP method verbs"
+      ],
+      "activities": [
+        "Identify the HTTP attack scenario",
+        "Run `gauntlt verbs.attack`",
+        "Verify that 5 scenarios passed"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"curl\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the performance of HTTP method verbs\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify the HTTP attack scenario\", \"Run `gauntlt verbs.attack`\", \"Verify that 5 scenarios passed\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 426,
+          "output_tokens": 11,
+          "seconds": 0.294,
+          "wall_seconds": 0.297
+        },
+        {
+          "input_tokens": 388,
+          "output_tokens": 17,
+          "seconds": 0.444,
+          "wall_seconds": 0.448
+        },
+        {
+          "input_tokens": 379,
+          "output_tokens": 34,
+          "seconds": 0.865,
+          "wall_seconds": 0.868
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

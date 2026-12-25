@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_test__6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__6.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:05:59.575651+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "objects": [
+        "tc_workshop1",
+        "tc_workshop2",
+        "tc_id",
+        "DeleteWorkshop.url",
+        "Server.main_url"
+      ],
+      "goals": [
+        "Ensure that the workshop is deleted from the server when the delete workshop API is called",
+        "Verify that the response status code is 200 and the headers contain the Content-Type application/json",
+        "Verify that the response body status is 200 and the message is DeleteWorkshop.msg_success",
+        "Verify that the response body data contains expected data for the deleted workshop"
+      ],
+      "activities": [
+        "TestDeleteWorkshop class",
+        "test_api_ok method",
+        "setUp method",
+        "tearDownClass method"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"tc_workshop1\",\n\"tc_workshop2\",\n\"tc_id\",\n\"DeleteWorkshop.url\",\n\"Server.main_url\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the workshop is deleted from the server when the delete workshop API is called\",\n\"Verify that the response status code is 200 and the headers contain the Content-Type application/json\",\n\"Verify that the response body status is 200 and the message is DeleteWorkshop.msg_success\",\n\"Verify that the response body data contains expected data for the deleted workshop\"\n]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"TestDeleteWorkshop class\", \"test_api_ok method\", \"setUp method\", \"tearDownClass method\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 728,
+          "output_tokens": 49,
+          "seconds": 1.258,
+          "wall_seconds": 1.262
+        },
+        {
+          "input_tokens": 690,
+          "output_tokens": 96,
+          "seconds": 2.434,
+          "wall_seconds": 2.438
+        },
+        {
+          "input_tokens": 681,
+          "output_tokens": 30,
+          "seconds": 0.781,
+          "wall_seconds": 0.786
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

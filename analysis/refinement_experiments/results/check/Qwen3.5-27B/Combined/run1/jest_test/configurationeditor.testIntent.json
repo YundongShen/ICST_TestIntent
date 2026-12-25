@@ -1,0 +1,99 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "intent": {
+        "objects": [
+          "configurationEditor directive",
+          "form element"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts a form element"
+        ],
+        "activities": [
+          "Load the polestar module",
+          "Mock the Config service",
+          "Create a new scope",
+          "Create a configuration-editor HTML element",
+          "Compile the element with the scope",
+          "Digest the scope",
+          "Find form elements within the compiled element",
+          "Assert the number of form elements equals 1"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 385,
+          "output_tokens": 17,
+          "seconds": 2.758,
+          "wall_seconds": 29.235
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.576
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "intent": {
+        "objects": [
+          "configurationEditor directive"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches the Config service to its isolate scope"
+        ],
+        "activities": [
+          "Configure the polestar module with a mocked Config service",
+          "Create a new root scope",
+          "Create the configuration-editor DOM element",
+          "Compile the element with the scope",
+          "Execute the digest cycle on the scope",
+          "Retrieve the isolate scope from the compiled element",
+          "Assert that the Config property is defined on the isolate scope"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 402,
+          "output_tokens": 17,
+          "seconds": 2.262,
+          "wall_seconds": 2.272
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 215,
+          "output_tokens": 11,
+          "seconds": 1.548,
+          "wall_seconds": 1.554
+        }
+      ]
+    }
+  ]
+}

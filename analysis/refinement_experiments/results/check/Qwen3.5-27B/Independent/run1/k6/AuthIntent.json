@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/k6/Auth.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "intent": {
+        "objects": [
+          "https://dummyjson.com/auth/login"
+        ],
+        "goals": [
+          "Verify that the HTTP POST request to the login endpoint returns a status code of 200"
+        ],
+        "activities": [
+          "Configure HTTP request URL, JSON payload with username and password, and headers",
+          "Send HTTP POST request to authentication endpoint",
+          "Log response body to console",
+          "Verify response status code equals 200",
+          "Pause execution for 1 second"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 454,
+          "output_tokens": 11,
+          "seconds": 1.604,
+          "wall_seconds": 1.611
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

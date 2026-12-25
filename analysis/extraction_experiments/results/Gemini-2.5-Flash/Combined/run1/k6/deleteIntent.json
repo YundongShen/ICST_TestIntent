@@ -1,0 +1,47 @@
+{
+  "test_case_id": "tc_delete",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/delete.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T20:35:37.628834+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "delete",
+      "objects": [
+        "API endpoint /books/title",
+        "API endpoint /books/{isbn}"
+      ],
+      "goals": [
+        "Verify that attempting to delete a book by ISBN results in an HTTP status of 200 or 404"
+      ],
+      "activities": [
+        "Select a random book title",
+        "Send an HTTP GET request to the /books/title endpoint with the selected title",
+        "If the HTTP GET request to /books/title is successful (status 200), parse the response to extract the ISBN",
+        "If an ISBN is extracted, send an HTTP DELETE request to the /books/{isbn} endpoint using the extracted ISBN",
+        "Assert that the HTTP DELETE response status is 200 or 404",
+        "Pause execution for 0.5 seconds"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"API endpoint /books/title\", \"API endpoint /books/{isbn}\"], \"goals\": [\"Verify that attempting to delete a book by ISBN results in an HTTP status of 200 or 404\"], \"activities\": [\"Select a random book title\", \"Send an HTTP GET request to the /books/title endpoint with the selected title\", \"If the HTTP GET request to /books/title is successful (status 200), parse the response to extract the ISBN\", \"If an ISBN is extracted, send an HTTP DELETE request to the /books/{isbn} endpoint using the extracted ISBN\", \"Assert that the HTTP DELETE response status is 200 or 404\", \"Pause execution for 0.5 seconds\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 913,
+          "output_tokens": 159,
+          "thinking_tokens": 1362,
+          "seconds": 8.074,
+          "attempts": 1,
+          "wall_seconds": 13.074
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

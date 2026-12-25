@@ -1,0 +1,78 @@
+{
+  "test_case_id": "tc_test__9",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__9.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:59:41.591453+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__9",
+      "objects": [
+        "PostWorkshopFiles"
+      ],
+      "goals": [
+        "Verify that the POST workshop files API successfully uploads multiple files to an existing workshop, returns a 201 status code with the expected JSON response, updates the workshop data in the database, and persists the files in the storage system."
+      ],
+      "activities": [
+        "Clean the workshop environment during setup",
+        "Insert a test workshop and retrieve its ID",
+        "Create two test files (a text file and an image file) associated with the workshop ID and open them for upload",
+        "Send a POST request containing the test files to the workshop files API endpoint",
+        "Parse the response JSON into a response body object",
+        "Add the test files to the test workshop object",
+        "Assert that the response status code is 201",
+        "Assert that the response Content-Type header is 'application/json'",
+        "Assert that the response body status is 201",
+        "Assert that the response body message matches the expected success message",
+        "Assert that the response body data matches the expected data for the workshop",
+        "Assert that the response body detail matches the expected success details for the workshop ID and uploaded files",
+        "Verify the workshop data by its ID",
+        "Verify that the first test file exists in storage",
+        "Verify that the second test file exists in storage",
+        "Clean the workshop environment and test files during teardown"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"PostWorkshopFiles\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the POST workshop files API successfully uploads multiple files to an existing workshop, returns a 201 status code with the expected JSON response, updates the workshop data in the database, and persists the files in the storage system.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Clean the workshop environment during setup\",\n    \"Insert a test workshop and retrieve its ID\",\n    \"Create two test files (a text file and an image file) associated with the workshop ID and open them for upload\",\n    \"Send a POST request containing the test files to the workshop files API endpoint\",\n    \"Parse the response JSON into a response body object\",\n    \"Add the test files to the test workshop object\",\n    \"Assert that the response status code is 201\",\n    \"Assert that the response Content-Type header is 'application/json'\",\n    \"Assert that the response body status is 201\",\n    \"Assert that the response body message matches the expected success message\",\n    \"Assert that the response body data matches the expected data for the workshop\",\n    \"Assert that the response body detail matches the expected success details for the workshop ID and uploaded files\",\n    \"Verify the workshop data by its ID\",\n    \"Verify that the first test file exists in storage\",\n    \"Verify that the second test file exists in storage\",\n    \"Clean the workshop environment and test files during teardown\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 859,
+          "output_tokens": 19,
+          "thinking_tokens": 1753,
+          "seconds": 21.048,
+          "attempts": 1,
+          "wall_seconds": 26.048
+        },
+        {
+          "input_tokens": 821,
+          "output_tokens": 62,
+          "thinking_tokens": 687,
+          "seconds": 9.225,
+          "attempts": 1,
+          "wall_seconds": 14.225
+        },
+        {
+          "input_tokens": 813,
+          "output_tokens": 257,
+          "thinking_tokens": 1818,
+          "seconds": 22.407,
+          "attempts": 1,
+          "wall_seconds": 27.407
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

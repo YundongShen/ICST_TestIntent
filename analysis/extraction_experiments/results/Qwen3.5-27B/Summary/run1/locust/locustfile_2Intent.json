@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_locustfile_2",
+  "source_file": "Data/Test_Suite/locust/locustfile_2.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-25T00:29:28.541504+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_2",
+      "summary": "This test case defines a Locust load testing script containing a user class named WebsiteUser. The user is configured to wait between 1 and 2.5 seconds between tasks. The script includes two tasks. The first task, hello_world, sends a GET request to the root path and validates the response. It marks the request as failed if the response text is not exactly \"Hello, World!\" or if the request takes longer than 0.5 seconds. It also prints the response status code and text to the console. The second task, get_random_page, is weighted three times higher than the first. It sends a GET request to a URL selected by the choose_random_page function using a predefined set of default headers. The on_start method is defined but does not execute any logic.",
+      "raw_responses": [
+        {
+          "response": "This test case defines a Locust load testing script containing a user class named WebsiteUser. The user is configured to wait between 1 and 2.5 seconds between tasks. The script includes two tasks. The first task, hello_world, sends a GET request to the root path and validates the response. It marks the request as failed if the response text is not exactly \"Hello, World!\" or if the request takes longer than 0.5 seconds. It also prints the response status code and text to the console. The second task, get_random_page, is weighted three times higher than the first. It sends a GET request to a URL selected by the choose_random_page function using a predefined set of default headers. The on_start method is defined but does not execute any logic."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 322,
+          "output_tokens": 1018,
+          "seconds": 100.061,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case file (`locustfile_2.py`) using the Locust library for load testing.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the provided code.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `time`, `locust` (HttpUser, task, between), `lib.example_functions` (choose_random_page).\n    *   **Global Variable:** `default_headers` containing a User-Agent string.\n    *   **Class:** `WebsiteUser` inheriting from `HttpUser`.\n    *   **Configuration:** `wait_time = between(1, 2.5)` (seconds between tasks).\n    *   **Task 1:** `hello_world` (weight 1, default).\n        *   Makes a GET request to `/`.\n        *   Uses `catch_response=True`.\n        *   Prints status code and text.\n        *   Fails if text is not \"Hello, World!\".\n        *   Fails if response time exceeds 0.5 seconds.\n    *   **Task 2:** `get_random_page` (weight 3).\n        *   Makes a GET request to a URL determined by `choose_random_page()`.\n        *   Uses `default_headers`.\n        *   No explicit success/failure logic shown (relies on HTTP status).\n    *   **Hook:** `on_start` (empty, does nothing).\n\n3.  **Drafting the Summary:**\n    *   *Subject:* This is a Locust load testing script defining a user class named `WebsiteUser`.\n    *   *Behavior:* It simulates user behavior with a wait time between 1 and 2.5 seconds.\n    *   *Tasks:* There are two tasks.\n        *   The first task, `hello_world`, sends a GET request to the root path. It validates that the response text equals \"Hello, World!\" and that the response time is under 0.5 seconds. It logs the status code and response text.\n        *   The second task, `get_random_page`, has a higher weight (3). It sends a GET request to a URL selected by the `choose_random_page` function, including specific default headers.\n    *   *Setup:* The `on_start` method is defined but empty.\n\n4.  **Refining and Polishing (adhering to constraints):**\n    *   Ensure no emojis.\n    *   Ensure no invented behavior (e.g., don't say \"it tests performance\" generally, say what it actually checks).\n    *   Keep it natural language.\n\n    *Draft:*\n    This test case defines a Locust user class called WebsiteUser for load testing a website. The user is configured to wait between 1 and 2.5 seconds between tasks. It includes two tasks. The first task, hello_world, performs a GET request to the root path. It checks that the response text matches \"Hello, World!\" and that the request completes within 0.5 seconds, marking the request as failed if either condition is not met. It also prints the response status code and text. The second task, get_random_page, is weighted three times higher than the first. It sends a GET request to a URL determined by the choose_random_page function using a predefined User-Agent header. The on_start method is defined but contains no logic.\n\n5.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation** (similar to the draft).",
+          "thinking_finished": true,
+          "wall_seconds": 100.069
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

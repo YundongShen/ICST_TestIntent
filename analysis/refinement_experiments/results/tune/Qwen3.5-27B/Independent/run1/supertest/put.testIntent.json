@@ -1,0 +1,80 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/put.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "put.test_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "webapp",
+          "POST /comment",
+          "PUT /comment/:id",
+          "comments collection"
+        ],
+        "goals": [
+          "Verify the update comment endpoint returns HTTP status code 200",
+          "Verify the update comment endpoint response type is application/json",
+          "Verify the comment content is updated in the database to the new value provided in the request"
+        ],
+        "activities": [
+          "Connect to the MongoDB database.",
+          "Insert a test user into the users collection.",
+          "Send a POST request to create a comment.",
+          "Extract the test comment ID from the response.",
+          "Send a PUT request to update the comment content.",
+          "Verify the response status code is 200.",
+          "Verify the response content type is application/json.",
+          "Query the comments collection for the updated comment.",
+          "Verify the comment content in the database matches the update.",
+          "Delete the test user and comment from the database.",
+          "Close the MongoDB connections."
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "web application",
+          "comment management endpoints",
+          "comment data store"
+        ],
+        "goals": [
+          "Verify the comment update operation succeeds",
+          "Verify the comment update response format is correct",
+          "Verify the comment data is persisted correctly"
+        ],
+        "activities": [
+          "Prepare the test environment and initial data",
+          "Execute the comment update operation",
+          "Validate the operation response",
+          "Confirm the data update in the storage",
+          "Clean up the test environment"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"web application\", \"comment management endpoints\", \"comment data store\"],\n  \"goals\": [\"Verify the comment update operation succeeds\", \"Verify the comment update response format is correct\", \"Verify the comment data is persisted correctly\"],\n  \"activities\": [\"Prepare the test environment and initial data\", \"Execute the comment update operation\", \"Validate the operation response\", \"Confirm the data update in the storage\", \"Clean up the test environment\"]\n}",
+          "input_tokens": 373,
+          "output_tokens": 98,
+          "seconds": 10.646,
+          "wall_seconds": 37.948
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 479,
+          "output_tokens": 18,
+          "seconds": 2.368,
+          "wall_seconds": 2.375
+        }
+      ]
+    }
+  ]
+}

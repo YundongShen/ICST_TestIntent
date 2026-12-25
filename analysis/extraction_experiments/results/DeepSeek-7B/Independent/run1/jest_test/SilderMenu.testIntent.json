@@ -1,0 +1,253 @@
+{
+  "test_case_id": "tc_SilderMenu.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/SilderMenu.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:58:42.176789+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SilderMenu.test_1",
+      "objects": [
+        "/dashboard",
+        "/dashboard/name",
+        "/dashboard/name/info"
+      ],
+      "goals": [
+        "verify that the SiderMenu component matches the path '/dashboard'"
+      ],
+      "activities": [
+        "test meun match",
+        "getMeunMatcheys",
+        "getMeunMatcheys(meun, '/dashboard')"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"/dashboard\", \"/dashboard/name\", \"/dashboard/name/info\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the extraction procedure, here's the output as a JSON object:\n\n```json\n{\n  \"goals\": [\n    \"verify that the SiderMenu component matches the path '/dashboard'\"\n  ]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: In this case, the SiderMenu component and the paths it should match.\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The test case `getMeunMatcheys` verifies if the SiderMenu component matches the given path.\n3. Describe the verification purpose clearly: \"verify that the SiderMenu component matches the path '/dashboard'\"\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no boundary or invalid-input conditions in this test case.\n\nAs there is only one supported verification purpose, it is returned as an array of strings in the JSON object."
+        },
+        {
+          "response": "Here is the output as per the given constraints:\n\n```json\n{\n  \"activities\": [\"test meun match\", \"getMeunMatcheys\", \"getMeunMatcheys(meun, '/dashboard')\"]\n}\n```\n\nExplanation:\n\n1. The test case is named \"test meun match\".\n2. The first operation is to \"test meun match\" which is a description of the entire test case.\n3. The second operation is \"getMeunMatcheys\" which is a function being tested.\n4. The third operation is \"getMeunMatcheys(meun, '/dashboard')\" which is a specific call to the \"getMeunMatcheys\" function with a specific path."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 403,
+          "output_tokens": 24,
+          "seconds": 0.617,
+          "wall_seconds": 0.621
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 211,
+          "seconds": 5.287,
+          "wall_seconds": 5.29
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 162,
+          "seconds": 4.035,
+          "wall_seconds": 4.038
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_2",
+      "objects": [
+        "/dashboard",
+        "/userinfo",
+        "/dashboard/name",
+        "/userinfo/:id",
+        "/userinfo/:id/info"
+      ],
+      "goals": [
+        "verify if the SiderMenu component matches the provided navigation paths"
+      ],
+      "activities": [
+        "error path"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"/dashboard\", \"/userinfo\", \"/dashboard/name\", \"/userinfo/:id\", \"/userinfo/:id/info\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and rules, I can extract the test goal as follows:\n\n[Output]\n\n{\"goals\": [\"verify if the SiderMenu component matches the provided navigation paths\"]}\n\nExplanation:\n\n1. Identify the primary Test Objects: In this case, the primary test objects are the SiderMenu component and the provided navigation paths.\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The expected behavior is that the SiderMenu component should match the provided navigation paths.\n3. Describe the verification purpose clearly: The verification purpose is to check if the SiderMenu component matches the provided navigation paths.\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no invalid input conditions in this test case.\n5. Output the supported verification purposes as an array of strings: In this case, there is only one supported verification purpose, so the output is an array with one string."
+        },
+        {
+          "response": "Based on the provided test artifact and definitions, here is the output JSON object:\n\n```json\n{\n  \"activities\": [\"error path\"]\n}\n```\n\nThe \"error path\" is the supported description for the test activity in this case."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 402,
+          "output_tokens": 35,
+          "seconds": 0.885,
+          "wall_seconds": 0.889
+        },
+        {
+          "input_tokens": 364,
+          "output_tokens": 213,
+          "seconds": 5.291,
+          "wall_seconds": 5.295
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 55,
+          "seconds": 1.37,
+          "wall_seconds": 1.373
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_3",
+      "objects": [
+        "/dashboard",
+        "/userinfo",
+        "/dashboard/name",
+        "/userinfo/:id",
+        "/userinfo/:id/info"
+      ],
+      "goals": [
+        "verify that the SiderMenu component matches the secondary path '/dashboard/name'"
+      ],
+      "activities": [
+        "Run test with meun matcheys as input",
+        "Check that '/dashboard' is matched",
+        "Check that '/userinfo' is matched",
+        "Check that '/dashboard/name' is matched",
+        "Check that '/userinfo/:id' is matched",
+        "Check that '/userinfo/:id/info' is matched"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"/dashboard\", \"/userinfo\", \"/dashboard/name\", \"/userinfo/:id\", \"/userinfo/:id/info\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n```json\n{\n  \"goals\": [\"verify that the SiderMenu component matches the secondary path '/dashboard/name'\"]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: The test artifact is checking the SiderMenu component.\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The test artifact is checking if the SiderMenu component matches the secondary path '/dashboard/name'.\n3. Describe the verification purpose clearly: Verify that the SiderMenu component matches the secondary path '/dashboard/name'.\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no invalid-input conditions mentioned in the test artifact.\n5. Output the supported verification purposes as an array of strings: [\"verify that the SiderMenu component matches the secondary path '/dashboard/name']"
+        },
+        {
+          "response": "Based on the given definition and procedure, the extracted test activities from the provided test artifact are as follows:\n```json\n{\n  \"activities\": [\n    \"Run test with meun matcheys as input\",\n    \"Check that '/dashboard' is matched\",\n    \"Check that '/userinfo' is matched\",\n    \"Check that '/dashboard/name' is matched\",\n    \"Check that '/userinfo/:id' is matched\",\n    \"Check that '/userinfo/:id/info' is matched\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 408,
+          "output_tokens": 35,
+          "seconds": 0.887,
+          "wall_seconds": 0.89
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 201,
+          "seconds": 4.999,
+          "wall_seconds": 5.002
+        },
+        {
+          "input_tokens": 361,
+          "output_tokens": 120,
+          "seconds": 2.994,
+          "wall_seconds": 2.998
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_4",
+      "objects": [
+        "/userinfo/:id"
+      ],
+      "goals": [
+        "Verify correct path matching of SiderMenu's meun array with given parameter path"
+      ],
+      "activities": [
+        "describe 'test meun match'",
+        "test parameter path"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"/userinfo/:id\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to verify the correct path matching of the SiderMenu's meun array with the given parameter path.\n\nOutput:\n\n{\"goals\": [\"Verify correct path matching of SiderMenu's meun array with given parameter path\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"describe 'test meun match'\", \"test parameter path\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 413,
+          "output_tokens": 15,
+          "seconds": 0.39,
+          "wall_seconds": 0.394
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 63,
+          "seconds": 1.576,
+          "wall_seconds": 1.579
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 22,
+          "seconds": 0.56,
+          "wall_seconds": 0.563
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_5",
+      "objects": [
+        "/dashboard",
+        "/userinfo",
+        "/dashboard/name",
+        "/userinfo/:id",
+        "/userinfo/:id/info"
+      ],
+      "goals": [
+        "verify that the correct menu path is returned for a three-parameter path"
+      ],
+      "activities": [
+        "describe 'test meun match'",
+        "it 'three parameter path'",
+        "expect(getMeunMatcheys(meun, '/userinfo/2144/info')) == ['/userinfo/:id/info']"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here is the output as per the given definitions and rules:\n\n```json\n{\n  \"objects\": [\"/dashboard\", \"/userinfo\", \"/dashboard/name\", \"/userinfo/:id\", \"/userinfo/:id/info\"]\n}\n```\n\nExplanation:\n\n1. From the test artifact, we can identify the entities invoked during interactions with the system under test, which are the SiderMenu's `getMeunMatcheys` function and the `meun` array.\n2. We remove external drivers, testing tools, framework constructs, assertion APIs, and other entities that are neither part of the system under test nor subject to assessment.\n3. We keep specific source identifiers and distinct targets, and do not merge targets unless a more general representation is explicitly requested.\n4. We output only one JSON object with the fields \"objects\" and its value as an array of strings.\n\nThus, we have extracted the Test Objects from the given test artifact, as per the given definitions and rules."
+        },
+        {
+          "response": "Based on the provided test artifact and the extraction procedure, I can extract the following test goal:\n```\n{\"goals\": [\"verify that the correct menu path is returned for a three-parameter path\"]}\n```\nThis goal is supported by the `getMeunMatcheys` function, which is being tested in the provided test case. The function takes a list of menu paths and a requested path, and returns the matching menu path. In this case, the expected output is `['/userinfo/:id/info']`, which matches the requested path `/userinfo/2144/info`."
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are as follows:\n\n{\"activities\": [\"describe 'test meun match'\", \"it 'three parameter path'\", \"expect(getMeunMatcheys(meun, '/userinfo/2144/info')) == ['/userinfo/:id/info']\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 417,
+          "output_tokens": 215,
+          "seconds": 5.374,
+          "wall_seconds": 5.377
+        },
+        {
+          "input_tokens": 379,
+          "output_tokens": 127,
+          "seconds": 3.189,
+          "wall_seconds": 3.192
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 72,
+          "seconds": 1.814,
+          "wall_seconds": 1.817
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

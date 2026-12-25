@@ -1,0 +1,60 @@
+{
+  "test_case_id": "tc_test__11",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__11.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:05:46.070764+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "objects": [
+        "Workshop"
+      ],
+      "goals": [
+        "Workshop is updated successfully",
+        "Response status code is 200",
+        "Response headers contain Content-Type: application/json"
+      ],
+      "activities": [
+        "Test_api_ok",
+        "test_api_ok"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Workshop\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Workshop is updated successfully\", \"Response status code is 200\", \"Response headers contain Content-Type: application/json\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Test_api_ok\",\n\"test_api_ok\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 808,
+          "output_tokens": 12,
+          "seconds": 0.341,
+          "wall_seconds": 0.346
+        },
+        {
+          "input_tokens": 770,
+          "output_tokens": 37,
+          "seconds": 0.966,
+          "wall_seconds": 0.97
+        },
+        {
+          "input_tokens": 761,
+          "output_tokens": 27,
+          "seconds": 0.708,
+          "wall_seconds": 0.713
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

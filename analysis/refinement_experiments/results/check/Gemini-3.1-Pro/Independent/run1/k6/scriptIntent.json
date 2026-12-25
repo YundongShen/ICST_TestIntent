@@ -1,0 +1,59 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/k6/script.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "intent": {
+        "objects": [
+          "http://${target}/",
+          "https://${target}/books?page=1"
+        ],
+        "goals": [
+          "Verify that an HTTP GET request to the root URL returns a 301 or 308 status code and sets the Location header to the corresponding HTTPS URL.",
+          "Verify that an HTTPS GET request to the books API endpoint returns a 200 status code and includes a Link header referencing the HTTPS docs.jsonld URL.",
+          "Verify that the 95th percentile of HTTP request durations is under 5000 milliseconds, the HTTP request failure rate is below 1%, and the check success rate is above 95%."
+        ],
+        "activities": [
+          "Send an HTTP GET request to http://${target}/",
+          "Verify the response status is 301 or 308",
+          "Verify the response Location header starts with https://${target}",
+          "Send an HTTP GET request to https://${target}/books?page=1",
+          "Verify the response status is 200",
+          "Verify the response Link header matches https://${target}/docs.jsonld",
+          "Sleep for 1 second"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Goal 3 defines performance metrics (95th percentile, failure rate, success rate) requiring multiple requests over time, but Activities only contain single request checks and a sleep command, lacking the necessary loop or duration to calculate these metrics.",
+          "inconsistent: Activity 'Sleep for 1 second' is not a valid verification activity for any defined goal and does not contribute to the performance assessment required by Goal 3."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 784,
+          "output_tokens": 15,
+          "seconds": 2.077,
+          "wall_seconds": 2.084
+        },
+        {
+          "response": "{\n  \"consistent\": false,\n  \"issues\": [\n    \"Goal 3 defines performance metrics (95th percentile, failure rate, success rate) requiring multiple requests over time, but Activities only contain single request checks and a sleep command, lacking the necessary loop or duration to calculate these metrics.\",\n    \"Activity 'Sleep for 1 second' is not a valid verification activity for any defined goal and does not contribute to the performance assessment required by Goal 3.\"\n  ]\n}",
+          "input_tokens": 345,
+          "output_tokens": 105,
+          "seconds": 10.818,
+          "wall_seconds": 10.824
+        }
+      ]
+    }
+  ]
+}

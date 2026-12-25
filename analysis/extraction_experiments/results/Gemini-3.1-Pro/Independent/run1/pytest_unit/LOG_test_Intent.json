@@ -1,0 +1,177 @@
+{
+  "test_case_id": "tc_LOG_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/LOG_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:07:56.012442+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "LOG_test__1",
+      "objects": [
+        "Vector",
+        "LOG.LOG"
+      ],
+      "goals": [
+        "Verify that the LOG function correctly computes the logarithm of a Vector using another Vector as the base when log_base is 'input'."
+      ],
+      "activities": [
+        "Initialize Vector x with values from 10 to 19",
+        "Initialize Vector y with values from 20 to 29",
+        "Execute LOG.LOG with a=x, b=[y], and log_base='input'",
+        "Compute the expected logarithm values using np.log(x.v) / np.log(y.v)",
+        "Assert that the result vector values are close to the computed expected values"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Vector\",\n    \"LOG.LOG\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the LOG function correctly computes the logarithm of a Vector using another Vector as the base when log_base is 'input'.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize Vector x with values from 10 to 19\",\n    \"Initialize Vector y with values from 20 to 29\",\n    \"Execute LOG.LOG with a=x, b=[y], and log_base='input'\",\n    \"Compute the expected logarithm values using np.log(x.v) / np.log(y.v)\",\n    \"Assert that the result vector values are close to the computed expected values\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 24,
+          "thinking_tokens": 403,
+          "seconds": 5.681,
+          "attempts": 1,
+          "wall_seconds": 10.681
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 41,
+          "thinking_tokens": 331,
+          "seconds": 5.481,
+          "attempts": 1,
+          "wall_seconds": 10.481
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 112,
+          "thinking_tokens": 1178,
+          "seconds": 14.354,
+          "attempts": 1,
+          "wall_seconds": 19.354
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__2",
+      "objects": [
+        "LOG.LOG",
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that LOG.LOG calculates the logarithm of a Vector input using a Scalar input as the base when log_base is set to 'input'"
+      ],
+      "activities": [
+        "Create a Vector 'x' with values from 1 to 10 using np.arange",
+        "Call LOG.LOG with 'a=x', 'b=[Scalar(c=2)]', and 'log_base=\"input\"'",
+        "Calculate the expected values by taking the natural log of the vector values and dividing by the natural log of 2",
+        "Assert that the result vector values are close to the expected values using np.testing.assert_allclose"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"Vector\", \"Scalar\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that LOG.LOG calculates the logarithm of a Vector input using a Scalar input as the base when log_base is set to 'input'\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Create a Vector 'x' with values from 1 to 10 using np.arange\",\n    \"Call LOG.LOG with 'a=x', 'b=[Scalar(c=2)]', and 'log_base=\\\"input\\\"'\",\n    \"Calculate the expected values by taking the natural log of the vector values and dividing by the natural log of 2\",\n    \"Assert that the result vector values are close to the expected values using np.testing.assert_allclose\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 406,
+          "output_tokens": 14,
+          "thinking_tokens": 513,
+          "seconds": 7.309,
+          "attempts": 1,
+          "wall_seconds": 12.309
+        },
+        {
+          "input_tokens": 368,
+          "output_tokens": 34,
+          "thinking_tokens": 631,
+          "seconds": 8.039,
+          "attempts": 1,
+          "wall_seconds": 13.039
+        },
+        {
+          "input_tokens": 360,
+          "output_tokens": 117,
+          "thinking_tokens": 996,
+          "seconds": 12.53,
+          "attempts": 1,
+          "wall_seconds": 17.53
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__3",
+      "objects": [
+        "LOG.LOG",
+        "OrderedPair",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the LOG function correctly computes the logarithm of an OrderedPair's y values using a Vector's values as the base when log_base is set to 'input', while leaving the x values unchanged"
+      ],
+      "activities": [
+        "Initialize numpy arrays x, y, and z with sequential ranges.",
+        "Execute LOG.LOG with an OrderedPair of x and y, a list containing a Vector of z, and log_base set to 'input'.",
+        "Calculate the expected result by dividing the natural log of y by the natural log of z.",
+        "Assert that the x values of the result are close to the input x array.",
+        "Assert that the y values of the result are close to the calculated expected result."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"OrderedPair\", \"Vector\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the LOG function correctly computes the logarithm of an OrderedPair's y values using a Vector's values as the base when log_base is set to 'input', while leaving the x values unchanged\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize numpy arrays x, y, and z with sequential ranges.\",\n    \"Execute LOG.LOG with an OrderedPair of x and y, a list containing a Vector of z, and log_base set to 'input'.\",\n    \"Calculate the expected result by dividing the natural log of y by the natural log of z.\",\n    \"Assert that the x values of the result are close to the input x array.\",\n    \"Assert that the y values of the result are close to the calculated expected result.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 464,
+          "output_tokens": 15,
+          "thinking_tokens": 588,
+          "seconds": 7.911,
+          "attempts": 1,
+          "wall_seconds": 12.911
+        },
+        {
+          "input_tokens": 426,
+          "output_tokens": 58,
+          "thinking_tokens": 393,
+          "seconds": 6.186,
+          "attempts": 1,
+          "wall_seconds": 11.186
+        },
+        {
+          "input_tokens": 418,
+          "output_tokens": 121,
+          "thinking_tokens": 1155,
+          "seconds": 14.15,
+          "attempts": 1,
+          "wall_seconds": 19.15
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

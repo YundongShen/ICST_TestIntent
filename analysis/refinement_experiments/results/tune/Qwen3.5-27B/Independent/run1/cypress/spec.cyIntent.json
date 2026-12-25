@@ -1,0 +1,69 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/spec.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "#username",
+          "#password",
+          "button[type=\"submit\"]",
+          ".flash.error"
+        ],
+        "goals": [
+          "Verify that the login page displays the error message 'Your username is invalid!' when invalid credentials are submitted."
+        ],
+        "activities": [
+          "Visit the login page at the base URL",
+          "Enter 'invalidUser' into the username field",
+          "Enter 'invalidPassword' into the password field",
+          "Click the submit button",
+          "Assert the error message contains 'Your username is invalid!'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "user input fields",
+          "submission control",
+          "error display area"
+        ],
+        "goals": [
+          "Verify that the system displays an appropriate error message when invalid login credentials are provided."
+        ],
+        "activities": [
+          "Navigate to the login interface",
+          "Provide invalid credentials into the input fields",
+          "Submit the login form",
+          "Confirm the presence of the expected error message"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: The specific error message 'Your username is invalid!' in the original goal and activity is generalized to 'appropriate error message' and 'expected error message', losing the specific verification claim.; The specific invalid credentials 'invalidUser' and 'invalidPassword' are generalized to 'invalid credentials', removing the specific test data conditions.; The specific object selectors (e.g., '#username', '.flash.error') are replaced with broad descriptions, which is acceptable per instructions, but the loss of the specific error text content violates the requirement to preserve verification meaning.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"user input fields\", \"submission control\", \"error display area\"],\n  \"goals\": [\"Verify that the system displays an appropriate error message when invalid login credentials are provided.\"],\n  \"activities\": [\"Navigate to the login interface\", \"Provide invalid credentials into the input fields\", \"Submit the login form\", \"Confirm the presence of the expected error message\"]\n}",
+          "input_tokens": 289,
+          "output_tokens": 83,
+          "seconds": 8.956,
+          "wall_seconds": 8.962
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"The specific error message 'Your username is invalid!' in the original goal and activity is generalized to 'appropriate error message' and 'expected error message', losing the specific verification claim.\",\n    \"The specific invalid credentials 'invalidUser' and 'invalidPassword' are generalized to 'invalid credentials', removing the specific test data conditions.\",\n    \"The specific object selectors (e.g., '#username', '.flash.error') are replaced with broad descriptions, which is acceptable per instructions, but the loss of the specific error text content violates the requirement to preserve verification meaning.\"\n  ]\n}",
+          "input_tokens": 380,
+          "output_tokens": 137,
+          "seconds": 14.506,
+          "wall_seconds": 14.52
+        }
+      ]
+    }
+  ]
+}

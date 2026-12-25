@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T20:09:40.910284+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "summary": "This test case validates the behavior of the GET /posts endpoint when the database contains no posts. It mocks the Prisma database client to ensure the post.findMany method resolves to an empty array. The test sets up an Express application with the index router and sends a GET request to the /posts path. It asserts that the response returns a 200 status code and that the response body is an empty array.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the behavior of the GET /posts endpoint when the database contains no posts. It mocks the Prisma database client to ensure the post.findMany method resolves to an empty array. The test sets up an Express application with the index router and sends a GET request to the /posts path. It asserts that the response returns a 200 status code and that the response body is an empty array."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 337,
+          "output_tokens": 867,
+          "seconds": 85.098,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case file (`posts.test.js`) including imports, mocks, and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the specific test case provided.\n\n2.  **Analyze the Code:**\n    *   **Imports/Mocks:**\n        *   Uses `jest.unstable_mockModule` to mock `../db/prisma.js`.\n        *   The mock sets `post.findMany` to resolve to an empty array `[]`.\n        *   The mock sets `post.findUnique` and `user.findUnique` to jest.fn() (undefined return by default, but not used in this specific test).\n        *   Dynamically imports `supertest`, `express`, and `../routes/indexRouter.js`.\n        *   Sets up an Express app with JSON middleware and the router.\n    *   **Test Suite:**\n        *   `describe(\"GET /posts\", ...)`\n    *   **Test Case:**\n        *   `it(\"should return an empty array when no posts exist\", async () => { ... })`\n        *   Action: `await request(app).get(\"/posts\")`\n        *   Assertions:\n            *   `expect(res.statusCode).toEqual(200)`\n            *   `expect(res.body).toEqual([])`\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what is being tested, the setup conditions, and the expected outcomes.\n    *   *Setup:* The test mocks the Prisma database client so that `post.findMany` returns an empty array. It sets up an Express application with the main router.\n    *   *Action:* It sends a GET request to the `/posts` endpoint.\n    *   *Expectations:* It expects the HTTP status code to be 200 and the response body to be an empty array.\n    *   *Context:* This verifies the behavior when there are no posts in the database.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No emoji? Yes. English? Yes. No invented behavior? Yes (stick to the mock returning `[]` and the assertions).\n    *   *Draft:* This test case verifies the GET /posts endpoint. It mocks the Prisma database client to ensure post.findMany resolves to an empty array. An Express app is configured with the router. The test sends a GET request to /posts. It asserts that the response status code is 200 and the response body is an empty array.\n\n5.  **Final Polish:** Make it flow naturally as a summary.\n\n    *   \"This test case validates the behavior of the GET /posts endpoint when the database contains no posts. It mocks the Prisma database client to return an empty array from the post.findMany method. The test sets up an Express application with the index router and sends a GET request to the /posts path. It asserts that the response returns a 200 status code and that the response body is an empty array.\"\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (mock returns [], status 200, body []).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (matches the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 85.106
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

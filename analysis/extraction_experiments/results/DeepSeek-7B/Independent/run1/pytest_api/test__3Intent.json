@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__3.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:05:55.079066+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "objects": [
+        "tc_workshop1",
+        "tc_id",
+        "GetWorkshopRepBody.data_expected",
+        "GetWorkshop.msg_success"
+      ],
+      "goals": [
+        "Verify that the Get Workshop API returns a 200 status code",
+        "Verify that the API response has the correct Content-Type header",
+        "Verify that the API response contains the expected status message",
+        "Verify that the API response contains the expected data for the test case"
+      ],
+      "activities": [
+        "Identify discrete actions defined in the test",
+        "Describe the semantic meaning of the actions in concise natural language",
+        "Preserve the execution order of the actions",
+        "Preserve relevant inputs and checks",
+        "Keep the specific operations separate by default",
+        "Aggregate adjacent operations only when a more general description is explicitly requested",
+        "Preserve the verification meaning of the operations",
+        "Return only one JSON object with exactly these fields",
+        "Every value must be an array of strings"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"tc_workshop1\",\n\"tc_id\",\n\"GetWorkshopRepBody.data_expected\",\n\"GetWorkshop.msg_success\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the Get Workshop API returns a 200 status code\",\n\"Verify that the API response has the correct Content-Type header\",\n\"Verify that the API response contains the expected status message\",\n\"Verify that the API response contains the expected data for the test case\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Identify discrete actions defined in the test\",\n\"Describe the semantic meaning of the actions in concise natural language\",\n\"Preserve the execution order of the actions\",\n\"Preserve relevant inputs and checks\",\n\"Keep the specific operations separate by default\",\n\"Aggregate adjacent operations only when a more general description is explicitly requested\",\n\"Preserve the verification meaning of the operations\",\n\"Return only one JSON object with exactly these fields\",\n\"Every value must be an array of strings\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 679,
+          "output_tokens": 47,
+          "seconds": 1.207,
+          "wall_seconds": 1.212
+        },
+        {
+          "input_tokens": 641,
+          "output_tokens": 72,
+          "seconds": 1.831,
+          "wall_seconds": 1.836
+        },
+        {
+          "input_tokens": 632,
+          "output_tokens": 114,
+          "seconds": 2.873,
+          "wall_seconds": 2.877
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,189 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/main.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "power button",
+          "indicator light"
+        ],
+        "goals": [
+          "Verify that the wood processing machine turns on when the user presses the power button",
+          "Verify that the indicator light is green when the machine turns on"
+        ],
+        "activities": [
+          "Ensure the wood processing machine is turned off",
+          "Press the power button",
+          "Verify the machine turns on",
+          "Verify the indicator light is green"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.557
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 202,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.547
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "machine display",
+          "blade"
+        ],
+        "goals": [
+          "Verify that setting the cutting thickness to 2 inches results in the machine display showing \"2 inches\" and the blade adjusting to 2 inches"
+        ],
+        "activities": [
+          "Verify wood processing machine is on",
+          "Verify machine display shows default thickness",
+          "Set cutting thickness to 2 inches",
+          "Verify machine display shows \"2 inches\"",
+          "Verify blade adjusts to 2 inches"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact is a Gherkin scenario description and lacks the executable code, assertions, or implementation details required to verify that the blade physically adjusts to 2 inches; the artifact only states the expected outcome, not the mechanism or check that establishes it."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": false, \"unsupported\": [\"The test artifact is a Gherkin scenario description and lacks the executable code, assertions, or implementation details required to verify that the blade physically adjusts to 2 inches; the artifact only states the expected outcome, not the mechanism or check that establishes it.\"]}",
+          "input_tokens": 296,
+          "output_tokens": 62,
+          "seconds": 6.666,
+          "wall_seconds": 6.675
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 212,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.553
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "intent": {
+        "objects": [
+          "machine",
+          "machine feeder",
+          "screen"
+        ],
+        "goals": [
+          "Verify the machine detects the wood when loaded onto the machine feeder",
+          "Verify the screen displays \"Wood detected\" when the wood is loaded onto the machine feeder"
+        ],
+        "activities": [
+          "Ensure the machine is on and ready",
+          "Select the processing mode",
+          "Load a wood piece onto the machine feeder",
+          "Verify the machine detects the wood",
+          "Verify the screen displays \"Wood detected\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 293,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.562
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 213,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.547
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "intent": {
+        "objects": [
+          "machine",
+          "wood",
+          "Start Processing button"
+        ],
+        "goals": [
+          "Verify that the machine processes the wood when the user presses the Start Processing button",
+          "Verify that the wood comes out at the specified thickness"
+        ],
+        "activities": [
+          "Load the wood onto the machine",
+          "Set the desired thickness",
+          "Press the Start Processing button",
+          "Verify the machine processes the wood",
+          "Verify the wood comes out at the specified thickness"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 284,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 207,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.535
+        }
+      ]
+    }
+  ]
+}

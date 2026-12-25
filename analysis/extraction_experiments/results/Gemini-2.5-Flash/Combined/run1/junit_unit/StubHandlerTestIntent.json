@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_StubHandlerTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:34:46.367013+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "objects": [
+        "{{ operation }}Handler",
+        "{{ pojo_name }}",
+        "ResourceHandlerRequest",
+        "ProgressEvent",
+        "CallbackContext",
+        "OperationStatus",
+        "AmazonWebServicesClientProxy",
+        "Logger"
+      ],
+      "goals": [
+        "Verify `{{ operation }}Handler.handleRequest` successfully processes a request.",
+        "Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` indicates `OperationStatus.SUCCESS`.",
+        "Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` contains the `{{ pojo_name }}` resource model from the request.",
+        "Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` has no callback context, no callback delay, no list of resource models, no message, and no error code."
+      ],
+      "activities": [
+        "Initialize mock `AmazonWebServicesClientProxy` and `Logger` instances.",
+        "Instantiate `{{ operation }}Handler`.",
+        "Build a default `{{ pojo_name }}` resource model.",
+        "Construct a `ResourceHandlerRequest` using the default `{{ pojo_name }}` model as the desired resource state.",
+        "Invoke `{{ operation }}Handler.handleRequest` with the mock `AmazonWebServicesClientProxy`, the `ResourceHandlerRequest`, a null `CallbackContext`, and the mock `Logger`.",
+        "Assert that the returned `ProgressEvent` is not null.",
+        "Assert that the `ProgressEvent`'s status is `OperationStatus.SUCCESS`.",
+        "Assert that the `ProgressEvent`'s callback context is null.",
+        "Assert that the `ProgressEvent`'s callback delay is 0.",
+        "Assert that the `ProgressEvent`'s resource model matches the desired resource state from the request.",
+        "Assert that the `ProgressEvent`'s list of resource models is null.",
+        "Assert that the `ProgressEvent`'s message is null.",
+        "Assert that the `ProgressEvent`'s error code is null."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"{{ operation }}Handler\", \"{{ pojo_name }}\", \"ResourceHandlerRequest\", \"ProgressEvent\", \"CallbackContext\", \"OperationStatus\", \"AmazonWebServicesClientProxy\", \"Logger\"], \"goals\": [\"Verify `{{ operation }}Handler.handleRequest` successfully processes a request.\", \"Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` indicates `OperationStatus.SUCCESS`.\", \"Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` contains the `{{ pojo_name }}` resource model from the request.\", \"Verify the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` has no callback context, no callback delay, no list of resource models, no message, and no error code.\"], \"activities\": [\"Initialize mock `AmazonWebServicesClientProxy` and `Logger` instances.\", \"Instantiate `{{ operation }}Handler`.\", \"Build a default `{{ pojo_name }}` resource model.\", \"Construct a `ResourceHandlerRequest` using the default `{{ pojo_name }}` model as the desired resource state.\", \"Invoke `{{ operation }}Handler.handleRequest` with the mock `AmazonWebServicesClientProxy`, the `ResourceHandlerRequest`, a null `CallbackContext`, and the mock `Logger`.\", \"Assert that the returned `ProgressEvent` is not null.\", \"Assert that the `ProgressEvent`'s status is `OperationStatus.SUCCESS`.\", \"Assert that the `ProgressEvent`'s callback context is null.\", \"Assert that the `ProgressEvent`'s callback delay is 0.\", \"Assert that the `ProgressEvent`'s resource model matches the desired resource state from the request.\", \"Assert that the `ProgressEvent`'s list of resource models is null.\", \"Assert that the `ProgressEvent`'s message is null.\", \"Assert that the `ProgressEvent`'s error code is null.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1069,
+          "output_tokens": 402,
+          "thinking_tokens": 2446,
+          "seconds": 11.188,
+          "attempts": 1,
+          "wall_seconds": 16.188
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

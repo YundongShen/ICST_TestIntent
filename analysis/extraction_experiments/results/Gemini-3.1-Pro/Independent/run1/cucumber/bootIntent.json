@@ -1,0 +1,72 @@
+{
+  "test_case_id": "tc_boot",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/boot.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:21:41.103991+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "objects": [
+        "VM",
+        "bootloader prompt",
+        "kernel",
+        "systemd",
+        "login prompt"
+      ],
+      "goals": [
+        "Verify that a downloaded Fedora virtual machine successfully boots when turned on, specifically ensuring that the bootloader prompt appears within 30 seconds, the kernel loads within 60 seconds, systemd is running, and a login prompt appears within 480 seconds."
+      ],
+      "activities": [
+        "Download a VM from a specified URL",
+        "Turn on the VM",
+        "Verify that the bootloader prompt appears in 30 seconds at most",
+        "Verify that the kernel is loaded in 60 seconds at most",
+        "Verify that systemd is running",
+        "Verify that a login prompt appears in 480 seconds at most"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"VM\",\n    \"bootloader prompt\",\n    \"kernel\",\n    \"systemd\",\n    \"login prompt\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a downloaded Fedora virtual machine successfully boots when turned on, specifically ensuring that the bootloader prompt appears within 30 seconds, the kernel loads within 60 seconds, systemd is running, and a login prompt appears within 480 seconds.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Download a VM from a specified URL\",\n    \"Turn on the VM\",\n    \"Verify that the bootloader prompt appears in 30 seconds at most\",\n    \"Verify that the kernel is loaded in 60 seconds at most\",\n    \"Verify that systemd is running\",\n    \"Verify that a login prompt appears in 480 seconds at most\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 545,
+          "output_tokens": 41,
+          "thinking_tokens": 376,
+          "seconds": 6.39,
+          "attempts": 1,
+          "wall_seconds": 11.39
+        },
+        {
+          "input_tokens": 507,
+          "output_tokens": 68,
+          "thinking_tokens": 506,
+          "seconds": 7.235,
+          "attempts": 1,
+          "wall_seconds": 12.235
+        },
+        {
+          "input_tokens": 499,
+          "output_tokens": 93,
+          "thinking_tokens": 522,
+          "seconds": 8.004,
+          "attempts": 1,
+          "wall_seconds": 13.004
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

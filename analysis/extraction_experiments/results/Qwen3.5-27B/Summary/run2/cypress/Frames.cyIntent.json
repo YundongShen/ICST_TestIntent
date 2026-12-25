@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_Frames.cy",
+  "source_file": "Data/Test_Suite/cypress/Frames.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T23:50:48.875609+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "summary": "The test navigates to a specific URL and locates an iframe element with the ID mce_0_ifr. It accesses the iframe's body content and verifies that it is visible. The test then types the text Hello into the iframe and selects all the text using a keyboard shortcut. Finally, it clicks on an element with the aria-label Bold.",
+      "raw_responses": [
+        {
+          "response": "The test navigates to a specific URL and locates an iframe element with the ID mce_0_ifr. It accesses the iframe's body content and verifies that it is visible. The test then types the text Hello into the iframe and selects all the text using a keyboard shortcut. Finally, it clicks on an element with the aria-label Bold."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 226,
+          "output_tokens": 987,
+          "seconds": 97.271,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (Cypress test file `Frames.cy.js`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `Frames.cy.js`\n    *   **Suite:** `describe('Frames', ...)`\n    *   **Test Case:** `it('iframe 1', ...)`\n    *   **Action 1:** `cy.visit('https://the-internet.herokuapp.com/iframe')` -> Visits a specific URL.\n    *   **Action 2:** `cy.get('#mce_0_ifr')` -> Locates an iframe element by ID.\n        *   `.its('0.contentDocument.body')` -> Accesses the body of the iframe's content document.\n        *   `.should('be.visible')` -> Asserts visibility.\n        *   `.then(cy.wrap)` -> Wraps the element for further chaining.\n        *   Stored in variable `iframe`.\n    *   **Action 3:** `iframe.type(\"Hello {cmd+a}\");` -> Types \"Hello\" into the iframe body, then selects all text (cmd+a).\n    *   **Action 4:** `cy.get(\"[aria-label='Bold']\").click();` -> Clicks a button with the aria-label 'Bold'.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the code.\n    *   *Step 1 (Navigation):* The test navigates to the Herokuapp iframe demo page.\n    *   *Step 2 (Iframe Interaction):* It locates an iframe with the ID `#mce_0_ifr`, accesses its body, and ensures it is visible.\n    *   *Step 3 (Input):* It types the text \"Hello\" into the iframe body and then selects all the text using a keyboard shortcut.\n    *   *Step 4 (Action):* It clicks on a button identified by the aria-label 'Bold'.\n\n4.  **Refining the Summary (Checking Constraints):**\n    *   *Constraint Check:* \"Use only what the test shows.\" -> The code shows typing \"Hello\", selecting all, and clicking 'Bold'. It does *not* explicitly assert that the text becomes bold, though that is implied by the button label. I should describe the actions taken, not necessarily the expected outcome unless there's an assertion. There is no `.should()` after the click. So I will describe the action of clicking.\n    *   *Constraint Check:* \"Write in English.\" -> Yes.\n    *   *Constraint Check:* \"Use no emoji.\" -> Yes.\n    *   *Constraint Check:* \"Natural language summary.\" -> Combine steps into a coherent paragraph.\n\n5.  **Final Polish:**\n    This test case verifies interactions within an iframe on a specific demo website. It starts by visiting the provided URL and locating an iframe element with the ID mce_0_ifr. The test accesses the body of the iframe document and confirms it is visible. Next, it types the string Hello into the iframe and uses a keyboard command to select all the text. Finally, it clicks on a button identified by the aria-label Bold.\n\n6.  **Review against \"Do not invent behavior\":**\n    *   Does the code assert the text is bold? No.\n    *   Does the code assert the click worked? No.\n    *   So the summary should focus on the *actions* performed.\n\n    *Revised Draft:*\n    The test navigates to a specific URL and locates an iframe element with the ID mce_0_ifr. It accesses the iframe's body content and verifies that it is visible. The test then types the text Hello into the iframe and selects all the text using a keyboard shortcut. Finally, it clicks on an element with the aria-label Bold.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 97.277
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "summary": "This test case verifies interaction with an iframe using a custom command. It begins by visiting the URL https://the-internet.herokuapp.com/iframe. Next, it uses the custom command getIframe to locate the iframe with the ID mce_0_ifr and types the text \"Hello \" followed by the select all keyboard shortcut. Finally, it locates an element with the aria-label attribute set to \"Bold\" and clicks it.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies interaction with an iframe using a custom command. It begins by visiting the URL https://the-internet.herokuapp.com/iframe. Next, it uses the custom command getIframe to locate the iframe with the ID mce_0_ifr and types the text \"Hello \" followed by the select all keyboard shortcut. Finally, it locates an element with the aria-label attribute set to \"Bold\" and clicks it."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 149,
+          "output_tokens": 858,
+          "seconds": 83.489,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (Cypress test file `Frames.cy.js`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Based on the provided code snippet.\n\n2.  **Analyze the Code:**\n    *   File: `Frames.cy.js`\n    *   Suite: `describe('Frames', ...)`\n    *   Test Case: `it('iFrame 2 using custom command', ...)`\n    *   Actions:\n        1.  `cy.visit('https://the-internet.herokuapp.com/iframe');` -> Visits a specific URL.\n        2.  `cy.getIframe('#mce_0_ifr').type(\"Hello {cmd+a}\");` -> Uses a custom command `getIframe` to target an iframe with ID `mce_0_ifr`, then types \"Hello \" followed by a keyboard shortcut for Select All (`{cmd+a}`).\n        3.  `cy.get(\"[aria-label='Bold']\").click();` -> Finds an element with the attribute `aria-label='Bold'` and clicks it.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Draft 1:* This test visits the herokuapp iframe page. It uses a custom command to get the iframe with id mce_0_ifr. It types Hello and select all. Then it clicks the bold button.\n    *   *Refinement:* Make it flow better and ensure accuracy based *only* on the code.\n    *   *Draft 2:* The test case visits the URL https://the-internet.herokuapp.com/iframe. It targets an iframe with the ID mce_0_ifr using a custom command. Inside the iframe, it types the text \"Hello \" followed by the select all keyboard shortcut. Finally, it clicks on the element with the aria-label \"Bold\".\n    *   *Check Constraints:* No emoji? Yes. English? Yes. Only what the test shows? Yes. (Note: I shouldn't assume it *is* a rich text editor, though the URL and actions imply it. I should stick to describing the actions).\n\n4.  **Final Polish:**\n    *   Start with the test name or context.\n    *   List the steps sequentially.\n    *   Ensure technical details (like the custom command name or specific selectors) are mentioned accurately if relevant to the summary.\n\n    *Revised Draft:*\n    This test case verifies interaction with an iframe using a custom command. It starts by visiting the URL https://the-internet.herokuapp.com/iframe. Next, it uses the custom command getIframe to locate the iframe with the ID mce_0_ifr and types the text \"Hello \" followed by the select all keyboard shortcut. Finally, it locates an element with the aria-label attribute set to \"Bold\" and clicks it.\n\n5.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes. (I didn't say \"makes text bold\", I said \"clicks the element... Bold\").\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 83.495
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "summary": "This test case is part of the Frames suite and verifies interaction with an iframe using a plugin. It navigates to the the-internet.herokuapp.com/iframe page and waits for the iframe with the ID mce_0_ifr to load. The test then types the text \"Hello\" followed by a select all command into the iframe content. Finally, it clicks a button identified by the aria-label Bold.",
+      "raw_responses": [
+        {
+          "response": "This test case is part of the Frames suite and verifies interaction with an iframe using a plugin. It navigates to the the-internet.herokuapp.com/iframe page and waits for the iframe with the ID mce_0_ifr to load. The test then types the text \"Hello\" followed by a select all command into the iframe content. Finally, it clicks a button identified by the aria-label Bold."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 166,
+          "output_tokens": 966,
+          "seconds": 95.348,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Cypress test case (`Frames.cy.js`) with imports/setup (though imports aren't explicitly shown in the snippet, the context implies Cypress).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   `describe('Frames',()=>{ ... })`: The test suite is named 'Frames'.\n    *   `it('iframe 3 using Iframe plugin',()=>{ ... })`: The specific test case is named 'iframe 3 using Iframe plugin'.\n    *   `cy.visit('https://the-internet.herokuapp.com/iframe')`: Visits a specific URL known for testing iframes.\n    *   `cy.frameLoaded('#mce_0_ifr');`: Waits for a specific iframe with the ID `#mce_0_ifr` to load. This command suggests the use of a custom plugin or command (likely `cypress-iframe` or similar, given the name `cy.frameLoaded`).\n    *   `cy.iframe('#mce_0_ifr').type(\"Hello {cmd+a}\");`: Interacts with the content inside the specified iframe. It types \"Hello\" and then presses Command+A (select all).\n    *   `cy.get(\"[aria-label='Bold']\").click()`: Clicks a button with the aria-label 'Bold'. This is likely inside the iframe's toolbar (TinyMCE editor is common on this URL).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Step 1:* The test visits the Herokuapp iframe page.\n    *   *Step 2:* It waits for the iframe with ID `mce_0_ifr` to load.\n    *   *Step 3:* It types \"Hello\" into the iframe and selects all text using the Command+A shortcut.\n    *   *Step 4:* It clicks the button labeled \"Bold\".\n    *   *Context:* It's part of the 'Frames' suite and uses an iframe plugin.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* \"Do not invent behavior\". I shouldn't say \"it bolds the text\" because the code only clicks the button, it doesn't assert the result. I should say \"clicks the Bold button\".\n    *   *Constraint Check:* \"Use only what the test shows\". Mention the specific selectors used.\n    *   *Constraint Check:* \"No emoji\".\n    *   *Constraint Check:* \"English\".\n\n    *Draft:*\n    This test case is part of the Frames suite and verifies interaction with an iframe using a plugin. It navigates to the the-internet.herokuapp.com/iframe URL. The test waits for the iframe with the ID mce_0_ifr to load. It then types the text \"Hello\" followed by a select all command into the iframe. Finally, it clicks an element with the aria-label of Bold.\n\n5.  **Final Polish:**\n    Make it concise and flow well.\n\n    *Revised:*\n    This test case within the Frames suite navigates to the the-internet.herokuapp.com/iframe page. It waits for the iframe identified by the ID mce_0_ifr to load. Once loaded, the test types the string \"Hello\" and executes a select all command within the iframe. Finally, it clicks a button identified by the aria-label Bold.\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (doesn't claim text becomes bold, just that the button is clicked).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (matches the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 95.354
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

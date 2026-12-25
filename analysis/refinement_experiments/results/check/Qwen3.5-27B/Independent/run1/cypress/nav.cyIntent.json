@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/nav.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "nav.cy",
+      "intent": {
+        "objects": [
+          "Nav"
+        ],
+        "goals": [
+          "Verify clicking the 'Reading List' link in Nav updates the URL to contain '/list'",
+          "Verify clicking the 'Finished Books' link in Nav updates the URL to contain '/finished'",
+          "Verify clicking the 'Discover' link in Nav updates the URL to contain '/discover'"
+        ],
+        "activities": [
+          "Mount Nav component wrapped in Router",
+          "Click element containing text 'Reading List'",
+          "Verify URL contains '/list'",
+          "Click element containing text 'Finished Books'",
+          "Verify URL contains '/finished'",
+          "Click element containing text 'Discover'",
+          "Verify URL contains '/discover'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 395,
+          "output_tokens": 11,
+          "seconds": 1.581,
+          "wall_seconds": 1.587
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 243,
+          "output_tokens": 11,
+          "seconds": 1.529,
+          "wall_seconds": 1.535
+        }
+      ]
+    }
+  ]
+}

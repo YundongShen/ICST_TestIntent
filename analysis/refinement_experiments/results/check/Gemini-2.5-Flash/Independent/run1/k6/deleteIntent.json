@@ -1,0 +1,57 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/k6/delete.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "delete",
+      "intent": {
+        "objects": [
+          "/books/title",
+          "/books/{isbn}"
+        ],
+        "goals": [
+          "Verify that the HTTP DELETE operation on `/books/{isbn}` (when an ISBN is successfully retrieved via a title lookup) returns an HTTP status code of either 200 or 404."
+        ],
+        "activities": [
+          "Load titles from the 'titles.json' file.",
+          "Prepare a list of 200 titles by repeating titles from the loaded list.",
+          "Select a random title from the prepared list.",
+          "Send an HTTP GET request to the `/books/title` endpoint with the selected title.",
+          "Check if the HTTP GET request returns a 200 (OK) status.",
+          "If the GET request is successful, parse its JSON response body.",
+          "Extract the 'isbn' field from the parsed JSON body.",
+          "If an ISBN is present, send an HTTP DELETE request to the `/books/{isbn}` endpoint using the extracted ISBN.",
+          "Verify that the HTTP DELETE request returns a 200 (OK) or 404 (Not Found) status.",
+          "Pause execution for 0.5 seconds."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 650,
+          "output_tokens": 17,
+          "seconds": 2.262,
+          "wall_seconds": 2.269
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 346,
+          "output_tokens": 15,
+          "seconds": 1.973,
+          "wall_seconds": 1.979
+        }
+      ]
+    }
+  ]
+}

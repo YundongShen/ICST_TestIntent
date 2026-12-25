@@ -1,0 +1,108 @@
+{
+  "test_case_id": "tc_app.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/app.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:01:02.240182+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "app.test_1",
+      "objects": [
+        "app"
+      ],
+      "goals": [
+        "Verify that the app's root endpoint responds with an HTTP status code of 200.",
+        "Verify that the app's root endpoint responds with a body of \"Helllooooo\"."
+      ],
+      "activities": [
+        "Create a SuperTest agent for the app.",
+        "Send a GET request to the '/' path.",
+        "Expect the response body to be \"Helllooooo\".",
+        "Expect the response status code to be 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"app\"], \"goals\": [\"Verify that the app's root endpoint responds with an HTTP status code of 200.\", \"Verify that the app's root endpoint responds with a body of \\\"Helllooooo\\\".\"], \"activities\": [\"Create a SuperTest agent for the app.\", \"Send a GET request to the '/' path.\", \"Expect the response body to be \\\"Helllooooo\\\".\", \"Expect the response status code to be 200.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 666,
+          "output_tokens": 105,
+          "thinking_tokens": 1908,
+          "seconds": 11.821,
+          "attempts": 1,
+          "wall_seconds": 16.821
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_2",
+      "objects": [
+        "app",
+        "GET /watermelon"
+      ],
+      "goals": [
+        "Verify that the GET /watermelon endpoint responds with HTTP status 200 and body 'watermelon 🐓'."
+      ],
+      "activities": [
+        "Initialize a Supertest client for the application.",
+        "Send an HTTP GET request to the '/watermelon' path.",
+        "Verify the response body is 'watermelon 🐓'.",
+        "Verify the response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"GET /watermelon\"], \"goals\": [\"Verify that the GET /watermelon endpoint responds with HTTP status 200 and body 'watermelon 🐓'.\"], \"activities\": [\"Initialize a Supertest client for the application.\", \"Send an HTTP GET request to the '/watermelon' path.\", \"Verify the response body is 'watermelon 🐓'.\", \"Verify the response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 89,
+          "thinking_tokens": 1987,
+          "seconds": 10.312,
+          "attempts": 1,
+          "wall_seconds": 15.313
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_3",
+      "objects": [
+        "the application",
+        "the '/watermelon' endpoint"
+      ],
+      "goals": [
+        "Verify that the application's '/watermelon' endpoint responds with an HTTP status code of 200.",
+        "Verify that the application's '/watermelon' endpoint responds with the body \"watermelon 🐓\"."
+      ],
+      "activities": [
+        "Initialize an HTTP request builder targeting the application.",
+        "Perform an HTTP GET request to the '/watermelon' endpoint.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response body is \"watermelon 🐓\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the application\", \"the '/watermelon' endpoint\"], \"goals\": [\"Verify that the application's '/watermelon' endpoint responds with an HTTP status code of 200.\", \"Verify that the application's '/watermelon' endpoint responds with the body \\\"watermelon 🐓\\\".\"], \"activities\": [\"Initialize an HTTP request builder targeting the application.\", \"Perform an HTTP GET request to the '/watermelon' endpoint.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response body is \\\"watermelon 🐓\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 116,
+          "thinking_tokens": 1183,
+          "seconds": 6.612,
+          "attempts": 1,
+          "wall_seconds": 11.612
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

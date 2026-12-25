@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/supertest/auth.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "intent": {
+        "objects": [
+          "app",
+          "/api/auth/register"
+        ],
+        "goals": [
+          "Verify that the /api/auth/register endpoint returns HTTP status code 201 when registering a new user",
+          "Verify that the /api/auth/register endpoint response body contains a token property when registering a new user"
+        ],
+        "activities": [
+          "Send POST request to /api/auth/register with username 'testuser', email 'test@example.com', and password 'password123'",
+          "Verify response status code equals 201",
+          "Verify response body contains token property"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 433,
+          "output_tokens": 11,
+          "seconds": 1.538,
+          "wall_seconds": 1.544
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 227,
+          "output_tokens": 11,
+          "seconds": 1.486,
+          "wall_seconds": 1.491
+        }
+      ]
+    }
+  ]
+}

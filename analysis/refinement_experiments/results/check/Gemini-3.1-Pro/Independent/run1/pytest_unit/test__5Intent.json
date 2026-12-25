@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__5.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "intent": {
+        "objects": [
+          "CustomerManager",
+          "CustomerManager.add_customer"
+        ],
+        "goals": [
+          "Verify that CustomerManager.add_customer returns a customer information object containing the keys 'name', 'email', 'age', 'country', and 'id'."
+        ],
+        "activities": [
+          "Set up a mock TinyDB database instance",
+          "Instantiate the CustomerManager",
+          "Add a customer with name 'John Doe', email 'john@example.com', age 30, and country 'USA'",
+          "Verify that 'name' is present in the returned customer information",
+          "Verify that 'email' is present in the returned customer information",
+          "Verify that 'age' is present in the returned customer information",
+          "Verify that 'country' is present in the returned customer information",
+          "Verify that 'id' is present in the returned customer information"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 573,
+          "output_tokens": 11,
+          "seconds": 1.608,
+          "wall_seconds": 1.615
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 282,
+          "output_tokens": 17,
+          "seconds": 2.13,
+          "wall_seconds": 2.135
+        }
+      ]
+    }
+  ]
+}

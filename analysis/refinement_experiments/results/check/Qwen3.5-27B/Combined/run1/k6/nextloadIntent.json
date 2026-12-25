@@ -1,0 +1,58 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/k6/nextload.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "intent": {
+        "objects": [
+          "https://lol.com/",
+          "https://lol.com/api/hello"
+        ],
+        "goals": [
+          "Verify https://lol.com/ returns HTTP status 200",
+          "Verify https://lol.com/ response time is less than 500ms",
+          "Verify https://lol.com/api/hello returns HTTP status 200",
+          "Verify https://lol.com/api/hello response time is less than 500ms"
+        ],
+        "activities": [
+          "Configure load stages to ramp up to 10 users over 30s, hold for 1m, and ramp down to 0 over 10s",
+          "Send HTTP GET request to https://lol.com/",
+          "Verify response status is 200 for https://lol.com/",
+          "Verify response time is less than 500ms for https://lol.com/",
+          "Send HTTP GET request to https://lol.com/api/hello",
+          "Verify response status is 200 for https://lol.com/api/hello",
+          "Verify response time is less than 500ms for https://lol.com/api/hello",
+          "Sleep for 1 second"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 796,
+          "output_tokens": 17,
+          "seconds": 2.837,
+          "wall_seconds": 28.177
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 352,
+          "output_tokens": 17,
+          "seconds": 2.259,
+          "wall_seconds": 2.266
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "test_case_id": "tc_REMOTE_FILE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/REMOTE_FILE_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:54:51.374883+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "REMOTE_FILE_test__1",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "Verify that the REMOTE_FILE function returns the correct output object type (Image, Grayscale, or DataFrame) when provided with a valid remote file URL and its corresponding file type (Image, Grayscale, CSV, JSON, or XML)."
+      ],
+      "activities": [
+        "Call REMOTE_FILE.REMOTE_FILE with file_url and file_type",
+        "Assert that the output is an instance of output_type"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the REMOTE_FILE function returns the correct output object type (Image, Grayscale, or DataFrame) when provided with a valid remote file URL and its corresponding file type (Image, Grayscale, CSV, JSON, or XML).\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call REMOTE_FILE.REMOTE_FILE with file_url and file_type\",\n    \"Assert that the output is an instance of output_type\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 646,
+          "output_tokens": 14,
+          "thinking_tokens": 193,
+          "seconds": 3.348,
+          "attempts": 1,
+          "wall_seconds": 8.348
+        },
+        {
+          "input_tokens": 608,
+          "output_tokens": 63,
+          "thinking_tokens": 454,
+          "seconds": 6.667,
+          "attempts": 1,
+          "wall_seconds": 11.668
+        },
+        {
+          "input_tokens": 600,
+          "output_tokens": 48,
+          "thinking_tokens": 444,
+          "seconds": 6.268,
+          "attempts": 1,
+          "wall_seconds": 11.268
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__2",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "Verify that the REMOTE_FILE function raises a ValueError when provided with an invalid file_url."
+      ],
+      "activities": [
+        "Parameterize the test with a list of invalid file URLs: 'not_valid', '/not/a/valid/url', 'ftp://not_existing.url', and 'htp://misstyped.url'",
+        "Import the REMOTE_FILE module",
+        "Call the REMOTE_FILE.REMOTE_FILE function with the parameterized file_url and file_type set to 'Image'",
+        "Assert that the function call raises a ValueError"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the REMOTE_FILE function raises a ValueError when provided with an invalid file_url.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Parameterize the test with a list of invalid file URLs: 'not_valid', '/not/a/valid/url', 'ftp://not_existing.url', and 'htp://misstyped.url'\",\n    \"Import the REMOTE_FILE module\",\n    \"Call the REMOTE_FILE.REMOTE_FILE function with the parameterized file_url and file_type set to 'Image'\",\n    \"Assert that the function call raises a ValueError\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 517,
+          "output_tokens": 14,
+          "thinking_tokens": 424,
+          "seconds": 5.574,
+          "attempts": 1,
+          "wall_seconds": 10.574
+        },
+        {
+          "input_tokens": 479,
+          "output_tokens": 34,
+          "thinking_tokens": 266,
+          "seconds": 4.722,
+          "attempts": 1,
+          "wall_seconds": 9.722
+        },
+        {
+          "input_tokens": 471,
+          "output_tokens": 112,
+          "thinking_tokens": 1361,
+          "seconds": 16.105,
+          "attempts": 1,
+          "wall_seconds": 21.105
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__3",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "Verify that REMOTE_FILE raises a requests.exceptions.InvalidSchema exception with an appropriate error message when called with unsupported remote file URL schemes such as gcp:// or s3://"
+      ],
+      "activities": [
+        "Import the REMOTE_FILE module.",
+        "Construct the expected error message indicating no connection adapters were found for the provided file_url.",
+        "Call REMOTE_FILE.REMOTE_FILE with the provided file_url and file_type 'Image' and assert it raises a requests.exceptions.InvalidSchema exception matching the expected error message."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that REMOTE_FILE raises a requests.exceptions.InvalidSchema exception with an appropriate error message when called with unsupported remote file URL schemes such as gcp:// or s3://\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Import the REMOTE_FILE module.\",\n    \"Construct the expected error message indicating no connection adapters were found for the provided file_url.\",\n    \"Call REMOTE_FILE.REMOTE_FILE with the provided file_url and file_type 'Image' and assert it raises a requests.exceptions.InvalidSchema exception matching the expected error message.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 523,
+          "output_tokens": 14,
+          "thinking_tokens": 412,
+          "seconds": 5.674,
+          "attempts": 1,
+          "wall_seconds": 10.674
+        },
+        {
+          "input_tokens": 485,
+          "output_tokens": 51,
+          "thinking_tokens": 359,
+          "seconds": 5.69,
+          "attempts": 1,
+          "wall_seconds": 10.69
+        },
+        {
+          "input_tokens": 477,
+          "output_tokens": 86,
+          "thinking_tokens": 549,
+          "seconds": 8.002,
+          "attempts": 1,
+          "wall_seconds": 13.002
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

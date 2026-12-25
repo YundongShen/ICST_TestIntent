@@ -1,0 +1,95 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/demo.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify that the calculator, when in calc mode and the service is healthy, correctly adds the numbers 2 and 3 to produce 5."
+        ],
+        "activities": [
+          "Set up the calculator in calculation mode.",
+          "Ensure the service is in a healthy state.",
+          "Provide input numbers 2 and 3.",
+          "Perform the addition operation on the provided numbers.",
+          "Verify that the output result is 5."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 301,
+          "output_tokens": 17,
+          "seconds": 2.157,
+          "wall_seconds": 2.163
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.54,
+          "wall_seconds": 1.545
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify the correctness of the subtraction operation for positive integer inputs."
+        ],
+        "activities": [
+          "Set the calculator to calc mode.",
+          "Ensure the service is healthy.",
+          "Provide numbers 'a' and 'b'.",
+          "Perform subtraction on the provided numbers.",
+          "Verify the subtraction result equals 'expected'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 327,
+          "output_tokens": 15,
+          "seconds": 1.981,
+          "wall_seconds": 1.987
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 192,
+          "output_tokens": 11,
+          "seconds": 1.523,
+          "wall_seconds": 1.528
+        }
+      ]
+    }
+  ]
+}

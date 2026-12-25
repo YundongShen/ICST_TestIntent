@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_test__5",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__5.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:54:55.411145+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "objects": [
+        "CustomerManager",
+        "CustomerManager.add_customer"
+      ],
+      "goals": [
+        "Verify that `CustomerManager.add_customer` returns a dictionary containing the 'name', 'email', 'age', 'country', and 'id' keys."
+      ],
+      "activities": [
+        "Instantiate `CustomerManager`.",
+        "Call `CustomerManager.add_customer` with `name='John Doe'`, `email='john@example.com'`, `age=30`, `country='USA'`.",
+        "Assert that the returned customer information contains the 'name' key.",
+        "Assert that the returned customer information contains the 'email' key.",
+        "Assert that the returned customer information contains the 'age' key.",
+        "Assert that the returned customer information contains the 'country' key.",
+        "Assert that the returned customer information contains the 'id' key."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"CustomerManager\", \"CustomerManager.add_customer\"], \"goals\": [\"Verify that `CustomerManager.add_customer` returns a dictionary containing the 'name', 'email', 'age', 'country', and 'id' keys.\"], \"activities\": [\"Instantiate `CustomerManager`.\", \"Call `CustomerManager.add_customer` with `name='John Doe'`, `email='john@example.com'`, `age=30`, `country='USA'`.\", \"Assert that the returned customer information contains the 'name' key.\", \"Assert that the returned customer information contains the 'email' key.\", \"Assert that the returned customer information contains the 'age' key.\", \"Assert that the returned customer information contains the 'country' key.\", \"Assert that the returned customer information contains the 'id' key.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 925,
+          "output_tokens": 172,
+          "thinking_tokens": 2271,
+          "seconds": 11.375,
+          "attempts": 1,
+          "wall_seconds": 16.375
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vgSpecEditor directive",
+          "input element with class vgspec"
+        ],
+        "goals": [
+          "Verify vgSpecEditor directive shows source code",
+          "Verify the value of the vgspec input field equals '{}'"
+        ],
+        "activities": [
+          "Mock the Spec service with a chart object containing an empty vgSpec",
+          "Create a new Angular scope",
+          "Create an angular element with tag vg-spec-editor",
+          "Compile the element with the scope",
+          "Execute the scope digest cycle",
+          "Find the element with class vgspec within the compiled element",
+          "Assert the value of the vgspec input element equals '{}'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 525,
+          "output_tokens": 17,
+          "seconds": 2.259,
+          "wall_seconds": 2.265
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 242,
+          "output_tokens": 15,
+          "seconds": 1.93,
+          "wall_seconds": 1.94
+        }
+      ]
+    }
+  ]
+}

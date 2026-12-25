@@ -1,0 +1,130 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the calculator display output is '5' after inputting 2, +, 3, and ="
+        ],
+        "activities": [
+          "Visit the URL http://127.0.0.1:8080",
+          "Click the element with data-key '2'",
+          "Click the element with data-key '+'",
+          "Click the element with data-key '3'",
+          "Click the element with data-key '='",
+          "Verify the text of the .display .output element is '5'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "intent": {
+        "objects": [
+          "[data-key=\"6\"]",
+          "[data-key=\"*\"]",
+          "[data-key=\"7\"]",
+          "[data-key=\"=\"]",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that the display output shows '42' after performing the multiplication operation 6 × 7"
+        ],
+        "activities": [
+          "Visit 'http://127.0.0.1:8080'",
+          "Click '[data-key=\"6\"]'",
+          "Click '[data-key=\"*\"]'",
+          "Click '[data-key=\"7\"]'",
+          "Click '[data-key=\"=\"]'",
+          "Verify '.display .output' text is '42'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 399,
+          "output_tokens": 17,
+          "seconds": 2.616,
+          "wall_seconds": 28.803
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 253,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.55
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "intent": {
+        "objects": [
+          "[data-key=\"9\"]",
+          "[data-key=\"clear\"]",
+          ".display .input",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that the input display field is cleared to an empty string after clicking the '9' key and the 'clear' key.",
+          "Verify that the output display field is cleared to an empty string after clicking the '9' key and the 'clear' key."
+        ],
+        "activities": [
+          "Visit the URL http://127.0.0.1:8080",
+          "Click the element with data-key attribute '9'",
+          "Click the element with data-key attribute 'clear'",
+          "Verify the element .display .input has text equal to an empty string",
+          "Verify the element .display .output has text equal to an empty string"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 410,
+          "output_tokens": 17,
+          "seconds": 2.15,
+          "wall_seconds": 2.162
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 282,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.53
+        }
+      ]
+    }
+  ]
+}

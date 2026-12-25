@@ -1,0 +1,117 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/opts.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "opts.spec_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "getSizes",
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getSizes returns proper defaults when called without arguments",
+          "Verify that getVariances returns proper defaults when called without arguments"
+        ],
+        "activities": [
+          "Invoke getSizes without arguments",
+          "Assert getSizes output matches snapshot",
+          "Invoke getVariances without arguments",
+          "Assert getVariances output matches snapshot"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "size retrieval function",
+          "variance retrieval function"
+        ],
+        "goals": [
+          "Verify default behavior when called without arguments",
+          "Verify default behavior when called without arguments"
+        ],
+        "activities": [
+          "Invoke function without arguments",
+          "Assert output matches expected snapshot",
+          "Invoke function without arguments",
+          "Assert output matches expected snapshot"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"objects\": [\"size retrieval function\", \"variance retrieval function\"], \"goals\": [\"Verify default behavior when called without arguments\", \"Verify default behavior when called without arguments\"], \"activities\": [\"Invoke function without arguments\", \"Assert output matches expected snapshot\", \"Invoke function without arguments\", \"Assert output matches expected snapshot\"]}",
+          "input_tokens": 264,
+          "output_tokens": 65,
+          "seconds": 6.818,
+          "wall_seconds": 6.824
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 346,
+          "output_tokens": 18,
+          "seconds": 2.225,
+          "wall_seconds": 2.232
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_5",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getVariances parses a single variance option string into an array containing the numeric value."
+        ],
+        "activities": [
+          "Call getVariances with input '0.61'",
+          "Assert the result equals [0.61]"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "the variance parsing function"
+        ],
+        "goals": [
+          "verify the function correctly processes a single variance input"
+        ],
+        "activities": [
+          "execute the function with a sample input",
+          "confirm the output matches the expected result"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific input value: Original specifies '0.61', rewritten uses generic 'sample input'.; Missing specific expected output: Original asserts '[0.61]', rewritten uses generic 'expected result'.; Verification meaning lost: Without specific values, the test no longer verifies the exact parsing behavior for the numeric value 0.61.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"the variance parsing function\"],\n  \"goals\": [\"verify the function correctly processes a single variance input\"],\n  \"activities\": [\"execute the function with a sample input\", \"confirm the output matches the expected result\"]\n}",
+          "input_tokens": 247,
+          "output_tokens": 54,
+          "seconds": 5.725,
+          "wall_seconds": 5.731
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific input value: Original specifies '0.61', rewritten uses generic 'sample input'.\",\n    \"Missing specific expected output: Original asserts '[0.61]', rewritten uses generic 'expected result'.\",\n    \"Verification meaning lost: Without specific values, the test no longer verifies the exact parsing behavior for the numeric value 0.61.\"\n  ]\n}",
+          "input_tokens": 309,
+          "output_tokens": 99,
+          "seconds": 10.144,
+          "wall_seconds": 10.15
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/k6/script.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "intent": {
+        "objects": [
+          "http://${target}/",
+          "https://${target}/books?page=1"
+        ],
+        "goals": [
+          "Verify that an HTTP request to the target's root path returns a 301 or 308 status code.",
+          "Verify that the redirection location for an HTTP request to the target's root path starts with `https://${target}`.",
+          "Verify that an HTTPS GET request to `/books?page=1` on the target returns a 200 status code.",
+          "Verify that the `Link` header in the response from an HTTPS GET request to `/books?page=1` on the target contains `https://${target}/docs.jsonld`.",
+          "Verify that the 95th percentile of HTTP request durations is less than 5000ms.",
+          "Verify that the rate of failed HTTP requests is less than 1%.",
+          "Verify that the success rate of all checks is greater than 95%."
+        ],
+        "activities": [
+          "Log the target being tested.",
+          "Perform an HTTP GET request to `http://${target}/`.",
+          "Check if the HTTP GET request response status is 301 or 308.",
+          "Check if the HTTP GET request response's \"Location\" header starts with `https://${target}`.",
+          "Perform an HTTP GET request to `https://${target}/books?page=1`.",
+          "Check if the HTTP GET request response status is 200.",
+          "Check if the HTTP GET request response's \"Link\" header matches `https://${target}/docs.jsonld`.",
+          "Pause execution for 1 second."
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Goal 'Verify that the 95th percentile of HTTP request durations is less than 5000ms' has no corresponding activity to measure or calculate request durations.",
+          "inconsistent: Goal 'Verify that the rate of failed HTTP requests is less than 1%' has no corresponding activity to track failure rates.",
+          "inconsistent: Goal 'Verify that the success rate of all checks is greater than 95%' has no corresponding activity to calculate the overall success rate.",
+          "inconsistent: Activity 'Check if the HTTP GET request response's \"Link\" header matches https://${target}/docs.jsonld' uses 'matches' while the goal specifies 'contains', creating a potential logic mismatch."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 880,
+          "output_tokens": 15,
+          "seconds": 2.137,
+          "wall_seconds": 2.145
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal 'Verify that the 95th percentile of HTTP request durations is less than 5000ms' has no corresponding activity to measure or calculate request durations.\",\n\"Goal 'Verify that the rate of failed HTTP requests is less than 1%' has no corresponding activity to track failure rates.\",\n\"Goal 'Verify that the success rate of all checks is greater than 95%' has no corresponding activity to calculate the overall success rate.\",\n\"Activity 'Check if the HTTP GET request response's \\\"Link\\\" header matches https://${target}/docs.jsonld' uses 'matches' while the goal specifies 'contains', creating a potential logic mismatch.\"\n]\n}",
+          "input_tokens": 441,
+          "output_tokens": 153,
+          "seconds": 15.834,
+          "wall_seconds": 15.843
+        }
+      ]
+    }
+  ]
+}

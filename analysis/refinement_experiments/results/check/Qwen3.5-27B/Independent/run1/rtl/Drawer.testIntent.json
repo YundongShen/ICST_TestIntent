@@ -1,0 +1,42 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the Drawer component is hidden initially.",
+          "Verify the Drawer component becomes visible when the toggle button is clicked.",
+          "Verify the Drawer component becomes hidden when the toggle button is clicked again."
+        ],
+        "activities": [
+          "Setup user event instance",
+          "Render the DrawerTest component",
+          "Locate the toggle button element",
+          "Locate the drawer dialog element",
+          "Assert the drawer element has class '-translate-x-full'",
+          "Click the toggle button",
+          "Assert the drawer element has class 'transform-none'",
+          "Click the toggle button",
+          "Assert the drawer element has class '-translate-x-full'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

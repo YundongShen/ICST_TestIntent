@@ -1,0 +1,84 @@
+{
+  "test_case_id": "tc_StubHandlerTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:11:17.939797+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "objects": [
+        "{{ operation }}Handler",
+        "{{ pojo_name }}",
+        "ResourceHandlerRequest",
+        "ProgressEvent",
+        "OperationStatus"
+      ],
+      "goals": [
+        "Verifies that the `{{ operation }}Handler.handleRequest` method returns a non-null `ProgressEvent` for a simple, valid `ResourceHandlerRequest`.",
+        "Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has an `OperationStatus` of `SUCCESS`.",
+        "Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has a null `callbackContext` and zero `callbackDelaySeconds`.",
+        "Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request contains the `desiredResourceState` from the input request as its `resourceModel`.",
+        "Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has null values for `resourceModels`, `message`, and `errorCode`."
+      ],
+      "activities": [
+        "mock the AmazonWebServicesClientProxy object.",
+        "mock the Logger object.",
+        "instantiate a new {{ operation }}Handler.",
+        "build a new {{ pojo_name }} model.",
+        "build a new ResourceHandlerRequest using the {{ pojo_name }} model as desiredResourceState.",
+        "invoke the {{ operation }}Handler's handleRequest method with the mocked proxy, the created request, a null callbackContext, and the mocked logger.",
+        "assert that the returned ProgressEvent is not null.",
+        "assert that the status of the ProgressEvent is OperationStatus.SUCCESS.",
+        "assert that the callbackContext of the ProgressEvent is null.",
+        "assert that the callbackDelaySeconds of the ProgressEvent is 0.",
+        "assert that the resourceModel of the ProgressEvent matches the desiredResourceState from the request.",
+        "assert that the resourceModels of the ProgressEvent is null.",
+        "assert that the message of the ProgressEvent is null.",
+        "assert that the errorCode of the ProgressEvent is null."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"{{ operation }}Handler\", \"{{ pojo_name }}\", \"ResourceHandlerRequest\", \"ProgressEvent\", \"OperationStatus\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that the `{{ operation }}Handler.handleRequest` method returns a non-null `ProgressEvent` for a simple, valid `ResourceHandlerRequest`.\", \"Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has an `OperationStatus` of `SUCCESS`.\", \"Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has a null `callbackContext` and zero `callbackDelaySeconds`.\", \"Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request contains the `desiredResourceState` from the input request as its `resourceModel`.\", \"Verifies that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` for a simple, valid request has null values for `resourceModels`, `message`, and `errorCode`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"mock the AmazonWebServicesClientProxy object.\", \"mock the Logger object.\", \"instantiate a new {{ operation }}Handler.\", \"build a new {{ pojo_name }} model.\", \"build a new ResourceHandlerRequest using the {{ pojo_name }} model as desiredResourceState.\", \"invoke the {{ operation }}Handler's handleRequest method with the mocked proxy, the created request, a null callbackContext, and the mocked logger.\", \"assert that the returned ProgressEvent is not null.\", \"assert that the status of the ProgressEvent is OperationStatus.SUCCESS.\", \"assert that the callbackContext of the ProgressEvent is null.\", \"assert that the callbackDelaySeconds of the ProgressEvent is 0.\", \"assert that the resourceModel of the ProgressEvent matches the desiredResourceState from the request.\", \"assert that the resourceModels of the ProgressEvent is null.\", \"assert that the message of the ProgressEvent is null.\", \"assert that the errorCode of the ProgressEvent is null.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 763,
+          "output_tokens": 29,
+          "thinking_tokens": 1347,
+          "seconds": 8.155,
+          "attempts": 1,
+          "wall_seconds": 13.155
+        },
+        {
+          "input_tokens": 759,
+          "output_tokens": 203,
+          "thinking_tokens": 1265,
+          "seconds": 7.029,
+          "attempts": 1,
+          "wall_seconds": 12.029
+        },
+        {
+          "input_tokens": 958,
+          "output_tokens": 203,
+          "thinking_tokens": 974,
+          "seconds": 5.776,
+          "attempts": 1,
+          "wall_seconds": 10.776
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

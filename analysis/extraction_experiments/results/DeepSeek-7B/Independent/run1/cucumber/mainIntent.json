@@ -1,0 +1,217 @@
+{
+  "test_case_id": "tc_main",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/main.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:55.046570+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "objects": [
+        "the wood processing machine",
+        "the indicator light"
+      ],
+      "goals": [
+        "Start wood processing machine",
+        "The machine should turn on",
+        "The indicator light should be green"
+      ],
+      "activities": [
+        "Given the wood processing machine is turned off",
+        "When the user presses the power button",
+        "Then the machine should turn on",
+        "And the indicator light should be green"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"the wood processing machine\", \"the indicator light\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Start wood processing machine\",\n\"The machine should turn on\",\n\"The indicator light should be green\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Given the wood processing machine is turned off\",\n\"When the user presses the power button\",\n\"Then the machine should turn on\",\n\"And the indicator light should be green\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 355,
+          "output_tokens": 19,
+          "seconds": 0.486,
+          "wall_seconds": 0.49
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 31,
+          "seconds": 0.786,
+          "wall_seconds": 0.789
+        },
+        {
+          "input_tokens": 308,
+          "output_tokens": 51,
+          "seconds": 1.287,
+          "wall_seconds": 1.29
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "objects": [
+        "machine",
+        "display",
+        "blade"
+      ],
+      "goals": [
+        "set cutting thickness",
+        "verify display of 2 inches",
+        "adjust blade to 2 inches"
+      ],
+      "activities": [
+        "Given the wood processing machine is on",
+        "And the machine display shows the default thickness",
+        "When the user sets the cutting thickness to 2 inches",
+        "Then the machine should display \"2 inches\"",
+        "And the blade should adjust to 2 inches"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"machine\", \"display\", \"blade\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"set cutting thickness\", \"verify display of 2 inches\", \"adjust blade to 2 inches\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Given the wood processing machine is on\",\n\"And the machine display shows the default thickness\",\n\"When the user sets the cutting thickness to 2 inches\",\n\"Then the machine should display \\\"2 inches\\\"\",\n\"And the blade should adjust to 2 inches\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 377,
+          "output_tokens": 17,
+          "seconds": 0.437,
+          "wall_seconds": 0.44
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 29,
+          "seconds": 0.737,
+          "wall_seconds": 0.74
+        },
+        {
+          "input_tokens": 330,
+          "output_tokens": 70,
+          "seconds": 1.766,
+          "wall_seconds": 1.769
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "objects": [
+        "machine",
+        "wood_feeder",
+        "wood_piece"
+      ],
+      "goals": [
+        "verify the machine can detect wood",
+        "verify the machine can display a message on the screen"
+      ],
+      "activities": [
+        "Given the machine is on and ready",
+        "And the user has selected the processing mode",
+        "When the user loads a wood piece onto the machine feeder",
+        "Then the machine should detect the wood",
+        "And display \"Wood detected\" on the screen"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"machine\",\n\"wood_feeder\",\n\"wood_piece\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the machine can detect wood\", \"verify the machine can display a message on the screen\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given the machine is on and ready\", \"And the user has selected the processing mode\", \"When the user loads a wood piece onto the machine feeder\", \"Then the machine should detect the wood\", \"And display \\\"Wood detected\\\" on the screen\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 373,
+          "output_tokens": 28,
+          "seconds": 0.714,
+          "wall_seconds": 0.717
+        },
+        {
+          "input_tokens": 335,
+          "output_tokens": 28,
+          "seconds": 0.715,
+          "wall_seconds": 0.718
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 60,
+          "seconds": 1.516,
+          "wall_seconds": 1.52
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "objects": [
+        "the machine",
+        "the wood thickness setting",
+        "the start processing button",
+        "the wood being processed"
+      ],
+      "goals": [
+        "Process wood plank",
+        "Ensure machine starts processing",
+        "Ensure wood is processed to the specified thickness"
+      ],
+      "activities": [
+        "Identify the wood plank",
+        "Load the wood onto the machine",
+        "Set the desired thickness",
+        "Press the 'Start Processing' button",
+        "The machine should process the wood",
+        "The wood should come out at the specified thickness"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"the machine\", \"the wood thickness setting\", \"the start processing button\", \"the wood being processed\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Process wood plank\", \"Ensure machine starts processing\", \"Ensure wood is processed to the specified thickness\"]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"Identify the wood plank\", \"Load the wood onto the machine\", \"Set the desired thickness\", \"Press the 'Start Processing' button\", \"The machine should process the wood\", \"The wood should come out at the specified thickness\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 370,
+          "output_tokens": 30,
+          "seconds": 0.763,
+          "wall_seconds": 0.767
+        },
+        {
+          "input_tokens": 332,
+          "output_tokens": 29,
+          "seconds": 0.737,
+          "wall_seconds": 0.74
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 53,
+          "seconds": 1.338,
+          "wall_seconds": 1.341
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,98 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/supertest/send_message.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "intent": {
+        "objects": [
+          "app",
+          "POST /send-message endpoint"
+        ],
+        "goals": [
+          "Verify the response status code is 400",
+          "Verify the response Content-Type header contains json"
+        ],
+        "activities": [
+          "Send POST request to /send-message endpoint",
+          "Set request body to {name: 'john'}",
+          "Set Accept header to application/json",
+          "Assert response Content-Type matches /json/",
+          "Assert response status code is 400"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 332,
+          "output_tokens": 17,
+          "seconds": 2.16,
+          "wall_seconds": 2.166
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 209,
+          "output_tokens": 11,
+          "seconds": 1.527,
+          "wall_seconds": 1.532
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "intent": {
+        "objects": [
+          "App server",
+          "POST /send-message endpoint"
+        ],
+        "goals": [
+          "Verify response Content-Type is JSON",
+          "Verify HTTP status code is 200"
+        ],
+        "activities": [
+          "Configure request target to app",
+          "Set HTTP method to POST on /send-message",
+          "Send request body with sender, registrationIds, and data",
+          "Set Accept header to application/json",
+          "Assert response Content-Type matches json",
+          "Assert response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 440,
+          "output_tokens": 11,
+          "seconds": 1.587,
+          "wall_seconds": 1.597
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 215,
+          "output_tokens": 11,
+          "seconds": 1.536,
+          "wall_seconds": 1.541
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__1",
+      "intent": {
+        "objects": [
+          "client.get"
+        ],
+        "goals": [
+          "Verify that performing a GET request to '/foo' records a request to the 'localhost:8080' service in the underlying call client and returns the mocked response content."
+        ],
+        "activities": [
+          "Assert that the length of client.call_client.requests is 0",
+          "Execute a GET request to '/foo' using the client and store the response",
+          "Assert that the length of client.call_client.requests is not 0",
+          "Extract the last request from client.call_client.requests",
+          "Assert that the 'service' of the extracted request is 'localhost:8080'",
+          "Assert that the response content is b'mock'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 363,
+          "output_tokens": 17,
+          "seconds": 2.14,
+          "wall_seconds": 2.146
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 258,
+          "output_tokens": 15,
+          "seconds": 1.919,
+          "wall_seconds": 1.924
+        }
+      ]
+    },
+    {
+      "test_case": "test__2",
+      "intent": {
+        "objects": [
+          "client.get"
+        ],
+        "goals": [
+          "Verify that making a GET request to a specific path results in a single request being recorded by the underlying call client with the requested path and the expected service destination."
+        ],
+        "activities": [
+          "Record the initial number of requests in the client's call_client",
+          "Send a GET request to '/adminer/foo' using the client",
+          "Assert that the number of requests in the call_client increased by exactly 1",
+          "Retrieve the most recent request recorded in the call_client",
+          "Assert that the path of the most recent request is '/adminer/foo'",
+          "Assert that the service of the most recent request is 'localhost:8080'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 368,
+          "output_tokens": 17,
+          "seconds": 2.135,
+          "wall_seconds": 2.14
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 259,
+          "output_tokens": 11,
+          "seconds": 1.525,
+          "wall_seconds": 1.53
+        }
+      ]
+    },
+    {
+      "test_case": "test__3",
+      "intent": {
+        "objects": [
+          "client.get",
+          "client.call_client.requests",
+          "response.headers"
+        ],
+        "goals": [
+          "Verify that custom headers provided to a client request are correctly included in the outgoing request and present in the response headers."
+        ],
+        "activities": [
+          "Send a GET request to '/foo' using the client with the header 'here' set to 'There'",
+          "Retrieve the last request from the client's call_client",
+          "Assert that 'headers' is present in the retrieved request",
+          "Assert that the 'here' header in the retrieved request has the value 'There'",
+          "Assert that 'here' is present in the response headers",
+          "Assert that the 'here' header in the response has the value 'There'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 376,
+          "output_tokens": 17,
+          "seconds": 2.134,
+          "wall_seconds": 2.14
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 263,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.529
+        }
+      ]
+    }
+  ]
+}

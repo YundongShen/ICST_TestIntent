@@ -1,0 +1,240 @@
+{
+  "test_case_id": "tc_csp.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/csp.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:39:13.914000+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "objects": [
+        "/",
+        "content-security-policy"
+      ],
+      "goals": [
+        "Verify that the server returns a 'content-security-policy' header containing specific strict directives (default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none') when navigating to the root URL."
+      ],
+      "activities": [
+        "Navigate to the root URL ('/')",
+        "Assert that the response is not null",
+        "Retrieve the headers from the response",
+        "Retrieve the 'content-security-policy' header",
+        "Assert that the 'content-security-policy' header is defined",
+        "Assert that the 'content-security-policy' header contains \"default-src 'none'\"",
+        "Assert that the 'content-security-policy' header contains \"script-src 'self'\"",
+        "Assert that the 'content-security-policy' header contains \"style-src 'self'\"",
+        "Assert that the 'content-security-policy' header contains \"img-src 'self' data:\"",
+        "Assert that the 'content-security-policy' header contains \"frame-src blob:\"",
+        "Assert that the 'content-security-policy' header contains \"object-src blob:\"",
+        "Assert that the 'content-security-policy' header contains \"form-action 'none'\""
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"/\",\n    \"content-security-policy\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the server returns a 'content-security-policy' header containing specific strict directives (default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none') when navigating to the root URL.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL ('/')\",\n    \"Assert that the response is not null\",\n    \"Retrieve the headers from the response\",\n    \"Retrieve the 'content-security-policy' header\",\n    \"Assert that the 'content-security-policy' header is defined\",\n    \"Assert that the 'content-security-policy' header contains \\\"default-src 'none'\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"script-src 'self'\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"style-src 'self'\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"img-src 'self' data:\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"frame-src blob:\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"object-src blob:\\\"\",\n    \"Assert that the 'content-security-policy' header contains \\\"form-action 'none'\\\"\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 25,
+          "thinking_tokens": 796,
+          "seconds": 9.837,
+          "attempts": 1,
+          "wall_seconds": 14.837
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 83,
+          "thinking_tokens": 462,
+          "seconds": 6.994,
+          "attempts": 1,
+          "wall_seconds": 11.994
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 237,
+          "thinking_tokens": 1569,
+          "seconds": 20.125,
+          "attempts": 1,
+          "wall_seconds": 25.125
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "objects": [
+        "page.goto",
+        "response.headers"
+      ],
+      "goals": [
+        "Verify that the server response for the root URL includes the expected security headers (x-content-type-options, x-frame-options, referrer-policy, and permissions-policy) with their appropriate secure values."
+      ],
+      "activities": [
+        "Navigate to the root URL ('/')",
+        "Verify that the response is not null",
+        "Retrieve the response headers",
+        "Verify that the 'x-content-type-options' header is 'nosniff'",
+        "Verify that the 'x-frame-options' header is 'DENY'",
+        "Verify that the 'referrer-policy' header is 'strict-origin-when-cross-origin'",
+        "Verify that the 'permissions-policy' header contains 'camera=()'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"page.goto\",\n    \"response.headers\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the server response for the root URL includes the expected security headers (x-content-type-options, x-frame-options, referrer-policy, and permissions-policy) with their appropriate secure values.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL ('/')\",\n    \"Verify that the response is not null\",\n    \"Retrieve the response headers\",\n    \"Verify that the 'x-content-type-options' header is 'nosniff'\",\n    \"Verify that the 'x-frame-options' header is 'DENY'\",\n    \"Verify that the 'referrer-policy' header is 'strict-origin-when-cross-origin'\",\n    \"Verify that the 'permissions-policy' header contains 'camera=()'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 435,
+          "output_tokens": 26,
+          "thinking_tokens": 429,
+          "seconds": 6.089,
+          "attempts": 1,
+          "wall_seconds": 11.089
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 59,
+          "thinking_tokens": 796,
+          "seconds": 10.185,
+          "attempts": 1,
+          "wall_seconds": 15.185
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 125,
+          "thinking_tokens": 905,
+          "seconds": 11.502,
+          "attempts": 1,
+          "wall_seconds": 16.502
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "objects": [
+        "/",
+        "[data-testid=\"items-container\"]"
+      ],
+      "goals": [
+        "Verify that navigating to the root page and loading the items container does not trigger any Content Security Policy (CSP) violations or page errors."
+      ],
+      "activities": [
+        "Initialize an empty violations array",
+        "Listen to console events and push messages containing 'Content-Security-Policy' or 'CSP' to the violations array",
+        "Listen to pageerror events and push error messages to the violations array",
+        "Navigate the page to the root URL ('/')",
+        "Wait for the selector '[data-testid=\"items-container\"]'",
+        "Wait for a timeout of 500 milliseconds",
+        "Assert that the violations array has a length of 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"[data-testid=\\\"items-container\\\"]\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that navigating to the root page and loading the items container does not trigger any Content Security Policy (CSP) violations or page errors.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize an empty violations array\",\n    \"Listen to console events and push messages containing 'Content-Security-Policy' or 'CSP' to the violations array\",\n    \"Listen to pageerror events and push error messages to the violations array\",\n    \"Navigate the page to the root URL ('/')\",\n    \"Wait for the selector '[data-testid=\\\"items-container\\\"]'\",\n    \"Wait for a timeout of 500 milliseconds\",\n    \"Assert that the violations array has a length of 0\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 474,
+          "output_tokens": 14,
+          "thinking_tokens": 717,
+          "seconds": 10.121,
+          "attempts": 1,
+          "wall_seconds": 15.121
+        },
+        {
+          "input_tokens": 436,
+          "output_tokens": 42,
+          "thinking_tokens": 698,
+          "seconds": 8.904,
+          "attempts": 1,
+          "wall_seconds": 13.905
+        },
+        {
+          "input_tokens": 428,
+          "output_tokens": 124,
+          "thinking_tokens": 1109,
+          "seconds": 14.095,
+          "attempts": 1,
+          "wall_seconds": 19.095
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "objects": [
+        "/"
+      ],
+      "goals": [
+        "Verify that the served HTML body content does not contain inline style attributes"
+      ],
+      "activities": [
+        "Send a GET request to the root path ('/').",
+        "Retrieve the text content of the response.",
+        "Extract the body content from the response text using a regular expression.",
+        "Search the extracted body content for inline style attributes (' style=\"').",
+        "Assert that the search result for inline styles is null."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the served HTML body content does not contain inline style attributes\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the root path ('/').\",\n    \"Retrieve the text content of the response.\",\n    \"Extract the body content from the response text using a regular expression.\",\n    \"Search the extracted body content for inline style attributes (' style=\\\"').\",\n    \"Assert that the search result for inline styles is null.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 438,
+          "output_tokens": 6,
+          "thinking_tokens": 665,
+          "seconds": 9.733,
+          "attempts": 1,
+          "wall_seconds": 14.733
+        },
+        {
+          "input_tokens": 400,
+          "output_tokens": 29,
+          "thinking_tokens": 340,
+          "seconds": 5.278,
+          "attempts": 1,
+          "wall_seconds": 10.278
+        },
+        {
+          "input_tokens": 392,
+          "output_tokens": 85,
+          "thinking_tokens": 933,
+          "seconds": 11.463,
+          "attempts": 1,
+          "wall_seconds": 16.463
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

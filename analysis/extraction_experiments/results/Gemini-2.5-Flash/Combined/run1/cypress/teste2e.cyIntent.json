@@ -1,0 +1,130 @@
+{
+  "test_case_id": "tc_teste2e.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/teste2e.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:17:53.466495+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "objects": [
+        "web page at http://localhost:3000",
+        "UI element identified by CSS selector '.ml-auto.items-center > .flex'",
+        "UI element identified by ID '#user'",
+        "UI element identified by ID '#password'",
+        "UI element identified by CSS selector '.z-0'"
+      ],
+      "goals": [
+        "Verify that the UI element identified by ID '#user' exists on the page.",
+        "Verify that the UI element identified by ID '#password' exists on the page.",
+        "Verify that the UI element identified by CSS selector '.z-0' is visible on the page."
+      ],
+      "activities": [
+        "Navigate to the web page at 'http://localhost:3000'.",
+        "Locate the UI element identified by CSS selector '.ml-auto.items-center > .flex' and click it.",
+        "Locate the UI element identified by ID '#user' and assert its existence.",
+        "Locate the UI element identified by ID '#password' and assert its existence.",
+        "Locate the UI element identified by CSS selector '.z-0' and assert its visibility."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"web page at http://localhost:3000\", \"UI element identified by CSS selector '.ml-auto.items-center > .flex'\", \"UI element identified by ID '#user'\", \"UI element identified by ID '#password'\", \"UI element identified by CSS selector '.z-0'\"], \"goals\": [\"Verify that the UI element identified by ID '#user' exists on the page.\", \"Verify that the UI element identified by ID '#password' exists on the page.\", \"Verify that the UI element identified by CSS selector '.z-0' is visible on the page.\"], \"activities\": [\"Navigate to the web page at 'http://localhost:3000'.\", \"Locate the UI element identified by CSS selector '.ml-auto.items-center > .flex' and click it.\", \"Locate the UI element identified by ID '#user' and assert its existence.\", \"Locate the UI element identified by ID '#password' and assert its existence.\", \"Locate the UI element identified by CSS selector '.z-0' and assert its visibility.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 697,
+          "output_tokens": 226,
+          "thinking_tokens": 1793,
+          "seconds": 9.217,
+          "attempts": 1,
+          "wall_seconds": 14.217
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_2",
+      "objects": [
+        "the web application at http://localhost:3000",
+        "the UI element identified by '.ml-auto.items-center > .flex'",
+        "the user input field identified by '#user'",
+        "the password input field identified by '#password'",
+        "the UI element identified by '.z-0'",
+        "the UI element identified by '[data-content=\"\"] > div'"
+      ],
+      "goals": [
+        "Verify that the application displays a visible feedback/error message when an attempt is made to log in with invalid credentials."
+      ],
+      "activities": [
+        "Navigate to the application's base URL 'http://localhost:3000'",
+        "Locate the UI element matching '.ml-auto.items-center > .flex' and click it",
+        "Locate the input field '#user' and type the value '9999999' into it",
+        "Locate the input field '#password' and type the value '9999' into it",
+        "Locate the UI element matching '.z-0' and click it",
+        "Locate the UI element matching '[data-content=\"\"] > div' and assert that it is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the web application at http://localhost:3000\", \"the UI element identified by '.ml-auto.items-center > .flex'\", \"the user input field identified by '#user'\", \"the password input field identified by '#password'\", \"the UI element identified by '.z-0'\", \"the UI element identified by '[data-content=\\\"\\\"] > div'\"], \"goals\": [\"Verify that the application displays a visible feedback/error message when an attempt is made to log in with invalid credentials.\"], \"activities\": [\"Navigate to the application's base URL 'http://localhost:3000'\", \"Locate the UI element matching '.ml-auto.items-center > .flex' and click it\", \"Locate the input field '#user' and type the value '9999999' into it\", \"Locate the input field '#password' and type the value '9999' into it\", \"Locate the UI element matching '.z-0' and click it\", \"Locate the UI element matching '[data-content=\\\"\\\"] > div' and assert that it is visible\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 728,
+          "output_tokens": 240,
+          "thinking_tokens": 1378,
+          "seconds": 7.907,
+          "attempts": 1,
+          "wall_seconds": 12.907
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_3",
+      "objects": [
+        "User login interface",
+        "Application navigation",
+        "Role management interface",
+        "Role creation form",
+        "Role entity"
+      ],
+      "goals": [
+        "Verify the successful end-to-end creation of a new role.",
+        "Verify that a user can log in, navigate to the role management section, and submit new role details."
+      ],
+      "activities": [
+        "Navigate to the application's base URL.",
+        "Click the login/profile initiation element.",
+        "Enter '99999999' into the username field.",
+        "Enter '99999999' into the password field.",
+        "Click the login submission button.",
+        "Click the management section navigation link.",
+        "Click the element to access role creation.",
+        "Click the button to open the new role form.",
+        "Enter 'Administrador' as the role name.",
+        "Enter 'Se encarga de dar permisos' as the role description.",
+        "Click the button to save the new role."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"User login interface\", \"Application navigation\", \"Role management interface\", \"Role creation form\", \"Role entity\"], \"goals\": [\"Verify the successful end-to-end creation of a new role.\", \"Verify that a user can log in, navigate to the role management section, and submit new role details.\"], \"activities\": [\"Navigate to the application's base URL.\", \"Click the login/profile initiation element.\", \"Enter '99999999' into the username field.\", \"Enter '99999999' into the password field.\", \"Click the login submission button.\", \"Click the management section navigation link.\", \"Click the element to access role creation.\", \"Click the button to open the new role form.\", \"Enter 'Administrador' as the role name.\", \"Enter 'Se encarga de dar permisos' as the role description.\", \"Click the button to save the new role.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 944,
+          "output_tokens": 194,
+          "thinking_tokens": 3278,
+          "seconds": 16.408,
+          "attempts": 1,
+          "wall_seconds": 21.408
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

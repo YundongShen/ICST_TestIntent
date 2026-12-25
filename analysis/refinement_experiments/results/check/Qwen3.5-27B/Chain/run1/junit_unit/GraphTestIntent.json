@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/GraphTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "intent": {
+        "objects": [
+          "src.Graph.NumberOfIslands"
+        ],
+        "goals": [
+          "Verify that NumberOfIslands.numIslands returns 3 for the specified grid input"
+        ],
+        "activities": [
+          "Initialize a 2D character array grid with specific values",
+          "Set the expected answer variable to 3",
+          "Instantiate a NumberOfIslands object",
+          "Invoke the numIslands method with the grid input",
+          "Assert equality between the expected answer and the method result"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 440,
+          "output_tokens": 11,
+          "seconds": 1.527,
+          "wall_seconds": 1.532
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.472,
+          "wall_seconds": 1.477
+        }
+      ]
+    }
+  ]
+}

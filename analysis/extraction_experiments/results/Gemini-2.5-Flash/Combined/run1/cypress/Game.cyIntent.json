@@ -1,0 +1,59 @@
+{
+  "test_case_id": "tc_Game.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Game.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:15:27.363607+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Game.cy",
+      "objects": [
+        "Game component",
+        ".game__cell",
+        ".game__cell:not(.game__cell--filled)",
+        ".status__number",
+        "You solved it (UI text)",
+        "/times/* (API endpoint)"
+      ],
+      "goals": [
+        "Verify the initial display of three unfilled cells in the Game component.",
+        "Verify the ability to interact with game cells by clicking them and inputting numbers.",
+        "Verify that the 'You solved it' message becomes visible upon correctly solving the game.",
+        "Verify that a GET request to '/times/*' is made after the game is solved."
+      ],
+      "activities": [
+        "Mount the Game component within SudokuProvider and WinProvider, initialized with starting and solved Sudoku arrays.",
+        "Assert that there are 3 elements matching the selector '.game__cell:not(.game__cell--filled)'.",
+        "Intercept GET requests to '/times/*' and alias them as 'load'.",
+        "Click the first '.game__cell' element.",
+        "Click the '.status__number' element containing '1'.",
+        "Click the second '.game__cell' element.",
+        "Click the '.status__number' element containing '4'.",
+        "Click the third '.game__cell' element.",
+        "Click the '.status__number' element containing '5'.",
+        "Assert that the element containing the text 'You solved it' is visible.",
+        "Wait for the intercepted request aliased as 'load' to complete."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Game component\", \".game__cell\", \".game__cell:not(.game__cell--filled)\", \".status__number\", \"You solved it (UI text)\", \"/times/* (API endpoint)\"], \"goals\": [\"Verify the initial display of three unfilled cells in the Game component.\", \"Verify the ability to interact with game cells by clicking them and inputting numbers.\", \"Verify that the 'You solved it' message becomes visible upon correctly solving the game.\", \"Verify that a GET request to '/times/*' is made after the game is solved.\"], \"activities\": [\"Mount the Game component within SudokuProvider and WinProvider, initialized with starting and solved Sudoku arrays.\", \"Assert that there are 3 elements matching the selector '.game__cell:not(.game__cell--filled)'.\", \"Intercept GET requests to '/times/*' and alias them as 'load'.\", \"Click the first '.game__cell' element.\", \"Click the '.status__number' element containing '1'.\", \"Click the second '.game__cell' element.\", \"Click the '.status__number' element containing '4'.\", \"Click the third '.game__cell' element.\", \"Click the '.status__number' element containing '5'.\", \"Assert that the element containing the text 'You solved it' is visible.\", \"Wait for the intercepted request aliased as 'load' to complete.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 973,
+          "output_tokens": 290,
+          "thinking_tokens": 1370,
+          "seconds": 8.104,
+          "attempts": 1,
+          "wall_seconds": 13.104
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

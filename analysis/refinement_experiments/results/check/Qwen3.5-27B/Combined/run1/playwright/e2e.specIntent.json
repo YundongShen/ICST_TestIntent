@@ -1,0 +1,125 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/playwright/e2e.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "e2e.spec_1",
+      "intent": {
+        "objects": [
+          "Home page at http://localhost:3000/",
+          "Page title element",
+          "Post title text 'Acheronta altoque'",
+          "'Read more' link",
+          "Post page at http://localhost:3000/posts/example-post-2",
+          "Author's avatar element",
+          "Post date text 'August 30, 2022'",
+          "Post subtitle text 'Sine aequum praeferret mihi'",
+          "Post content text 'Lorem markdownum figuris arcum, vestes, traharis reperire quia.'",
+          "Post content text 'Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.'",
+          "'Blog' navigation link",
+          "Blog page at http://localhost:3000/blog",
+          "'All posts' text element"
+        ],
+        "goals": [
+          "Verify home page title is 'simple-remix-blog'",
+          "Verify post title 'Acheronta altoque' is visible on home page",
+          "Verify navigation to post page via 'Read more' link updates URL to http://localhost:3000/posts/example-post-2",
+          "Verify post page displays author avatar, date, subtitle, and content paragraphs",
+          "Verify navigation to blog page via 'Blog' link updates URL to http://localhost:3000/blog and displays 'All posts'"
+        ],
+        "activities": [
+          "Navigate to http://localhost:3000/",
+          "Assert page title is 'simple-remix-blog'",
+          "Assert text 'Acheronta altoque' is visible",
+          "Click the first 'Read more' text element",
+          "Assert page URL is http://localhost:3000/posts/example-post-2",
+          "Assert 'Author's avatar' alt text is visible",
+          "Assert text 'August 30, 2022' is visible",
+          "Assert text 'Sine aequum praeferret mihi' is visible",
+          "Assert text 'Lorem markdownum figuris arcum, vestes, traharis reperire quia.' is visible",
+          "Assert text 'Magno adspexit Phorbas velles in qua terras, nec cuique plus tenet.' is visible",
+          "Click the 'Blog' link",
+          "Assert page URL is http://localhost:3000/blog",
+          "Assert text 'All posts' is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 942,
+          "output_tokens": 17,
+          "seconds": 2.391,
+          "wall_seconds": 2.398
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 606,
+          "output_tokens": 17,
+          "seconds": 2.284,
+          "wall_seconds": 2.296
+        }
+      ]
+    },
+    {
+      "test_case": "e2e.spec_2",
+      "intent": {
+        "objects": [
+          "page title",
+          "Blog link",
+          "page URL",
+          "All posts text",
+          "Read more text"
+        ],
+        "goals": [
+          "Verify page title is 'simple-remix-blog'",
+          "Verify page URL is 'http://localhost:3000/blog'",
+          "Verify 'All posts' text is visible",
+          "Verify 'Read more' text count is 4"
+        ],
+        "activities": [
+          "Navigate to http://localhost:3000/",
+          "Assert page title is 'simple-remix-blog'",
+          "Click link with name 'Blog'",
+          "Assert page URL is 'http://localhost:3000/blog'",
+          "Assert 'All posts' text is visible",
+          "Assert 'Read more' text count is 4"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 412,
+          "output_tokens": 17,
+          "seconds": 2.216,
+          "wall_seconds": 2.225
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 269,
+          "output_tokens": 17,
+          "seconds": 2.182,
+          "wall_seconds": 2.187
+        }
+      ]
+    }
+  ]
+}

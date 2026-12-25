@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/player.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "intent": {
+        "objects": [
+          "player.bet_request"
+        ],
+        "goals": [
+          "Verify that player.bet_request sends '0' as a response message when invoked with the provided state and a response mock."
+        ],
+        "activities": [
+          "Load the 'player' module.",
+          "Load the 'chai' assertion library.",
+          "Load game 'state' data from 'state.json'.",
+          "Declare a variable 'responseMessage' to capture output.",
+          "Create a mock response object 'responseMock'.",
+          "Configure 'responseMock.send' method to store the received message in 'responseMessage'.",
+          "Invoke the 'player.bet_request' function, providing the 'state' and 'responseMock'.",
+          "Assert that the captured 'responseMessage' is equal to the string \"0\"."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 426,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.17
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 273,
+          "output_tokens": 11,
+          "seconds": 1.534,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

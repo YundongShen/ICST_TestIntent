@@ -1,0 +1,181 @@
+{
+  "test_case_id": "tc_LOG_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/LOG_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:51:10.405367+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "LOG_test__1",
+      "objects": [
+        "LOG.LOG",
+        "flojoy.Vector"
+      ],
+      "goals": [
+        "The test verifies that the `LOG.LOG` function correctly computes the logarithm of a `flojoy.Vector` `a` with respect to a `flojoy.Vector` `b` as its base, when `log_base` is set to 'input', by asserting that the output `res.v` is approximately equal to `np.log(a.v) / np.log(b.v)`."
+      ],
+      "activities": [
+        "Import the LOG module.",
+        "Initialize a flojoy.Vector `x` with an array of integers from 10 to 19.",
+        "Initialize a flojoy.Vector `y` with an array of integers from 20 to 29.",
+        "Execute the LOG.LOG function, providing `x` as input `a`, a list containing `y` as input `b`, and setting `log_base` to 'input'.",
+        "Calculate the expected logarithm of `x` with base `y` by computing `np.log(x.v) / np.log(y.v)`.",
+        "Assert that the `v` attribute of the flojoy.Vector returned by LOG.LOG is approximately equal to the calculated expected result."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"flojoy.Vector\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the `LOG.LOG` function correctly computes the logarithm of a `flojoy.Vector` `a` with respect to a `flojoy.Vector` `b` as its base, when `log_base` is set to 'input', by asserting that the output `res.v` is approximately equal to `np.log(a.v) / np.log(b.v)`.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Import the LOG module.\",\n    \"Initialize a flojoy.Vector `x` with an array of integers from 10 to 19.\",\n    \"Initialize a flojoy.Vector `y` with an array of integers from 20 to 29.\",\n    \"Execute the LOG.LOG function, providing `x` as input `a`, a list containing `y` as input `b`, and setting `log_base` to 'input'.\",\n    \"Calculate the expected logarithm of `x` with base `y` by computing `np.log(x.v) / np.log(y.v)`.\",\n    \"Assert that the `v` attribute of the flojoy.Vector returned by LOG.LOG is approximately equal to the calculated expected result.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 14,
+          "thinking_tokens": 1105,
+          "seconds": 6.391,
+          "attempts": 1,
+          "wall_seconds": 11.391
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 93,
+          "thinking_tokens": 750,
+          "seconds": 4.947,
+          "attempts": 1,
+          "wall_seconds": 9.947
+        },
+        {
+          "input_tokens": 497,
+          "output_tokens": 186,
+          "thinking_tokens": 1486,
+          "seconds": 7.534,
+          "attempts": 1,
+          "wall_seconds": 12.534
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__2",
+      "objects": [
+        "LOG.LOG",
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that the `LOG.LOG` function correctly computes the base-2 logarithm for each element of an input `Vector` containing positive integers when the logarithm base is provided as a `Scalar` via the `b` input and `log_base` is set to 'input'."
+      ],
+      "activities": [
+        "Create a Vector object 'x' containing positive integers from 1 to 10.",
+        "Call the 'LOG.LOG' function with 'x' as input 'a', a Scalar with value 2 as input 'b', and 'log_base' set to 'input'.",
+        "Calculate the base-2 logarithm of the elements in 'x' using numpy's natural logarithm function and division by log(2).",
+        "Assert that the values returned by the 'LOG.LOG' function are approximately equal to the calculated base-2 logarithm values."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"Vector\", \"Scalar\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `LOG.LOG` function correctly computes the base-2 logarithm for each element of an input `Vector` containing positive integers when the logarithm base is provided as a `Scalar` via the `b` input and `log_base` is set to 'input'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a Vector object 'x' containing positive integers from 1 to 10.\", \"Call the 'LOG.LOG' function with 'x' as input 'a', a Scalar with value 2 as input 'b', and 'log_base' set to 'input'.\", \"Calculate the base-2 logarithm of the elements in 'x' using numpy's natural logarithm function and division by log(2).\", \"Assert that the values returned by the 'LOG.LOG' function are approximately equal to the calculated base-2 logarithm values.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 406,
+          "output_tokens": 14,
+          "thinking_tokens": 1089,
+          "seconds": 6.666,
+          "attempts": 1,
+          "wall_seconds": 11.666
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 62,
+          "thinking_tokens": 1128,
+          "seconds": 6.436,
+          "attempts": 1,
+          "wall_seconds": 11.436
+        },
+        {
+          "input_tokens": 446,
+          "output_tokens": 119,
+          "thinking_tokens": 778,
+          "seconds": 5.195,
+          "attempts": 1,
+          "wall_seconds": 10.195
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__3",
+      "objects": [
+        "LOG.LOG",
+        "OrderedPair",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the LOG.LOG function, when called with an OrderedPair 'a', a list containing a Vector 'b', and log_base='input', returns an OrderedPair whose 'x' component is equal to 'a.x'.",
+        "Verify that the LOG.LOG function, when called with an OrderedPair 'a', a list containing a Vector 'b', and log_base='input', returns an OrderedPair whose 'y' component is equal to the base-b.v logarithm of 'a.y'."
+      ],
+      "activities": [
+        "Define a NumPy array 'x' with values from 10 to 19.",
+        "Define a NumPy array 'y' with values from 20 to 29.",
+        "Define a NumPy array 'z' with values from 30 to 39.",
+        "Call the 'LOG.LOG' function with an 'OrderedPair' (x='x', y='y'), a list containing a 'Vector' (v='z'), and log_base='input', storing the 'OrderedPair' result.",
+        "Calculate the base-'z' logarithm of 'y' as the expected 'y' component.",
+        "Assert that the 'x' component of the 'LOG.LOG' function's result is approximately equal to the input 'x'.",
+        "Assert that the 'y' component of the 'LOG.LOG' function's result is approximately equal to the calculated base-'z' logarithm of 'y'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"OrderedPair\", \"Vector\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the LOG.LOG function, when called with an OrderedPair 'a', a list containing a Vector 'b', and log_base='input', returns an OrderedPair whose 'x' component is equal to 'a.x'.\", \"Verify that the LOG.LOG function, when called with an OrderedPair 'a', a list containing a Vector 'b', and log_base='input', returns an OrderedPair whose 'y' component is equal to the base-b.v logarithm of 'a.y'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define a NumPy array 'x' with values from 10 to 19.\", \"Define a NumPy array 'y' with values from 20 to 29.\", \"Define a NumPy array 'z' with values from 30 to 39.\", \"Call the 'LOG.LOG' function with an 'OrderedPair' (x='x', y='y'), a list containing a 'Vector' (v='z'), and log_base='input', storing the 'OrderedPair' result.\", \"Calculate the base-'z' logarithm of 'y' as the expected 'y' component.\", \"Assert that the 'x' component of the 'LOG.LOG' function's result is approximately equal to the input 'x'.\", \"Assert that the 'y' component of the 'LOG.LOG' function's result is approximately equal to the calculated base-'z' logarithm of 'y'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 464,
+          "output_tokens": 15,
+          "thinking_tokens": 1149,
+          "seconds": 7.058,
+          "attempts": 1,
+          "wall_seconds": 12.058
+        },
+        {
+          "input_tokens": 446,
+          "output_tokens": 113,
+          "thinking_tokens": 1124,
+          "seconds": 6.133,
+          "attempts": 1,
+          "wall_seconds": 11.133
+        },
+        {
+          "input_tokens": 556,
+          "output_tokens": 195,
+          "thinking_tokens": 992,
+          "seconds": 5.601,
+          "attempts": 1,
+          "wall_seconds": 10.602
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

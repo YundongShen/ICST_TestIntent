@@ -1,0 +1,154 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cli.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cli.spec_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that parseCozyURL returns the input URL unchanged when the input URL does not contain a trailing slash"
+        ],
+        "activities": [
+          "Set urlIn variable to 'https://toto.mycozy.cloud'",
+          "Invoke cli.parseCozyURL with urlIn",
+          "Assert the result equals 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "cli.spec_2",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL removes trailing slashes from the input URL"
+        ],
+        "activities": [
+          "Assign 'https://toto.mycozy.cloud/' to urlIn",
+          "Execute cli.parseCozyURL(urlIn)",
+          "Assert result is 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 278,
+          "output_tokens": 11,
+          "seconds": 1.548,
+          "wall_seconds": 1.554
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 190,
+          "output_tokens": 11,
+          "seconds": 1.511,
+          "wall_seconds": 1.516
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_3",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL removes the app suffix from the input URL"
+        ],
+        "activities": [
+          "Set urlIn to 'https://toto-drive.mycozy.cloud/'",
+          "Invoke cli.parseCozyURL with urlIn",
+          "Assert result is 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 282,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.554
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 193,
+          "output_tokens": 11,
+          "seconds": 1.531,
+          "wall_seconds": 1.536
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_4",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that cli.parseCozyURL throws an error with a message matching 'Cozy url must start with `http`' when the input URL does not start with 'http'"
+        ],
+        "activities": [
+          "Set cozyUrl to 'toto.mycozy.cloud'",
+          "Invoke cli.parseCozyURL with cozyUrl",
+          "Assert caught error message matches 'Cozy url must start with `http`'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 329,
+          "output_tokens": 11,
+          "seconds": 1.577,
+          "wall_seconds": 1.582
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.535
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "test_case_id": "tc_Amazon.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Amazon.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:28:43.002545+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "objects": [
+        "https://www.amazon.in/",
+        "#nav-link-accountList",
+        "[type=email",
+        ".a-button-input",
+        "#ap_password",
+        "#signInSubmit"
+      ],
+      "goals": [
+        "Verify that a user can log in to Amazon using an email address and password."
+      ],
+      "activities": [
+        "Visit https://www.amazon.in/",
+        "Hover over the account list navigation link",
+        "Click the account list navigation link",
+        "Type 'grewal.pukhraj@gmail.com' into the email input",
+        "Click the button input",
+        "Type 'Password@1' into the password input",
+        "Click the sign-in submit button"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://www.amazon.in/\",\n    \"#nav-link-accountList\",\n    \"[type=email\",\n    \".a-button-input\",\n    \"#ap_password\",\n    \"#signInSubmit\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a user can log in to Amazon using an email address and password.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Visit https://www.amazon.in/\",\n    \"Hover over the account list navigation link\",\n    \"Click the account list navigation link\",\n    \"Type 'grewal.pukhraj@gmail.com' into the email input\",\n    \"Click the button input\",\n    \"Type 'Password@1' into the password input\",\n    \"Click the sign-in submit button\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 411,
+          "output_tokens": 62,
+          "thinking_tokens": 912,
+          "seconds": 11.826,
+          "attempts": 1,
+          "wall_seconds": 16.826
+        },
+        {
+          "input_tokens": 373,
+          "output_tokens": 31,
+          "thinking_tokens": 559,
+          "seconds": 7.434,
+          "attempts": 1,
+          "wall_seconds": 12.434
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 100,
+          "thinking_tokens": 1040,
+          "seconds": 13.729,
+          "attempts": 1,
+          "wall_seconds": 18.729
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "objects": [
+        "https://www.amazon.in/",
+        "#twotabsearchtextbox",
+        "#nav-search-submit-button",
+        "//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']",
+        "#add-to-cart-button",
+        "//span[@class='a-button-inner']//input[@value='Proceed to checkout']"
+      ],
+      "goals": [
+        "Verify that a user can search for a product, select a search result, add the product to the cart, and proceed to checkout"
+      ],
+      "activities": [
+        "Navigate to 'https://www.amazon.in/'",
+        "Enter 'T-shirt' into the search text box",
+        "Click the search submit button",
+        "Remove the 'target' attribute from the search result link and click it",
+        "Click the 'Add to Cart' button",
+        "Click the 'Proceed to checkout' button"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://www.amazon.in/\", \"#twotabsearchtextbox\", \"#nav-search-submit-button\", \"//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']\", \"#add-to-cart-button\", \"//span[@class='a-button-inner']//input[@value='Proceed to checkout']\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a user can search for a product, select a search result, add the product to the cart, and proceed to checkout\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to 'https://www.amazon.in/'\",\n    \"Enter 'T-shirt' into the search text box\",\n    \"Click the search submit button\",\n    \"Remove the 'target' attribute from the search result link and click it\",\n    \"Click the 'Add to Cart' button\",\n    \"Click the 'Proceed to checkout' button\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 491,
+          "output_tokens": 135,
+          "thinking_tokens": 605,
+          "seconds": 9.143,
+          "attempts": 1,
+          "wall_seconds": 14.143
+        },
+        {
+          "input_tokens": 453,
+          "output_tokens": 42,
+          "thinking_tokens": 367,
+          "seconds": 6.149,
+          "attempts": 1,
+          "wall_seconds": 11.15
+        },
+        {
+          "input_tokens": 445,
+          "output_tokens": 93,
+          "thinking_tokens": 1017,
+          "seconds": 12.564,
+          "attempts": 1,
+          "wall_seconds": 17.564
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

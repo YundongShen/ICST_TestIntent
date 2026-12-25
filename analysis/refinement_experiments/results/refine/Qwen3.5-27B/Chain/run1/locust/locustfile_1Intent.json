@@ -1,0 +1,59 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "locustfile_1",
+      "initial_intent": {
+        "objects": [
+          "/",
+          "/api/translate"
+        ],
+        "goals": [
+          "Verify the root endpoint '/' handles HTTP GET requests under simulated user load.",
+          "Verify the '/api/translate' endpoint handles HTTP POST requests with JSON payloads containing text content, source language 'en', and target languages from a predefined list under simulated user load."
+        ],
+        "activities": [
+          "Send an HTTP GET request to the root endpoint '/'",
+          "Define a text string containing information about Jazz music",
+          "Set the source language to 'en'",
+          "Select a target language randomly from a predefined list",
+          "Construct a JSON payload with format, content, source_language, and target_language",
+          "Send an HTTP POST request to the '/api/translate' endpoint with the JSON payload"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "/",
+          "/api/translate"
+        ],
+        "goals": [
+          "Verify the root endpoint '/' handles HTTP GET requests under simulated user load.",
+          "Verify the '/api/translate' endpoint handles HTTP POST requests with JSON payloads containing text content, source language 'en', and target languages from a predefined list under simulated user load."
+        ],
+        "activities": [
+          "Send an HTTP GET request to the root endpoint '/'",
+          "Define a text string containing information about Jazz music",
+          "Set the source language to 'en'",
+          "Select a target language randomly from a predefined list",
+          "Construct a JSON payload with format, content, source_language, and target_language",
+          "Send an HTTP POST request to the '/api/translate' endpoint with the JSON payload"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

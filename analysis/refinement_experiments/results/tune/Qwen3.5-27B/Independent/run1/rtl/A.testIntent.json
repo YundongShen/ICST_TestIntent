@@ -1,0 +1,110 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/A.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "A"
+        ],
+        "goals": [
+          "Verify that component A renders an element identified by data-testid 'a.link' containing the HTML content 'Link'"
+        ],
+        "activities": [
+          "Render component A with data-testid 'a.link' and child text 'Link'",
+          "Assert element with data-testid 'a.link' contains HTML 'Link'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "A component"
+        ],
+        "goals": [
+          "Verify the component renders the expected element and content"
+        ],
+        "activities": [
+          "Render the component with the expected configuration",
+          "Assert the element contains the expected content"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific identifier 'data-testid a.link' was removed, making the verification target ambiguous.; Specific content 'Link' was replaced with 'expected content', losing the concrete verification claim.; The rewritten version relies on undefined 'expected' values rather than the explicit requirements in the original intent.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"A component\"],\n  \"goals\": [\"Verify the component renders the expected element and content\"],\n  \"activities\": [\"Render the component with the expected configuration\", \"Assert the element contains the expected content\"]\n}",
+          "input_tokens": 257,
+          "output_tokens": 52,
+          "seconds": 5.596,
+          "wall_seconds": 5.603
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Specific identifier 'data-testid a.link' was removed, making the verification target ambiguous.\",\n    \"Specific content 'Link' was replaced with 'expected content', losing the concrete verification claim.\",\n    \"The rewritten version relies on undefined 'expected' values rather than the explicit requirements in the original intent.\"\n  ]\n}",
+          "input_tokens": 317,
+          "output_tokens": 85,
+          "seconds": 8.845,
+          "wall_seconds": 8.851
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "A"
+        ],
+        "goals": [
+          "Verify that component A logs a console warning with the message 'missing href' when rendered without an href prop"
+        ],
+        "activities": [
+          "Define a mock function for console.warn that asserts the argument equals 'missing href'",
+          "Assign the mock function to console.warn",
+          "Render component A with the text 'click link'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Component A"
+        ],
+        "goals": [
+          "Verify that component A logs a warning when rendered without a required link attribute"
+        ],
+        "activities": [
+          "Set up a mock to capture console warnings",
+          "Render component A without the link attribute"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing verification of the specific warning message 'missing href' required by the original intent.; Missing the explicit assertion activity that validates the captured warning content matches the expected string.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Component A\"],\n  \"goals\": [\"Verify that component A logs a warning when rendered without a required link attribute\"],\n  \"activities\": [\"Set up a mock to capture console warnings\", \"Render component A without the link attribute\"]\n}",
+          "input_tokens": 261,
+          "output_tokens": 58,
+          "seconds": 6.17,
+          "wall_seconds": 6.175
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing verification of the specific warning message 'missing href' required by the original intent.\",\n\"Missing the explicit assertion activity that validates the captured warning content matches the expected string.\"\n]\n}",
+          "input_tokens": 327,
+          "output_tokens": 55,
+          "seconds": 5.899,
+          "wall_seconds": 5.906
+        }
+      ]
+    }
+  ]
+}

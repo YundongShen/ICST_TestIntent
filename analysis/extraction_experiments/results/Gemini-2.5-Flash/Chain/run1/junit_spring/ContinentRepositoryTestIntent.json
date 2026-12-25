@@ -1,0 +1,87 @@
+{
+  "test_case_id": "tc_ContinentRepositoryTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T20:59:12.935806+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "objects": [
+        "ContinentRepository",
+        "Continent"
+      ],
+      "goals": [
+        "Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a non-null list of `Continent` objects.",
+        "Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a list containing exactly 3 `Continent` objects.",
+        "Verify that the `Continent` object for 'Asia' returned by `ContinentRepository.findPopulationInContinentFiltered()` contains the correct continent name ('Asia'), total population (5,400,000,000), city population (93,000,000), city percentage ('66.67%'), rural population (900,000,000), and rural percentage ('33.33%').",
+        "Verify that the `Continent` object for 'Europe' returned by `ContinentRepository.findPopulationInContinentFiltered()` contains the correct continent name ('Europe'), total population (800,000,000), city population (500,000,000), city percentage ('62.50%'), rural population (300,000,000), and rural percentage ('37.50%')."
+      ],
+      "activities": [
+        "Load the Spring application context.",
+        "Activate the 'test' Spring profile.",
+        "Execute the SQL script '/test-data.sql' to populate the database.",
+        "Inject an instance of `ContinentRepository`.",
+        "Call the `findPopulationInContinentFiltered()` method on `continentRepository`.",
+        "Assert that the returned list of `Continent` objects is not null.",
+        "Assert that the size of the returned list of `Continent` objects is 3.",
+        "Retrieve the first `Continent` object from the list.",
+        "Assert that the continent name of the first `Continent` is 'Asia'.",
+        "Assert that the total population of the first `Continent` is 5,400,000,000.",
+        "Assert that the city population of the first `Continent` is 93,000,000.",
+        "Assert that the city percentage of the first `Continent` is '66.67%'.",
+        "Assert that the rural population of the first `Continent` is 900,000,000.",
+        "Assert that the rural percentage of the first `Continent` is '33.33%'.",
+        "Retrieve the second `Continent` object from the list.",
+        "Assert that the continent name of the second `Continent` is 'Europe'.",
+        "Assert that the total population of the second `Continent` is 800,000,000.",
+        "Assert that the city population of the second `Continent` is 500,000,000.",
+        "Assert that the city percentage of the second `Continent` is '62.50%'.",
+        "Assert that the rural population of the second `Continent` is 300,000,000.",
+        "Assert that the rural percentage of the second `Continent` is '37.50%'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ContinentRepository\", \"Continent\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a non-null list of `Continent` objects.\", \"Verify that `ContinentRepository.findPopulationInContinentFiltered()` returns a list containing exactly 3 `Continent` objects.\", \"Verify that the `Continent` object for 'Asia' returned by `ContinentRepository.findPopulationInContinentFiltered()` contains the correct continent name ('Asia'), total population (5,400,000,000), city population (93,000,000), city percentage ('66.67%'), rural population (900,000,000), and rural percentage ('33.33%').\", \"Verify that the `Continent` object for 'Europe' returned by `ContinentRepository.findPopulationInContinentFiltered()` contains the correct continent name ('Europe'), total population (800,000,000), city population (500,000,000), city percentage ('62.50%'), rural population (300,000,000), and rural percentage ('37.50%').\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the Spring application context.\", \"Activate the 'test' Spring profile.\", \"Execute the SQL script '/test-data.sql' to populate the database.\", \"Inject an instance of `ContinentRepository`.\", \"Call the `findPopulationInContinentFiltered()` method on `continentRepository`.\", \"Assert that the returned list of `Continent` objects is not null.\", \"Assert that the size of the returned list of `Continent` objects is 3.\", \"Retrieve the first `Continent` object from the list.\", \"Assert that the continent name of the first `Continent` is 'Asia'.\", \"Assert that the total population of the first `Continent` is 5,400,000,000.\", \"Assert that the city population of the first `Continent` is 93,000,000.\", \"Assert that the city percentage of the first `Continent` is '66.67%'.\", \"Assert that the rural population of the first `Continent` is 900,000,000.\", \"Assert that the rural percentage of the first `Continent` is '33.33%'.\", \"Retrieve the second `Continent` object from the list.\", \"Assert that the continent name of the second `Continent` is 'Europe'.\", \"Assert that the total population of the second `Continent` is 800,000,000.\", \"Assert that the city population of the second `Continent` is 500,000,000.\", \"Assert that the city percentage of the second `Continent` is '62.50%'.\", \"Assert that the rural population of the second `Continent` is 300,000,000.\", \"Assert that the rural percentage of the second `Continent` is '37.50%'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 922,
+          "output_tokens": 10,
+          "thinking_tokens": 940,
+          "seconds": 6.182,
+          "attempts": 1,
+          "wall_seconds": 11.182
+        },
+        {
+          "input_tokens": 899,
+          "output_tokens": 252,
+          "thinking_tokens": 1938,
+          "seconds": 9.631,
+          "attempts": 1,
+          "wall_seconds": 14.631
+        },
+        {
+          "input_tokens": 1148,
+          "output_tokens": 399,
+          "thinking_tokens": 1051,
+          "seconds": 6.596,
+          "attempts": 1,
+          "wall_seconds": 11.596
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

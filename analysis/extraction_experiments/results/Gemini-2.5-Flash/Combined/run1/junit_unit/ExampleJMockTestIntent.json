@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_ExampleJMockTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:33:39.666600+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "objects": [
+        "UserManagerImpl",
+        "UserDao",
+        "User"
+      ],
+      "goals": [
+        "Verify that UserManagerImpl.getUser(500) calls dao.load(500).",
+        "Verify that UserManagerImpl.getUser(500) returns the User object provided by dao.load(500)."
+      ],
+      "activities": [
+        "Instantiate UserManagerImpl with a mock dao and a stub log.",
+        "Instantiate an empty User object.",
+        "Configure the mockery to expect dao.load(with(equal(500))) to be called once and return emptyUser.",
+        "Call manager.getUser(500).",
+        "Assert that the object returned by manager.getUser(500) is the same as emptyUser."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"UserManagerImpl\", \"UserDao\", \"User\"], \"goals\": [\"Verify that UserManagerImpl.getUser(500) calls dao.load(500).\", \"Verify that UserManagerImpl.getUser(500) returns the User object provided by dao.load(500).\"], \"activities\": [\"Instantiate UserManagerImpl with a mock dao and a stub log.\", \"Instantiate an empty User object.\", \"Configure the mockery to expect dao.load(with(equal(500))) to be called once and return emptyUser.\", \"Call manager.getUser(500).\", \"Assert that the object returned by manager.getUser(500) is the same as emptyUser.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 951,
+          "output_tokens": 152,
+          "thinking_tokens": 1342,
+          "seconds": 7.526,
+          "attempts": 1,
+          "wall_seconds": 12.526
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

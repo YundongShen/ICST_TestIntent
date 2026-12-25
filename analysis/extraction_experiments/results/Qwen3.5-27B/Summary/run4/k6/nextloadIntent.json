@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-25T00:33:33.994561+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "summary": "This k6 load test script is configured to execute a three-stage load profile. It begins by ramping up to 10 virtual users over 30 seconds, maintains 10 users for 1 minute, and then ramps down to 0 users over 10 seconds.\n\nIn each iteration, the test performs the following sequence:\n1. Sends a GET request to the root endpoint at https://lol.com/.\n2. Verifies that the response status is 200 and the duration is less than 500 milliseconds.\n3. Sends a GET request to the API endpoint at https://lol.com/api/hello.\n4. Verifies that the response status is 200 and the duration is less than 500 milliseconds.\n5. Pauses for 1 second before the next iteration.\n\nUpon completion, the test generates an HTML report file named result.html and outputs a colored text summary to the standard output.",
+      "raw_responses": [
+        {
+          "response": "This k6 load test script is configured to execute a three-stage load profile. It begins by ramping up to 10 virtual users over 30 seconds, maintains 10 users for 1 minute, and then ramps down to 0 users over 10 seconds.\n\nIn each iteration, the test performs the following sequence:\n1. Sends a GET request to the root endpoint at https://lol.com/.\n2. Verifies that the response status is 200 and the duration is less than 500 milliseconds.\n3. Sends a GET request to the API endpoint at https://lol.com/api/hello.\n4. Verifies that the response status is 200 and the duration is less than 500 milliseconds.\n5. Pauses for 1 second before the next iteration.\n\nUpon completion, the test generates an HTML report file named result.html and outputs a colored text summary to the standard output."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 508,
+          "output_tokens": 1123,
+          "seconds": 107.3,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case file (`nextload.js`) written in JavaScript using the k6 load testing framework.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the test logic, configuration, and assertions.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `k6/http`, `k6` (sleep, check), `k6-reporter` (htmlReport), `k6-summary` (textSummary).\n    *   **`handleSummary`:** Configures output to generate an HTML report file (`result.html`) and a text summary to stdout with colors.\n    *   **`options`:** Defines load stages.\n        *   Stage 1: Ramp-up to 10 users over 30 seconds.\n        *   Stage 2: Maintain 10 users for 1 minute.\n        *   Stage 3: Ramp-down to 0 users over 10 seconds.\n    *   **`default function` (Test Scenario):**\n        *   Makes an HTTP GET request to `https://lol.com/`.\n        *   Checks: Status code is 200, response time is less than 500ms.\n        *   Makes an HTTP GET request to `https://lol.com/api/hello`.\n        *   Checks: Status code is 200, response time is less than 500ms.\n        *   Sleeps for 1 second between iterations.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does, how it loads, and what it validates.\n    *   *Load Profile:* It simulates a load test with three stages: ramping up to 10 virtual users in 30 seconds, holding that load for one minute, and ramping down to zero in 10 seconds.\n    *   *Scenario:* Each virtual user performs a sequence of actions in every iteration.\n    *   *Actions:* First, it sends a GET request to the root URL (`https://lol.com/`). Then, it sends a GET request to the API endpoint (`https://lol.com/api/hello`).\n    *   *Assertions:* For both requests, the test verifies that the HTTP status code is 200 and that the response duration is under 500 milliseconds.\n    *   *Timing:* There is a 1-second pause between iterations.\n    *   *Reporting:* The test outputs results to an HTML file and a colored text summary on standard output.\n\n4.  **Refining and Polishing (adhering to constraints):**\n    *   Check for emoji: None.\n    *   Check for invented behavior: None (strictly based on code).\n    *   Check language: English.\n    *   Flow: Make it read naturally.\n\n    *Draft:*\n    This k6 load test script is configured to run through three stages: ramping up to 10 virtual users over 30 seconds, maintaining 10 users for 1 minute, and ramping down to 0 users over 10 seconds. During each iteration, the test script sends a GET request to the home page at https://lol.com/ and checks that the status code is 200 and the response time is less than 500 milliseconds. It then sends a GET request to the API endpoint at https://lol.com/api/hello and applies the same checks for status code and response time. A 1-second sleep occurs between iterations. Upon completion, the test generates an HTML report file and prints a colored text summary to the standard output.\n\n5.  **Final Review:**\n    *   Does it mention `handleSummary`? Yes (reporting).\n    *   Does it mention `options`? Yes (stages).\n    *   Does it mention `default function`? Yes (requests and checks).\n    *   Is it accurate? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Output Generation** (similar to the draft).",
+          "thinking_finished": true,
+          "wall_seconds": 107.307
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

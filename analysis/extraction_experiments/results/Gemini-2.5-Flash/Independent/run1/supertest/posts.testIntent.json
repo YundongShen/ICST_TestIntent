@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:22:24.341342+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "objects": [
+        "indexRouter.js",
+        "prisma.post.findMany"
+      ],
+      "goals": [
+        "Verify that the `GET /posts` endpoint returns an HTTP 200 status code and an empty array as the response body when the database contains no posts."
+      ],
+      "activities": [
+        "Mock the Prisma ORM module, configuring its `post.findMany` method to resolve with an empty array.",
+        "Import the `supertest` library for HTTP request testing.",
+        "Import the `express` library for creating web applications.",
+        "Import the application's main router from `../routes/indexRouter.js`.",
+        "Initialize an Express application instance.",
+        "Configure the Express application to parse incoming JSON request bodies.",
+        "Mount the application's router to handle requests at the root path.",
+        "Send an HTTP GET request to the `/posts` endpoint of the configured Express application.",
+        "Verify that the HTTP response status code is 200.",
+        "Verify that the HTTP response body is an empty array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"indexRouter.js\", \"prisma.post.findMany\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `GET /posts` endpoint returns an HTTP 200 status code and an empty array as the response body when the database contains no posts.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Mock the Prisma ORM module, configuring its `post.findMany` method to resolve with an empty array.\",\n    \"Import the `supertest` library for HTTP request testing.\",\n    \"Import the `express` library for creating web applications.\",\n    \"Import the application's main router from `../routes/indexRouter.js`.\",\n    \"Initialize an Express application instance.\",\n    \"Configure the Express application to parse incoming JSON request bodies.\",\n    \"Mount the application's router to handle requests at the root path.\",\n    \"Send an HTTP GET request to the `/posts` endpoint of the configured Express application.\",\n    \"Verify that the HTTP response status code is 200.\",\n    \"Verify that the HTTP response body is an empty array.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 557,
+          "output_tokens": 17,
+          "thinking_tokens": 1112,
+          "seconds": 9.881,
+          "attempts": 1,
+          "wall_seconds": 14.881
+        },
+        {
+          "input_tokens": 519,
+          "output_tokens": 38,
+          "thinking_tokens": 1055,
+          "seconds": 7.151,
+          "attempts": 1,
+          "wall_seconds": 12.151
+        },
+        {
+          "input_tokens": 511,
+          "output_tokens": 183,
+          "thinking_tokens": 1122,
+          "seconds": 7.862,
+          "attempts": 1,
+          "wall_seconds": 12.862
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

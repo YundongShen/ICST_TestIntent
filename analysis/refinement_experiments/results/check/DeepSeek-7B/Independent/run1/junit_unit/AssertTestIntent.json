@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/AssertTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "intent": {
+        "objects": [
+          "List<String> mockList"
+        ],
+        "goals": [
+          "verify size of list is 999"
+        ],
+        "activities": [
+          "test1.test.org.junit.jupiter.api.Test.run",
+          "test1.when.thenReturn",
+          "test1.when.thenReturn.thenReturn",
+          "test1.assertThat.assertThat.equalTo",
+          "test1.assertThat.assertThat.isEqualTo",
+          "test1.junit.jupiter.api.Assertions.assertEquals"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Activity 'test1.when.thenReturn.thenReturn' is unsupported: The code contains a single 'thenReturn' call, not a chained second 'thenReturn'.",
+          "not supported by the artifact: Activity 'test1.test.org.junit.jupiter.api.Test.run' is unsupported: The artifact defines the test method 'test1' annotated with @Test, but does not explicitly implement or describe the execution flow of the test runner itself."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Activity 'test1.when.thenReturn.thenReturn' is unsupported: The code contains a single 'thenReturn' call, not a chained second 'thenReturn'.\",\n\"Activity 'test1.test.org.junit.jupiter.api.Test.run' is unsupported: The artifact defines the test method 'test1' annotated with @Test, but does not explicitly implement or describe the execution flow of the test runner itself.\"\n]\n}",
+          "input_tokens": 453,
+          "output_tokens": 98,
+          "seconds": 10.122,
+          "wall_seconds": 10.129
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 196,
+          "output_tokens": 15,
+          "seconds": 1.901,
+          "wall_seconds": 1.906
+        }
+      ]
+    }
+  ]
+}

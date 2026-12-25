@@ -1,0 +1,97 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/supertest/send_message.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "initial_intent": {
+        "objects": [
+          "app",
+          "/send-message"
+        ],
+        "goals": [
+          "Verify that POST /send-message returns HTTP status 400 for a request with Accept header application/json and body {name: 'john'}",
+          "Verify that POST /send-message returns Content-Type header matching /json/ for a request with Accept header application/json and body {name: 'john'}"
+        ],
+        "activities": [
+          "Send POST request to /send-message",
+          "Send request body {name: 'john'}",
+          "Set Accept header to application/json",
+          "Verify Content-Type header matches /json/",
+          "Verify HTTP status code is 400"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "app",
+          "/send-message"
+        ],
+        "goals": [
+          "Verify that POST /send-message returns HTTP status 400 for a request with Accept header application/json and body {name: 'john'}",
+          "Verify that POST /send-message returns Content-Type header matching /json/ for a request with Accept header application/json and body {name: 'john'}"
+        ],
+        "activities": [
+          "Send POST request to /send-message",
+          "Send request body {name: 'john'}",
+          "Set Accept header to application/json",
+          "Verify Content-Type header matches /json/",
+          "Verify HTTP status code is 400"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "send_message.test_2",
+      "initial_intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that the POST /send-message endpoint returns HTTP 200 and Content-Type containing 'json'"
+        ],
+        "activities": [
+          "Send POST request to '/send-message' with JSON payload containing sender, registrationIds, and data, and Accept header 'application/json'",
+          "Verify response Content-Type contains 'json'",
+          "Verify response status code is 200"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that the POST /send-message endpoint returns HTTP 200 and Content-Type containing 'json'"
+        ],
+        "activities": [
+          "Send POST request to '/send-message' with JSON payload containing sender, registrationIds, and data, and Accept header 'application/json'",
+          "Verify response Content-Type contains 'json'",
+          "Verify response status code is 200"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "test_case_id": "tc_cli.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/cli.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:56:39.792455+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "cli.spec_1",
+      "objects": [
+        "https://toto.mycozy.cloud"
+      ],
+      "goals": [],
+      "activities": [
+        "check if no trailing slash is present in url"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"https://toto.mycozy.cloud\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the supported verification purpose is:\n\n[\"check if no trailing slash is present in url\"]\n\nHere is the code to extract the test goal:\n\n```javascript\nconst testArtifact = require('./cli')\n\ndescribe('parseCozyURL', () => {\n  it('check if no trailing slash is present in url', async () => {\n    const urlIn = 'https://toto.mycozy.cloud'\n\n    expect(testArtifact.parseCozyURL(urlIn)).toBe('https://toto.mycozy.cloud')\n  })\n})\n\n// Extraction Procedure: Test Goal\nconst extractTestGoal = (testArtifact) => {\n  const testGoals = testArtifact.map((it) => it.description.split(' ')[0].toLowerCase())\n  const supportedTestGoals = testGoals.filter((goal) => goal !== '')\n\n  return {\n    goals: supportedTestGoals.map((goal) => goal),\n  }\n}\n\nconsole.log(extractTestGoal(testArtifact))\n```\n\nOutput:\n\n```javascript\n{\n  goals: [\n    'check if no trailing slash is present in url'\n  ]\n}\n```"
+        },
+        {
+          "response": "{\n  \"activities\": [\"check if no trailing slash is present in url\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 20,
+          "seconds": 0.52,
+          "wall_seconds": 0.523
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 278,
+          "seconds": 6.983,
+          "wall_seconds": 6.986
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 20,
+          "seconds": 0.511,
+          "wall_seconds": 0.514
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_2",
+      "objects": [
+        "cli.parseCozyURL",
+        "https://toto.mycozy.cloud"
+      ],
+      "goals": [
+        "verify that the trailing slash is removed from the cozy URL"
+      ],
+      "activities": [
+        "check if trailing slash is removed",
+        "remove trailing slash"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here is the output JSON object with the Test Objects extracted from the given test artifact:\n\n```json\n{\n  \"objects\": [\"cli.parseCozyURL\", \"https://toto.mycozy.cloud\"]\n}\n```\n\nThe `cli.parseCozyURL` function is a Test Object because it is an entity that is inspected for its behavior during the test. The `https://toto.mycozy.cloud` string is also a Test Object because it is a target for the `parseCozyURL` function's behavior."
+        },
+        {
+          "response": "Here's the output JSON object with the extracted test goal:\n\n```json\n{\n  \"goals\": [\"verify that the trailing slash is removed from the cozy URL\"]\n}\n```\n\nI used the definition and procedure provided to identify the primary Test Objects (the `parseCozyURL` function) and the expected behavior (removing the trailing slash from the input URL). Then, I described the verification purpose clearly and returned it as an array of strings."
+        },
+        {
+          "response": "{\n  \"activities\": [\"check if trailing slash is removed\", \"remove trailing slash\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 121,
+          "seconds": 3.052,
+          "wall_seconds": 3.056
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 98,
+          "seconds": 2.471,
+          "wall_seconds": 2.474
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 22,
+          "seconds": 0.561,
+          "wall_seconds": 0.564
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_3",
+      "objects": [
+        "https://toto-drive.mycozy.cloud"
+      ],
+      "goals": [
+        "check if app suffix is removed"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"https://toto-drive.mycozy.cloud\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to check if the app suffix is being removed from the input cozyURL. Therefore, the output should be:\n```\n{\n  \"goals\": [\"check if app suffix is removed\"]\n}\n```"
+        },
+        {
+          "response": "Based on the provided definitions and rules, I have extracted the test activities from the given test artifact.\n\nTest Artifact:\n```javascript\nconst cli = require('./cli')\n\ndescribe('parseCozyURL', () => {\n\n  it('check if app suffix is removed', async () => {\n    const urlIn = 'https://toto-drive.mycozy.cloud/'\n\n    expect(cli.parseCozyURL(urlIn)).toBe('https://toto.mycozy.cloud')\n  })\n\n})\n```\n\nTest Activities:\n```json\n{\n  \"activities\": [\n    \"describe('parseCozyURL', () => {\",\n    \"  it('check if app suffix is removed', async () => {\",\n    \"    const urlIn = 'https://toto-drive.mycozy.cloud/',\",\n    \"\",\n    \"    expect(cli.parseCozyURL(urlIn)).toBe('https://toto.mycozy.cloud')\",\n    \"  })\"\n    \"})\"\n  ]\n}\n```\n\nPlease note that the \"activities\" field in the output JSON object contains an array of strings representing the test activities extracted from the given test artifact."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 23,
+          "seconds": 0.594,
+          "wall_seconds": 0.597
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 55,
+          "seconds": 1.39,
+          "wall_seconds": 1.393
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 275,
+          "seconds": 6.903,
+          "wall_seconds": 6.906
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_4",
+      "objects": [
+        "cozyUrl"
+      ],
+      "goals": [],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "Here is the output JSON object according to the given definitions and rules:\n\n```json\n{\n  \"objects\": [\"cozyUrl\"]\n}\n```\n\nExplanation:\n\n1. The definition of Test Objects states that entities in the system under test whose behavior, attributes, or states are inspected should be identified. In this case, the `cozyUrl` is the only entity that is being assessed.\n2. The extraction procedure for Test Objects states that entities invoked during interactions with the system under test should be included, and external drivers, testing tools, and other entities that are not part of the system under test should be removed. In this case, there are no external drivers, testing tools, or other entities that are not part of the system under test.\n3. The output constraints state that only one JSON object with the specified fields should be returned, and every value must be an array of strings. In this case, the only field in the object is the `objects` field, which contains an array of strings with the description of the supported Test Object."
+        },
+        {
+          "response": "Here's the output JSON object with exactly the fields specified:\n\n```json\n{\n  \"goals\": [\"verify that the URL must start with 'http']\n}\n```"
+        },
+        {
+          "response": "Here's the output based on the provided test artifact and the given definitions and rules:\n\n```json\n{\n  \"activities\": [\n    \"describe 'parseCozyURL',\",\n    \"it('should throw an error if the url doesn't start with \\'http\\') {\\n\",\n    \"  const cozyUrl = \\'toto.mycozy.cloud\\';\\n\",\n    \"  try {\\n\",\n    \"    cli.parseCozyURL(cozyUrl);\\n\",\n    \"  } catch (e) {\\n\",\n    \"    expect(e.message).toMatch(\\'Cozy url must start with \\'http\\')\";\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 419,
+          "output_tokens": 223,
+          "seconds": 5.618,
+          "wall_seconds": 5.622
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 40,
+          "seconds": 1.014,
+          "wall_seconds": 1.017
+        },
+        {
+          "input_tokens": 372,
+          "output_tokens": 155,
+          "seconds": 3.889,
+          "wall_seconds": 3.893
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

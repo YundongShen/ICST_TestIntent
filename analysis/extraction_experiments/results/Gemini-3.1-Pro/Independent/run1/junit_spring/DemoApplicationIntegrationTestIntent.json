@@ -1,0 +1,64 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:12:02.462880+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "objects": [
+        "DemoApplication"
+      ],
+      "goals": [
+        "Verify that a GET request to the root endpoint returns the string 'Hello world'"
+      ],
+      "activities": [
+        "Send an HTTP GET request to 'http://localhost:{port}/' using RestTemplate to retrieve a String result",
+        "Assert that the result is equal to 'Hello world'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DemoApplication\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the root endpoint returns the string 'Hello world'\"\n  ]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"Send an HTTP GET request to 'http://localhost:{port}/' using RestTemplate to retrieve a String result\", \"Assert that the result is equal to 'Hello world'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 501,
+          "output_tokens": 7,
+          "thinking_tokens": 563,
+          "seconds": 8.706,
+          "attempts": 1,
+          "wall_seconds": 13.706
+        },
+        {
+          "input_tokens": 463,
+          "output_tokens": 31,
+          "thinking_tokens": 234,
+          "seconds": 4.045,
+          "attempts": 1,
+          "wall_seconds": 9.045
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 40,
+          "thinking_tokens": 673,
+          "seconds": 8.739,
+          "attempts": 1,
+          "wall_seconds": 13.739
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

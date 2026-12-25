@@ -1,0 +1,65 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_8.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "/",
+          "/login/",
+          "/nosotros/",
+          "/apunte/{apunte_id}/",
+          "/perfil/{usuario_id}/"
+        ],
+        "goals": [
+          "Verify system behavior under simulated concurrent user load targeting endpoints /, /login/, /nosotros/, /apunte/{id}/, and /perfil/{id}/ with randomized wait times and IDs."
+        ],
+        "activities": [
+          "Send HTTP GET request to \"/\"",
+          "Send HTTP GET request to \"/login/\"",
+          "Send HTTP GET request to \"/nosotros/\"",
+          "Send HTTP GET request to \"/apunte/{id}/\" with random integer ID between 1 and 10",
+          "Send HTTP GET request to \"/perfil/{id}/\" with random integer ID between 1 and 10"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "System endpoints"
+        ],
+        "goals": [
+          "Verify system behavior under simulated concurrent user load"
+        ],
+        "activities": [
+          "Send HTTP GET requests to system endpoints with randomized parameters"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific target endpoints: The original intent explicitly lists 5 distinct paths (/, /login/, /nosotros/, /apunte/{id}/, /perfil/{id}/), while the rewritten version uses the vague term 'System endpoints', failing to preserve the specific coverage targets.; Missing specific parameter constraints: The original intent defines random integer IDs between 1 and 10 for specific endpoints, whereas the rewritten version only mentions 'randomized parameters' without defining the range or type, losing critical verification conditions.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"System endpoints\"],\n  \"goals\": [\"Verify system behavior under simulated concurrent user load\"],\n  \"activities\": [\"Send HTTP GET requests to system endpoints with randomized parameters\"]\n}",
+          "input_tokens": 347,
+          "output_tokens": 45,
+          "seconds": 4.983,
+          "wall_seconds": 4.99
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific target endpoints: The original intent explicitly lists 5 distinct paths (/, /login/, /nosotros/, /apunte/{id}/, /perfil/{id}/), while the rewritten version uses the vague term 'System endpoints', failing to preserve the specific coverage targets.\",\n\"Missing specific parameter constraints: The original intent defines random integer IDs between 1 and 10 for specific endpoints, whereas the rewritten version only mentions 'randomized parameters' without defining the range or type, losing critical verification conditions.\"\n]\n}",
+          "input_tokens": 400,
+          "output_tokens": 124,
+          "seconds": 12.973,
+          "wall_seconds": 12.984
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "intent": {
+        "objects": [
+          "HTTP endpoint /",
+          "HTTP endpoint /predict"
+        ],
+        "goals": [
+          "Verify system response to GET request on root path",
+          "Verify system response to POST request on /predict path with booking data"
+        ],
+        "activities": [
+          "Configure wait time between 1 and 5 seconds",
+          "Execute GET request to URL /",
+          "Execute POST request to URL /predict with booking data payload"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify system response to GET request on root path: The code executes the request but lacks any assertions or checks to verify the system's response (e.g., status code, body content).",
+          "not supported by the artifact: Verify system response to POST request on /predict path with booking data: The code executes the request but lacks any assertions or checks to verify the system's response (e.g., status code, body content)."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Verify system response to GET request on root path: The code executes the request but lacks any assertions or checks to verify the system's response (e.g., status code, body content).\",\n    \"Verify system response to POST request on /predict path with booking data: The code executes the request but lacks any assertions or checks to verify the system's response (e.g., status code, body content).\"\n  ]\n}",
+          "input_tokens": 383,
+          "output_tokens": 105,
+          "seconds": 10.836,
+          "wall_seconds": 10.843
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 197,
+          "output_tokens": 11,
+          "seconds": 1.515,
+          "wall_seconds": 1.52
+        }
+      ]
+    }
+  ]
+}

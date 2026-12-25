@@ -1,0 +1,78 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:34:44.457034+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "objects": [
+        "\"/\"",
+        "\"/login/\"",
+        "\"/nosotros/\"",
+        "f\"/apunte/{apunte_id}/\"",
+        "f\"/perfil/{usuario_id}/\""
+      ],
+      "goals": [
+        "Simulate user load on the home endpoint ('/')",
+        "Simulate user load on the login endpoint ('/login/')",
+        "Simulate user load on the 'nosotros' endpoint ('/nosotros/')",
+        "Simulate user load on the 'apunte' endpoint ('/apunte/{apunte_id}/') using random note IDs",
+        "Simulate user load on the 'perfil' endpoint ('/perfil/{usuario_id}/') using random user IDs"
+      ],
+      "activities": [
+        "Wait between 1 and 3 seconds between requests to simulate real usage",
+        "Send a GET request to '/'",
+        "Send a GET request to '/login/'",
+        "Send a GET request to '/nosotros/'",
+        "Generate a random apunte ID between 1 and 10",
+        "Send a GET request to '/apunte/{apunte_id}/'",
+        "Generate a random usuario ID between 1 and 10",
+        "Send a GET request to '/perfil/{usuario_id}/'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"\\\"/\\\"\", \"\\\"/login/\\\"\", \"\\\"/nosotros/\\\"\", \"f\\\"/apunte/{apunte_id}/\\\"\", \"f\\\"/perfil/{usuario_id}/\\\"\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Simulate user load on the home endpoint ('/')\",\n    \"Simulate user load on the login endpoint ('/login/')\",\n    \"Simulate user load on the 'nosotros' endpoint ('/nosotros/')\",\n    \"Simulate user load on the 'apunte' endpoint ('/apunte/{apunte_id}/') using random note IDs\",\n    \"Simulate user load on the 'perfil' endpoint ('/perfil/{usuario_id}/') using random user IDs\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Wait between 1 and 3 seconds between requests to simulate real usage\",\n    \"Send a GET request to '/'\",\n    \"Send a GET request to '/login/'\",\n    \"Send a GET request to '/nosotros/'\",\n    \"Generate a random apunte ID between 1 and 10\",\n    \"Send a GET request to '/apunte/{apunte_id}/'\",\n    \"Generate a random usuario ID between 1 and 10\",\n    \"Send a GET request to '/perfil/{usuario_id}/'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 531,
+          "output_tokens": 44,
+          "thinking_tokens": 739,
+          "seconds": 10.134,
+          "attempts": 1,
+          "wall_seconds": 15.134
+        },
+        {
+          "input_tokens": 493,
+          "output_tokens": 121,
+          "thinking_tokens": 963,
+          "seconds": 14.626,
+          "attempts": 1,
+          "wall_seconds": 19.626
+        },
+        {
+          "input_tokens": 485,
+          "output_tokens": 133,
+          "thinking_tokens": 1390,
+          "seconds": 17.31,
+          "attempts": 1,
+          "wall_seconds": 22.311
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

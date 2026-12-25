@@ -1,0 +1,110 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/demo.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "intent": {
+        "objects": [
+          "2",
+          "3",
+          "5"
+        ],
+        "goals": [
+          "Addition and subtraction",
+          "The result should be 5"
+        ],
+        "activities": [
+          "Given I am in calc mode",
+          "Given the service is healthy",
+          "Given I have numbers 2 and 3"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "could not confirm support from the artifact",
+          "inconsistent: Test Goal specifies 'Addition and subtraction' but activities only provide numbers 2 and 3 without defining the operation to perform",
+          "inconsistent: Test Goal requires result 5, but activities do not include an action to execute the calculation or verify the result",
+          "inconsistent: Activities contain setup steps (calc mode, service health) but lack the core execution step to assess the Test Objects against the Goal"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    {\n      \"description\": \"Goal 'Addition and subtraction' is too broad; the test artifact only verifies addition (Scenario: add two numbers), with no subtraction test case or assertion.\",\n      \"reason\": \"The artifact implements only addition logic; subtraction is mentioned in the rule title but not tested.\"\n    }\n  ]\n}",
+          "input_tokens": 263,
+          "output_tokens": 88,
+          "seconds": 9.251,
+          "wall_seconds": 9.257
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Goal specifies 'Addition and subtraction' but activities only provide numbers 2 and 3 without defining the operation to perform\", \"Test Goal requires result 5, but activities do not include an action to execute the calculation or verify the result\", \"Activities contain setup steps (calc mode, service health) but lack the core execution step to assess the Test Objects against the Goal\"]}",
+          "input_tokens": 176,
+          "output_tokens": 87,
+          "seconds": 9.121,
+          "wall_seconds": 9.126
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "intent": {
+        "objects": [
+          "Calculator",
+          "calc mode",
+          "service",
+          "health",
+          "numbers",
+          "subtract",
+          "expected result"
+        ],
+        "goals": [
+          "Verify that the calculator can perform addition and subtraction operations",
+          "Verify that the calculator can handle multiple subtraction cases with different inputs"
+        ],
+        "activities": [
+          "Given I am in calc mode",
+          "Given the service is healthy",
+          "Given I have numbers <a> and <b>"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: Goal 'Verify that the calculator can perform addition and subtraction operations' is unsupported because the test artifact only contains scenarios for subtraction; no addition operations are implemented or verified.",
+          "not supported by the artifact: Activity 'Given I have numbers <a> and <b>' is partially unsupported as the test only validates subtraction cases, not general number handling for addition as implied by the goal.",
+          "inconsistent: Goal mentions addition and subtraction, but objects and activities only reference subtraction",
+          "inconsistent: Activities define setup conditions (Given) but lack actual execution steps or assertions to verify the operations",
+          "inconsistent: Objects list 'subtract' and 'expected result' but activities do not perform the subtraction or check the result"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Goal 'Verify that the calculator can perform addition and subtraction operations' is unsupported because the test artifact only contains scenarios for subtraction; no addition operations are implemented or verified.\",\n    \"Activity 'Given I have numbers <a> and <b>' is partially unsupported as the test only validates subtraction cases, not general number handling for addition as implied by the goal.\"\n  ]\n}",
+          "input_tokens": 339,
+          "output_tokens": 95,
+          "seconds": 9.941,
+          "wall_seconds": 9.947
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal mentions addition and subtraction, but objects and activities only reference subtraction\",\n\"Activities define setup conditions (Given) but lack actual execution steps or assertions to verify the operations\",\n\"Objects list 'subtract' and 'expected result' but activities do not perform the subtraction or check the result\"\n]\n}",
+          "input_tokens": 204,
+          "output_tokens": 78,
+          "seconds": 8.236,
+          "wall_seconds": 8.242
+        }
+      ]
+    }
+  ]
+}

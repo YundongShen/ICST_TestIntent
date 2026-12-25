@@ -1,0 +1,77 @@
+{
+  "test_case_id": "tc_script",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/script.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:18:18.390756+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "objects": [
+        "http://${target}/",
+        "https://${target}/books?page=1"
+      ],
+      "goals": [
+        "Verify that an HTTP request to the target's root path returns a 301 or 308 status code.",
+        "Verify that the redirection location for an HTTP request to the target's root path starts with `https://${target}`.",
+        "Verify that an HTTPS GET request to `/books?page=1` on the target returns a 200 status code.",
+        "Verify that the `Link` header in the response from an HTTPS GET request to `/books?page=1` on the target contains `https://${target}/docs.jsonld`.",
+        "Verify that the 95th percentile of HTTP request durations is less than 5000ms.",
+        "Verify that the rate of failed HTTP requests is less than 1%.",
+        "Verify that the success rate of all checks is greater than 95%."
+      ],
+      "activities": [
+        "Log the target being tested.",
+        "Perform an HTTP GET request to `http://${target}/`.",
+        "Check if the HTTP GET request response status is 301 or 308.",
+        "Check if the HTTP GET request response's \"Location\" header starts with `https://${target}`.",
+        "Perform an HTTP GET request to `https://${target}/books?page=1`.",
+        "Check if the HTTP GET request response status is 200.",
+        "Check if the HTTP GET request response's \"Link\" header matches `https://${target}/docs.jsonld`.",
+        "Pause execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://${target}/\", \"https://${target}/books?page=1\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that an HTTP request to the target's root path returns a 301 or 308 status code.\", \"Verify that the redirection location for an HTTP request to the target's root path starts with `https://${target}`.\", \"Verify that an HTTPS GET request to `/books?page=1` on the target returns a 200 status code.\", \"Verify that the `Link` header in the response from an HTTPS GET request to `/books?page=1` on the target contains `https://${target}/docs.jsonld`.\", \"Verify that the 95th percentile of HTTP request durations is less than 5000ms.\", \"Verify that the rate of failed HTTP requests is less than 1%.\", \"Verify that the success rate of all checks is greater than 95%.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Log the target being tested.\", \"Perform an HTTP GET request to `http://${target}/`.\", \"Check if the HTTP GET request response status is 301 or 308.\", \"Check if the HTTP GET request response's \\\"Location\\\" header starts with `https://${target}`.\", \"Perform an HTTP GET request to `https://${target}/books?page=1`.\", \"Check if the HTTP GET request response status is 200.\", \"Check if the HTTP GET request response's \\\"Link\\\" header matches `https://${target}/docs.jsonld`.\", \"Pause execution for 1 second.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 736,
+          "output_tokens": 20,
+          "thinking_tokens": 1245,
+          "seconds": 6.801,
+          "attempts": 1,
+          "wall_seconds": 11.802
+        },
+        {
+          "input_tokens": 698,
+          "output_tokens": 178,
+          "thinking_tokens": 1582,
+          "seconds": 8.082,
+          "attempts": 1,
+          "wall_seconds": 13.083
+        },
+        {
+          "input_tokens": 690,
+          "output_tokens": 140,
+          "thinking_tokens": 1051,
+          "seconds": 6.075,
+          "attempts": 1,
+          "wall_seconds": 11.075
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

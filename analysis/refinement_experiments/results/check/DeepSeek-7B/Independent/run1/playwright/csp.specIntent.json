@@ -1,0 +1,206 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/csp.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "intent": {
+        "objects": [
+          "page",
+          "response",
+          "headers",
+          "csp"
+        ],
+        "goals": [
+          "Verify that the server returns a strict Content Security Policy header",
+          "Check that the server's Content Security Policy includes 'default-src 'none'",
+          "Confirm that the server's Content Security Policy includes 'script-src 'self'",
+          "Verify that the server's Content Security Policy includes 'style-src 'self'",
+          "Ensure that the server's Content Security Policy includes 'img-src 'self' data:'",
+          "Confirm that the server's Content Security Policy includes 'frame-src blob:'",
+          "Check that the server's Content Security Policy includes 'object-src blob:'",
+          "Verify that the server's Content Security Policy includes 'form-action 'none'"
+        ],
+        "activities": [
+          "server returns strict CSP header",
+          "contains 'default-src 'none'",
+          "contains 'script-src 'self'",
+          "contains 'style-src 'self'",
+          "contains 'img-src 'self' data:',",
+          "contains 'frame-src blob:',",
+          "contains 'object-src blob:',",
+          "contains 'form-action 'none'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 538,
+          "output_tokens": 17,
+          "seconds": 2.249,
+          "wall_seconds": 2.256
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 336,
+          "output_tokens": 15,
+          "seconds": 1.987,
+          "wall_seconds": 1.993
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "intent": {
+        "objects": [
+          "page",
+          "response",
+          "x-content-type-options",
+          "x-frame-options",
+          "x-xss-protection",
+          "referrer-policy",
+          "permissions-policy"
+        ],
+        "goals": [
+          "verify that the server returns additional security headers"
+        ],
+        "activities": [
+          "Visits URL /",
+          "Checks if server returns non-null response",
+          "Checks if server returns 'nosniff' in x-content-type-options header",
+          "Checks if server returns 'DENY' in x-frame-options header",
+          "Checks if server returns 'strict-origin-when-cross-origin' in referrer-policy header",
+          "Checks if server returns 'camera=()' in permissions-policy header"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: The Test Intent lists 'x-xss-protection' as an object and implies a check for it, but the test artifact contains no code to verify this header.",
+          "not supported by the artifact: The Test Intent includes an activity to 'Checks if server returns 'x-xss-protection'', which is not implemented in the provided code.",
+          "inconsistent: Goal specifies verifying 'additional security headers' but activities do not check 'x-xss-protection' despite it being listed as a Test Object.",
+          "inconsistent: Activities check specific header values for 'x-content-type-options', 'x-frame-options', 'referrer-policy', and 'permissions-policy' but omit verification for 'x-xss-protection', creating a gap between Test Objects and Test Activities."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The Test Intent lists 'x-xss-protection' as an object and implies a check for it, but the test artifact contains no code to verify this header.\",\n    \"The Test Intent includes an activity to 'Checks if server returns 'x-xss-protection'', which is not implemented in the provided code.\"\n  ]\n}",
+          "input_tokens": 394,
+          "output_tokens": 87,
+          "seconds": 9.293,
+          "wall_seconds": 9.299
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal specifies verifying 'additional security headers' but activities do not check 'x-xss-protection' despite it being listed as a Test Object.\",\n\"Activities check specific header values for 'x-content-type-options', 'x-frame-options', 'referrer-policy', and 'permissions-policy' but omit verification for 'x-xss-protection', creating a gap between Test Objects and Test Activities.\"\n]\n}",
+          "input_tokens": 249,
+          "output_tokens": 97,
+          "seconds": 10.244,
+          "wall_seconds": 10.25
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "intent": {
+        "objects": [
+          "<system>, <system_method1>, <system_method2>, <external_driver1>, <external_driver2>"
+        ],
+        "goals": [
+          "verify page loads without CSP violations"
+        ],
+        "activities": [
+          "page loads without CSP violations"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: The test intent lists specific objects '<system>, <system_method1>, <system_method2>, <external_driver1>, <external_driver2>' which are not present in the test artifact code, comments, or descriptions.",
+          "not supported by the artifact: The test artifact only defines 'page' and 'expect' from Playwright; the claimed objects appear to be invented entities not supported by the provided evidence.",
+          "inconsistent: Activities lack operational verbs (e.g., 'load', 'check') and merely repeat the goal statement",
+          "inconsistent: Activities do not explicitly reference the specified test objects (system methods, drivers)"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test intent lists specific objects '<system>, <system_method1>, <system_method2>, <external_driver1>, <external_driver2>' which are not present in the test artifact code, comments, or descriptions.\",\n    \"The test artifact only defines 'page' and 'expect' from Playwright; the claimed objects appear to be invented entities not supported by the provided evidence.\"\n  ]\n}",
+          "input_tokens": 354,
+          "output_tokens": 101,
+          "seconds": 10.636,
+          "wall_seconds": 10.642
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Activities lack operational verbs (e.g., 'load', 'check') and merely repeat the goal statement\", \"Activities do not explicitly reference the specified test objects (system methods, drivers)\"]}",
+          "input_tokens": 167,
+          "output_tokens": 48,
+          "seconds": 5.212,
+          "wall_seconds": 5.217
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "intent": {
+        "objects": [
+          "system.under.test",
+          "bodyMatch",
+          "inlineStyles"
+        ],
+        "goals": [
+          "Verify no inline styles in served HTML"
+        ],
+        "activities": [
+          "Identify HTML document",
+          "Extract bodyMatch from HTML",
+          "Extract body content",
+          "Identify inlineStyles",
+          "Compare inlineStyles to null",
+          "Verify expected result"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 346,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.169
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 186,
+          "output_tokens": 11,
+          "seconds": 1.518,
+          "wall_seconds": 1.523
+        }
+      ]
+    }
+  ]
+}

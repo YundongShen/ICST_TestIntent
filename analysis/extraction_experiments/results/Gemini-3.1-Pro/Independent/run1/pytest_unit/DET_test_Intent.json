@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_DET_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/DET_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:05:49.356929+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DET_test_",
+      "objects": [
+        "DET.DET"
+      ],
+      "goals": [
+        "Verify that the output of DET.DET is an instance of Scalar, OrderedPair, or Matrix when provided with a Matrix input."
+      ],
+      "activities": [
+        "Initialize a 5x5 identity matrix array1",
+        "Initialize a 9x9 identity matrix array2 and reshape it to (3, 3, 3, 3)",
+        "Attempt to create a Matrix using array1 and execute DET.DET with it",
+        "Catch np.linalg.LinAlgError to create a Matrix using array2 and execute DET.DET with it",
+        "Assert that the result is an instance of Scalar, OrderedPair, or Matrix"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DET.DET\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the output of DET.DET is an instance of Scalar, OrderedPair, or Matrix when provided with a Matrix input.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a 5x5 identity matrix array1\",\n    \"Initialize a 9x9 identity matrix array2 and reshape it to (3, 3, 3, 3)\",\n    \"Attempt to create a Matrix using array1 and execute DET.DET with it\",\n    \"Catch np.linalg.LinAlgError to create a Matrix using array2 and execute DET.DET with it\",\n    \"Assert that the result is an instance of Scalar, OrderedPair, or Matrix\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 454,
+          "output_tokens": 8,
+          "thinking_tokens": 436,
+          "seconds": 5.777,
+          "attempts": 1,
+          "wall_seconds": 10.777
+        },
+        {
+          "input_tokens": 416,
+          "output_tokens": 41,
+          "thinking_tokens": 453,
+          "seconds": 6.547,
+          "attempts": 1,
+          "wall_seconds": 11.547
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 119,
+          "thinking_tokens": 828,
+          "seconds": 10.946,
+          "attempts": 1,
+          "wall_seconds": 15.946
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

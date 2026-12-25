@@ -1,0 +1,136 @@
+{
+  "test_case_id": "tc_put.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/put.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:37:14.176763+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "put.test_1",
+      "objects": [
+        "POST /comment",
+        "PUT /comment/${testCommentID}",
+        "db.collection('comments').findOne"
+      ],
+      "goals": [
+        "Verify that the PUT `/comment/:id` endpoint returns a 200 status code, an 'application/json' response type, and successfully updates the specified comment's content in the database when provided with valid authorization and update data."
+      ],
+      "activities": [
+        "Generate a JWT token for the test user",
+        "Connect to the MongoDB database",
+        "Insert a test user into the users collection",
+        "Send a POST request to the /comment endpoint with the JWT token and initial comment data to create a test comment",
+        "Extract and store the ID of the created test comment",
+        "Send a PUT request to the /comment/{testCommentID} endpoint with the JWT token and updated content 'music is my life'",
+        "Verify that the response status code is 200",
+        "Verify that the response type is 'application/json'",
+        "Retrieve the updated comment from the comments collection in the database using the test comment ID",
+        "Verify that the content of the retrieved comment is 'music is my life'",
+        "Delete the test user from the users collection",
+        "Delete the test comment from the comments collection",
+        "Close the MongoDB database connections"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"POST /comment\",\n    \"PUT /comment/${testCommentID}\",\n    \"db.collection('comments').findOne\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the PUT `/comment/:id` endpoint returns a 200 status code, an 'application/json' response type, and successfully updates the specified comment's content in the database when provided with valid authorization and update data.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Generate a JWT token for the test user\",\n    \"Connect to the MongoDB database\",\n    \"Insert a test user into the users collection\",\n    \"Send a POST request to the /comment endpoint with the JWT token and initial comment data to create a test comment\",\n    \"Extract and store the ID of the created test comment\",\n    \"Send a PUT request to the /comment/{testCommentID} endpoint with the JWT token and updated content 'music is my life'\",\n    \"Verify that the response status code is 200\",\n    \"Verify that the response type is 'application/json'\",\n    \"Retrieve the updated comment from the comments collection in the database using the test comment ID\",\n    \"Verify that the content of the retrieved comment is 'music is my life'\",\n    \"Delete the test user from the users collection\",\n    \"Delete the test comment from the comments collection\",\n    \"Close the MongoDB database connections\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1003,
+          "output_tokens": 41,
+          "thinking_tokens": 507,
+          "seconds": 7.143,
+          "attempts": 1,
+          "wall_seconds": 12.143
+        },
+        {
+          "input_tokens": 965,
+          "output_tokens": 64,
+          "thinking_tokens": 529,
+          "seconds": 7.9,
+          "attempts": 1,
+          "wall_seconds": 12.9
+        },
+        {
+          "input_tokens": 957,
+          "output_tokens": 215,
+          "thinking_tokens": 1407,
+          "seconds": 17.979,
+          "attempts": 1,
+          "wall_seconds": 22.98
+        }
+      ]
+    },
+    {
+      "test_case": "put.test_2",
+      "objects": [
+        "POST /comment",
+        "PUT /comment/${testCommentID}"
+      ],
+      "goals": [
+        "Verify that the PUT endpoint for updating a comment returns a 404 status code when the request is missing the content field"
+      ],
+      "activities": [
+        "Generate a JSON web token for username 'testUser'",
+        "Connect to the MongoDB database",
+        "Insert a test user with name 'testUser' and username 'testUser' into the users collection",
+        "Send a POST request to the /comment endpoint with the JWT authorization header and comment data to create a test comment",
+        "Extract and store the ID of the created test comment from the POST response",
+        "Send a PUT request to the /comment/{testCommentID} endpoint with the JWT authorization header and a body missing the content field",
+        "Assert that the response status code is equal to 404",
+        "Delete the test user from the users collection",
+        "Delete the test comment from the comments collection",
+        "Close the MongoDB connections"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"POST /comment\",\n    \"PUT /comment/${testCommentID}\"\n  ]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the PUT endpoint for updating a comment returns a 404 status code when the request is missing the content field\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Generate a JSON web token for username 'testUser'\",\n    \"Connect to the MongoDB database\",\n    \"Insert a test user with name 'testUser' and username 'testUser' into the users collection\",\n    \"Send a POST request to the /comment endpoint with the JWT authorization header and comment data to create a test comment\",\n    \"Extract and store the ID of the created test comment from the POST response\",\n    \"Send a PUT request to the /comment/{testCommentID} endpoint with the JWT authorization header and a body missing the content field\",\n    \"Assert that the response status code is equal to 404\",\n    \"Delete the test user from the users collection\",\n    \"Delete the test comment from the comments collection\",\n    \"Close the MongoDB connections\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 932,
+          "output_tokens": 30,
+          "thinking_tokens": 706,
+          "seconds": 8.541,
+          "attempts": 1,
+          "wall_seconds": 13.541
+        },
+        {
+          "input_tokens": 894,
+          "output_tokens": 29,
+          "thinking_tokens": 412,
+          "seconds": 6.237,
+          "attempts": 1,
+          "wall_seconds": 11.237
+        },
+        {
+          "input_tokens": 886,
+          "output_tokens": 182,
+          "thinking_tokens": 1462,
+          "seconds": 17.909,
+          "attempts": 1,
+          "wall_seconds": 22.909
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

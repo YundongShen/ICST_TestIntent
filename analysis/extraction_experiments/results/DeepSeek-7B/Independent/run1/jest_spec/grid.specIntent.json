@@ -1,0 +1,109 @@
+{
+  "test_case_id": "tc_grid.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/grid.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:56:52.693666+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "objects": [
+        "Grid",
+        "Grid.create",
+        "Grid.create(3, 3, \"1 0 0 1 1 0\")"
+      ],
+      "goals": [
+        "Test if a Grid can be created with a valid seed by length"
+      ],
+      "activities": [
+        "Create a 3x3 grid by providing valid seed values",
+        "Verify the creation of the grid by checking its dimensions and values"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Grid\", \"Grid.create\", \"Grid.create(3, 3, \\\"1 0 0 1 1 0\\\")\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test if a Grid can be created with a valid seed by length\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Create a 3x3 grid by providing valid seed values\",\n\"Verify the creation of the grid by checking its dimensions and values\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 41,
+          "seconds": 1.043,
+          "wall_seconds": 1.047
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 27,
+          "seconds": 0.685,
+          "wall_seconds": 0.689
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 41,
+          "seconds": 1.033,
+          "wall_seconds": 1.037
+        }
+      ]
+    },
+    {
+      "test_case": "grid.spec_2",
+      "objects": [
+        "Grid",
+        "neighbors"
+      ],
+      "goals": [
+        "Verify the correctness of the Grid's neighbors functionality"
+      ],
+      "activities": [
+        "Assert that the grid has been created with 3 rows and 3 columns",
+        "Assert that the grid has 9 cells, each with a value of either 0 or 1",
+        "Assert that the grid's neighbors method returns an array of 8 cell neighbors",
+        "Check that the grid's neighbors method returns an empty array for out of range indices",
+        "Check that the grid's neighbors method returns the correct cell neighbors for the center cell",
+        "Check that the grid's neighbors method returns the correct cell neighbors for the edge cells"
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact, the extracted test intent is as follows:\n```json\n{\n  \"objects\": [\"Grid\", \"neighbors\"]\n}\n```\nThe test intent includes the \"Grid\" object and its associated \"neighbors\" method, as they are the primary entities inspected during the test."
+        },
+        {
+          "response": "Based on the given test artifact and definitions, I can extract the test goal as follows:\n\n[Output]\n\n{\"goals\": [\"Verify the correctness of the Grid's neighbors functionality\"]}"
+        },
+        {
+          "response": "{\n    \"activities\": [\"Assert that the grid has been created with 3 rows and 3 columns\",\n        \"Assert that the grid has 9 cells, each with a value of either 0 or 1\",\n        \"Assert that the grid's neighbors method returns an array of 8 cell neighbors\",\n        \"Check that the grid's neighbors method returns an empty array for out of range indices\",\n        \"Check that the grid's neighbors method returns the correct cell neighbors for the center cell\",\n        \"Check that the grid's neighbors method returns the correct cell neighbors for the edge cells\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 510,
+          "output_tokens": 65,
+          "seconds": 1.646,
+          "wall_seconds": 1.65
+        },
+        {
+          "input_tokens": 472,
+          "output_tokens": 42,
+          "seconds": 1.07,
+          "wall_seconds": 1.074
+        },
+        {
+          "input_tokens": 463,
+          "output_tokens": 133,
+          "seconds": 3.353,
+          "wall_seconds": 3.357
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

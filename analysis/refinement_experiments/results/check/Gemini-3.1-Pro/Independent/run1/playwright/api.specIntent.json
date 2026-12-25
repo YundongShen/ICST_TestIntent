@@ -1,0 +1,95 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "intent": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify that the first page renders with the title 'Heroic Games Launcher'"
+        ],
+        "activities": [
+          "Verify that the page has the title 'Heroic Games Launcher'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 259,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 162,
+          "output_tokens": 11,
+          "seconds": 1.5,
+          "wall_seconds": 1.505
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "intent": {
+        "objects": [
+          "window.api.getHeroicVersion",
+          "window.api.getLegendaryVersion",
+          "window.api.getGogdlVersion"
+        ],
+        "goals": [
+          "Verify that window.api.getHeroicVersion() returns a version greater than or equal to 2.6.3",
+          "Verify that window.api.getLegendaryVersion() returns a version greater than or equal to 0.20.32",
+          "Verify that window.api.getGogdlVersion() returns a version greater than or equal to 0.7.1"
+        ],
+        "activities": [
+          "Evaluate window.api.getHeroicVersion() to get the Heroic version",
+          "Assert that the Heroic version is greater than or equal to '2.6.3'",
+          "Evaluate window.api.getLegendaryVersion() to get the Legendary version",
+          "Trim and split the Legendary version string to extract the version number",
+          "Assert that the Legendary version is greater than or equal to '0.20.32'",
+          "Evaluate window.api.getGogdlVersion() to get the Gogdl version",
+          "Assert that the Gogdl version is greater than or equal to '0.7.1'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 678,
+          "output_tokens": 17,
+          "seconds": 2.23,
+          "wall_seconds": 2.236
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 353,
+          "output_tokens": 17,
+          "seconds": 2.141,
+          "wall_seconds": 2.147
+        }
+      ]
+    }
+  ]
+}

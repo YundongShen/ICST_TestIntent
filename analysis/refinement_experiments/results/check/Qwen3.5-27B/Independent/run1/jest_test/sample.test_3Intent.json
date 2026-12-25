@@ -1,0 +1,168 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/sample.test_3.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "intent": {
+        "objects": [
+          "config"
+        ],
+        "goals": [
+          "Verify that the config object is defined"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config variable",
+          "Assert that the config object is defined"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 246,
+          "output_tokens": 11,
+          "seconds": 1.56,
+          "wall_seconds": 1.566
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 160,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.577
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.clientID"
+        ],
+        "goals": [
+          "Verify that the configuration credentials clientID does not match the GUID regex pattern"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global.config",
+          "Assert that config.credentials.clientID does not match a GUID regular expression pattern"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 337,
+          "output_tokens": 17,
+          "seconds": 2.221,
+          "wall_seconds": 2.232
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 182,
+          "output_tokens": 11,
+          "seconds": 1.561,
+          "wall_seconds": 1.575
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.tenantId"
+        ],
+        "goals": [
+          "Verify that config.credentials.tenantId does not match a GUID format."
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config object",
+          "Verify config credentials tenant ID does not match GUID regex pattern"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 337,
+          "output_tokens": 17,
+          "seconds": 2.217,
+          "wall_seconds": 2.228
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 181,
+          "output_tokens": 11,
+          "seconds": 1.558,
+          "wall_seconds": 1.57
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to the /api endpoint returns a 401 status code."
+        ],
+        "activities": [
+          "Set environment variable NODE_ENV to test",
+          "Send GET request to /api endpoint",
+          "Assert response status code is 401"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 286,
+          "output_tokens": 17,
+          "seconds": 2.197,
+          "wall_seconds": 2.209
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 180,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.561
+        }
+      ]
+    }
+  ]
+}

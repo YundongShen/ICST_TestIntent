@@ -1,0 +1,99 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts exactly one form element"
+        ],
+        "activities": [
+          "Load module 'polestar'",
+          "Mock 'Config' service",
+          "Inject $rootScope and $compile",
+          "Create new scope",
+          "Create element with 'configuration-editor' tag",
+          "Compile element with scope",
+          "Trigger scope digest",
+          "Find 'form' elements in element",
+          "Assert 'form' element count equals 1"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 389,
+          "output_tokens": 17,
+          "seconds": 2.127,
+          "wall_seconds": 2.133
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 212,
+          "output_tokens": 11,
+          "seconds": 1.493,
+          "wall_seconds": 1.498
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "intent": {
+        "objects": [
+          "configurationEditor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches Config to its isolate scope"
+        ],
+        "activities": [
+          "Mock the Config service",
+          "Create a new scope",
+          "Create the configuration-editor element",
+          "Compile the element with the scope",
+          "Trigger the scope digest cycle",
+          "Retrieve the isolate scope from the element",
+          "Assert that Config is defined on the isolate scope"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 386,
+          "output_tokens": 17,
+          "seconds": 2.129,
+          "wall_seconds": 2.134
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 199,
+          "output_tokens": 11,
+          "seconds": 1.492,
+          "wall_seconds": 1.497
+        }
+      ]
+    }
+  ]
+}

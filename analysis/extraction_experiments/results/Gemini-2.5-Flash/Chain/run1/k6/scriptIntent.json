@@ -1,0 +1,74 @@
+{
+  "test_case_id": "tc_script",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/script.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:14:42.618513+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "objects": [
+        "http://${target}/",
+        "https://${target}/books?page=1"
+      ],
+      "goals": [
+        "Verify that an HTTP GET request to `http://${target}/` results in a 301 or 308 status code.",
+        "Verify that an HTTP GET request to `http://${target}/` redirects to a URL starting with `https://${target}`.",
+        "Verify that an HTTPS GET request to `https://${target}/books?page=1` returns a 200 status code.",
+        "Verify that an HTTPS GET request to `https://${target}/books?page=1` includes a `Link` header containing `https://${target}/docs.jsonld`."
+      ],
+      "activities": [
+        "Log the target host `${target}`.",
+        "Send an HTTP GET request to `http://${target}/`.",
+        "Verify that the response status code is 301 or 308 for the request to `http://${target}/`.",
+        "Verify that the response `Location` header for the request to `http://${target}/` starts with `https://${target}`.",
+        "Send an HTTP GET request to `https://${target}/books?page=1`.",
+        "Verify that the response status code is 200 for the request to `https://${target}/books?page=1`.",
+        "Verify that the response `Link` header for the request to `https://${target}/books?page=1` contains `https://${target}/docs.jsonld`.",
+        "Pause execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://${target}/\", \"https://${target}/books?page=1\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that an HTTP GET request to `http://${target}/` results in a 301 or 308 status code.\", \"Verify that an HTTP GET request to `http://${target}/` redirects to a URL starting with `https://${target}`.\", \"Verify that an HTTPS GET request to `https://${target}/books?page=1` returns a 200 status code.\", \"Verify that an HTTPS GET request to `https://${target}/books?page=1` includes a `Link` header containing `https://${target}/docs.jsonld`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Log the target host `${target}`.\", \"Send an HTTP GET request to `http://${target}/`.\", \"Verify that the response status code is 301 or 308 for the request to `http://${target}/`.\", \"Verify that the response `Location` header for the request to `http://${target}/` starts with `https://${target}`.\", \"Send an HTTP GET request to `https://${target}/books?page=1`.\", \"Verify that the response status code is 200 for the request to `https://${target}/books?page=1`.\", \"Verify that the response `Link` header for the request to `https://${target}/books?page=1` contains `https://${target}/docs.jsonld`.\", \"Pause execution for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 736,
+          "output_tokens": 20,
+          "thinking_tokens": 1466,
+          "seconds": 7.76,
+          "attempts": 1,
+          "wall_seconds": 12.76
+        },
+        {
+          "input_tokens": 723,
+          "output_tokens": 123,
+          "thinking_tokens": 1238,
+          "seconds": 7.962,
+          "attempts": 1,
+          "wall_seconds": 12.962
+        },
+        {
+          "input_tokens": 843,
+          "output_tokens": 173,
+          "thinking_tokens": 1225,
+          "seconds": 5.981,
+          "attempts": 1,
+          "wall_seconds": 10.982
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

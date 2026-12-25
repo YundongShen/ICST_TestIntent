@@ -1,0 +1,145 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/top.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "intent": {
+        "objects": [
+          "/",
+          "element with role navigation",
+          "element with role link and name 'Login'"
+        ],
+        "goals": [
+          "Verify that the navigation bar on the root page contains the text \"SPARQList\".",
+          "Verify that the \"Login\" link is visible on the root page."
+        ],
+        "activities": [
+          "Navigate the page to the root URL \"/\".",
+          "Verify that the navigation element contains the text \"SPARQList\".",
+          "Verify that a link with the name \"Login\" is visible."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 318,
+          "output_tokens": 11,
+          "seconds": 1.552,
+          "wall_seconds": 1.557
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 226,
+          "output_tokens": 11,
+          "seconds": 1.538,
+          "wall_seconds": 1.544
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "intent": {
+        "objects": [
+          "page"
+        ],
+        "goals": [
+          "Verify that clicking the 'Login' UI element on the root page ('/') navigates the user to the '/-login' URL."
+        ],
+        "activities": [
+          "Navigate the page to the root URL.",
+          "Click on an element containing the text 'Login'.",
+          "Assert that the page's current URL is '/-login'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 273,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.555
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 195,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.554
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "intent": {
+        "objects": [
+          "the web page at path '/'",
+          "UI elements identified by selector '.list-group a.list-group-item'",
+          "UI element identified by selector 'input[type=search]'"
+        ],
+        "goals": [
+          "Verify that the web page initially displays multiple list items.",
+          "Verify that entering an item's identifier into the search input filters the displayed list to contain only that specific item.",
+          "Verify that the single item remaining after search has an `href` attribute corresponding to the entered identifier."
+        ],
+        "activities": [
+          "Navigate to the base URL.",
+          "Locate all list items.",
+          "Get the initial count of list items.",
+          "Assert that the initial count of list items is greater than 1.",
+          "Assert that the first list item is visible.",
+          "Get the href attribute of the first list item.",
+          "Extract the ID from the first list item's href.",
+          "Assert that the extracted item ID is not empty.",
+          "Use the extracted item ID as the search text.",
+          "Fill the search input with the extracted item ID.",
+          "Assert that only one list item is displayed after search.",
+          "Assert that the displayed list item's href matches the searched item ID."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 544,
+          "output_tokens": 17,
+          "seconds": 2.23,
+          "wall_seconds": 2.24
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 350,
+          "output_tokens": 17,
+          "seconds": 2.179,
+          "wall_seconds": 2.185
+        }
+      ]
+    }
+  ]
+}

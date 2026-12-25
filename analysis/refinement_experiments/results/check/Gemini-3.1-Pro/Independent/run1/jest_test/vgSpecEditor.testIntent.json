@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vgSpecEditor",
+          "vg-spec-editor"
+        ],
+        "goals": [
+          "Verify that the vgSpecEditor directive displays the source code in the .vgspec element."
+        ],
+        "activities": [
+          "Load the 'polestar' module.",
+          "Provide the 'vl' constant.",
+          "Mock the 'uiZeroclipDirective' directive.",
+          "Mock the 'Spec' value with an object containing a chart with an empty 'vgSpec'.",
+          "Create a new scope from the injected root scope.",
+          "Create a '<vg-spec-editor></vg-spec-editor>' element.",
+          "Compile the element with the scope.",
+          "Trigger a digest cycle on the scope.",
+          "Assert that the value of the element with class '.vgspec' equals '{}'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 553,
+          "output_tokens": 17,
+          "seconds": 2.218,
+          "wall_seconds": 2.225
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 270,
+          "output_tokens": 15,
+          "seconds": 1.949,
+          "wall_seconds": 1.955
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "test_case_id": "tc_UserServiceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/UserServiceTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:12:23.864427+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "UserServiceTest_1",
+      "objects": [
+        "UserService"
+      ],
+      "goals": [
+        "Verify that `UserService.validateAge` successfully validates a positive number (18) as a valid age, expecting a `true` result."
+      ],
+      "activities": [
+        "Initialize `userService` using mocked `request` and `userRepo` objects.",
+        "Call `userService.validateAge` with the input `18`.",
+        "Assert that the `result` of the validation is `true`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"UserService\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `UserService.validateAge` successfully validates a positive number (18) as a valid age, expecting a `true` result.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize `userService` using mocked `request` and `userRepo` objects.\", \"Call `userService.validateAge` with the input `18`.\", \"Assert that the `result` of the validation is `true`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 499,
+          "output_tokens": 6,
+          "thinking_tokens": 1212,
+          "seconds": 7.445,
+          "attempts": 1,
+          "wall_seconds": 12.445
+        },
+        {
+          "input_tokens": 472,
+          "output_tokens": 34,
+          "thinking_tokens": 659,
+          "seconds": 4.61,
+          "attempts": 1,
+          "wall_seconds": 9.61
+        },
+        {
+          "input_tokens": 502,
+          "output_tokens": 52,
+          "thinking_tokens": 962,
+          "seconds": 6.193,
+          "attempts": 1,
+          "wall_seconds": 11.194
+        }
+      ]
+    },
+    {
+      "test_case": "UserServiceTest_2",
+      "objects": [
+        "UserService",
+        "Request",
+        "User"
+      ],
+      "goals": [
+        "Verify that `UserService.createUser` calls `Request.execute` with the provided `User` and the `UserService` instance when a valid `User` is provided."
+      ],
+      "activities": [
+        "Initialize `UserService` with `Request` and `UserRepo`.",
+        "Call `createUser` on `userService` with `user`.",
+        "Verify that `execute` was called on `request` with `user` and `userService`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"UserService\", \"Request\", \"User\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `UserService.createUser` calls `Request.execute` with the provided `User` and the `UserService` instance when a valid `User` is provided.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize `UserService` with `Request` and `UserRepo`.\", \"Call `createUser` on `userService` with `user`.\", \"Verify that `execute` was called on `request` with `user` and `userService`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 493,
+          "output_tokens": 12,
+          "thinking_tokens": 1166,
+          "seconds": 7.206,
+          "attempts": 1,
+          "wall_seconds": 12.206
+        },
+        {
+          "input_tokens": 472,
+          "output_tokens": 39,
+          "thinking_tokens": 843,
+          "seconds": 5.615,
+          "attempts": 1,
+          "wall_seconds": 10.615
+        },
+        {
+          "input_tokens": 507,
+          "output_tokens": 54,
+          "thinking_tokens": 728,
+          "seconds": 4.843,
+          "attempts": 1,
+          "wall_seconds": 9.843
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

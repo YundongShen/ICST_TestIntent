@@ -1,0 +1,151 @@
+{
+  "test_case_id": "tc_A.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/A.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T16:08:40.154325+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "A.test_1",
+      "objects": [
+        "A.link"
+      ],
+      "goals": [
+        "Verify that a link is rendered"
+      ],
+      "activities": [
+        "Render a link using react-testing-library",
+        "Verify the link is present in the rendered DOM"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"A.link\"]}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verify that a link is rendered\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Render a link using react-testing-library\", \"Verify the link is present in the rendered DOM\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 405,
+          "output_tokens": 10,
+          "seconds": 0.27,
+          "wall_seconds": 0.273
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 16,
+          "seconds": 0.409,
+          "wall_seconds": 0.413
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 30,
+          "seconds": 0.758,
+          "wall_seconds": 0.761
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_2",
+      "objects": [
+        "A",
+        "<supported description>"
+      ],
+      "goals": [
+        "verify missing href warning"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"A\", \"<supported description>\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify missing href warning\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following Test Activities can be extracted:\n```css\n[\n  {\n    \"description\": \"Render a <A> element\",\n    \"execution\": [\"import render, screen from '@testing-library/react';\", \"render(<A>click link</A>);\"]\n  },\n  {\n    \"description\": \"Simulate a click event on a <A> element\",\n    \"execution\": [\"import userEvent from '@testing-library/user-event';\", \"userEvent.click(screen.getByRole('link', { name: 'click link' }));\"]\n  },\n  {\n    \"description\": \"Check if a console warning is thrown upon missing href attribute\",\n    \"execution\": [\"const mockedwarn = (o: string) => { expect(o).toEqual('missing href'); return o; }, console.warn = mockedwarn;\", \"expect(console.warn).not.toBeFalsy();\"]\n  }\n]\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 420,
+          "output_tokens": 16,
+          "seconds": 0.417,
+          "wall_seconds": 0.42
+        },
+        {
+          "input_tokens": 382,
+          "output_tokens": 14,
+          "seconds": 0.36,
+          "wall_seconds": 0.363
+        },
+        {
+          "input_tokens": 373,
+          "output_tokens": 218,
+          "seconds": 5.445,
+          "wall_seconds": 5.448
+        }
+      ]
+    },
+    {
+      "test_case": "A.test_3",
+      "objects": [
+        "A",
+        "click",
+        "A",
+        "clickme",
+        "click"
+      ],
+      "goals": [
+        "Verify that the 'clickme' button triggers the onClick event"
+      ],
+      "activities": [
+        "click",
+        "trigger",
+        "observe",
+        "record",
+        "inspect"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"A\", \"click\", \"A\", \"clickme\", \"click\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"Verify that the 'clickme' button triggers the onClick event\"]}"
+        },
+        {
+          "response": "Here's the output for the provided test artifact:\n\n```json\n{\n  \"activities\": [\"click\", \"trigger\", \"observe\", \"record\", \"inspect\"]\n}\n```\n\nExplanation:\n\n1. The first operation is \"click\" which is a direct action from the user in the test case.\n2. The second operation is \"trigger\" which is a test action to simulate a click on an element with a specific data-testid.\n3. The third operation is \"observe\" which is a test action to verify if the onClick function is executed.\n4. The fourth operation is \"record\" which is a test action to record the state changes of the test object.\n5. The fifth operation is \"inspect\" which is a test action to inspect the test object's behavior, attributes, and states.\n\nThese operations are the discrete actions defined in the test and describe the semantic meaning of the actions in concise natural language."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 462,
+          "output_tokens": 25,
+          "seconds": 0.642,
+          "wall_seconds": 0.646
+        },
+        {
+          "input_tokens": 424,
+          "output_tokens": 23,
+          "seconds": 0.591,
+          "wall_seconds": 0.594
+        },
+        {
+          "input_tokens": 415,
+          "output_tokens": 203,
+          "seconds": 5.08,
+          "wall_seconds": 5.083
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

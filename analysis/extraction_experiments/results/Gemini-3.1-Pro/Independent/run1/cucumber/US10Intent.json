@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_US10",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US10.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:19:22.953808+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "objects": [
+        "Control de gastos por cultivo",
+        "Ingreso de gastos individuales",
+        "Registro de gastos en la base de datos",
+        "Actualización ddel total invertido"
+      ],
+      "goals": [
+        "Verificar que al registrar un gasto individual para un cultivo, el gasto se asocie a dicho cultivo y el monto se sume al total invertido."
+      ],
+      "activities": [
+        "Establish the precondition that the user bought fertilizer",
+        "Register the expense 'Compra de fertilizante – S/ 150' in the potato crop",
+        "Verify that the expense is associated with the crop",
+        "Verify that the expense is added to the total invested"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Control de gastos por cultivo\",\n    \"Ingreso de gastos individuales\",\n    \"Registro de gastos en la base de datos\",\n    \"Actualización ddel total invertido\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verificar que al registrar un gasto individual para un cultivo, el gasto se asocie a dicho cultivo y el monto se sume al total invertido.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Establish the precondition that the user bought fertilizer\",\n    \"Register the expense 'Compra de fertilizante – S/ 150' in the potato crop\",\n    \"Verify that the expense is associated with the crop\",\n    \"Verify that the expense is added to the total invested\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 449,
+          "output_tokens": 53,
+          "thinking_tokens": 691,
+          "seconds": 8.729,
+          "attempts": 1,
+          "wall_seconds": 13.729
+        },
+        {
+          "input_tokens": 411,
+          "output_tokens": 46,
+          "thinking_tokens": 725,
+          "seconds": 10.108,
+          "attempts": 1,
+          "wall_seconds": 15.108
+        },
+        {
+          "input_tokens": 403,
+          "output_tokens": 75,
+          "thinking_tokens": 1477,
+          "seconds": 17.127,
+          "attempts": 1,
+          "wall_seconds": 22.127
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "objects": [
+        "cultivo",
+        "panel financiero",
+        "resumen de todos los gastos"
+      ],
+      "goals": [
+        "Verify that the financial panel displays a summary of accumulated expenses for a selected crop, including dates, expense concepts, individual amounts, and the total investment."
+      ],
+      "activities": [
+        "Seleccionar un cultivo",
+        "Acceder al panel financiero",
+        "Visualizar un resumen de todos los gastos realizados con fechas, conceptos y montos"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"cultivo\",\n    \"panel financiero\",\n    \"resumen de todos los gastos\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the financial panel displays a summary of accumulated expenses for a selected crop, including dates, expense concepts, individual amounts, and the total investment.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Seleccionar un cultivo\",\n    \"Acceder al panel financiero\",\n    \"Visualizar un resumen de todos los gastos realizados con fechas, conceptos y montos\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 481,
+          "output_tokens": 34,
+          "thinking_tokens": 416,
+          "seconds": 11.406,
+          "attempts": 1,
+          "wall_seconds": 16.406
+        },
+        {
+          "input_tokens": 443,
+          "output_tokens": 45,
+          "thinking_tokens": 945,
+          "seconds": 12.424,
+          "attempts": 1,
+          "wall_seconds": 17.424
+        },
+        {
+          "input_tokens": 435,
+          "output_tokens": 49,
+          "thinking_tokens": 1631,
+          "seconds": 19.132,
+          "attempts": 1,
+          "wall_seconds": 24.132
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

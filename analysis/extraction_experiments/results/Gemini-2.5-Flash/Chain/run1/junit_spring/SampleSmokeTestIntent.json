@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_SampleSmokeTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:05:14.464422+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "objects": [
+        "HTTP GET endpoint"
+      ],
+      "goals": [
+        "Verify that the HTTP GET endpoint returns a 200 OK status code.",
+        "Verify that the HTTP GET endpoint's response body starts with 'Welcome'."
+      ],
+      "activities": [
+        "Set the base URI for the HTTP client to the configured test URL.",
+        "Configure the HTTP client to use relaxed HTTPS validation.",
+        "Prepare an HTTP GET request with a Content-Type header set to application/json.",
+        "Send the HTTP GET request.",
+        "Extract the response from the HTTP GET request.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response body starts with 'Welcome'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"HTTP GET endpoint\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the HTTP GET endpoint returns a 200 OK status code.\", \"Verify that the HTTP GET endpoint's response body starts with 'Welcome'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set the base URI for the HTTP client to the configured test URL.\", \"Configure the HTTP client to use relaxed HTTPS validation.\", \"Prepare an HTTP GET request with a Content-Type header set to application/json.\", \"Send the HTTP GET request.\", \"Extract the response from the HTTP GET request.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response body starts with 'Welcome'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 674,
+          "output_tokens": 13,
+          "thinking_tokens": 2346,
+          "seconds": 12.794,
+          "attempts": 1,
+          "wall_seconds": 17.794
+        },
+        {
+          "input_tokens": 649,
+          "output_tokens": 37,
+          "thinking_tokens": 467,
+          "seconds": 3.983,
+          "attempts": 1,
+          "wall_seconds": 8.983
+        },
+        {
+          "input_tokens": 683,
+          "output_tokens": 91,
+          "thinking_tokens": 590,
+          "seconds": 4.831,
+          "attempts": 1,
+          "wall_seconds": 9.831
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

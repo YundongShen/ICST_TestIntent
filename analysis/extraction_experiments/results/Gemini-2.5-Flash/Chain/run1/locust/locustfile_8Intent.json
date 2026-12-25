@@ -1,0 +1,75 @@
+{
+  "test_case_id": "tc_locustfile_8",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_8.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:20:09.339145+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "objects": [
+        "/",
+        "/login/",
+        "/nosotros/",
+        "/apunte/{apunte_id}/",
+        "/perfil/{usuario_id}/"
+      ],
+      "goals": [
+        "Verify that the '/' endpoint can be accessed.",
+        "Verify that the '/login/' endpoint can be accessed.",
+        "Verify that the '/nosotros/' endpoint can be accessed.",
+        "Verify that the '/apunte/{apunte_id}/' endpoint can be accessed for simulated existing note IDs (1-10).",
+        "Verify that the '/perfil/{usuario_id}/' endpoint can be accessed for simulated existing user IDs (1-10)."
+      ],
+      "activities": [
+        "Perform an HTTP GET request to the '/' endpoint.",
+        "Perform an HTTP GET request to the '/login/' endpoint.",
+        "Perform an HTTP GET request to the '/nosotros/' endpoint.",
+        "Generate a random note ID between 1 and 10, then perform an HTTP GET request to the `/apunte/{apunte_id}/` endpoint.",
+        "Generate a random user ID between 1 and 10, then perform an HTTP GET request to the `/perfil/{usuario_id}/` endpoint."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"/login/\", \"/nosotros/\", \"/apunte/{apunte_id}/\", \"/perfil/{usuario_id}/\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the '/' endpoint can be accessed.\", \"Verify that the '/login/' endpoint can be accessed.\", \"Verify that the '/nosotros/' endpoint can be accessed.\", \"Verify that the '/apunte/{apunte_id}/' endpoint can be accessed for simulated existing note IDs (1-10).\", \"Verify that the '/perfil/{usuario_id}/' endpoint can be accessed for simulated existing user IDs (1-10).\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Perform an HTTP GET request to the '/' endpoint.\", \"Perform an HTTP GET request to the '/login/' endpoint.\", \"Perform an HTTP GET request to the '/nosotros/' endpoint.\", \"Generate a random note ID between 1 and 10, then perform an HTTP GET request to the `/apunte/{apunte_id}/` endpoint.\", \"Generate a random user ID between 1 and 10, then perform an HTTP GET request to the `/perfil/{usuario_id}/` endpoint.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 531,
+          "output_tokens": 31,
+          "thinking_tokens": 911,
+          "seconds": 5.854,
+          "attempts": 1,
+          "wall_seconds": 10.854
+        },
+        {
+          "input_tokens": 529,
+          "output_tokens": 97,
+          "thinking_tokens": 1134,
+          "seconds": 7.407,
+          "attempts": 1,
+          "wall_seconds": 12.407
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 114,
+          "thinking_tokens": 1991,
+          "seconds": 10.18,
+          "attempts": 1,
+          "wall_seconds": 15.18
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

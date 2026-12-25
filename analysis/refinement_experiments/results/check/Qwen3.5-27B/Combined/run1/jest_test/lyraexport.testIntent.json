@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "intent": {
+        "objects": [
+          "lyraExport directive",
+          "polestar module"
+        ],
+        "goals": [
+          "Verify that the lyraExport directive renders the text 'Export to lyra'"
+        ],
+        "activities": [
+          "Load the polestar module",
+          "Mock the Spec service within the polestar module",
+          "Create a new scope instance",
+          "Create an angular element with the lyra-export tag",
+          "Compile the element against the scope",
+          "Assert the element text equals 'Export to lyra'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 392,
+          "output_tokens": 17,
+          "seconds": 2.145,
+          "wall_seconds": 2.152
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.512,
+          "wall_seconds": 1.517
+        }
+      ]
+    }
+  ]
+}

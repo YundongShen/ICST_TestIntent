@@ -1,0 +1,111 @@
+{
+  "test_case_id": "tc_US06",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US06.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:10.858010+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US06_1",
+      "objects": [
+        "Cultivo",
+        "Enfermedad o plaga especifica",
+        "Nivel de riesgo",
+        "Celular del usuario"
+      ],
+      "goals": [
+        "Alertas Automatizas sobre condiciones críticas",
+        "Notificar al usuario sobre la plaga o enfermedad"
+      ],
+      "activities": [
+        "Given que el sistema detecta una enfermedad potencial",
+        "When el nivel de riesgo supera el umbral",
+        "Then se envía una alerta al celular del usuario"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Cultivo\", \"Enfermedad o plaga especifica\", \"Nivel de riesgo\", \"Celular del usuario\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Alertas Automatizas sobre condiciones críticas\", \"Notificar al usuario sobre la plaga o enfermedad\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given que el sistema detecta una enfermedad potencial\",\n\"When el nivel de riesgo supera el umbral\",\n\"Then se envía una alerta al celular del usuario\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 502,
+          "output_tokens": 37,
+          "seconds": 0.953,
+          "wall_seconds": 0.957
+        },
+        {
+          "input_tokens": 464,
+          "output_tokens": 36,
+          "seconds": 0.923,
+          "wall_seconds": 0.926
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 52,
+          "seconds": 1.329,
+          "wall_seconds": 1.332
+        }
+      ]
+    },
+    {
+      "test_case": "US06_2",
+      "objects": [
+        "Pronostico climatico con evento extremo resivido",
+        "Notificar al usuario sobre el pronostico climaco con un evento extremo"
+      ],
+      "goals": [
+        "Verificar si se envía una notificación de alarma automática sobre condiciones críticas",
+        "Verificar si se realiza una verificación del evento climático y su impacto en la zona de cultivo",
+        "Verificar si se preven accidentalidades en el cultivo debido a la helada"
+      ],
+      "activities": [
+        "Given que se pronostica una helada",
+        "When el evento se acerca",
+        "Then se envía una notificación para prevenir daños"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Pronostico climatico con evento extremo resivido\",\n\"Notificar al usuario sobre el pronostico climaco con un evento extremo\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verificar si se envía una notificación de alarma automática sobre condiciones críticas\",\n\"Verificar si se realiza una verificación del evento climático y su impacto en la zona de cultivo\",\n\"Verificar si se preven accidentalidades en el cultivo debido a la helada\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given que se pronostica una helada\", \"When el evento se acerca\", \"Then se envía una notificación para prevenir daños\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 469,
+          "output_tokens": 47,
+          "seconds": 1.204,
+          "wall_seconds": 1.209
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 86,
+          "seconds": 2.187,
+          "wall_seconds": 2.191
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 45,
+          "seconds": 1.151,
+          "wall_seconds": 1.154
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

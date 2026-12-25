@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_locustfile",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:16:55.296031+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile",
+      "objects": [
+        "/api/profile",
+        "/api/groups",
+        "/api/group/{group_id}",
+        "/api/split",
+        "/api/register",
+        "/api/group"
+      ],
+      "goals": [
+        "Verify the successful registration of a new user via POST /api/register.",
+        "Verify the successful creation of a new group with specified members via POST /api/group.",
+        "Verify the successful retrieval of an authenticated user's profile information via GET /api/profile.",
+        "Verify the successful retrieval of an authenticated user's groups via GET /api/groups.",
+        "Verify the successful retrieval of details for a specific group by an authenticated user via GET /api/group/{group_id}.",
+        "Verify the successful creation of a split transaction by an authenticated user within a group via POST /api/split."
+      ],
+      "activities": [
+        "Register a new user by sending a POST request to /api/register with a random username and 'pass' password.",
+        "Register a second new user by sending a POST request to /api/register with a random username and 'pass' password.",
+        "Register a third new user by sending a POST request to /api/register with a random username and 'pass' password.",
+        "Extract the authentication token and user ID from the JSON response of the third user registration.",
+        "Create a new group by sending a POST request to /api/group with a name 'group' and specific member IDs, using the extracted authentication token.",
+        "Extract the group ID from the JSON response of the group creation.",
+        "Retrieve the authenticated user's profile by sending a GET request to /api/profile, using the extracted authentication token.",
+        "Retrieve the authenticated user's groups by sending a GET request to /api/groups, using the extracted authentication token.",
+        "Retrieve details for a specific group by sending a GET request to /api/group/{group_id}, using the extracted authentication token and group ID.",
+        "Create a split transaction by sending a POST request to /api/split with a group ID, amount, lander ID, and payer IDs, using the extracted authentication token, group ID, and user ID."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"/api/profile\", \"/api/groups\", \"/api/group/{group_id}\", \"/api/split\", \"/api/register\", \"/api/group\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the successful registration of a new user via POST /api/register.\", \"Verify the successful creation of a new group with specified members via POST /api/group.\", \"Verify the successful retrieval of an authenticated user's profile information via GET /api/profile.\", \"Verify the successful retrieval of an authenticated user's groups via GET /api/groups.\", \"Verify the successful retrieval of details for a specific group by an authenticated user via GET /api/group/{group_id}.\", \"Verify the successful creation of a split transaction by an authenticated user within a group via POST /api/split.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Register a new user by sending a POST request to /api/register with a random username and 'pass' password.\", \"Register a second new user by sending a POST request to /api/register with a random username and 'pass' password.\", \"Register a third new user by sending a POST request to /api/register with a random username and 'pass' password.\", \"Extract the authentication token and user ID from the JSON response of the third user registration.\", \"Create a new group by sending a POST request to /api/group with a name 'group' and specific member IDs, using the extracted authentication token.\", \"Extract the group ID from the JSON response of the group creation.\", \"Retrieve the authenticated user's profile by sending a GET request to /api/profile, using the extracted authentication token.\", \"Retrieve the authenticated user's groups by sending a GET request to /api/groups, using the extracted authentication token.\", \"Retrieve details for a specific group by sending a GET request to /api/group/{group_id}, using the extracted authentication token and group ID.\", \"Create a split transaction by sending a POST request to /api/split with a group ID, amount, lander ID, and payer IDs, using the extracted authentication token, group ID, and user ID.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 738,
+          "output_tokens": 43,
+          "thinking_tokens": 4041,
+          "seconds": 19.721,
+          "attempts": 1,
+          "wall_seconds": 24.722
+        },
+        {
+          "input_tokens": 743,
+          "output_tokens": 127,
+          "thinking_tokens": 1608,
+          "seconds": 9.449,
+          "attempts": 1,
+          "wall_seconds": 14.449
+        },
+        {
+          "input_tokens": 866,
+          "output_tokens": 269,
+          "thinking_tokens": 1940,
+          "seconds": 9.24,
+          "attempts": 1,
+          "wall_seconds": 14.24
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

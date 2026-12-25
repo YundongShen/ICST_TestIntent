@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_CountryResourceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:11:25.955471+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "objects": [
+        "/countries"
+      ],
+      "goals": [
+        "Verify that a GET request to the /countries endpoint returns a response containing the strings 'Brasil' and 'Brazil'"
+      ],
+      "activities": [
+        "Send a GET request to the '/countries' endpoint and retrieve the response as a String",
+        "Assert that the response contains the string 'Brasil'",
+        "Assert that the response contains the string 'Brazil'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"/countries\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the /countries endpoint returns a response containing the strings 'Brasil' and 'Brazil'\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the '/countries' endpoint and retrieve the response as a String\",\n    \"Assert that the response contains the string 'Brasil'\",\n    \"Assert that the response contains the string 'Brazil'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 512,
+          "output_tokens": 17,
+          "thinking_tokens": 551,
+          "seconds": 7.984,
+          "attempts": 1,
+          "wall_seconds": 12.984
+        },
+        {
+          "input_tokens": 474,
+          "output_tokens": 38,
+          "thinking_tokens": 266,
+          "seconds": 4.832,
+          "attempts": 1,
+          "wall_seconds": 9.833
+        },
+        {
+          "input_tokens": 466,
+          "output_tokens": 59,
+          "thinking_tokens": 575,
+          "seconds": 7.862,
+          "attempts": 1,
+          "wall_seconds": 12.862
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

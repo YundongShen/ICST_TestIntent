@@ -1,0 +1,135 @@
+{
+  "test_case_id": "tc_umd.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/umd.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:05:25.409547+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "objects": [
+        "window.globus",
+        "window.globus.logger",
+        "window.globus.authorization",
+        "window.globus.auth",
+        "window.globus.transfer",
+        "window.globus.search",
+        "window.globus.flows",
+        "window.globus.gcs",
+        "window.globus.timers",
+        "window.globus.compute",
+        "window.globus.webapp"
+      ],
+      "goals": [
+        "verifying the presence of globus logger and its related functionalities"
+      ],
+      "activities": [
+        "Identifying test object: window.globus",
+        "Checking window.globus existence",
+        "Checking window.globus.logger existence",
+        "Checking window.globus.authorization existence",
+        "Checking window.globus.auth existence",
+        "Checking window.globus.transfer existence",
+        "Checking window.globus.search existence",
+        "Checking window.globus.flows existence",
+        "Checking window.globus.gcs existence",
+        "Checking window.globus.timers existence",
+        "Checking window.globus.compute existence",
+        "Checking window.globus.webapp existence"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"window.globus\",\n\"window.globus.logger\",\n\"window.globus.authorization\",\n\"window.globus.auth\",\n\"window.globus.transfer\",\n\"window.globus.search\",\n\"window.globus.flows\",\n\"window.globus.gcs\",\n\"window.globus.timers\",\n\"window.globus.compute\",\n\"window.globus.webapp\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\"verifying the presence of globus logger and its related functionalities\"]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"Identifying test object: window.globus\", \"Checking window.globus existence\", \"Checking window.globus.logger existence\", \"Checking window.globus.authorization existence\", \"Checking window.globus.auth existence\", \"Checking window.globus.transfer existence\", \"Checking window.globus.search existence\", \"Checking window.globus.flows existence\", \"Checking window.globus.gcs existence\", \"Checking window.globus.timers existence\", \"Checking window.globus.compute existence\", \"Checking window.globus.webapp existence\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 616,
+          "output_tokens": 110,
+          "seconds": 2.776,
+          "wall_seconds": 2.78
+        },
+        {
+          "input_tokens": 578,
+          "output_tokens": 22,
+          "seconds": 0.573,
+          "wall_seconds": 0.577
+        },
+        {
+          "input_tokens": 569,
+          "output_tokens": 130,
+          "seconds": 3.275,
+          "wall_seconds": 3.279
+        }
+      ]
+    },
+    {
+      "test_case": "umd.spec_2",
+      "objects": [
+        "AuthorizationManager",
+        "@globus/sdk",
+        "Sign In",
+        "role",
+        "button",
+        "url"
+      ],
+      "goals": [
+        "Verify the creation of an AuthorizationManager",
+        "Verify the ability to initiate the OAuth flow"
+      ],
+      "activities": [
+        "Identify page",
+        "Verify title",
+        "Find sign in button",
+        "Verify sign in button text",
+        "Click sign in button",
+        "WaitFor OAuth URL",
+        "Extract URL parameters",
+        "Verify URL contains authorization parameters",
+        "Verify URL contains redirect URI"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"AuthorizationManager\", \"@globus/sdk\", \"Sign In\", \"role\", \"button\", \"url\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the creation of an AuthorizationManager\",\n\"Verify the ability to initiate the OAuth flow\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and rules, I extract the test activities as follows:\n\n[Output Constraints]\n{\"activities\": [\"Identify page\", \"Verify title\", \"Find sign in button\", \"Verify sign in button text\", \"Click sign in button\", \"WaitFor OAuth URL\", \"Extract URL parameters\", \"Verify URL contains authorization parameters\", \"Verify URL contains redirect URI\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 584,
+          "output_tokens": 31,
+          "seconds": 0.799,
+          "wall_seconds": 0.803
+        },
+        {
+          "input_tokens": 546,
+          "output_tokens": 32,
+          "seconds": 0.821,
+          "wall_seconds": 0.825
+        },
+        {
+          "input_tokens": 537,
+          "output_tokens": 85,
+          "seconds": 2.147,
+          "wall_seconds": 2.151
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

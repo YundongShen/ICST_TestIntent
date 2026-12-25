@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/k6/soak.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "intent": {
+        "objects": [
+          "http://localhost:5249/urls/test",
+          "response",
+          "r.status"
+        ],
+        "goals": [
+          "Verify that the HTTP GET request to 'http://localhost:5249/urls/test' returns an HTTP status code of 301."
+        ],
+        "activities": [
+          "Send an HTTP GET request to 'http://localhost:5249/urls/test'.",
+          "Check that the HTTP response from the previous request has a status code of 301.",
+          "Pause test execution for 1 second."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 396,
+          "output_tokens": 15,
+          "seconds": 1.997,
+          "wall_seconds": 2.003
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 231,
+          "output_tokens": 11,
+          "seconds": 1.537,
+          "wall_seconds": 1.542
+        }
+      ]
+    }
+  ]
+}

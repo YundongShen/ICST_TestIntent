@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_vlSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T16:00:10.409770+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "objects": [
+        "vl",
+        "Spec",
+        "cleanSpec",
+        "shorthand",
+        "chart"
+      ],
+      "goals": [
+        "verify the vlSpecEditor directive's ability to display the source code",
+        "verify the shorthand property is set to 'point.'"
+      ],
+      "activities": [
+        "load the directive's module",
+        "mock directive",
+        "module for Spec",
+        "inject $compile",
+        "compile element",
+        "find '.vlspec' and '.shorthand'",
+        "compare values"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"vl\", \"Spec\", \"cleanSpec\", \"shorthand\", \"chart\"]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"verify the vlSpecEditor directive's ability to display the source code\",\n    \"verify the shorthand property is set to 'point.'\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"load the directive's module\",\n    \"mock directive\",\n    \"module for Spec\",\n    \"inject $compile\",\n    \"compile element\",\n    \"find '.vlspec' and '.shorthand'\",\n    \"compare values\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 625,
+          "output_tokens": 26,
+          "seconds": 0.674,
+          "wall_seconds": 0.679
+        },
+        {
+          "input_tokens": 587,
+          "output_tokens": 44,
+          "seconds": 1.127,
+          "wall_seconds": 1.131
+        },
+        {
+          "input_tokens": 578,
+          "output_tokens": 69,
+          "seconds": 1.747,
+          "wall_seconds": 1.751
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

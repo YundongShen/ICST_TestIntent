@@ -1,0 +1,51 @@
+{
+  "test_case_id": "tc_unit_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/unit_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T20:48:57.378878+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "objects": [
+        "server.obtainUserNameEmail",
+        "app",
+        "/obtainUserNameEmail endpoint",
+        "/login endpoint"
+      ],
+      "goals": [
+        "Verify that the /obtainUserNameEmail endpoint returns a 200 OK status.",
+        "Verify that the /obtainUserNameEmail endpoint returns the correct user's first name, last name, and email."
+      ],
+      "activities": [
+        "Configure the application's database connection.",
+        "Define test user credentials and expected user profile data.",
+        "Send a POST request to the /login endpoint with user credentials.",
+        "Extract the session token from the login response.",
+        "Send an authenticated POST request to the /obtainUserNameEmail endpoint.",
+        "Assert that the response status code from /obtainUserNameEmail is 200.",
+        "Assert that the JSON response from /obtainUserNameEmail matches the expected user profile data."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server.obtainUserNameEmail\", \"app\", \"/obtainUserNameEmail endpoint\", \"/login endpoint\"], \"goals\": [\"Verify that the /obtainUserNameEmail endpoint returns a 200 OK status.\", \"Verify that the /obtainUserNameEmail endpoint returns the correct user's first name, last name, and email.\"], \"activities\": [\"Configure the application's database connection.\", \"Define test user credentials and expected user profile data.\", \"Send a POST request to the /login endpoint with user credentials.\", \"Extract the session token from the login response.\", \"Send an authenticated POST request to the /obtainUserNameEmail endpoint.\", \"Assert that the response status code from /obtainUserNameEmail is 200.\", \"Assert that the JSON response from /obtainUserNameEmail matches the expected user profile data.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1033,
+          "output_tokens": 166,
+          "thinking_tokens": 2113,
+          "seconds": 13.522,
+          "attempts": 1,
+          "wall_seconds": 18.522
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,130 @@
+{
+  "test_case_id": "tc_US10",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US10.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:20.437271+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "objects": [
+        "Cultivo",
+        "Fertilizante",
+        "Gasto",
+        "Total invertido"
+      ],
+      "goals": [
+        "Control de gastos por cultivo"
+      ],
+      "activities": [
+        "Identifica cultivo de papa",
+        "Registra \"Compra de fertilizante - S/ 150\" en el cultivo de papa",
+        "Asocia gasto al cultivo de papa y suma al total invertido"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Cultivo\", \"Fertilizante\", \"Gasto\", \"Total invertido\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Control de gastos por cultivo\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identifica cultivo de papa\", \"Registra \\\"Compra de fertilizante - S/ 150\\\" en el cultivo de papa\", \"Asocia gasto al cultivo de papa y suma al total invertido\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 500,
+          "output_tokens": 29,
+          "seconds": 0.748,
+          "wall_seconds": 0.752
+        },
+        {
+          "input_tokens": 462,
+          "output_tokens": 17,
+          "seconds": 0.445,
+          "wall_seconds": 0.449
+        },
+        {
+          "input_tokens": 453,
+          "output_tokens": 59,
+          "seconds": 1.505,
+          "wall_seconds": 1.508
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "objects": [
+        "Cultivo Seleccionado",
+        "Fecha inicio ded periodo",
+        "Fecha final del periodo",
+        "Tabla dado el Reporte",
+        "Concepto de gasto",
+        "Monto del consepto",
+        "Concepto de gasto N°1",
+        "Concepto de gasto N°2",
+        "Concepto de gasto N°3",
+        "Inversión total"
+      ],
+      "goals": [
+        "Control de gastos por cultivo",
+        "Visualizar resumen de gastos acumulados",
+        "Verificar gastos realizados con fechas, conceptos y montos"
+      ],
+      "activities": [
+        "Seleccion de cultivo",
+        "Cultivo Seleccionado",
+        "Fecha inicio ded periodo",
+        "Fecha final del periodo",
+        "Tabla dada en el Reporte",
+        "Concepto de gasto",
+        "Monto del consepto",
+        "Concepto de gasto N°1",
+        "Monto del consepto N°1",
+        "Concepto de gasto N°2",
+        "Monto del consepto N°2",
+        "Concepto de gasto N°3",
+        "Monto del consepto N°3",
+        "Inversión total",
+        "Monto total invertido"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Cultivo Seleccionado\", \"Fecha inicio ded periodo\", \"Fecha final del periodo\", \"Tabla dado el Reporte\", \"Concepto de gasto\", \"Monto del consepto\", \"Concepto de gasto N°1\", \"Concepto de gasto N°2\", \"Concepto de gasto N°3\", \"Inversión total\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Control de gastos por cultivo\", \"Visualizar resumen de gastos acumulados\", \"Verificar gastos realizados con fechas, conceptos y montos\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Seleccion de cultivo\", \"Cultivo Seleccionado\", \"Fecha inicio ded periodo\", \"Fecha final del periodo\", \"Tabla dada en el Reporte\", \"Concepto de gasto\", \"Monto del consepto\", \"Concepto de gasto N°1\", \"Monto del consepto N°1\", \"Concepto de gasto N°2\", \"Monto del consepto N°2\", \"Concepto de gasto N°3\", \"Monto del consepto N°3\", \"Inversión total\", \"Monto total invertido\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 89,
+          "seconds": 2.261,
+          "wall_seconds": 2.265
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 45,
+          "seconds": 1.151,
+          "wall_seconds": 1.155
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 136,
+          "seconds": 3.434,
+          "wall_seconds": 3.438
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

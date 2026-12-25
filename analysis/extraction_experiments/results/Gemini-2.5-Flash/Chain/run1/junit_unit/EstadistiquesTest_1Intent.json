@@ -1,0 +1,88 @@
+{
+  "test_case_id": "tc_EstadistiquesTest_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:08:13.826048+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "objects": [
+        "domain.Estadistiques",
+        "domain.Estadistiques.afegirPartida",
+        "domain.Estadistiques.getRanking",
+        "domain.Partida",
+        "domain.Partida.getTornActual",
+        "domain.Partida.getCodi",
+        "domain.Partida.partidaAcabada"
+      ],
+      "goals": [
+        "Verify that `domain.Estadistiques.getRanking()` returns `domain.Partida` objects sorted by the number of colors in `domain.Partida.getCodi()` in descending order, and then by `domain.Partida.getTornActual()` in ascending order, after these `Partida` objects have been added using `domain.Estadistiques.afegirPartida`."
+      ],
+      "activities": [
+        "Verify that `p1` is not null.",
+        "Configure `p1.getTornActual()` to return 2.",
+        "Configure `p1.getCodi()` to return a `List` of 4 `Colors.VERD`.",
+        "Configure `p1.partidaAcabada()` to return `true`.",
+        "Verify that `p2` is not null.",
+        "Configure `p2.getTornActual()` to return 3.",
+        "Configure `p2.getCodi()` to return a `List` of 4 `Colors.VERD`.",
+        "Configure `p2.partidaAcabada()` to return `true`.",
+        "Verify that `p3` is not null.",
+        "Configure `p3.getCodi()` to return a `List` of 5 `Colors.VERD`.",
+        "Configure `p3.partidaAcabada()` to return `true`.",
+        "Initialize an empty `ArrayList` named `solucio`.",
+        "Add `p3` to `solucio`.",
+        "Add `p1` to `solucio`.",
+        "Add `p2` to `solucio`.",
+        "Instantiate `domain.Estadistiques`.",
+        "Invoke `domain.Estadistiques.afegirPartida()` with `p1`.",
+        "Invoke `domain.Estadistiques.afegirPartida()` with `p2`.",
+        "Invoke `domain.Estadistiques.afegirPartida()` with `p3`.",
+        "Assert that the result of `domain.Estadistiques.getRanking()` equals `solucio`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"domain.Estadistiques\", \"domain.Estadistiques.afegirPartida\", \"domain.Estadistiques.getRanking\", \"domain.Partida\", \"domain.Partida.getTornActual\", \"domain.Partida.getCodi\", \"domain.Partida.partidaAcabada\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `domain.Estadistiques.getRanking()` returns `domain.Partida` objects sorted by the number of colors in `domain.Partida.getCodi()` in descending order, and then by `domain.Partida.getTornActual()` in ascending order, after these `Partida` objects have been added using `domain.Estadistiques.afegirPartida`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Verify that `p1` is not null.\", \"Configure `p1.getTornActual()` to return 2.\", \"Configure `p1.getCodi()` to return a `List` of 4 `Colors.VERD`.\", \"Configure `p1.partidaAcabada()` to return `true`.\", \"Verify that `p2` is not null.\", \"Configure `p2.getTornActual()` to return 3.\", \"Configure `p2.getCodi()` to return a `List` of 4 `Colors.VERD`.\", \"Configure `p2.partidaAcabada()` to return `true`.\", \"Verify that `p3` is not null.\", \"Configure `p3.getCodi()` to return a `List` of 5 `Colors.VERD`.\", \"Configure `p3.partidaAcabada()` to return `true`.\", \"Initialize an empty `ArrayList` named `solucio`.\", \"Add `p3` to `solucio`.\", \"Add `p1` to `solucio`.\", \"Add `p2` to `solucio`.\", \"Instantiate `domain.Estadistiques`.\", \"Invoke `domain.Estadistiques.afegirPartida()` with `p1`.\", \"Invoke `domain.Estadistiques.afegirPartida()` with `p2`.\", \"Invoke `domain.Estadistiques.afegirPartida()` with `p3`.\", \"Assert that the result of `domain.Estadistiques.getRanking()` equals `solucio`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 795,
+          "output_tokens": 70,
+          "thinking_tokens": 1718,
+          "seconds": 8.861,
+          "attempts": 1,
+          "wall_seconds": 13.861
+        },
+        {
+          "input_tokens": 832,
+          "output_tokens": 87,
+          "thinking_tokens": 1886,
+          "seconds": 9.945,
+          "attempts": 1,
+          "wall_seconds": 14.945
+        },
+        {
+          "input_tokens": 915,
+          "output_tokens": 345,
+          "thinking_tokens": 2831,
+          "seconds": 10.07,
+          "attempts": 1,
+          "wall_seconds": 15.07
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

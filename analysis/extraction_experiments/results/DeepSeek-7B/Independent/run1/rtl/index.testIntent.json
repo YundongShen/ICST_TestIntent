@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/index.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T16:09:43.216226+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "objects": [],
+      "goals": [
+        "Test whether the SimpleMdeReact component renders successfully and displays the text 'hello' when the user types it into the textbox."
+      ],
+      "activities": [
+        "Identify the test environment",
+        "Render the React component",
+        "Initialize the useState hook with an empty string",
+        "Render the SimpleMdeReact component with the useState value and onChange function",
+        "Find the textbox by role 'textbox'",
+        "Type 'hello' into the textbox",
+        "Find the text 'hello' by its visible content"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"SimpleMdeReact\", \"SimpleMdeReact\", \"SimpleMdeReact\", \"React\", \"React\", \"React\", \"useState\", \"useState\", \"userEvent\", \"userEvent\", \"userEvent\", \"Vitest\", \"Vitest\", \"Vitest\", \"Vitest\", \"Vitest\", \"Vitest\", \"Vitest\", \"Document\", \"Document\", \"Document\", \"Document\", \"Document\", \"Document\", \"Document\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\", \"createRange\","
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to render the editor successfully and expect the text \"hello\" to be displayed. The supported verification purpose can be described as:\n\n\"<supported description>: Test whether the SimpleMdeReact component renders successfully and displays the text \"hello\" when the user types it into the textbox.\"\n\nOutput:\n\n{\n  \"goals\": [\"Test whether the SimpleMdeReact component renders successfully and displays the text 'hello' when the user types it into the textbox.\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify the test environment\", \"Render the React component\", \"Initialize the useState hook with an empty string\", \"Render the SimpleMdeReact component with the useState value and onChange function\", \"Find the textbox by role 'textbox'\", \"Type 'hello' into the textbox\", \"Find the text 'hello' by its visible content\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 1429,
+          "seconds": 35.716,
+          "wall_seconds": 35.722
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 112,
+          "seconds": 2.818,
+          "wall_seconds": 2.822
+        },
+        {
+          "input_tokens": 572,
+          "output_tokens": 79,
+          "seconds": 1.991,
+          "wall_seconds": 1.995
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

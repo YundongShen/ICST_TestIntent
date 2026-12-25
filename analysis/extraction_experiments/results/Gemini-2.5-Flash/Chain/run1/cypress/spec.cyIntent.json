@@ -1,0 +1,181 @@
+{
+  "test_case_id": "tc_spec.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/spec.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:28:57.882979+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "objects": [
+        "https://the-internet.herokuapp.com/login",
+        "#username",
+        "#password",
+        "button[type=\"submit\"]",
+        ".flash.success"
+      ],
+      "goals": [
+        "Verify that a user can successfully log in to 'https://the-internet.herokuapp.com/login' by providing valid credentials ('tomsmith', 'SuperSecretPassword!') and clicking the submit button, resulting in the display of a success message '.flash.success' containing 'You logged into a secure area!'."
+      ],
+      "activities": [
+        "Navigate to the URL 'https://the-internet.herokuapp.com/login'.",
+        "Locate the element '#username' and type 'tomsmith' into it.",
+        "Locate the element '#password' and type 'SuperSecretPassword!' into it.",
+        "Locate the element 'button[type=\"submit\"]' and click it.",
+        "Locate the element '.flash.success' and assert that its text content contains 'You logged into a secure area!'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://the-internet.herokuapp.com/login\", \"#username\", \"#password\", \"button[type=\\\"submit\\\"]\", \".flash.success\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a user can successfully log in to 'https://the-internet.herokuapp.com/login' by providing valid credentials ('tomsmith', 'SuperSecretPassword!') and clicking the submit button, resulting in the display of a success message '.flash.success' containing 'You logged into a secure area!'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL 'https://the-internet.herokuapp.com/login'.\", \"Locate the element '#username' and type 'tomsmith' into it.\", \"Locate the element '#password' and type 'SuperSecretPassword!' into it.\", \"Locate the element 'button[type=\\\"submit\\\"]' and click it.\", \"Locate the element '.flash.success' and assert that its text content contains 'You logged into a secure area!'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 454,
+          "output_tokens": 35,
+          "thinking_tokens": 868,
+          "seconds": 5.56,
+          "attempts": 1,
+          "wall_seconds": 10.56
+        },
+        {
+          "input_tokens": 456,
+          "output_tokens": 69,
+          "thinking_tokens": 650,
+          "seconds": 4.923,
+          "attempts": 1,
+          "wall_seconds": 9.923
+        },
+        {
+          "input_tokens": 521,
+          "output_tokens": 100,
+          "thinking_tokens": 706,
+          "seconds": 4.413,
+          "attempts": 1,
+          "wall_seconds": 9.413
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_2",
+      "objects": [
+        "https://the-internet.herokuapp.com/login",
+        "#username",
+        "#password",
+        "button[type=\"submit\"]",
+        ".flash.error"
+      ],
+      "goals": [
+        "Verify that an error message containing 'Your username is invalid!' is displayed on the login page when a user attempts to log in with invalid credentials (invalid username and invalid password)."
+      ],
+      "activities": [
+        "Navigate to the URL 'https://the-internet.herokuapp.com/login'.",
+        "Locate the element with ID '#username' and type 'invalidUser'.",
+        "Locate the element with ID '#password' and type 'invalidPassword'.",
+        "Locate the element 'button[type=\"submit\"]' and click it.",
+        "Locate the element with class '.flash.error' and verify it contains the text 'Your username is invalid!'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://the-internet.herokuapp.com/login\", \"#username\", \"#password\", \"button[type=\\\"submit\\\"]\", \".flash.error\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that an error message containing 'Your username is invalid!' is displayed on the login page when a user attempts to log in with invalid credentials (invalid username and invalid password).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL 'https://the-internet.herokuapp.com/login'.\", \"Locate the element with ID '#username' and type 'invalidUser'.\", \"Locate the element with ID '#password' and type 'invalidPassword'.\", \"Locate the element 'button[type=\\\"submit\\\"]' and click it.\", \"Locate the element with class '.flash.error' and verify it contains the text 'Your username is invalid!'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 35,
+          "thinking_tokens": 796,
+          "seconds": 5.067,
+          "attempts": 1,
+          "wall_seconds": 10.067
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 40,
+          "thinking_tokens": 701,
+          "seconds": 5.366,
+          "attempts": 1,
+          "wall_seconds": 10.366
+        },
+        {
+          "input_tokens": 494,
+          "output_tokens": 99,
+          "thinking_tokens": 821,
+          "seconds": 5.415,
+          "attempts": 1,
+          "wall_seconds": 10.415
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "objects": [
+        "https://the-internet.herokuapp.com/login",
+        "button[type=\"submit\"]",
+        ".flash.error"
+      ],
+      "goals": [
+        "Verify that clicking the submit button on the login page without entering any credentials results in the '.flash.error' element displaying the text 'Your username is invalid!'."
+      ],
+      "activities": [
+        "Navigate to the login page at 'https://the-internet.herokuapp.com/login'.",
+        "Click the submit button.",
+        "Verify that the error flash message element contains the text 'Your username is invalid!'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://the-internet.herokuapp.com/login\", \"button[type=\\\"submit\\\"]\", \".flash.error\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that clicking the submit button on the login page without entering any credentials results in the '.flash.error' element displaying the text 'Your username is invalid!'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the login page at 'https://the-internet.herokuapp.com/login'.\", \"Click the submit button.\", \"Verify that the error flash message element contains the text 'Your username is invalid!'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 29,
+          "thinking_tokens": 1356,
+          "seconds": 6.821,
+          "attempts": 1,
+          "wall_seconds": 11.822
+        },
+        {
+          "input_tokens": 423,
+          "output_tokens": 38,
+          "thinking_tokens": 1111,
+          "seconds": 7.03,
+          "attempts": 1,
+          "wall_seconds": 12.03
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 49,
+          "thinking_tokens": 449,
+          "seconds": 3.858,
+          "attempts": 1,
+          "wall_seconds": 8.858
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

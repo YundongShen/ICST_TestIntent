@@ -1,0 +1,91 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Email Login"
+        ],
+        "activities": [
+          "Mouseover on #nav-link-accountList",
+          "Click on #nav-link-accountList",
+          "Type email in [type=email]",
+          "Click on .a-button-input",
+          "Type Password@1 in #ap_password",
+          "Click on #signInSubmit"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "intent": {
+        "objects": [
+          "cy.get",
+          "cy.visit",
+          "cy.get",
+          "cy.xpath",
+          "cy.get",
+          "cy.get",
+          "cy.xpath"
+        ],
+        "goals": [
+          "Test Goal 1: Verify successful product search and addition to cart"
+        ],
+        "activities": [
+          "Visit Amazon website",
+          "Navigate to the search bar and type 'T-shirt'",
+          "Click on the search button",
+          "Click on a product link",
+          "Click on the 'Add to Cart' button",
+          "Click on the 'Proceed to checkout' button"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: Goal 'Verify successful product search and addition to cart' is unsupported because the test artifact contains no assertions to verify the search results, the product page load, the cart addition success, or the checkout page navigation.",
+          "inconsistent: Test Objects list contains only Cypress commands (e.g., 'cy.get') rather than actual application elements or entities to be tested.",
+          "inconsistent: Test Activities describe high-level user actions but do not explicitly map to the verification of the Test Goal's success conditions (e.g., verifying the item is actually in the cart).",
+          "inconsistent: There is a mismatch between the abstract Test Objects (code commands) and the concrete Test Activities (user interactions)."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Goal 'Verify successful product search and addition to cart' is unsupported because the test artifact contains no assertions to verify the search results, the product page load, the cart addition success, or the checkout page navigation.\"\n  ]\n}",
+          "input_tokens": 406,
+          "output_tokens": 65,
+          "seconds": 6.976,
+          "wall_seconds": 6.982
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Objects list contains only Cypress commands (e.g., 'cy.get') rather than actual application elements or entities to be tested.\", \"Test Activities describe high-level user actions but do not explicitly map to the verification of the Test Goal's success conditions (e.g., verifying the item is actually in the cart).\", \"There is a mismatch between the abstract Test Objects (code commands) and the concrete Test Activities (user interactions).\"]}",
+          "input_tokens": 223,
+          "output_tokens": 97,
+          "seconds": 10.131,
+          "wall_seconds": 10.137
+        }
+      ]
+    }
+  ]
+}

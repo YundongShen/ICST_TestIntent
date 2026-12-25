@@ -1,0 +1,109 @@
+{
+  "test_case_id": "tc_UserServiceTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/UserServiceTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:37.466813+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "UserServiceTest_1",
+      "objects": [
+        "UserService",
+        "User",
+        "request",
+        "userRepo"
+      ],
+      "goals": [
+        "Verify the age validation of a user"
+      ],
+      "activities": [
+        "Arrange: setup",
+        "Act: testValidAge_inputPositiveNumber_shouldValidateSuccess",
+        "Assert: assertTrue"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"UserService\",\n\"User\",\n\"request\",\n\"userRepo\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the age validation of a user\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Arrange: setup\", \"Act: testValidAge_inputPositiveNumber_shouldValidateSuccess\", \"Assert: assertTrue\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 533,
+          "output_tokens": 29,
+          "seconds": 0.752,
+          "wall_seconds": 0.756
+        },
+        {
+          "input_tokens": 495,
+          "output_tokens": 21,
+          "seconds": 0.547,
+          "wall_seconds": 0.551
+        },
+        {
+          "input_tokens": 486,
+          "output_tokens": 34,
+          "seconds": 0.872,
+          "wall_seconds": 0.876
+        }
+      ]
+    },
+    {
+      "test_case": "UserServiceTest_2",
+      "objects": [
+        "User",
+        "Request",
+        "UserRepo"
+      ],
+      "goals": [
+        "test the creation of a new user"
+      ],
+      "activities": [
+        "Test setup: Arrange by initializing userService with request and userRepo",
+        "Test execution: TestCreateUser_validUserProvided_shouldCallRequestExecuteWithUser",
+        "Test verification: Verify that request.execute(user, userService) is called"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"User\",\n\"Request\",\n\"UserRepo\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"test the creation of a new user\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Test setup: Arrange by initializing userService with request and userRepo\",\n\"Test execution: TestCreateUser_validUserProvided_shouldCallRequestExecuteWithUser\",\n\"Test verification: Verify that request.execute(user, userService) is called\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 530,
+          "output_tokens": 24,
+          "seconds": 0.625,
+          "wall_seconds": 0.629
+        },
+        {
+          "input_tokens": 492,
+          "output_tokens": 17,
+          "seconds": 0.446,
+          "wall_seconds": 0.45
+        },
+        {
+          "input_tokens": 483,
+          "output_tokens": 66,
+          "seconds": 1.674,
+          "wall_seconds": 1.678
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

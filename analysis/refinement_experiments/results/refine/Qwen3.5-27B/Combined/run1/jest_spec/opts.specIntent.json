@@ -1,0 +1,285 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_spec/opts.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "opts.spec_1",
+      "initial_intent": {
+        "objects": [
+          "getSizes",
+          "getVariances"
+        ],
+        "goals": [
+          "Verify getSizes returns proper defaults if none provided",
+          "Verify getVariances returns proper defaults if none provided"
+        ],
+        "activities": [
+          "Invoke getSizes without arguments",
+          "Assert getSizes output matches snapshot",
+          "Invoke getVariances without arguments",
+          "Assert getVariances output matches snapshot"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getSizes",
+          "getVariances"
+        ],
+        "goals": [
+          "Verify getSizes returns proper defaults if none provided",
+          "Verify getVariances returns proper defaults if none provided"
+        ],
+        "activities": [
+          "Invoke getSizes without arguments",
+          "Assert getSizes output matches snapshot",
+          "Invoke getVariances without arguments",
+          "Assert getVariances output matches snapshot"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_2",
+      "initial_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify that getSizes parses the input string '200x200' into an array containing an object with h: 200 and w: 200"
+        ],
+        "activities": [
+          "Invoke getSizes with the argument '200x200'",
+          "Assert that the returned value equals [{ h: 200, w: 200 }]"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify that getSizes parses the input string '200x200' into an array containing an object with h: 200 and w: 200"
+        ],
+        "activities": [
+          "Invoke getSizes with the argument '200x200'",
+          "Assert that the returned value equals [{ h: 200, w: 200 }]"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_3",
+      "initial_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify getSizes parses multiple resolution options into objects with width and height properties"
+        ],
+        "activities": [
+          "Invoke getSizes with input ['100x200', '300x400']",
+          "Assert the returned value equals [{ w: 100, h: 200}, { w: 300, h: 400 }]"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify getSizes parses multiple resolution options into objects with width and height properties"
+        ],
+        "activities": [
+          "Invoke getSizes with input ['100x200', '300x400']",
+          "Assert the returned value equals [{ w: 100, h: 200}, { w: 300, h: 400 }]"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_4",
+      "initial_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify that getSizes throws when a malformed resolution option is given"
+        ],
+        "activities": [
+          "Invoke getSizes with the argument '100xFoo'",
+          "Assert that the invocation throws an error"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getSizes"
+        ],
+        "goals": [
+          "Verify that getSizes throws when a malformed resolution option is given"
+        ],
+        "activities": [
+          "Invoke getSizes with the argument '100xFoo'",
+          "Assert that the invocation throws an error"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_5",
+      "initial_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getVariances parses a single variance option"
+        ],
+        "activities": [
+          "Invoke getVariances with input '0.61'",
+          "Assert that the return value equals [0.61]"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getVariances parses a single variance option"
+        ],
+        "activities": [
+          "Invoke getVariances with input '0.61'",
+          "Assert that the return value equals [0.61]"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_6",
+      "initial_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getVariances parses multiple variance options from strings to numbers"
+        ],
+        "activities": [
+          "Invoke getVariances with ['0.333', '0.1', '1']",
+          "Assert the result equals [0.333, 0.1, 1]"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify that getVariances parses multiple variance options from strings to numbers"
+        ],
+        "activities": [
+          "Invoke getVariances with ['0.333', '0.1', '1']",
+          "Assert the result equals [0.333, 0.1, 1]"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "opts.spec_7",
+      "initial_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify getVariances throws when invalid variance option is given"
+        ],
+        "activities": [
+          "Invoke getVariances with '1.1' and assert it throws",
+          "Invoke getVariances with '-1' and assert it throws",
+          "Invoke getVariances with 'foo' and assert it throws"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "getVariances"
+        ],
+        "goals": [
+          "Verify getVariances throws when invalid variance option is given"
+        ],
+        "activities": [
+          "Invoke getVariances with '1.1' and assert it throws",
+          "Invoke getVariances with '-1' and assert it throws",
+          "Invoke getVariances with 'foo' and assert it throws"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

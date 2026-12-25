@@ -1,0 +1,171 @@
+{
+  "test_case_id": "tc_csp.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/csp.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T20:40:09.806237+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "objects": [
+        "HTTP response",
+        "Content-Security-Policy header"
+      ],
+      "goals": [
+        "Verify that an HTTP response is received from the server.",
+        "Verify that the HTTP response includes a Content-Security-Policy header.",
+        "Verify that the Content-Security-Policy header contains 'default-src 'none''.",
+        "Verify that the Content-Security-Policy header contains 'script-src 'self''.",
+        "Verify that the Content-Security-Policy header contains 'style-src 'self''.",
+        "Verify that the Content-Security-Policy header contains 'img-src 'self' data:'.",
+        "Verify that the Content-Security-Policy header contains 'frame-src blob:'.",
+        "Verify that the Content-Security-Policy header contains 'object-src blob:'.",
+        "Verify that the Content-Security-Policy header contains 'form-action 'none''."
+      ],
+      "activities": [
+        "Navigate to the root URL ('/').",
+        "Assert that an HTTP response object is not null.",
+        "Retrieve all HTTP headers from the response.",
+        "Extract the 'content-security-policy' header value.",
+        "Assert that the 'content-security-policy' header is defined.",
+        "Assert that the 'content-security-policy' header contains 'default-src 'none''.",
+        "Assert that the 'content-security-policy' header contains 'script-src 'self''.",
+        "Assert that the 'content-security-policy' header contains 'style-src 'self''.",
+        "Assert that the 'content-security-policy' header contains 'img-src 'self' data:'.",
+        "Assert that the 'content-security-policy' header contains 'frame-src blob:'.",
+        "Assert that the 'content-security-policy' header contains 'object-src blob:'.",
+        "Assert that the 'content-security-policy' header contains 'form-action 'none''."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"HTTP response\", \"Content-Security-Policy header\"], \"goals\": [\"Verify that an HTTP response is received from the server.\", \"Verify that the HTTP response includes a Content-Security-Policy header.\", \"Verify that the Content-Security-Policy header contains 'default-src 'none''.\", \"Verify that the Content-Security-Policy header contains 'script-src 'self''.\", \"Verify that the Content-Security-Policy header contains 'style-src 'self''.\", \"Verify that the Content-Security-Policy header contains 'img-src 'self' data:'.\", \"Verify that the Content-Security-Policy header contains 'frame-src blob:'.\", \"Verify that the Content-Security-Policy header contains 'object-src blob:'.\", \"Verify that the Content-Security-Policy header contains 'form-action 'none''.\"], \"activities\": [\"Navigate to the root URL ('/').\", \"Assert that an HTTP response object is not null.\", \"Retrieve all HTTP headers from the response.\", \"Extract the 'content-security-policy' header value.\", \"Assert that the 'content-security-policy' header is defined.\", \"Assert that the 'content-security-policy' header contains 'default-src 'none''.\", \"Assert that the 'content-security-policy' header contains 'script-src 'self''.\", \"Assert that the 'content-security-policy' header contains 'style-src 'self''.\", \"Assert that the 'content-security-policy' header contains 'img-src 'self' data:'.\", \"Assert that the 'content-security-policy' header contains 'frame-src blob:'.\", \"Assert that the 'content-security-policy' header contains 'object-src blob:'.\", \"Assert that the 'content-security-policy' header contains 'form-action 'none''.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 786,
+          "output_tokens": 387,
+          "thinking_tokens": 3258,
+          "seconds": 14.719,
+          "attempts": 1,
+          "wall_seconds": 19.719
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "objects": [
+        "HTTP response",
+        "x-content-type-options HTTP header",
+        "x-frame-options HTTP header",
+        "referrer-policy HTTP header",
+        "permissions-policy HTTP header"
+      ],
+      "goals": [
+        "Verify that the HTTP response is not null.",
+        "Verify that the x-content-type-options header has the value 'nosniff'.",
+        "Verify that the x-frame-options header has the value 'DENY'.",
+        "Verify that the referrer-policy header has the value 'strict-origin-when-cross-origin'.",
+        "Verify that the permissions-policy header contains the substring 'camera=()'."
+      ],
+      "activities": [
+        "Navigate to the root URL.",
+        "Capture the HTTP response.",
+        "Assert that the HTTP response is not null.",
+        "Retrieve the HTTP headers from the response.",
+        "Assert that the 'x-content-type-options' header value is 'nosniff'.",
+        "Assert that the 'x-frame-options' header value is 'DENY'.",
+        "Assert that the 'referrer-policy' header value is 'strict-origin-when-cross-origin'.",
+        "Assert that the 'permissions-policy' header contains 'camera=()'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"HTTP response\", \"x-content-type-options HTTP header\", \"x-frame-options HTTP header\", \"referrer-policy HTTP header\", \"permissions-policy HTTP header\"], \"goals\": [\"Verify that the HTTP response is not null.\", \"Verify that the x-content-type-options header has the value 'nosniff'.\", \"Verify that the x-frame-options header has the value 'DENY'.\", \"Verify that the referrer-policy header has the value 'strict-origin-when-cross-origin'.\", \"Verify that the permissions-policy header contains the substring 'camera=()'.\"], \"activities\": [\"Navigate to the root URL.\", \"Capture the HTTP response.\", \"Assert that the HTTP response is not null.\", \"Retrieve the HTTP headers from the response.\", \"Assert that the 'x-content-type-options' header value is 'nosniff'.\", \"Assert that the 'x-frame-options' header value is 'DENY'.\", \"Assert that the 'referrer-policy' header value is 'strict-origin-when-cross-origin'.\", \"Assert that the 'permissions-policy' header contains 'camera=()'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 741,
+          "output_tokens": 250,
+          "thinking_tokens": 2531,
+          "seconds": 12.377,
+          "attempts": 1,
+          "wall_seconds": 17.377
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "objects": [
+        "the web page",
+        "the web page's console output",
+        "the web page's error events",
+        "the web page's Content Security Policy enforcement",
+        "the HTML element with data-testid 'items-container'"
+      ],
+      "goals": [
+        "The web page loads successfully without any Content Security Policy (CSP) violations being reported."
+      ],
+      "activities": [
+        "Initialize an empty list to record detected violations.",
+        "Set up a listener to capture console messages containing 'Content-Security-Policy' or 'CSP' into the violations list.",
+        "Set up a listener to capture page errors into the violations list.",
+        "Navigate the web page to the root URL.",
+        "Wait for the HTML element with data-testid 'items-container' to be present on the page.",
+        "Pause execution for 500 milliseconds to allow asynchronous events to complete.",
+        "Assert that the recorded violations list is empty."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"the web page\", \"the web page's console output\", \"the web page's error events\", \"the web page's Content Security Policy enforcement\", \"the HTML element with data-testid 'items-container'\"], \"goals\": [\"The web page loads successfully without any Content Security Policy (CSP) violations being reported.\"], \"activities\": [\"Initialize an empty list to record detected violations.\", \"Set up a listener to capture console messages containing 'Content-Security-Policy' or 'CSP' into the violations list.\", \"Set up a listener to capture page errors into the violations list.\", \"Navigate the web page to the root URL.\", \"Wait for the HTML element with data-testid 'items-container' to be present on the page.\", \"Pause execution for 500 milliseconds to allow asynchronous events to complete.\", \"Assert that the recorded violations list is empty.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 780,
+          "output_tokens": 189,
+          "thinking_tokens": 2425,
+          "seconds": 12.116,
+          "attempts": 1,
+          "wall_seconds": 17.116
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "objects": [
+        "HTML body content served by the system"
+      ],
+      "goals": [
+        "Verify that the HTML body content served by the system does not contain inline style attributes."
+      ],
+      "activities": [
+        "Make an HTTP GET request to the root URL.",
+        "Extract the response body as HTML text.",
+        "Extract the content within the <body> tags from the HTML.",
+        "Search for inline style attributes (' style=\"') within the extracted body content.",
+        "Assert that no inline style attributes were found."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"HTML body content served by the system\"], \"goals\": [\"Verify that the HTML body content served by the system does not contain inline style attributes.\"], \"activities\": [\"Make an HTTP GET request to the root URL.\", \"Extract the response body as HTML text.\", \"Extract the content within the <body> tags from the HTML.\", \"Search for inline style attributes (' style=\\\"') within the extracted body content.\", \"Assert that no inline style attributes were found.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 744,
+          "output_tokens": 96,
+          "thinking_tokens": 1657,
+          "seconds": 9.854,
+          "attempts": 1,
+          "wall_seconds": 14.854
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

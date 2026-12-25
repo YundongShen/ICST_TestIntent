@@ -1,0 +1,81 @@
+{
+  "test_case_id": "tc_EstadistiquesTest_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:19:56.626334+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "objects": [
+        "Estadistiques",
+        "Estadistiques.afegirPartida",
+        "Estadistiques.getRanking"
+      ],
+      "goals": [
+        "Verify that afegirPartida adds finished games to the statistics and getRanking returns the games in the correct ranked order based on their code length and number of turns."
+      ],
+      "activities": [
+        "Assert that mock Partida p1 is not null",
+        "Stub p1.getTornActual() to return 2",
+        "Stub p1.getCodi() to return a list of 4 VERD colors",
+        "Stub p1.partidaAcabada() to return true",
+        "Assert that mock Partida p2 is not null",
+        "Stub p2.getTornActual() to return 3",
+        "Stub p2.getCodi() to return a list of 4 VERD colors",
+        "Stub p2.partidaAcabada() to return true",
+        "Assert that mock Partida p3 is not null",
+        "Stub p3.getCodi() to return a list of 5 VERD colors",
+        "Stub p3.partidaAcabada() to return true",
+        "Create an expected list of Partida and add p3, p1, and p2 in that order",
+        "Initialize a new Estadistiques object",
+        "Call afegirPartida with p1 on the Estadistiques object",
+        "Call afegirPartida with p2 on the Estadistiques object",
+        "Call afegirPartida with p3 on the Estadistiques object",
+        "Assert that the ranking returned by getRanking() equals the expected list"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Estadistiques\", \"Estadistiques.afegirPartida\", \"Estadistiques.getRanking\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that afegirPartida adds finished games to the statistics and getRanking returns the games in the correct ranked order based on their code length and number of turns.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Assert that mock Partida p1 is not null\",\n    \"Stub p1.getTornActual() to return 2\",\n    \"Stub p1.getCodi() to return a list of 4 VERD colors\",\n    \"Stub p1.partidaAcabada() to return true\",\n    \"Assert that mock Partida p2 is not null\",\n    \"Stub p2.getTornActual() to return 3\",\n    \"Stub p2.getCodi() to return a list of 4 VERD colors\",\n    \"Stub p2.partidaAcabada() to return true\",\n    \"Assert that mock Partida p3 is not null\",\n    \"Stub p3.getCodi() to return a list of 5 VERD colors\",\n    \"Stub p3.partidaAcabada() to return true\",\n    \"Create an expected list of Partida and add p3, p1, and p2 in that order\",\n    \"Initialize a new Estadistiques object\",\n    \"Call afegirPartida with p1 on the Estadistiques object\",\n    \"Call afegirPartida with p2 on the Estadistiques object\",\n    \"Call afegirPartida with p3 on the Estadistiques object\",\n    \"Assert that the ranking returned by getRanking() equals the expected list\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 795,
+          "output_tokens": 26,
+          "thinking_tokens": 559,
+          "seconds": 6.903,
+          "attempts": 1,
+          "wall_seconds": 11.903
+        },
+        {
+          "input_tokens": 757,
+          "output_tokens": 48,
+          "thinking_tokens": 480,
+          "seconds": 6.421,
+          "attempts": 1,
+          "wall_seconds": 11.421
+        },
+        {
+          "input_tokens": 749,
+          "output_tokens": 305,
+          "thinking_tokens": 1017,
+          "seconds": 14.931,
+          "attempts": 1,
+          "wall_seconds": 19.931
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

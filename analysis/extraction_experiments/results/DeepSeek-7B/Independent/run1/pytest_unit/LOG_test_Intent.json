@@ -1,0 +1,174 @@
+{
+  "test_case_id": "tc_LOG_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/LOG_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:07:04.191473+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "LOG_test__1",
+      "objects": [
+        "Vector",
+        "LOG",
+        "x",
+        "y"
+      ],
+      "goals": [
+        "Verify that the logarithm function is correctly implemented for inputs in the range 10 to 19 and 20 to 29."
+      ],
+      "activities": [
+        "Import numpy",
+        "Import flojoy",
+        "Initialize x",
+        "Initialize y",
+        "Initialize log_base",
+        "Create Vector x",
+        "Create Vector y",
+        "Create res",
+        "LOG operation",
+        "Assertion",
+        "Compare np.log and res.v",
+        "Compare res.v and test"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"LOG\", \"x\", \"y\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the logarithm function is correctly implemented for inputs in the range 10 to 19 and 20 to 29.\"\n]\n}"
+        },
+        {
+          "response": "Here is the output based on the provided definition and extraction procedure:\n\n```json\n{\n  \"activities\": [\"Import numpy\", \"Import flojoy\", \"Initialize x\", \"Initialize y\", \"Initialize log_base\", \"Create Vector x\", \"Create Vector y\", \"Create res\", \"LOG operation\", \"Assertion\", \"Compare np.log and res.v\", \"Compare res.v and test\"]\n}\n```\n\nExplanation:\n\n1. Import numpy and import flojoy are the operations that are necessary for the test.\n2. Initialize x and initialize y are the operations that create the vectors x and y.\n3. Initialize log_base is the operation that sets the log base.\n4. Create Vector x and create Vector y are the operations that create the vectors x and y.\n5. Create res is the operation that creates the result vector.\n6. LOG operation is the operation that performs the LOG operation.\n7. Assertion is the operation that performs the comparison between the result and the expected value.\n8. Compare np.log and res.v is the operation that compares the result vector with the expected value using np.log.\n9. Compare res.v and test is the operation that compares the result vector with the expected value using the comparison between res.v and test."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 20,
+          "seconds": 0.521,
+          "wall_seconds": 0.524
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 42,
+          "seconds": 1.07,
+          "wall_seconds": 1.073
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 277,
+          "seconds": 6.944,
+          "wall_seconds": 6.947
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__2",
+      "objects": [
+        "Vector",
+        "Scalar",
+        "LOG"
+      ],
+      "goals": [
+        "Verify that the logarithm function correctly calculates the natural logarithm of a vector"
+      ],
+      "activities": [
+        "Initialize Vector",
+        "Call LOG function",
+        "Check Result",
+        "Log Base Check"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"Scalar\", \"LOG\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the logarithm function correctly calculates the natural logarithm of a vector\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Initialize Vector\",\n\"Call LOG function\",\n\"Check Result\",\n\"Log Base Check\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 17,
+          "seconds": 0.444,
+          "wall_seconds": 0.447
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 27,
+          "seconds": 0.691,
+          "wall_seconds": 0.694
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 33,
+          "seconds": 0.843,
+          "wall_seconds": 0.846
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__3",
+      "objects": [
+        "x",
+        "y",
+        "z"
+      ],
+      "goals": [
+        "Verify the logarithm of ordered pairs"
+      ],
+      "activities": [
+        "Import numpy and flojoy modules",
+        "Create numpy arrays x, y, and z",
+        "Initialize variables",
+        "Call LOG function with a=OrderedPair(x=x, y=y), b=[Vector(v=z)], log_base='input'",
+        "Check the result.x and result.y values",
+        "Check the equality of result.x and x",
+        "Check the equality of result.y and test",
+        "Check the equality of result.y and test/np.log(z)",
+        "Assert that np.testing.assert_allclose(res.x, x) is True",
+        "Assert that np.testing.assert_allclose(res.y, test) is True",
+        "Assert that np.testing.assert_allclose(res.y, test/np.log(z)) is True"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"x\",\n\"y\",\n\"z\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following is the extraction of the test intent:\n\n[\n{\"goals\": [\"Verify the logarithm of vector components\"]},\n{\"goals\": [\"Verify the logarithm of ordered pairs\"]}\n]"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Import numpy and flojoy modules\",\n\"Create numpy arrays x, y, and z\",\n\"Initialize variables\",\n\"Call LOG function with a=OrderedPair(x=x, y=y), b=[Vector(v=z)], log_base='input'\",\n\"Check the result.x and result.y values\",\n\"Check the equality of result.x and x\",\n\"Check the equality of result.y and test\",\n\"Check the equality of result.y and test/np.log(z)\",\n\"Assert that np.testing.assert_allclose(res.x, x) is True\",\n\"Assert that np.testing.assert_allclose(res.y, test) is True\",\n\"Assert that np.testing.assert_allclose(res.y, test/np.log(z)) is True\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 495,
+          "output_tokens": 23,
+          "seconds": 0.594,
+          "wall_seconds": 0.598
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 49,
+          "seconds": 1.244,
+          "wall_seconds": 1.248
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 197,
+          "seconds": 4.947,
+          "wall_seconds": 4.95
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,62 @@
+{
+  "test_case_id": "tc_locustfile",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-24T16:02:57.685462+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile",
+      "objects": [],
+      "goals": [
+        "Verify that the user can register and obtain a token",
+        "Verify that the user can get the profile",
+        "Verify that the user can get the groups",
+        "Verify that the user can get the group details",
+        "Verify that the user can split the amount among the lander and payer ids"
+      ],
+      "activities": [
+        "test",
+        "post /api/register",
+        "post /api/register",
+        "post /api/group"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Task\",\n\"Task.client.get\",\n\"Task.client.get/api/profile\",\n\"Task.client.get/api/groups\",\n\"Task.client.get/api/group/0\",\n\"Task.client.get/api/group/1\",\n\"Task.client.get/api/group/2\",\n\"Task.client.get/api/group/3\",\n\"Task.client.get/api/group/4\",\n\"Task.client.get/api/group/5\",\n\"Task.client.get/api/group/6\",\n\"Task.client.get/api/group/7\",\n\"Task.client.get/api/group/8\",\n\"Task.client.get/api/group/9\",\n\"Task.client.get/api/group/10\",\n\"Task.client.get/api/group/11\",\n\"Task.client.get/api/group/12\",\n\"Task.client.get/api/group/13\",\n\"Task.client.get/api/group/14\",\n\"Task.client.get/api/group/15\",\n\"Task.client.get/api/group/16\",\n\"Task.client.get/api/group/17\",\n\"Task.client.get/api/group/18\",\n\"Task.client.get/api/group/19\",\n\"Task.client.get/api/group/20\",\n\"Task.client.get/api/group/21\",\n\"Task.client.get/api/group/22\",\n\"Task.client.get/api/group/23\",\n\"Task.client.get/api/group/24\",\n\"Task.client.get/api/group/25\",\n\"Task.client.get/api/group/26\",\n\"Task.client.get/api/group/27\",\n\"Task.client.get/api/group/28\",\n\"Task.client.get/api/group/29\",\n\"Task.client.get/api/group/30\",\n\"Task.client.get/api/group/31\",\n\"Task.client.get/api/group/32\",\n\"Task.client.get/api/group/33\",\n\"Task.client.get/api/group/34\",\n\"Task.client.get/api/group/35\",\n\"Task.client.get/api/group/36\",\n\"Task.client.get/api/group/37\",\n\"Task.client.get/api/group/38\",\n\"Task.client.get/api/group/39\",\n\"Task.client.get/api/group/40\",\n\"Task.client.get/api/group/41\",\n\"Task.client.get/api/group/42\",\n\"Task.client.get/api/group/43\",\n\"Task.client.get/api/group/44\",\n\"Task.client.get/api/group/45\",\n\"Task.client.get/api/group/46\",\n\"Task.client.get/api/group/47\",\n\"Task.client.get/api/group/48\",\n\"Task.client.get/api/group/49\",\n\"Task.client.get/api/group/50\",\n\"Task.client.get/api/group/51\",\n\"Task.client.get/api/group/52\",\n\"Task.client.get/api/group/53\",\n\"Task.client.get/api/group/54\",\n\"Task.client.get/api/group/55\",\n\"Task.client.get/api/group/56\",\n\"Task.client.get/api/group/57\",\n\"Task.client.get/api/group/58\",\n\"Task.client.get/api/group/59\",\n\"Task.client.get/api/group/60\",\n\"Task.client.get/api/group/61\",\n\"Task.client.get/api/group/62\",\n\"Task.client.get/api/group/63\",\n\"Task.client.get/api/group/64\",\n\"Task.client.get/api/group/65\",\n\"Task.client.get/api/group/66\",\n\"Task.client.get/api/group/67\",\n\"Task.client.get/api/group/68\",\n\"Task.client.get/api/group/69\",\n\"Task.client.get/api/group/70\",\n\"Task.client.get/api/group/71\",\n\"Task.client.get/api/group/72\",\n\"Task.client.get/api/group/73\",\n\"Task.client.get/api/group/74\",\n\"Task.client.get/api/group/75\",\n\"Task.client.get/api/group/76\",\n\"Task.client.get/api/group/77\",\n\"Task.client.get/api/group/78\",\n\"Task.client.get/api/group/79\",\n\"Task.client.get/api/group/80\",\n\"Task.client.get/api/group/81\",\n\"Task.client.get/api/group/82\",\n\"Task.client."
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the user can register and obtain a token\",\n\"Verify that the user can get the profile\",\n\"Verify that the user can get the groups\",\n\"Verify that the user can get the group details\",\n\"Verify that the user can split the amount among the lander and payer ids\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"test\", \"post /api/register\", \"post /api/register\", \"post /api/group\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 765,
+          "output_tokens": 1283,
+          "seconds": 32.257,
+          "wall_seconds": 32.262
+        },
+        {
+          "input_tokens": 727,
+          "output_tokens": 77,
+          "seconds": 1.956,
+          "wall_seconds": 1.961
+        },
+        {
+          "input_tokens": 718,
+          "output_tokens": 32,
+          "seconds": 0.834,
+          "wall_seconds": 0.839
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

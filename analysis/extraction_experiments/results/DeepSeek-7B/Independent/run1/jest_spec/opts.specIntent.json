@@ -1,0 +1,348 @@
+{
+  "test_case_id": "tc_opts.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/opts.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:57:25.066638+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "opts.spec_1",
+      "objects": [
+        "themer-wallpaper-trianglify",
+        "getSizes",
+        "getVariances",
+        "getSeed"
+      ],
+      "goals": [
+        "verify the proper defaults of the getSizes() and getVariances() functions"
+      ],
+      "activities": [
+        "describe the 'themer-wallpaper-trianglify options'",
+        "assert that getSizes() returns a snapshot",
+        "assert that getVariances() returns a snapshot",
+        "assert that getSeed() returns a snapshot"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\", \"getSizes\", \"getVariances\", \"getSeed\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the proper defaults of the getSizes() and getVariances() functions\"]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"describe the 'themer-wallpaper-trianglify options'\",\n    \"assert that getSizes() returns a snapshot\",\n    \"assert that getVariances() returns a snapshot\",\n    \"assert that getSeed() returns a snapshot\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 382,
+          "output_tokens": 31,
+          "seconds": 0.788,
+          "wall_seconds": 0.792
+        },
+        {
+          "input_tokens": 344,
+          "output_tokens": 25,
+          "seconds": 0.636,
+          "wall_seconds": 0.639
+        },
+        {
+          "input_tokens": 335,
+          "output_tokens": 66,
+          "seconds": 1.666,
+          "wall_seconds": 1.669
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_2",
+      "objects": [
+        "themer-wallpaper-trianglify",
+        "system-under-test"
+      ],
+      "goals": [
+        "verifying the parsing of a single resolution option"
+      ],
+      "activities": [
+        "describe the test activity, identify discrete actions, and preserve their execution order"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\", \"system-under-test\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verifying the parsing of a single resolution option\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"describe the test activity, identify discrete actions, and preserve their execution order\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 391,
+          "output_tokens": 25,
+          "seconds": 0.644,
+          "wall_seconds": 0.647
+        },
+        {
+          "input_tokens": 353,
+          "output_tokens": 19,
+          "seconds": 0.485,
+          "wall_seconds": 0.488
+        },
+        {
+          "input_tokens": 344,
+          "output_tokens": 24,
+          "seconds": 0.611,
+          "wall_seconds": 0.614
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_3",
+      "objects": [
+        "getSizes",
+        "getVariances",
+        "getSeed"
+      ],
+      "goals": [
+        "Verify that the themer-wallpaper-trianglify options module can parse multiple resolution options"
+      ],
+      "activities": [
+        "describe 'themer-wallpaper-trianglify options', it 'should parse multiple resolution options', expect(getSizes(['100x200', '300x400'])).toEqual([{ w: 100, h: 200}, { w: 300, h: 400 }])"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"getSizes\", \"getVariances\", \"getSeed\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the themer-wallpaper-trianglify options module can parse multiple resolution options\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"describe 'themer-wallpaper-trianglify options', it 'should parse multiple resolution options', expect(getSizes(['100x200', '300x400'])).toEqual([{ w: 100, h: 200}, { w: 300, h: 400 }])\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 415,
+          "output_tokens": 21,
+          "seconds": 0.543,
+          "wall_seconds": 0.547
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 32,
+          "seconds": 0.813,
+          "wall_seconds": 0.816
+        },
+        {
+          "input_tokens": 368,
+          "output_tokens": 86,
+          "seconds": 2.167,
+          "wall_seconds": 2.17
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_4",
+      "objects": [
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-trianglify",
+        "getSizes",
+        "getVariances",
+        "getSeed"
+      ],
+      "goals": [
+        "verify the validity of the given resolution option"
+      ],
+      "activities": [
+        "describe the test activities for the themer-wallpaper-trianglify options"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"themer-wallpaper-trianglify\", \"getSizes\", \"getVariances\", \"getSeed\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the validity of the given resolution option\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"describe the test activities for the themer-wallpaper-trianglify options\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 378,
+          "output_tokens": 121,
+          "seconds": 3.044,
+          "wall_seconds": 3.047
+        },
+        {
+          "input_tokens": 340,
+          "output_tokens": 18,
+          "seconds": 0.461,
+          "wall_seconds": 0.464
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 25,
+          "seconds": 0.637,
+          "wall_seconds": 0.639
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_5",
+      "objects": [
+        "themer-wallpaper-trianglify"
+      ],
+      "goals": [
+        "verify the correctness of the getVariances function"
+      ],
+      "activities": [
+        "describe the test options, parse a single variance option"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extraction of test goals can be done as follows:\n\n```json\n{\n  \"goals\": [\"verify the correctness of the getVariances function\"]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: In this case, the primary Test Objects are the `getVariances` function and the `getSizes` function.\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The test is verifying the correctness of the `getVariances` function, specifically, that it returns the correct variance value for a given input.\n3. Describe the verification purpose clearly and preserve distinct relevant conditions: The verification purpose is to ensure that the `getVariances` function returns the correct variance value for a given input.\n\nThe only supported verification purpose is the one mentioned above, so the output should only contain an array with one string:\n\n```json\n{\n  \"goals\": [\"verify the correctness of the getVariances function\"]\n}\n```"
+        },
+        {
+          "response": "{\n  \"activities\": [\"describe the test options, parse a single variance option\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 378,
+          "output_tokens": 18,
+          "seconds": 0.462,
+          "wall_seconds": 0.465
+        },
+        {
+          "input_tokens": 340,
+          "output_tokens": 225,
+          "seconds": 5.664,
+          "wall_seconds": 5.668
+        },
+        {
+          "input_tokens": 331,
+          "output_tokens": 21,
+          "seconds": 0.536,
+          "wall_seconds": 0.539
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_6",
+      "objects": [
+        "themer-wallpaper-trianglify",
+        "themer-wallpaper-options"
+      ],
+      "goals": [
+        "verify multiple variance options"
+      ],
+      "activities": [
+        "test 'themer-wallpaper-trianglify options' it 'should parse multiple variance options'",
+        "expect(getVariances(['0.333', '0.1', '1']))",
+        "toEqual([0.333, 0.1, 1])"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\", \"themer-wallpaper-options\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the provided test artifact and extraction procedure:\n\n```json\n{\n  \"goals\": [\"verify multiple variance options\"]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: In this case, the primary Test Objects are `getVariances` and the arguments passed to it.\n\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The test case `it 'should parse multiple variance options'` is verifying that the `getVariances` function correctly parses and returns an array of variance values.\n\n3. Describe the verification purpose clearly: The supported verification purpose is \"verify multiple variance options\", which means the test is checking if the `getVariances` function correctly handles multiple variance options.\n\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no boundary or invalid-input conditions in this test case.\n\n5. Output the supported verification purposes as an array of strings: Since there's only one supported verification purpose, the output is an array with one string."
+        },
+        {
+          "response": "[Output]\n{\n  \"activities\": [\"test 'themer-wallpaper-trianglify options' it 'should parse multiple variance options'\",\n                \"expect(getVariances(['0.333', '0.1', '1']))\",\n                \"toEqual([0.333, 0.1, 1])\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 396,
+          "output_tokens": 26,
+          "seconds": 0.668,
+          "wall_seconds": 0.671
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 237,
+          "seconds": 5.955,
+          "wall_seconds": 5.958
+        },
+        {
+          "input_tokens": 349,
+          "output_tokens": 78,
+          "seconds": 1.964,
+          "wall_seconds": 1.967
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_7",
+      "objects": [
+        "themer-wallpaper-trianglify",
+        "system-under-test",
+        "getSizes",
+        "getVariances",
+        "getSeed"
+      ],
+      "goals": [
+        "verify the options for the themer-wallpaper-trianglify package"
+      ],
+      "activities": [
+        "describe 'themer-wallpaper-trianglify options'",
+        "it('should throw when an invalid variance option is given', () => {",
+        "expect(() => getVariances('1.1')).toThrow();",
+        "expect(() => getVariances('-1')).toThrow();",
+        "expect(() => getVariants('foo')).toThrow();",
+        "})"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"themer-wallpaper-trianglify\", \"system-under-test\", \"getSizes\", \"getVariances\", \"getSeed\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the given definitions and rules:\n\n{\"goals\": [\"verify the options for the themer-wallpaper-trianglify package\"]}"
+        },
+        {
+          "response": "[Output]\n{\n  \"activities\": [\n    \"describe 'themer-wallpaper-trianglify options'\",\n    \"it('should throw when an invalid variance option is given', () => {\",\n      \"expect(() => getVariances('1.1')).toThrow();\",\n      \"expect(() => getVariances('-1')).toThrow();\",\n      \"expect(() => getVariants('foo')).toThrow();\",\n    \"})\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 405,
+          "output_tokens": 38,
+          "seconds": 0.97,
+          "wall_seconds": 0.973
+        },
+        {
+          "input_tokens": 367,
+          "output_tokens": 36,
+          "seconds": 0.913,
+          "wall_seconds": 0.916
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 106,
+          "seconds": 2.666,
+          "wall_seconds": 2.669
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,70 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/k6/script.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "intent": {
+        "objects": [
+          "Target system root endpoint (/)",
+          "Target system books API endpoint (/books?page=1)",
+          "HTTP response status code",
+          "HTTP response Location header",
+          "HTTP response Link header"
+        ],
+        "goals": [
+          "Verify root endpoint returns HTTP redirect status 301 or 308",
+          "Verify root endpoint redirect Location header starts with HTTPS target URL",
+          "Verify books API endpoint returns HTTP status 200",
+          "Verify books API endpoint Link header matches expected JSON-LD URL",
+          "Verify HTTP request duration p95 is less than 5000ms",
+          "Verify HTTP request failure rate is less than 1%",
+          "Verify check success rate is greater than 95%"
+        ],
+        "activities": [
+          "Configure test scenario with 1 VU, 1 iteration, and performance thresholds",
+          "Execute HTTP GET request to http://${target}/",
+          "Verify response status code is 301 or 308",
+          "Verify response Location header begins with https://${target}",
+          "Execute HTTP GET request to https://${target}/books?page=1",
+          "Verify response status code is 200",
+          "Verify response Link header matches https://${target}/docs.jsonld",
+          "Pause execution for 1 second"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Goal to verify p95 duration < 5000ms is not supported by activities as only 1 VU and 1 iteration are configured, making p95 calculation impossible.",
+          "inconsistent: Goal to verify failure rate < 1% is not supported by activities due to insufficient sample size (1 iteration).",
+          "inconsistent: Goal to verify check success rate > 95% is not supported by activities due to insufficient sample size.",
+          "inconsistent: Activity 'Pause execution for 1 second' does not map to any defined Test Goal.",
+          "inconsistent: Activity 'Configure test scenario...' is a setup step but the parameters (1 VU, 1 iteration) contradict the statistical nature of the performance and reliability goals."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 808,
+          "output_tokens": 17,
+          "seconds": 2.258,
+          "wall_seconds": 2.27
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal to verify p95 duration < 5000ms is not supported by activities as only 1 VU and 1 iteration are configured, making p95 calculation impossible.\",\n\"Goal to verify failure rate < 1% is not supported by activities due to insufficient sample size (1 iteration).\",\n\"Goal to verify check success rate > 95% is not supported by activities due to insufficient sample size.\",\n\"Activity 'Pause execution for 1 second' does not map to any defined Test Goal.\",\n\"Activity 'Configure test scenario...' is a setup step but the parameters (1 VU, 1 iteration) contradict the statistical nature of the performance and reliability goals.\"\n]\n}",
+          "input_tokens": 369,
+          "output_tokens": 163,
+          "seconds": 16.255,
+          "wall_seconds": 16.262
+        }
+      ]
+    }
+  ]
+}

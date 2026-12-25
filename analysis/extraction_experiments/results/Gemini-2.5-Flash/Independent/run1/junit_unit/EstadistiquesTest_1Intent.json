@@ -1,0 +1,84 @@
+{
+  "test_case_id": "tc_EstadistiquesTest_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:11:30.609788+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "objects": [
+        "Estadistiques"
+      ],
+      "goals": [
+        "The Estadistiques object correctly stores Partida objects added via afegirPartida.",
+        "The Estadistiques.getRanking() method returns Partida objects sorted primarily by the size of their Codi in descending order.",
+        "The Estadistiques.getRanking() method returns Partida objects with identical Codi sizes sorted secondarily by their TornActual in ascending order.",
+        "The ranking logic applies to Partida objects where partidaAcabada() returns true."
+      ],
+      "activities": [
+        "Verify that `p1` is not null.",
+        "Configure `p1` to return `2` when `getTornActual()` is called.",
+        "Configure `p1` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.",
+        "Configure `p1` to return `true` when `partidaAcabada()` is called.",
+        "Verify that `p2` is not null.",
+        "Configure `p2` to return `3` when `getTornActual()` is called.",
+        "Configure `p2` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.",
+        "Configure `p2` to return `true` when `partidaAcabada()` is called.",
+        "Verify that `p3` is not null.",
+        "Configure `p3` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.",
+        "Configure `p3` to return `true` when `partidaAcabada()` is called.",
+        "Add `p3` to the `solucio` list.",
+        "Add `p1` to the `solucio` list.",
+        "Add `p2` to the `solucio` list.",
+        "Create a new `Estadistiques` object named `est`.",
+        "Call `afegirPartida` on `est` with `p1`.",
+        "Call `afegirPartida` on `est` with `p2`.",
+        "Call `afegirPartida` on `est` with `p3`.",
+        "Assert that the result of `est.getRanking()` is equal to `solucio`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Estadistiques\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The Estadistiques object correctly stores Partida objects added via afegirPartida.\", \"The Estadistiques.getRanking() method returns Partida objects sorted primarily by the size of their Codi in descending order.\", \"The Estadistiques.getRanking() method returns Partida objects with identical Codi sizes sorted secondarily by their TornActual in ascending order.\", \"The ranking logic applies to Partida objects where partidaAcabada() returns true.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Verify that `p1` is not null.\", \"Configure `p1` to return `2` when `getTornActual()` is called.\", \"Configure `p1` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.\", \"Configure `p1` to return `true` when `partidaAcabada()` is called.\", \"Verify that `p2` is not null.\", \"Configure `p2` to return `3` when `getTornActual()` is called.\", \"Configure `p2` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.\", \"Configure `p2` to return `true` when `partidaAcabada()` is called.\", \"Verify that `p3` is not null.\", \"Configure `p3` to return `[Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD, Colors.VERD]` when `getCodi()` is called.\", \"Configure `p3` to return `true` when `partidaAcabada()` is called.\", \"Add `p3` to the `solucio` list.\", \"Add `p1` to the `solucio` list.\", \"Add `p2` to the `solucio` list.\", \"Create a new `Estadistiques` object named `est`.\", \"Call `afegirPartida` on `est` with `p1`.\", \"Call `afegirPartida` on `est` with `p2`.\", \"Call `afegirPartida` on `est` with `p3`.\", \"Assert that the result of `est.getRanking()` is equal to `solucio`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 795,
+          "output_tokens": 8,
+          "thinking_tokens": 1271,
+          "seconds": 7.192,
+          "attempts": 1,
+          "wall_seconds": 12.192
+        },
+        {
+          "input_tokens": 757,
+          "output_tokens": 94,
+          "thinking_tokens": 2801,
+          "seconds": 11.583,
+          "attempts": 1,
+          "wall_seconds": 16.583
+        },
+        {
+          "input_tokens": 749,
+          "output_tokens": 399,
+          "thinking_tokens": 1721,
+          "seconds": 7.949,
+          "attempts": 1,
+          "wall_seconds": 12.949
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "intent": {
+        "objects": [
+          "UserManagerImpl"
+        ],
+        "goals": [
+          "Verify that UserManagerImpl.getUser(500) returns the same User instance as UserDao.load(500)"
+        ],
+        "activities": [
+          "Instantiate UserManagerImpl with dao and log dependencies",
+          "Instantiate User object assigned to emptyUser",
+          "Configure mock expectation for dao.load to return emptyUser when input is 500",
+          "Assert manager.getUser(500) returns the same instance as emptyUser"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 559,
+          "output_tokens": 15,
+          "seconds": 2.046,
+          "wall_seconds": 2.053
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 212,
+          "output_tokens": 15,
+          "seconds": 1.963,
+          "wall_seconds": 1.973
+        }
+      ]
+    }
+  ]
+}

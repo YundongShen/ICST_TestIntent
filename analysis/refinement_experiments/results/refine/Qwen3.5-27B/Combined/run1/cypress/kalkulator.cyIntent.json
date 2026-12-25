@@ -1,0 +1,167 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "initial_intent": {
+        "objects": [
+          "Calculator application at http://127.0.0.1:8080",
+          "Calculator input buttons with data-key attributes",
+          "Calculator display output element .display .output"
+        ],
+        "goals": [
+          "Verify that the addition of 2 and 3 results in 5",
+          "Verify that the display output shows the text '5'"
+        ],
+        "activities": [
+          "Visit http://127.0.0.1:8080",
+          "Click button with data-key '2'",
+          "Click button with data-key '+'",
+          "Click button with data-key '3'",
+          "Click button with data-key '='",
+          "Assert display output .display .output has text '5'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Calculator application at http://127.0.0.1:8080",
+          "Calculator input buttons with data-key attributes",
+          "Calculator display output element .display .output"
+        ],
+        "goals": [
+          "Verify that the addition of 2 and 3 results in 5",
+          "Verify that the display output shows the text '5'"
+        ],
+        "activities": [
+          "Visit http://127.0.0.1:8080",
+          "Click button with data-key '2'",
+          "Click button with data-key '+'",
+          "Click button with data-key '3'",
+          "Click button with data-key '='",
+          "Assert display output .display .output has text '5'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "initial_intent": {
+        "objects": [
+          "Calculator button with data-key '6'",
+          "Calculator button with data-key '*'",
+          "Calculator button with data-key '7'",
+          "Calculator button with data-key '='",
+          "Calculator display output element"
+        ],
+        "goals": [
+          "Verify that the calculator display shows '42' after multiplying 6 by 7"
+        ],
+        "activities": [
+          "Visit the calculator application at http://127.0.0.1:8080",
+          "Click the button with data-key '6'",
+          "Click the button with data-key '*'",
+          "Click the button with data-key '7'",
+          "Click the button with data-key '='",
+          "Assert that the display output element has text '42'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Calculator button with data-key '6'",
+          "Calculator button with data-key '*'",
+          "Calculator button with data-key '7'",
+          "Calculator button with data-key '='",
+          "Calculator display output element"
+        ],
+        "goals": [
+          "Verify that the calculator display shows '42' after multiplying 6 by 7"
+        ],
+        "activities": [
+          "Visit the calculator application at http://127.0.0.1:8080",
+          "Click the button with data-key '6'",
+          "Click the button with data-key '*'",
+          "Click the button with data-key '7'",
+          "Click the button with data-key '='",
+          "Assert that the display output element has text '42'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "initial_intent": {
+        "objects": [
+          "Calculator input display",
+          "Calculator output display",
+          "Calculator key '9'",
+          "Calculator clear key"
+        ],
+        "goals": [
+          "Verify calculator input display is empty after clearing",
+          "Verify calculator output display is empty after clearing"
+        ],
+        "activities": [
+          "Visit calculator application",
+          "Click calculator key '9'",
+          "Click calculator clear key",
+          "Assert calculator input display text is empty",
+          "Assert calculator output display text is empty"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Calculator input display",
+          "Calculator output display",
+          "Calculator key '9'",
+          "Calculator clear key"
+        ],
+        "goals": [
+          "Verify calculator input display is empty after clearing",
+          "Verify calculator output display is empty after clearing"
+        ],
+        "activities": [
+          "Visit calculator application",
+          "Click calculator key '9'",
+          "Click calculator clear key",
+          "Assert calculator input display text is empty",
+          "Assert calculator output display text is empty"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

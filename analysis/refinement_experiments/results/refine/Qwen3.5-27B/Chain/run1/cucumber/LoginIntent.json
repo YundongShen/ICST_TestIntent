@@ -1,0 +1,161 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/Login.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "initial_intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "/profile",
+          "Welcome, admin"
+        ],
+        "goals": [
+          "Verify redirection to /profile after submitting correct credentials",
+          "Verify display of Welcome, admin after submitting correct credentials"
+        ],
+        "activities": [
+          "Navigate to /login",
+          "Fill in Username with admin",
+          "Fill in Password with admin123",
+          "Press Login",
+          "Verify redirection to /profile",
+          "Verify display of Welcome, admin"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "/profile",
+          "Welcome, admin"
+        ],
+        "goals": [
+          "Verify redirection to /profile after submitting correct credentials",
+          "Verify display of Welcome, admin after submitting correct credentials"
+        ],
+        "activities": [
+          "Navigate to /login",
+          "Fill in Username with admin",
+          "Fill in Password with admin123",
+          "Press Login",
+          "Verify redirection to /profile",
+          "Verify display of Welcome, admin"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "Login_2",
+      "initial_intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that the /login page displays 'Invalid credentials' when incorrect credentials are entered into Username and Password fields and the Login button is pressed."
+        ],
+        "activities": [
+          "Navigate to '/login'",
+          "Fill in 'Username' with 'admin'",
+          "Fill in 'Password' with 'wrongpassword'",
+          "Press 'Login'",
+          "Verify 'Invalid credentials' is displayed"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that the /login page displays 'Invalid credentials' when incorrect credentials are entered into Username and Password fields and the Login button is pressed."
+        ],
+        "activities": [
+          "Navigate to '/login'",
+          "Fill in 'Username' with 'admin'",
+          "Fill in 'Password' with 'wrongpassword'",
+          "Press 'Login'",
+          "Verify 'Invalid credentials' is displayed"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "Login_3",
+      "initial_intent": {
+        "objects": [
+          "Profile Page",
+          "Login"
+        ],
+        "goals": [
+          "Verify that visiting the profile page without being logged in displays the message \"Please log in to access your profile.\""
+        ],
+        "activities": [
+          "Ensure the user is not logged in",
+          "Navigate to the \"/profile\" page",
+          "Verify the message \"Please log in to access your profile.\" is displayed"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Profile Page",
+          "Login"
+        ],
+        "goals": [
+          "Verify that visiting the profile page without being logged in displays the message \"Please log in to access your profile.\""
+        ],
+        "activities": [
+          "Ensure the user is not logged in",
+          "Navigate to the \"/profile\" page",
+          "Verify the message \"Please log in to access your profile.\" is displayed"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

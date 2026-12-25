@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_demo",
+  "source_file": "Data/Test_Suite/cucumber/demo.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-25T00:11:20.522059+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "summary": "This test case verifies the addition functionality within the Calculator feature. It establishes a common context where the system is in calc mode and ensures the service is healthy before executing the scenario. The specific test sets up the numbers 2 and 3, performs an addition operation, and asserts that the resulting value is 5.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the addition functionality within the Calculator feature. It establishes a common context where the system is in calc mode and ensures the service is healthy before executing the scenario. The specific test sets up the numbers 2 and 3, performs an addition operation, and asserts that the resulting value is 5."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 150,
+          "output_tokens": 698,
+          "seconds": 68.04,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Gherkin test case (`.feature` file) snippet.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the specific test case provided.\n\n2.  **Analyze the Input Data:**\n    *   File: `demo.feature`\n    *   Feature: `Calculator with reusable setup`\n    *   Background (Feature level): `Given I am in calc mode`\n    *   Rule: `Addition and subtraction`\n    *   Background (Rule level): `Given the service is healthy`\n    *   Scenario: `add two numbers`\n    *   Steps:\n        *   `Given I have numbers 2 and 3`\n        *   `When I add them`\n        *   `Then the result should be 5`\n\n3.  **Synthesize the Summary:**\n    *   *Context:* The test belongs to a feature named \"Calculator with reusable setup\".\n    *   *Prerequisites:* Before any scenario runs, the system must be in \"calc mode\". Additionally, for the \"Addition and subtraction\" rule, the service must be healthy.\n    *   *Specific Scenario:* The scenario is named \"add two numbers\".\n    *   *Action:* It sets up numbers 2 and 3, performs an addition operation.\n    *   *Expectation:* The result is expected to be 5.\n\n4.  **Drafting the Summary (Internal Monologue/Trial):**\n    *   *Draft 1:* This test checks if adding 2 and 3 gives 5. It requires calc mode and a healthy service.\n    *   *Draft 2:* The test case is part of the Calculator feature. It verifies addition. First, it ensures calc mode is on and the service is healthy. Then it takes 2 and 3, adds them, and checks if the result is 5.\n    *   *Refining for constraints:* Needs to be natural language, no emoji, strictly based on the code.\n\n5.  **Final Polish:**\n    This test case verifies the addition functionality within the Calculator feature. It requires the system to be in calc mode and the service to be healthy before execution. The specific scenario sets up the numbers 2 and 3, performs an addition operation, and asserts that the resulting value is 5.\n\n6.  **Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (calc mode, service healthy, 2+3=5).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 68.046
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "summary": "This test case is part of the Calculator with reusable setup feature. It establishes a global background condition where the system is in calc mode. Within the Addition and subtraction rule, an additional background step requires the service to be healthy. The specific scenario outline, titled subtract many cases, validates subtraction logic using parameterized data. For each example in the happy path table, the test sets two input numbers, performs a subtraction operation, and verifies that the output matches the expected result. The provided examples check that subtracting 4 from 10 yields 6, and subtracting 1 from 9 yields 8.",
+      "raw_responses": [
+        {
+          "response": "This test case is part of the Calculator with reusable setup feature. It establishes a global background condition where the system is in calc mode. Within the Addition and subtraction rule, an additional background step requires the service to be healthy. The specific scenario outline, titled subtract many cases, validates subtraction logic using parameterized data. For each example in the happy path table, the test sets two input numbers, performs a subtraction operation, and verifies that the output matches the expected result. The provided examples check that subtracting 4 from 10 yields 6, and subtracting 1 from 9 yields 8."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 198,
+          "output_tokens": 989,
+          "seconds": 96.17,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin feature file named `demo.feature`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the provided test structure (Feature, Background, Rule, Scenario Outline, Examples).\n\n2.  **Analyze the Input Data:**\n    *   **Feature:** \"Calculator with reusable setup\"\n    *   **Background (Feature level):** \"Given I am in calc mode\"\n    *   **Rule:** \"Addition and subtraction\"\n    *   **Background (Rule level):** \"Given the service is healthy\"\n    *   **Scenario Outline:** \"subtract many cases\"\n    *   **Steps:**\n        *   Given I have numbers `<a>` and `<b>`\n        *   When I subtract them\n        *   Then the result should be `<expected>`\n    *   **Examples (Table):**\n        *   Row 1: a=10, b=4, expected=6\n        *   Row 2: a=9, b=1, expected=8\n        *   Label: \"happy path\"\n\n3.  **Synthesize the Summary:**\n    *   *Context:* The test belongs to a feature called \"Calculator with reusable setup\".\n    *   *Preconditions:* Before any test runs, the system must be in \"calc mode\". Within the \"Addition and subtraction\" rule, the service must also be \"healthy\".\n    *   *Action:* The specific scenario tests subtraction operations using a scenario outline.\n    *   *Data:* It uses two sets of input numbers (10 and 4, 9 and 1) to verify the expected results (6 and 8).\n    *   *Goal:* To verify that subtracting two numbers yields the correct expected result under the specified conditions.\n\n4.  **Drafting the Summary (Internal Draft):**\n    This test is for the Calculator feature. It has a background that sets calc mode. There is a rule for Addition and subtraction which requires the service to be healthy. The scenario outline is named subtract many cases. It takes two numbers a and b, subtracts them, and checks the result. The examples show 10 minus 4 equals 6 and 9 minus 1 equals 8.\n\n5.  **Refining for Natural Language and Constraints:**\n    *   Make it flow better.\n    *   Ensure no emojis.\n    *   Ensure no invented details (e.g., don't say it tests addition even though the rule name says \"Addition and subtraction\", because the scenario specifically only tests subtraction).\n    *   *Correction:* The rule name is \"Addition and subtraction\", but the scenario is \"subtract many cases\" and the step is \"When I subtract them\". I should mention the rule name but clarify the scenario focuses on subtraction.\n\n6.  **Final Polish:**\n    This test case belongs to the Calculator with reusable setup feature. It operates under a background condition where the system is in calc mode. Within the Addition and subtraction rule, there is an additional requirement that the service is healthy. The specific scenario outline, named subtract many cases, verifies subtraction operations. It iterates through two example sets labeled as the happy path. For each set, it provides two input numbers, performs a subtraction, and asserts that the result matches the expected value. The test data includes subtracting 4 from 10 to get 6, and subtracting 1 from 9 to get 8.\n\n7.  **Final Review against Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n8.  **Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 96.176
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

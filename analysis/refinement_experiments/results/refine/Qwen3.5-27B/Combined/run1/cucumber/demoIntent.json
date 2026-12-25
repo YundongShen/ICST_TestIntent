@@ -1,0 +1,105 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cucumber/demo.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "initial_intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify the service is healthy",
+          "Verify adding numbers 2 and 3 results in 5"
+        ],
+        "activities": [
+          "Set mode to calc",
+          "Verify service is healthy",
+          "Set input numbers to 2 and 3",
+          "Add the numbers",
+          "Assert result is 5"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify the service is healthy",
+          "Verify adding numbers 2 and 3 results in 5"
+        ],
+        "activities": [
+          "Set mode to calc",
+          "Verify service is healthy",
+          "Set input numbers to 2 and 3",
+          "Add the numbers",
+          "Assert result is 5"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "demo_2",
+      "initial_intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify subtraction result matches expected value",
+          "Verify service is healthy"
+        ],
+        "activities": [
+          "Set calculator to calc mode",
+          "Check service health",
+          "Input numbers <a> and <b>",
+          "Execute subtraction operation",
+          "Assert result equals <expected>"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Calculator",
+          "service"
+        ],
+        "goals": [
+          "Verify subtraction result matches expected value",
+          "Verify service is healthy"
+        ],
+        "activities": [
+          "Set calculator to calc mode",
+          "Check service health",
+          "Input numbers <a> and <b>",
+          "Execute subtraction operation",
+          "Assert result equals <expected>"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

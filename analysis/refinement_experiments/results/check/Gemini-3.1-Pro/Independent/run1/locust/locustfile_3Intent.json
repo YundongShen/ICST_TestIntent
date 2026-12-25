@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "intent": {
+        "objects": [
+          "GET /",
+          "POST /predict"
+        ],
+        "goals": [
+          "Simulate user load and evaluate the performance of the index page via GET requests and the predict endpoint via POST requests containing sample hotel booking data."
+        ],
+        "activities": [
+          "Configure the simulated user to wait between 1 and 5 seconds between tasks",
+          "Send an HTTP GET request to the '/' endpoint",
+          "Send an HTTP POST request to the '/predict' endpoint with a data payload containing specific values for hotel, market_segment, deposit_type, lead_time, days_in_waiting_list, previous_cancellations, previous_bookings_not_canceled, booking_changes, and total_of_special_requests"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 437,
+          "output_tokens": 17,
+          "seconds": 2.167,
+          "wall_seconds": 2.173
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 251,
+          "output_tokens": 11,
+          "seconds": 1.517,
+          "wall_seconds": 1.522
+        }
+      ]
+    }
+  ]
+}

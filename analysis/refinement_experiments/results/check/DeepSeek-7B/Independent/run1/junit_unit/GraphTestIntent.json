@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/GraphTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "intent": {
+        "objects": [
+          "Graph",
+          "NumberOfIslands"
+        ],
+        "goals": [
+          "Verify that the `NumberOfIslands` class can correctly calculate the number of islands in a grid"
+        ],
+        "activities": [
+          "TestNumberOfIslands",
+          "assert that the result is 3"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 403,
+          "output_tokens": 17,
+          "seconds": 2.214,
+          "wall_seconds": 2.221
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 171,
+          "output_tokens": 11,
+          "seconds": 1.536,
+          "wall_seconds": 1.541
+        }
+      ]
+    }
+  ]
+}

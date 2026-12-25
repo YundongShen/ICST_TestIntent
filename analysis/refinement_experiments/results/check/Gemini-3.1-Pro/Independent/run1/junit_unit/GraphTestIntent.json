@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/GraphTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "intent": {
+        "objects": [
+          "Graph.NumberOfIslands",
+          "NumberOfIslands.numIslands"
+        ],
+        "goals": [
+          "Verify that the numIslands method of Graph.NumberOfIslands correctly calculates and returns the number of islands for a given 2D grid."
+        ],
+        "activities": [
+          "Initialize a 2D character array grid with '1's and '0's and set the expected answer to 3",
+          "Instantiate the NumberOfIslands inner class using the mocked Graph object",
+          "Call numIslands on the NumberOfIslands instance with the grid as input",
+          "Assert that the returned result equals the expected answer of 3"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 476,
+          "output_tokens": 15,
+          "seconds": 1.979,
+          "wall_seconds": 1.986
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 244,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.526
+        }
+      ]
+    }
+  ]
+}

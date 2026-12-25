@@ -1,0 +1,90 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/send_message.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "intent": {
+        "objects": [
+          "POST /send-message"
+        ],
+        "goals": [
+          "Verify that the POST /send-message endpoint returns a 400 status code and a JSON content type when receiving a request with the payload {name: 'john'} and the Accept header set to application/json."
+        ],
+        "activities": [
+          "Send a POST request to '/send-message' with payload {name: 'john'} and 'Accept' header set to 'application/json'",
+          "Assert that the response 'Content-Type' header matches /json/",
+          "Assert that the response status code is 400"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 357,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.548
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 234,
+          "output_tokens": 11,
+          "seconds": 1.514,
+          "wall_seconds": 1.519
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "intent": {
+        "objects": [
+          "POST /send-message",
+          "app"
+        ],
+        "goals": [
+          "Verify that the POST /send-message endpoint responds with a 200 status code and a JSON Content-Type when receiving a valid JSON payload containing sender, registrationIds, and data."
+        ],
+        "activities": [
+          "Send a POST request to '/send-message' with a payload containing sender, registrationIds, and data, and set the 'Accept' header to 'application/json'",
+          "Assert that the response 'Content-Type' matches /json/",
+          "Assert that the response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 460,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.169
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 235,
+          "output_tokens": 11,
+          "seconds": 1.505,
+          "wall_seconds": 1.51
+        }
+      ]
+    }
+  ]
+}

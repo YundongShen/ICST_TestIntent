@@ -1,0 +1,109 @@
+{
+  "test_case_id": "tc_US13",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US13.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:26.066799+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "objects": [
+        "Planta buscada en el navegador",
+        "Filtro: plantas",
+        "Buscar"
+      ],
+      "goals": [
+        "verify navigation of crops",
+        "verify search functionality",
+        "verify matching plant details"
+      ],
+      "activities": [
+        "Given que el usuario quiera ver detalles de una planta en específico",
+        "When entre al navegar de cultivos y escriba el nombre de la planta",
+        "Then le aparecerá una lista de plantas cuyo nombre coincide"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Planta buscada en el navegador\", \"Filtro: plantas\", \"Buscar\"]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"verify navigation of crops\", \"verify search functionality\", \"verify matching plant details\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Given que el usuario quiera ver detalles de una planta en específico\",\n\"When entre al navegar de cultivos y escriba el nombre de la planta\",\n\"Then le aparecerá una lista de plantas cuyo nombre coincide\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 524,
+          "output_tokens": 28,
+          "seconds": 0.723,
+          "wall_seconds": 0.727
+        },
+        {
+          "input_tokens": 486,
+          "output_tokens": 22,
+          "seconds": 0.57,
+          "wall_seconds": 0.573
+        },
+        {
+          "input_tokens": 477,
+          "output_tokens": 65,
+          "seconds": 1.646,
+          "wall_seconds": 1.649
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "objects": [
+        "Plantas"
+      ],
+      "goals": [
+        "verificar la navegación en el navegador",
+        "verificar la página detallada sobre la planta"
+      ],
+      "activities": [
+        "Given que el usuario encuentre la planta buscada en el navegador",
+        "When haga click en la planta deseada",
+        "Then le abrirá una página detallada sobre las necesidades y propiedades de esta planta"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Plantas\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verificar la navegación en el navegador\", \"verificar la página detallada sobre la planta\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given que el usuario encuentre la planta buscada en el navegador\", \n\"When haga click en la planta deseada\", \n\"Then le abrirá una página detallada sobre las necesidades y propiedades de esta planta\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 12,
+          "seconds": 0.32,
+          "wall_seconds": 0.324
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 32,
+          "seconds": 0.819,
+          "wall_seconds": 0.822
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 60,
+          "seconds": 1.52,
+          "wall_seconds": 1.523
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

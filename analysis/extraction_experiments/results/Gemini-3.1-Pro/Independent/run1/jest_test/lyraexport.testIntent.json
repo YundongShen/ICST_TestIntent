@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_lyraexport.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/lyraexport.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:03:40.546329+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "objects": [
+        "lyraExport"
+      ],
+      "goals": [
+        "Verify that compiling the `lyraExport` directive produces an element with the text 'Export to lyra'."
+      ],
+      "activities": [
+        "Load the 'polestar' module",
+        "Provide a mock 'Spec' service with an empty 'vgSpec' object",
+        "Create a new root scope",
+        "Create an angular element from '<lyra-export></lyra-export>'",
+        "Compile the element with the scope",
+        "Assert that the element text equals 'Export to lyra'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"lyraExport\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that compiling the `lyraExport` directive produces an element with the text 'Export to lyra'.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the 'polestar' module\",\n    \"Provide a mock 'Spec' service with an empty 'vgSpec' object\",\n    \"Create a new root scope\",\n    \"Create an angular element from '<lyra-export></lyra-export>'\",\n    \"Compile the element with the scope\",\n    \"Assert that the element text equals 'Export to lyra'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 19,
+          "thinking_tokens": 370,
+          "seconds": 5.949,
+          "attempts": 1,
+          "wall_seconds": 10.949
+        },
+        {
+          "input_tokens": 427,
+          "output_tokens": 37,
+          "thinking_tokens": 361,
+          "seconds": 5.805,
+          "attempts": 1,
+          "wall_seconds": 10.805
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 96,
+          "thinking_tokens": 731,
+          "seconds": 10.056,
+          "attempts": 1,
+          "wall_seconds": 15.056
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

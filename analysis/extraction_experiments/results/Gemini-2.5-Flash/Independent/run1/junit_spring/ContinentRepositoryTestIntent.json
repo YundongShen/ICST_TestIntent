@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_ContinentRepositoryTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:02:15.585233+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "objects": [
+        "ContinentRepository",
+        "Continent"
+      ],
+      "goals": [
+        "Verify that the `ContinentRepository.findPopulationInContinentFiltered` method returns a non-null list of `Continent` objects.",
+        "Verify that the `ContinentRepository.findPopulationInContinentFiltered` method returns a list containing the expected number of continent entries (3).",
+        "Verify that the `ContinentRepository.findPopulationInContinentFiltered` method correctly calculates and provides the continent name, total population, city population, city percentage, rural population, and rural percentage for 'Asia'.",
+        "Verify that the `ContinentRepository.findPopulationInContinentFiltered` method correctly calculates and provides the continent name, total population, city population, city percentage, rural population, and rural percentage for 'Europe'."
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ContinentRepository\", \"Continent\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `ContinentRepository.findPopulationInContinentFiltered` method returns a non-null list of `Continent` objects.\", \"Verify that the `ContinentRepository.findPopulationInContinentFiltered` method returns a list containing the expected number of continent entries (3).\", \"Verify that the `ContinentRepository.findPopulationInContinentFiltered` method correctly calculates and provides the continent name, total population, city population, city percentage, rural population, and rural percentage for 'Asia'.\", \"Verify that the `ContinentRepository.findPopulationInContinentFiltered` method correctly calculates and provides the continent name, total population, city population, city percentage, rural population, and rural percentage for 'Europe'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load test data from '/test-data.sql' into the database.\", \"Invoke `continentRepository.findPopulationInContinentFiltered()` to retrieve continent population data.\", \"Assert that the retrieved list of continent population data is not null.\", \"Assert that the retrieved list of continent population data contains 3 items.\", \"Get the first continent from the list.\", \"Assert that the first continent's name is 'Asia'.\", \"Assert that the first continent's total population is 5400000000.\", \"Assert that the first continent's city population is 93000000.\", \"Assert that the first continent's city percentage is '66.67%'.\", \"Assert that the first continent's rural population is 900000000.\", \"Assert that the first continent's rural percentage is '33.33%'.\", \"Get the second continent from the list.\", \"Assert that the second continent's name is 'Europe'.\", \"Assert that the second continent's total population is 800000000.\", \"Assert that the second continent's city population is 500000000.\", \"Assert that the second continent's city percentage is '62.50%'.\", \"Assert that the second continent's rural population is 300000000.\", \"Assert that the second continent's rural percentage is '37.50%'.']}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 922,
+          "output_tokens": 15,
+          "thinking_tokens": 1730,
+          "seconds": 9.792,
+          "attempts": 1,
+          "wall_seconds": 14.792
+        },
+        {
+          "input_tokens": 884,
+          "output_tokens": 145,
+          "thinking_tokens": 1289,
+          "seconds": 7.156,
+          "attempts": 1,
+          "wall_seconds": 12.157
+        },
+        {
+          "input_tokens": 876,
+          "output_tokens": 324,
+          "thinking_tokens": 1618,
+          "seconds": 8.03,
+          "attempts": 1,
+          "wall_seconds": 13.03
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

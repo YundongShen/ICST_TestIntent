@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_player.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/player.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:41:35.260601+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "objects": [
+        "player.bet_request"
+      ],
+      "goals": [
+        "The player.bet_request function sends the string \"0\" as the response message when called with the provided state and a response mock."
+      ],
+      "activities": [
+        "declare a variable named responseMessage",
+        "create a mock object named responseMock with a send method that captures the message argument into responseMessage",
+        "call the player.bet_request function with the state object and responseMock",
+        "assert that the value of responseMessage is equal to the string \"0\""
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"player.bet_request\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The player.bet_request function sends the string \\\"0\\\" as the response message when called with the provided state and a response mock.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"declare a variable named responseMessage\", \"create a mock object named responseMock with a send method that captures the message argument into responseMessage\", \"call the player.bet_request function with the state object and responseMock\", \"assert that the value of responseMessage is equal to the string \\\"0\\\"\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 436,
+          "output_tokens": 10,
+          "thinking_tokens": 1460,
+          "seconds": 8.332,
+          "attempts": 1,
+          "wall_seconds": 13.332
+        },
+        {
+          "input_tokens": 413,
+          "output_tokens": 33,
+          "thinking_tokens": 650,
+          "seconds": 4.536,
+          "attempts": 1,
+          "wall_seconds": 9.536
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 71,
+          "thinking_tokens": 1217,
+          "seconds": 6.552,
+          "attempts": 1,
+          "wall_seconds": 11.552
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

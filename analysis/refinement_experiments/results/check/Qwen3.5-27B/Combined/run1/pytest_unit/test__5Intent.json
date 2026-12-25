@@ -1,0 +1,54 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__5.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "intent": {
+        "objects": [
+          "CustomerManager",
+          "CustomerManager.add_customer"
+        ],
+        "goals": [
+          "Verify that the return value of add_customer contains the keys 'name', 'email', 'age', 'country', and 'id'"
+        ],
+        "activities": [
+          "Instantiate CustomerManager",
+          "Invoke add_customer with name='John Doe', email='john@example.com', age=30, country='USA'",
+          "Assert 'name' key exists in customer_info",
+          "Assert 'email' key exists in customer_info",
+          "Assert 'age' key exists in customer_info",
+          "Assert 'country' key exists in customer_info",
+          "Assert 'id' key exists in customer_info"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 542,
+          "output_tokens": 11,
+          "seconds": 1.623,
+          "wall_seconds": 1.63
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 251,
+          "output_tokens": 11,
+          "seconds": 1.593,
+          "wall_seconds": 1.598
+        }
+      ]
+    }
+  ]
+}

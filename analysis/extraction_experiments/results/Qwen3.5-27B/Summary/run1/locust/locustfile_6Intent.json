@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_locustfile_6",
+  "source_file": "Data/Test_Suite/locust/locustfile_6.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-25T00:27:21.757756+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_6",
+      "summary": "This Locust load test defines a `WebsiteUser` class that simulates user behavior with a wait time of 1 to 5 seconds between tasks. Upon starting, the test initializes a `SigmaWalletReader` instance and retrieves a list of miner wallet addresses. The test suite includes two tasks: a default task that sends a GET request to the homepage, and a task with a weight of 2 that targets a specific wallet dashboard. The dashboard task randomly selects a wallet address from the loaded list, sends a GET request to that path, and executes several data retrieval and update methods using the `SigmaWalletReader`. Finally, it checks the HTTP response status code and prints a failure message if the code is not 200.",
+      "raw_responses": [
+        {
+          "response": "This Locust load test defines a `WebsiteUser` class that simulates user behavior with a wait time of 1 to 5 seconds between tasks. Upon starting, the test initializes a `SigmaWalletReader` instance and retrieves a list of miner wallet addresses. The test suite includes two tasks: a default task that sends a GET request to the homepage, and a task with a weight of 2 that targets a specific wallet dashboard. The dashboard task randomly selects a wallet address from the loaded list, sends a GET request to that path, and executes several data retrieval and update methods using the `SigmaWalletReader`. Finally, it checks the HTTP response status code and prints a failure message if the code is not 200."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 390,
+          "output_tokens": 1190,
+          "seconds": 110.494,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case file (`locustfile_6.py`) using the Locust framework.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the test case logic and purpose.\n\n2.  **Analyze the Code:**\n    *   **Imports:** `locust` (HttpUser, task, between), `random`, `utils.api_reader.SigmaWalletReader`.\n    *   **Class:** `WebsiteUser` inherits from `HttpUser`.\n    *   **Configuration:** `wait_time = between(1, 5)` (users wait 1-5 seconds between tasks).\n    *   **Setup (`on_start`):**\n        *   Initializes `SigmaWalletReader` with config path `'../conf'`.\n        *   Retrieves a list of miner wallet addresses using `get_miner_ls()`.\n    *   **Task 1 (`load_homepage`):**\n        *   Weight: 1 (default).\n        *   Action: Sends a GET request to `/`.\n    *   **Task 2 (`load_specific_wallet_dashboard`):**\n        *   Weight: 2 (twice as likely as Task 1).\n        *   Action:\n            *   Randomly selects a wallet address from the list obtained in `on_start`.\n            *   Sends a GET request to `/{wallet_address}`.\n            *   Calls several methods on `sigma_reader` (update_data, get_miner_payment_stats, get_latest_worker_samples, get_total_hash_data). Note: These look like data fetching/processing steps, possibly side effects or assertions, but in Locust, they usually happen during the simulation.\n            *   Checks `response.status_code`. If not 200, prints a failure message.\n    *   **Commented Out Code:** There are several commented-out lines calling other `sigma_reader` methods (`get_mining_stats`, `get_block_stats`, `get_miner_samples`, `get_pool_stats`). These should be ignored as they are not active code.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what this Locust load test does.\n    *   *Subject:* It simulates user behavior on a website.\n    *   *User Class:* `WebsiteUser`.\n    *   *Timing:* Users wait between 1 and 5 seconds between tasks.\n    *   *Initialization:* On start, it loads miner wallet addresses from a configuration file using `SigmaWalletReader`.\n    *   *Tasks:*\n        1.  Load the homepage (`/`).\n        2.  Load a specific wallet dashboard (`/{wallet_address}`). This task has a weight of 2, making it more frequent. It involves fetching a random wallet address, making the request, and executing several data retrieval methods from the `SigmaWalletReader` utility. It also verifies the HTTP status code is 200.\n    *   *Constraint Check:* Do not mention the commented-out code as active behavior. Do not assume what `SigmaWalletReader` does internally beyond what the method names suggest (reading/updating data).\n\n4.  **Refining the Summary:**\n    *   Start with the framework (Locust).\n    *   Mention the user class and wait time.\n    *   Describe the `on_start` setup regarding wallet addresses.\n    *   Describe the two tasks and their relative weights.\n    *   Detail the logic within the wallet dashboard task (random selection, HTTP get, utility method calls, status check).\n    *   Ensure no emojis and plain English.\n\n5.  **Final Polish:**\n    This Locust load test defines a `WebsiteUser` class to simulate traffic with a wait time of 1 to 5 seconds between tasks. During initialization, the test sets up a `SigmaWalletReader` instance and retrieves a list of miner wallet addresses. The test includes two tasks: a default task that requests the homepage, and a higher-weighted task that requests a specific wallet dashboard. The dashboard task randomly selects a wallet address from the initialized list, sends a GET request to that address, executes several data retrieval and update methods via the `SigmaWalletReader`, and logs a message if the HTTP response status code is not 200.\n\n6.  **Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (didn't explain what `SigmaWalletReader` does internally, just that it's called).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (similar to the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 110.501
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

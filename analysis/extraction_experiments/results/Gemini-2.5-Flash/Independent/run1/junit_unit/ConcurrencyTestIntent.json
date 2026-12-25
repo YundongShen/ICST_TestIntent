@@ -1,0 +1,117 @@
+{
+  "test_case_id": "tc_ConcurrencyTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:10:48.866353+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "objects": [
+        "Concurrency.newDaemonThread",
+        "Thread.isDaemon"
+      ],
+      "goals": [
+        "Verifies that the `Concurrency.newDaemonThread` method creates a `Thread` instance that is a daemon thread, as confirmed by `t.isDaemon()` returning `true`."
+      ],
+      "activities": [
+        "Initialize Mockito rule.",
+        "Create a mock Runnable object.",
+        "Call Concurrency.newDaemonThread with name \"t\" and a mock Runnable, and store the returned Thread object.",
+        "Assert that the created Thread object is a daemon thread by checking its isDaemon() method."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Concurrency.newDaemonThread\", \"Thread.isDaemon\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that the `Concurrency.newDaemonThread` method creates a `Thread` instance that is a daemon thread, as confirmed by `t.isDaemon()` returning `true`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize Mockito rule.\", \"Create a mock Runnable object.\", \"Call Concurrency.newDaemonThread with name \\\"t\\\" and a mock Runnable, and store the returned Thread object.\", \"Assert that the created Thread object is a daemon thread by checking its isDaemon() method.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 525,
+          "output_tokens": 16,
+          "thinking_tokens": 1594,
+          "seconds": 9.109,
+          "attempts": 1,
+          "wall_seconds": 14.109
+        },
+        {
+          "input_tokens": 487,
+          "output_tokens": 43,
+          "thinking_tokens": 562,
+          "seconds": 4.708,
+          "attempts": 1,
+          "wall_seconds": 9.708
+        },
+        {
+          "input_tokens": 479,
+          "output_tokens": 61,
+          "thinking_tokens": 562,
+          "seconds": 4.425,
+          "attempts": 1,
+          "wall_seconds": 9.425
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "objects": [
+        "org.sosy_lab.common.Concurrency.newThread"
+      ],
+      "goals": [
+        "Verify that the Concurrency.newThread method correctly formats the name of a new thread using a provided format string, specifically that the format \"test-%d\" results in the thread name \"test-0\"."
+      ],
+      "activities": [
+        "Create a new thread using Concurrency.newThread with the name format \"test-%d\" and a mock runnable.",
+        "Assert that the name of the created thread is \"test-0\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"org.sosy_lab.common.Concurrency.newThread\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Concurrency.newThread method correctly formats the name of a new thread using a provided format string, specifically that the format \\\"test-%d\\\" results in the thread name \\\"test-0\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a new thread using Concurrency.newThread with the name format \\\"test-%d\\\" and a mock runnable.\", \"Assert that the name of the created thread is \\\"test-0\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 530,
+          "output_tokens": 18,
+          "thinking_tokens": 4660,
+          "seconds": 20.393,
+          "attempts": 1,
+          "wall_seconds": 25.393
+        },
+        {
+          "input_tokens": 492,
+          "output_tokens": 48,
+          "thinking_tokens": 599,
+          "seconds": 4.769,
+          "attempts": 1,
+          "wall_seconds": 9.769
+        },
+        {
+          "input_tokens": 484,
+          "output_tokens": 45,
+          "thinking_tokens": 483,
+          "seconds": 3.898,
+          "attempts": 1,
+          "wall_seconds": 8.898
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

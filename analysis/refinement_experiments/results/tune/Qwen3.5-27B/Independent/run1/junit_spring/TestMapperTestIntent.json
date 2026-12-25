@@ -1,0 +1,60 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "TestMapper.version"
+        ],
+        "goals": [
+          "Verify that TestMapper.version() returns '5.7.21'"
+        ],
+        "activities": [
+          "Invoke testMapper.version() to retrieve the version string",
+          "Print the version string to standard output",
+          "Assert the version string equals '5.7.21'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "TestMapper version information"
+        ],
+        "goals": [
+          "Verify the version information is correct"
+        ],
+        "activities": [
+          "Retrieve and display the version information",
+          "Confirm the version information matches the expected value"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: The specific expected version value '5.7.21' is missing in the rewritten goals and activities, making the verification claim unsupported.; The specific object identifier 'TestMapper.version' was generalized to 'TestMapper version information', losing the specific method target required for verification.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"TestMapper version information\"],\n  \"goals\": [\"Verify the version information is correct\"],\n  \"activities\": [\"Retrieve and display the version information\", \"Confirm the version information matches the expected value\"]\n}",
+          "input_tokens": 255,
+          "output_tokens": 51,
+          "seconds": 5.323,
+          "wall_seconds": 5.329
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"The specific expected version value '5.7.21' is missing in the rewritten goals and activities, making the verification claim unsupported.\",\n    \"The specific object identifier 'TestMapper.version' was generalized to 'TestMapper version information', losing the specific method target required for verification.\"\n  ]\n}",
+          "input_tokens": 314,
+          "output_tokens": 82,
+          "seconds": 8.29,
+          "wall_seconds": 8.297
+        }
+      ]
+    }
+  ]
+}

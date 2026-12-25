@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "intent": {
+        "objects": [
+          "Estadistiques"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking() returns the added Partida instances in the expected sorted order"
+        ],
+        "activities": [
+          "Configure mock Partida instances p1, p2, and p3 with specific return values",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Invoke afegirPartida on Estadistiques with p1, p2, and p3",
+          "Assert that getRanking returns the expected list solucio"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 686,
+          "output_tokens": 17,
+          "seconds": 2.45,
+          "wall_seconds": 2.456
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 232,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.548
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "test_case_id": "tc_qa.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/qa.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:04:46.495068+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_1",
+      "objects": [
+        "mockApiRoutes",
+        "page",
+        "page.locator",
+        "waitForApp",
+        "mockApiRoutes",
+        "page",
+        "page.locator",
+        "waitForApp"
+      ],
+      "goals": [
+        "QA View"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mockApiRoutes\", \"page\", \"page.locator\", \"waitForApp\", \"mockApiRoutes\", \"page\", \"page.locator\", \"waitForApp\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the given definition and extraction procedure:\n\n```json\n{\n  \"goals\": [\"QA View\"]\n}\n```\n\nThis output meets the requirements as it only contains one JSON object with the \"goals\" field containing an array of strings, which is the supported verification purpose extracted from the test artifact."
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are as follows:\n\n```json\n{\n  \"activities\": [\n    \"mockApiRoutes\",\n    \"page.goto('/qa')\"\n    \"waitForApp\",\n    \"expect(page).toHaveURL('/qa')\"\n    \"expect(page.locator('body')).toBeVisible()\"\n  ]\n}\n```\n\nThese activities describe the test's purpose, the setup, and the execution of the test case."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 473,
+          "output_tokens": 42,
+          "seconds": 1.073,
+          "wall_seconds": 1.078
+        },
+        {
+          "input_tokens": 435,
+          "output_tokens": 72,
+          "seconds": 1.823,
+          "wall_seconds": 1.826
+        },
+        {
+          "input_tokens": 426,
+          "output_tokens": 105,
+          "seconds": 2.646,
+          "wall_seconds": 2.65
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_2",
+      "objects": [
+        "QA Dashboard",
+        "QA Metrics",
+        "QA Cards",
+        "QA Metrics View",
+        "QA Quality Gates",
+        "QA Coverage"
+      ],
+      "goals": [
+        "Verify the display of QA metrics or cards"
+      ],
+      "activities": [
+        "QA View tests QA dashboard — test results, coverage, quality gates",
+        "QA View should display QA metrics or cards"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"QA Dashboard\",\n\"QA Metrics\",\n\"QA Cards\",\n\"QA Metrics View\",\n\"QA Quality Gates\",\n\"QA Coverage\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the display of QA metrics or cards\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test intent is as follows:\n\n```json\n{\n  \"activities\": [\n    \"QA View tests QA dashboard — test results, coverage, quality gates\",\n    \"QA View should display QA metrics or cards\"\n  ]\n}\n```\n\nThese are the supported descriptions of the test activities."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 508,
+          "output_tokens": 43,
+          "seconds": 1.095,
+          "wall_seconds": 1.099
+        },
+        {
+          "input_tokens": 470,
+          "output_tokens": 22,
+          "seconds": 0.569,
+          "wall_seconds": 0.572
+        },
+        {
+          "input_tokens": 461,
+          "output_tokens": 77,
+          "seconds": 1.946,
+          "wall_seconds": 1.95
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_3",
+      "objects": [
+        "test",
+        "QA View",
+        "QA dashboard",
+        "test results",
+        "coverage",
+        "quality gates",
+        "system method",
+        "direct assessment",
+        "indirect assessment",
+        "setup",
+        "page locator",
+        "count"
+      ],
+      "goals": [
+        "Verify the display of test results or status"
+      ],
+      "activities": [
+        "QA View",
+        "mockApiRoutes",
+        "page.goto",
+        "waitForApp"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"test\", \"QA View\", \"QA dashboard\", \"test results\", \"coverage\", \"quality gates\", \"system method\", \"direct assessment\", \"indirect assessment\", \"setup\", \"page locator\", \"count\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the display of test results or status\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following JSON object is extracted with the specified fields:\n\n```json\n{\n  \"activities\": [\n    \"QA View\",\n    \"mockApiRoutes\",\n    \"page.goto\",\n    \"waitForApp\"\n  ]\n}\n```\n\nHere is the justification for the extracted activities:\n\n1. \"QA View\": This is a test activity that represents the QA dashboard, where test results, coverage, and quality gates are displayed.\n2. \"mockApiRoutes\": This is a test activity that sets up mock API routes for the application.\n3. \"page.goto\": This is a test activity that navigates to the QA page.\n4. \"waitForApp\": This is a test activity that waits for the application to load before proceeding with the test."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 508,
+          "output_tokens": 52,
+          "seconds": 1.327,
+          "wall_seconds": 1.331
+        },
+        {
+          "input_tokens": 470,
+          "output_tokens": 22,
+          "seconds": 0.568,
+          "wall_seconds": 0.572
+        },
+        {
+          "input_tokens": 461,
+          "output_tokens": 176,
+          "seconds": 4.423,
+          "wall_seconds": 4.426
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_4",
+      "objects": [
+        "system method",
+        "QA dashboard",
+        "coverage",
+        "chart elements"
+      ],
+      "goals": [
+        "QA View",
+        "Coverage",
+        "Quality Gates"
+      ],
+      "activities": [
+        "QA View",
+        "should show coverage or chart elements"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"system method\", \"QA dashboard\", \"coverage\", \"chart elements\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"QA View\", \"Coverage\", \"Quality Gates\"]\n}"
+        },
+        {
+          "response": "Based on the provided Test Artifact, the following is the extracted Test Intent:\n\n```json\n{\n  \"activities\": [\n    \"QA View\",\n    \"should show coverage or chart elements\"\n  ]\n}\n```\n\nThis extract includes two activities: \"QA View\" and \"should show coverage or chart elements\". These are the main test objectives described in the provided Test Artifact."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 507,
+          "output_tokens": 23,
+          "seconds": 0.595,
+          "wall_seconds": 0.599
+        },
+        {
+          "input_tokens": 469,
+          "output_tokens": 19,
+          "seconds": 0.493,
+          "wall_seconds": 0.497
+        },
+        {
+          "input_tokens": 460,
+          "output_tokens": 85,
+          "seconds": 2.147,
+          "wall_seconds": 2.15
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

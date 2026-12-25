@@ -1,0 +1,128 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/index.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:17:28.171237+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "objects": [
+        "app",
+        "index"
+      ],
+      "goals": [
+        "Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a 200 HTTP status code.",
+        "Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a 'Content-Type' header indicating JSON.",
+        "Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a JSON body `{ name: 'frodo' }`."
+      ],
+      "activities": [
+        "Initialize an Express application.",
+        "Configure the Express application to use URL-encoded middleware.",
+        "Configure the Express application to handle requests to the '/' route using the `index` module.",
+        "Send a GET request to the '/' route of the application.",
+        "Verify that the response header 'Content-Type' matches the regular expression `/json/`.",
+        "Verify that the response body is the JSON object `{ name: 'frodo' }`.",
+        "Verify that the HTTP status code of the response is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"index\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a 200 HTTP status code.\", \"Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a 'Content-Type' header indicating JSON.\", \"Verify that a GET request to the `app`'s '/' route, which uses the `index` module, returns a JSON body `{ name: 'frodo' }`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize an Express application.\", \"Configure the Express application to use URL-encoded middleware.\", \"Configure the Express application to handle requests to the '/' route using the `index` module.\", \"Send a GET request to the '/' route of the application.\", \"Verify that the response header 'Content-Type' matches the regular expression `/json/`.\", \"Verify that the response body is the JSON object `{ name: 'frodo' }`.\", \"Verify that the HTTP status code of the response is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 9,
+          "thinking_tokens": 1144,
+          "seconds": 7.679,
+          "attempts": 1,
+          "wall_seconds": 12.679
+        },
+        {
+          "input_tokens": 370,
+          "output_tokens": 111,
+          "thinking_tokens": 1080,
+          "seconds": 6.953,
+          "attempts": 1,
+          "wall_seconds": 11.953
+        },
+        {
+          "input_tokens": 477,
+          "output_tokens": 110,
+          "thinking_tokens": 1291,
+          "seconds": 7.075,
+          "attempts": 1,
+          "wall_seconds": 12.076
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "objects": [
+        "app",
+        "index",
+        "/test (POST)",
+        "/test (GET)"
+      ],
+      "goals": [
+        "Verify that the `/test` endpoint, after receiving a POST request with form data `item: \"hey\"`, returns `{\"array\": [\"hey\"]}` when subsequently queried with a GET request."
+      ],
+      "activities": [
+        "Initialize and configure the Express application 'app' with URL-encoded body parsing and the 'index' router.",
+        "Send a POST request to the '/test' endpoint of 'app' with form data 'item: \"hey\"'.",
+        "Send a GET request to the '/test' endpoint of 'app'.",
+        "Verify that the response body of the GET request to '/test' is '{\"array\": [\"hey\"]}'.",
+        "Signal the completion of the test."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"index\", \"/test (POST)\", \"/test (GET)\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `/test` endpoint, after receiving a POST request with form data `item: \\\"hey\\\"`, returns `{\\\"array\\\": [\\\"hey\\\"]}` when subsequently queried with a GET request.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize and configure the Express application 'app' with URL-encoded body parsing and the 'index' router.\", \"Send a POST request to the '/test' endpoint of 'app' with form data 'item: \\\"hey\\\"'.\", \"Send a GET request to the '/test' endpoint of 'app'.\", \"Verify that the response body of the GET request to '/test' is '{\\\"array\\\": [\\\"hey\\\"]}'.\", \"Signal the completion of the test.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 415,
+          "output_tokens": 20,
+          "thinking_tokens": 3910,
+          "seconds": 20.616,
+          "attempts": 1,
+          "wall_seconds": 25.616
+        },
+        {
+          "input_tokens": 402,
+          "output_tokens": 46,
+          "thinking_tokens": 2052,
+          "seconds": 11.758,
+          "attempts": 1,
+          "wall_seconds": 16.758
+        },
+        {
+          "input_tokens": 444,
+          "output_tokens": 103,
+          "thinking_tokens": 993,
+          "seconds": 6.749,
+          "attempts": 1,
+          "wall_seconds": 11.75
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

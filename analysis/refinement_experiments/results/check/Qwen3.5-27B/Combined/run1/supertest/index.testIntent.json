@@ -1,0 +1,102 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/supertest/index.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "intent": {
+        "objects": [
+          "index",
+          "app"
+        ],
+        "goals": [
+          "Verify the index route returns a JSON Content-Type",
+          "Verify the index route returns a response body with name frodo",
+          "Verify the index route returns HTTP status code 200"
+        ],
+        "activities": [
+          "Import the index module",
+          "Initialize an Express application instance",
+          "Configure the application with URL encoded body parsing",
+          "Mount the index module on the root route",
+          "Send a GET request to the root path of the application",
+          "Assert the response Content-Type header matches the JSON pattern",
+          "Assert the response body matches the object { name: \"frodo\" }",
+          "Assert the response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 376,
+          "output_tokens": 11,
+          "seconds": 1.616,
+          "wall_seconds": 1.622
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 259,
+          "output_tokens": 11,
+          "seconds": 1.561,
+          "wall_seconds": 1.566
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "intent": {
+        "objects": [
+          "Express application app",
+          "Module index",
+          "Endpoint /test"
+        ],
+        "goals": [
+          "Verify POST /test endpoint accepts form data",
+          "Verify GET /test endpoint returns array containing posted item"
+        ],
+        "activities": [
+          "Configure Express app with urlencoded middleware",
+          "Mount index module on Express app",
+          "Send POST request to /test with form data { item: \"hey\" }",
+          "Send GET request to /test",
+          "Assert response body equals { array: [\"hey\"] }"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 358,
+          "output_tokens": 17,
+          "seconds": 2.172,
+          "wall_seconds": 2.178
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 220,
+          "output_tokens": 11,
+          "seconds": 1.541,
+          "wall_seconds": 1.546
+        }
+      ]
+    }
+  ]
+}

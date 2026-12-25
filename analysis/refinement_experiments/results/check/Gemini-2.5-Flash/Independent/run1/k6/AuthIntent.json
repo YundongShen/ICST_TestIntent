@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/k6/Auth.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "intent": {
+        "objects": [
+          "https://dummyjson.com/auth/login"
+        ],
+        "goals": [
+          "Verify that an HTTP POST request to 'https://dummyjson.com/auth/login' with a JSON payload containing specific username and password credentials results in an HTTP status code of 200."
+        ],
+        "activities": [
+          "Define the URL 'https://dummyjson.com/auth/login'.",
+          "Define the request payload as a JSON string with username 'kminchelle' and password '0lelplR'.",
+          "Define request headers, setting 'Content-Type' to 'application/json'.",
+          "Send an HTTP POST request to the defined URL with the payload and headers.",
+          "Log the response body.",
+          "Assert that the HTTP response status code is 200.",
+          "Pause execution for 1 second."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 524,
+          "output_tokens": 11,
+          "seconds": 1.627,
+          "wall_seconds": 1.633
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 278,
+          "output_tokens": 11,
+          "seconds": 1.556,
+          "wall_seconds": 1.561
+        }
+      ]
+    }
+  ]
+}

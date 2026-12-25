@@ -1,0 +1,59 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/k6/script.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "script",
+      "initial_intent": {
+        "objects": [
+          "http://${target}/",
+          "https://${target}/books?page=1"
+        ],
+        "goals": [
+          "Verify that an HTTP GET request to the root path returns a 301 or 308 status code and the Location header starts with the HTTPS target URL",
+          "Verify that an HTTPS GET request to the books API endpoint returns a 200 status code and the Link header matches the JSON-LD documentation URL"
+        ],
+        "activities": [
+          "Send HTTP GET request to http://${target}/",
+          "Verify response status is 301 or 308",
+          "Verify response header Location starts with https://${target}",
+          "Send HTTP GET request to https://${target}/books?page=1",
+          "Verify response status is 200",
+          "Verify response header Link matches https://${target}/docs.jsonld"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "http://${target}/",
+          "https://${target}/books?page=1"
+        ],
+        "goals": [
+          "Verify that an HTTP GET request to the root path returns a 301 or 308 status code and the Location header starts with the HTTPS target URL",
+          "Verify that an HTTPS GET request to the books API endpoint returns a 200 status code and the Link header matches the JSON-LD documentation URL"
+        ],
+        "activities": [
+          "Send HTTP GET request to http://${target}/",
+          "Verify response status is 301 or 308",
+          "Verify response header Location starts with https://${target}",
+          "Send HTTP GET request to https://${target}/books?page=1",
+          "Verify response status is 200",
+          "Verify response header Link matches https://${target}/docs.jsonld"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

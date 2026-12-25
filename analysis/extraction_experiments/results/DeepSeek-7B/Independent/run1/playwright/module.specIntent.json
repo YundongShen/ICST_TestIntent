@@ -1,0 +1,305 @@
+{
+  "test_case_id": "tc_module.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/module.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:04:27.732618+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "module.spec_1",
+      "objects": [
+        "page",
+        "page.locator",
+        "page.goto",
+        "page.locator('body')"
+      ],
+      "goals": [
+        "initial hide page content"
+      ],
+      "activities": [
+        "Navigate to /",
+        "Should initially hide page content"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"page\",\n\"page.locator\",\n\"page.goto\",\n\"page.locator('body')\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following extraction of test goals can be made:\n\n```\n{\n  \"goals\": [\"initial hide page content\"]\n}\n```\n\nThis extraction is based on the following steps:\n\n1. The primary Test Objects are the elements being tested in the test cases. In this case, the elements are the body locator and the page content.\n2. The expected behavior, state, or condition being verified is that the page content should initially be hidden. This is established by the `await expect(page.locator('body')).toBeHidden();` line in the test case.\n3. The verification purpose is described clearly as \"initial hide page content.\" The relevant conditions, including the boundary or invalid-input condition, are preserved."
+        },
+        {
+          "response": "{\n\"activities\": [\"Navigate to /\", \"Should initially hide page content\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 389,
+          "output_tokens": 35,
+          "seconds": 0.892,
+          "wall_seconds": 0.896
+        },
+        {
+          "input_tokens": 351,
+          "output_tokens": 162,
+          "seconds": 4.06,
+          "wall_seconds": 4.063
+        },
+        {
+          "input_tokens": 342,
+          "output_tokens": 20,
+          "seconds": 0.51,
+          "wall_seconds": 0.513
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_2",
+      "objects": [
+        "body"
+      ],
+      "goals": [
+        "display page content"
+      ],
+      "activities": [
+        "Goto '/', Verify the page is loaded",
+        "Check if page body is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"body\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"display page content\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Goto '/', Verify the page is loaded\", \"Check if page body is visible\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 390,
+          "output_tokens": 15,
+          "seconds": 0.392,
+          "wall_seconds": 0.395
+        },
+        {
+          "input_tokens": 352,
+          "output_tokens": 13,
+          "seconds": 0.334,
+          "wall_seconds": 0.338
+        },
+        {
+          "input_tokens": 343,
+          "output_tokens": 27,
+          "seconds": 0.684,
+          "wall_seconds": 0.687
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_3",
+      "objects": [
+        "alert-primary",
+        "page.locator",
+        ".alert-primary",
+        "await",
+        "page.locator",
+        "page.waitForResponse",
+        "https",
+        "page.evaluate",
+        "getComputedStyle",
+        "initialColor",
+        "styledColor",
+        "expect",
+        "!=="
+      ],
+      "goals": [
+        "style alert messages"
+      ],
+      "activities": [
+        "Goto '/'",
+        "Locate element with class name 'alert-primary'",
+        "Get initial background color of the alert element",
+        "WaitFor Bootstrap 4 CSS to be loaded",
+        "Get styled background color of the alert element",
+        "Verify that the background color has changed"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"alert-primary\", \"page.locator\", \".alert-primary\", \"await\", \"page.locator\", \"page.waitForResponse\", \"https\", \"page.evaluate\", \"getComputedStyle\", \"initialColor\", \"styledColor\", \"expect\", \"!==\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"style alert messages\"]}"
+        },
+        {
+          "response": "Here is the output JSON object with the extracted test activities:\n\n```json\n{\n  \"activities\": [\n    \"Goto '/'\",\n    \"Locate element with class name 'alert-primary'\",\n    \"Get initial background color of the alert element\",\n    \"WaitFor Bootstrap 4 CSS to be loaded\",\n    \"Get styled background color of the alert element\",\n    \"Verify that the background color has changed\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 496,
+          "output_tokens": 65,
+          "seconds": 1.648,
+          "wall_seconds": 1.652
+        },
+        {
+          "input_tokens": 458,
+          "output_tokens": 14,
+          "seconds": 0.368,
+          "wall_seconds": 0.372
+        },
+        {
+          "input_tokens": 449,
+          "output_tokens": 100,
+          "seconds": 2.522,
+          "wall_seconds": 2.526
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_4",
+      "objects": [
+        "Modal"
+      ],
+      "goals": [
+        "verify one hidden modal"
+      ],
+      "activities": [
+        "Goto '/'",
+        "Navigate to the page with the modal",
+        "Assert that there is one hidden modal",
+        "Count the number of modal elements",
+        "Check if the modal is hidden"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Modal\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify one hidden modal\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Goto '/'\", \"Navigate to the page with the modal\", \"Assert that there is one hidden modal\", \"Count the number of modal elements\", \"Check if the modal is hidden\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 446,
+          "output_tokens": 11,
+          "seconds": 0.293,
+          "wall_seconds": 0.297
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 14,
+          "seconds": 0.368,
+          "wall_seconds": 0.371
+        },
+        {
+          "input_tokens": 399,
+          "output_tokens": 47,
+          "seconds": 1.194,
+          "wall_seconds": 1.197
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_5",
+      "objects": [
+        "Launch demo modal"
+      ],
+      "goals": [
+        "Verify the presence of a button to launch a demo modal"
+      ],
+      "activities": [
+        "should have button to launch modal"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Launch demo modal\"\n]\n}"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"Verify the presence of a button to launch a demo modal\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\"should have button to launch modal\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 415,
+          "output_tokens": 17,
+          "seconds": 0.442,
+          "wall_seconds": 0.445
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 22,
+          "seconds": 0.562,
+          "wall_seconds": 0.565
+        },
+        {
+          "input_tokens": 368,
+          "output_tokens": 16,
+          "seconds": 0.409,
+          "wall_seconds": 0.412
+        }
+      ]
+    },
+    {
+      "test_case": "module.spec_6",
+      "objects": [
+        "dialog",
+        "button"
+      ],
+      "goals": [
+        "verify the launch of a modal on button click"
+      ],
+      "activities": [
+        "BeforeEach: navigate to '/', checks the current URL",
+        "Test Suite: 'Bootstrap 4'",
+        "Test Suite: 'Modal'",
+        "Test: 'should launch modal on button click'",
+        "Before: launches the modal",
+        "Test: 'should be visible'",
+        "After: checks the current URL"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"dialog\", \"button\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the launch of a modal on button click\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"BeforeEach: navigate to '/', checks the current URL\", \"Test Suite: 'Bootstrap 4'\", \"Test Suite: 'Modal'\", \"Test: 'should launch modal on button click'\", \"Before: launches the modal\", \"Test: 'should be visible'\", \"After: checks the current URL\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 14,
+          "seconds": 0.369,
+          "wall_seconds": 0.372
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 19,
+          "seconds": 0.493,
+          "wall_seconds": 0.497
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 71,
+          "seconds": 1.795,
+          "wall_seconds": 1.798
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_unit_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/unit_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T22:00:24.757855+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "objects": [
+        "http://localhost:5000/login",
+        "http://localhost:5000/obtainUserNameEmail"
+      ],
+      "goals": [
+        "Verify that the obtainUserNameEmail endpoint returns a 200 status code and the correct user's first name, last name, and email when provided with a valid authorization token"
+      ],
+      "activities": [
+        "Send a POST request to 'http://localhost:5000/login' with an email and password",
+        "Extract the session token from the login response",
+        "Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the session token in the Authorization header",
+        "Assert that the response status code is 200",
+        "Assert that the response JSON matches the expected output containing first_name, last_name, and email"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://localhost:5000/login\", \"http://localhost:5000/obtainUserNameEmail\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the obtainUserNameEmail endpoint returns a 200 status code and the correct user's first name, last name, and email when provided with a valid authorization token\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a POST request to 'http://localhost:5000/login' with an email and password\",\n    \"Extract the session token from the login response\",\n    \"Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the session token in the Authorization header\",\n    \"Assert that the response status code is 200\",\n    \"Assert that the response JSON matches the expected output containing first_name, last_name, and email\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 727,
+          "output_tokens": 28,
+          "thinking_tokens": 921,
+          "seconds": 11.54,
+          "attempts": 1,
+          "wall_seconds": 16.54
+        },
+        {
+          "input_tokens": 689,
+          "output_tokens": 52,
+          "thinking_tokens": 266,
+          "seconds": 4.708,
+          "attempts": 1,
+          "wall_seconds": 9.708
+        },
+        {
+          "input_tokens": 681,
+          "output_tokens": 120,
+          "thinking_tokens": 898,
+          "seconds": 11.892,
+          "attempts": 1,
+          "wall_seconds": 16.892
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

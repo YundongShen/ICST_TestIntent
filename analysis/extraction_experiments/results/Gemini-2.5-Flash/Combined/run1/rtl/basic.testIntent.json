@@ -1,0 +1,60 @@
+{
+  "test_case_id": "tc_basic.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/basic.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T20:57:09.726613+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "objects": [
+        "App component",
+        "listitem elements",
+        "\"no items yet\" text message",
+        "\"Add Item\" button",
+        "\"Item 1\" text content"
+      ],
+      "goals": [
+        "Verify the App component's initial state displays no list items.",
+        "Verify the App component's initial state displays a \"no items yet\" message.",
+        "Verify that clicking the \"Add Item\" button in the App component adds a new list item.",
+        "Verify that the added list item's content is \"Item 1\".",
+        "Verify that clicking the \"Add Item\" button removes the \"no items yet\" message from the App component."
+      ],
+      "activities": [
+        "Render the App component.",
+        "Query for all listitem elements.",
+        "Assert that zero listitem elements are found.",
+        "Query for the \"no items yet\" text message.",
+        "Assert that the \"no items yet\" message is visible.",
+        "Query for the \"Add Item\" button.",
+        "Simulate a user click on the \"Add Item\" button.",
+        "Query for all listitem elements.",
+        "Assert that one listitem element is found.",
+        "Assert that the text content of the first listitem is \"Item 1\".",
+        "Query for the \"no items yet\" text message.",
+        "Assert that the \"no items yet\" message is not in the document."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App component\", \"listitem elements\", \"\\\"no items yet\\\" text message\", \"\\\"Add Item\\\" button\", \"\\\"Item 1\\\" text content\"], \"goals\": [\"Verify the App component's initial state displays no list items.\", \"Verify the App component's initial state displays a \\\"no items yet\\\" message.\", \"Verify that clicking the \\\"Add Item\\\" button in the App component adds a new list item.\", \"Verify that the added list item's content is \\\"Item 1\\\".\", \"Verify that clicking the \\\"Add Item\\\" button removes the \\\"no items yet\\\" message from the App component.\"], \"activities\": [\"Render the App component.\", \"Query for all listitem elements.\", \"Assert that zero listitem elements are found.\", \"Query for the \\\"no items yet\\\" text message.\", \"Assert that the \\\"no items yet\\\" message is visible.\", \"Query for the \\\"Add Item\\\" button.\", \"Simulate a user click on the \\\"Add Item\\\" button.\", \"Query for all listitem elements.\", \"Assert that one listitem element is found.\", \"Assert that the text content of the first listitem is \\\"Item 1\\\".\", \"Query for the \\\"no items yet\\\" text message.\", \"Assert that the \\\"no items yet\\\" message is not in the document.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 862,
+          "output_tokens": 270,
+          "thinking_tokens": 1394,
+          "seconds": 7.36,
+          "attempts": 1,
+          "wall_seconds": 12.36
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

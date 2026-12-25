@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_EstadistiquesTest_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:33:27.127520+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "objects": [
+        "domain.Estadistiques",
+        "domain.Partida"
+      ],
+      "goals": [
+        "Verify that Estadistiques.getRanking() returns a list of Partida objects sorted by specific criteria, primarily by the number of colors in their Codi (descending) and secondarily by TornActual (ascending)."
+      ],
+      "activities": [
+        "Configure mock Partida object p1 with getTornActual() returning 2, getCodi() returning a list of 4 Colors.VERD, and partidaAcabada() returning true.",
+        "Configure mock Partida object p2 with getTornActual() returning 3, getCodi() returning a list of 4 Colors.VERD, and partidaAcabada() returning true.",
+        "Configure mock Partida object p3 with getCodi() returning a list of 5 Colors.VERD, and partidaAcabada() returning true.",
+        "Create an expected sorted list 'solucio' containing p3, p1, and p2.",
+        "Instantiate an Estadistiques object.",
+        "Add p1, p2, and p3 to the Estadistiques object.",
+        "Assert that the ranking returned by Estadistiques.getRanking() matches the expected sorted list 'solucio'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"domain.Estadistiques\", \"domain.Partida\"], \"goals\": [\"Verify that Estadistiques.getRanking() returns a list of Partida objects sorted by specific criteria, primarily by the number of colors in their Codi (descending) and secondarily by TornActual (ascending).\"], \"activities\": [\"Configure mock Partida object p1 with getTornActual() returning 2, getCodi() returning a list of 4 Colors.VERD, and partidaAcabada() returning true.\", \"Configure mock Partida object p2 with getTornActual() returning 3, getCodi() returning a list of 4 Colors.VERD, and partidaAcabada() returning true.\", \"Configure mock Partida object p3 with getCodi() returning a list of 5 Colors.VERD, and partidaAcabada() returning true.\", \"Create an expected sorted list 'solucio' containing p3, p1, and p2.\", \"Instantiate an Estadistiques object.\", \"Add p1, p2, and p3 to the Estadistiques object.\", \"Assert that the ranking returned by Estadistiques.getRanking() matches the expected sorted list 'solucio'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1101,
+          "output_tokens": 255,
+          "thinking_tokens": 2829,
+          "seconds": 13.124,
+          "attempts": 1,
+          "wall_seconds": 18.125
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "intent": {
+        "objects": [
+          "TestMapper.version()"
+        ],
+        "goals": [
+          "Verify that the version method of TestMapper returns the specific version string '5.7.21'"
+        ],
+        "activities": [
+          "Call testMapper.version() to retrieve the version string",
+          "Print the retrieved version string to standard output",
+          "Assert that the version string is equal to '5.7.21'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 370,
+          "output_tokens": 11,
+          "seconds": 1.529,
+          "wall_seconds": 1.535
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.497,
+          "wall_seconds": 1.502
+        }
+      ]
+    }
+  ]
+}

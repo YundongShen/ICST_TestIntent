@@ -1,0 +1,64 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "cssCode"
+        ],
+        "goals": [
+          "Verify that the cssCode directive renders the text 'this is the cssCode directive'"
+        ],
+        "activities": [
+          "Initialize test scope from root scope",
+          "Create angular element with css-code tag",
+          "Compile element with scope",
+          "Apply scope",
+          "Assert element text is 'this is the cssCode directive'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "code directive"
+        ],
+        "goals": [
+          "Verify that the directive renders the expected text"
+        ],
+        "activities": [
+          "Set up the test environment",
+          "Prepare the element with the directive",
+          "Process the element",
+          "Confirm the rendered text"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification target: The original explicitly verifies the text 'this is the cssCode directive', while the rewritten version only checks for 'expected text' without defining the value.; Missing specific object identifier: The original targets 'cssCode', whereas the rewritten version uses the generic 'code directive', losing the specific directive name required for verification.; Ambiguous activity mapping: The original specific steps (e.g., 'Initialize test scope from root scope', 'Compile element with scope') are replaced with overly broad descriptions ('Set up the test environment', 'Process the element') that do not clearly preserve the specific Angular compilation and scoping mechanics required for the test.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"code directive\"],\n  \"goals\": [\"Verify that the directive renders the expected text\"],\n  \"activities\": [\"Set up the test environment\", \"Prepare the element with the directive\", \"Process the element\", \"Confirm the rendered text\"]\n}",
+          "input_tokens": 261,
+          "output_tokens": 59,
+          "seconds": 6.227,
+          "wall_seconds": 6.233
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific verification target: The original explicitly verifies the text 'this is the cssCode directive', while the rewritten version only checks for 'expected text' without defining the value.\",\n    \"Missing specific object identifier: The original targets 'cssCode', whereas the rewritten version uses the generic 'code directive', losing the specific directive name required for verification.\",\n    \"Ambiguous activity mapping: The original specific steps (e.g., 'Initialize test scope from root scope', 'Compile element with scope') are replaced with overly broad descriptions ('Set up the test environment', 'Process the element') that do not clearly preserve the specific Angular compilation and scoping mechanics required for the test.\"\n  ]\n}",
+          "input_tokens": 328,
+          "output_tokens": 160,
+          "seconds": 16.147,
+          "wall_seconds": 16.154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/supertest/dog.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "dog.test_1",
+      "intent": {
+        "objects": [
+          "app",
+          "User"
+        ],
+        "goals": [
+          "Verify that the POST /users/connection endpoint on app returns HTTP status 200, result true, and the stored user token and username in the response body when valid credentials are provided."
+        ],
+        "activities": [
+          "Create a user document with specified email, hashed password, token, and username.",
+          "Send a POST request to the /users/connection endpoint with the user's email and password.",
+          "Assert that the response status code is 200.",
+          "Assert that the response body result field is true.",
+          "Assert that the response body token field matches the stored user token.",
+          "Assert that the response body username field matches the stored user username."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 670,
+          "output_tokens": 17,
+          "seconds": 2.176,
+          "wall_seconds": 2.182
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 262,
+          "output_tokens": 11,
+          "seconds": 1.494,
+          "wall_seconds": 1.499
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_2",
+      "intent": {
+        "objects": [
+          "app",
+          "User"
+        ],
+        "goals": [
+          "Verify that the POST /users/connection endpoint returns a status of 200, result of false, and error message 'Missing or empty fields' when the email field is missing from the request body."
+        ],
+        "activities": [
+          "Create a user document with email 'ranni@mail.fr', password '123', token '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS', and username 'Ranni'.",
+          "Send a POST request to /users/connection with the password field set to '123' and omitting the email field.",
+          "Verify the response status is 200.",
+          "Verify the response body result is false.",
+          "Verify the response body error is 'Missing or empty fields'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 688,
+          "output_tokens": 17,
+          "seconds": 2.181,
+          "wall_seconds": 2.188
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 294,
+          "output_tokens": 11,
+          "seconds": 1.496,
+          "wall_seconds": 1.501
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_3",
+      "intent": {
+        "objects": [
+          "app",
+          "User"
+        ],
+        "goals": [
+          "Verify that the POST /users/connection endpoint returns a status of 200, result false, and error message 'User not found or wrong password' when the password provided is incorrect for an existing user"
+        ],
+        "activities": [
+          "Create a user with email, hashed password, token, and username",
+          "Send a POST request to /users/connection with email and incorrect password",
+          "Verify response status is 200",
+          "Verify response body result is false",
+          "Verify response body error is 'User not found or wrong password'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 642,
+          "output_tokens": 17,
+          "seconds": 2.183,
+          "wall_seconds": 2.189
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 239,
+          "output_tokens": 11,
+          "seconds": 1.482,
+          "wall_seconds": 1.487
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_4",
+      "intent": {
+        "objects": [
+          "app",
+          "User"
+        ],
+        "goals": [
+          "Verify that the POST /users/connection endpoint returns a 200 status code, result false, and error message 'User not found or wrong password' when the user is not found."
+        ],
+        "activities": [
+          "Create a User with email 'ranni@mail.fr', password '123', token '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS', and username 'Ranni'",
+          "Send a POST request to '/users/connection' with email 'nonexistent@example.com' and password '123'",
+          "Assert response status is 200",
+          "Assert response body result is false",
+          "Assert response body error is 'User not found or wrong password'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 692,
+          "output_tokens": 17,
+          "seconds": 2.184,
+          "wall_seconds": 2.19
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 285,
+          "output_tokens": 17,
+          "seconds": 2.085,
+          "wall_seconds": 2.09
+        }
+      ]
+    }
+  ]
+}

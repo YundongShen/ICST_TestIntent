@@ -1,0 +1,170 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_spec/cli.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cli.spec_1",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL returns the input URL unchanged when no trailing slash is present"
+        ],
+        "activities": [
+          "Assign 'https://toto.mycozy.cloud' to variable urlIn",
+          "Invoke cli.parseCozyURL with urlIn",
+          "Assert that the returned value equals 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 290,
+          "output_tokens": 11,
+          "seconds": 1.521,
+          "wall_seconds": 1.526
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 199,
+          "output_tokens": 11,
+          "seconds": 1.51,
+          "wall_seconds": 1.515
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_2",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL removes a trailing slash from the input URL"
+        ],
+        "activities": [
+          "Set input URL to 'https://toto.mycozy.cloud/'",
+          "Call parseCozyURL with the input URL",
+          "Assert the returned URL equals 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 282,
+          "output_tokens": 11,
+          "seconds": 1.533,
+          "wall_seconds": 1.538
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 194,
+          "output_tokens": 11,
+          "seconds": 1.51,
+          "wall_seconds": 1.515
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_3",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL removes the app suffix from the input URL"
+        ],
+        "activities": [
+          "Define input URL as 'https://toto-drive.mycozy.cloud/'",
+          "Call cli.parseCozyURL with the input URL",
+          "Assert the returned value equals 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 285,
+          "output_tokens": 11,
+          "seconds": 1.536,
+          "wall_seconds": 1.545
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.503,
+          "wall_seconds": 1.508
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_4",
+      "intent": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that cli.parseCozyURL throws an error with a message matching 'Cozy url must start with `http`' when the input URL does not start with 'http'"
+        ],
+        "activities": [
+          "Assign 'toto.mycozy.cloud' to the variable cozyUrl",
+          "Invoke cli.parseCozyURL with cozyUrl",
+          "Catch the thrown error e",
+          "Assert that e.message matches 'Cozy url must start with `http`'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 339,
+          "output_tokens": 11,
+          "seconds": 1.536,
+          "wall_seconds": 1.541
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 224,
+          "output_tokens": 15,
+          "seconds": 1.943,
+          "wall_seconds": 1.953
+        }
+      ]
+    }
+  ]
+}

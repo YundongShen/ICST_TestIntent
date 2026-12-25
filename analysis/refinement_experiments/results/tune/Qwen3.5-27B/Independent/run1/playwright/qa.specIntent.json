@@ -1,0 +1,69 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/qa.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "QA View",
+          "coverage or chart elements"
+        ],
+        "goals": [
+          "Verify that the QA View displays coverage or chart elements"
+        ],
+        "activities": [
+          "Mock API routes",
+          "Navigate to /qa URL",
+          "Wait for application to load",
+          "Locate chart or coverage elements",
+          "Count the located elements",
+          "Assert count is greater than or equal to zero"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "QA interface",
+          "visual content elements"
+        ],
+        "goals": [
+          "Verify the QA interface displays visual content elements"
+        ],
+        "activities": [
+          "Prepare test environment",
+          "Access the QA interface",
+          "Wait for the interface to load",
+          "Identify visual content elements",
+          "Determine the quantity of identified elements",
+          "Confirm the quantity meets the minimum threshold"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"QA interface\", \"visual content elements\"],\n  \"goals\": [\"Verify the QA interface displays visual content elements\"],\n  \"activities\": [\"Prepare test environment\", \"Access the QA interface\", \"Wait for the interface to load\", \"Identify visual content elements\", \"Determine the quantity of identified elements\", \"Confirm the quantity meets the minimum threshold\"]\n}",
+          "input_tokens": 263,
+          "output_tokens": 82,
+          "seconds": 8.803,
+          "wall_seconds": 8.809
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 353,
+          "output_tokens": 18,
+          "seconds": 2.383,
+          "wall_seconds": 2.39
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "test_case_id": "tc_demo",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/demo.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:43.716754+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "objects": [
+        "2",
+        "3",
+        "5"
+      ],
+      "goals": [
+        "Addition and subtraction",
+        "The result should be 5"
+      ],
+      "activities": [
+        "Given I am in calc mode",
+        "Given the service is healthy",
+        "Given I have numbers 2 and 3"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"2\",\n\"3\",\n\"5\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Addition and subtraction\", \"The result should be 5\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given I am in calc mode\", \"Given the service is healthy\", \"Given I have numbers 2 and 3\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 384,
+          "output_tokens": 23,
+          "seconds": 0.59,
+          "wall_seconds": 0.593
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 22,
+          "seconds": 0.562,
+          "wall_seconds": 0.565
+        },
+        {
+          "input_tokens": 337,
+          "output_tokens": 34,
+          "seconds": 0.865,
+          "wall_seconds": 0.868
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "objects": [
+        "Calculator",
+        "calc mode",
+        "service",
+        "health",
+        "numbers",
+        "subtract",
+        "expected result"
+      ],
+      "goals": [
+        "Verify that the calculator can perform addition and subtraction operations",
+        "Verify that the calculator can handle multiple subtraction cases with different inputs"
+      ],
+      "activities": [
+        "Given I am in calc mode",
+        "Given the service is healthy",
+        "Given I have numbers <a> and <b>"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Calculator\",\n\"calc mode\",\n\"service\",\n\"health\",\n\"numbers\",\n\"subtract\",\n\"expected result\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the calculator can perform addition and subtraction operations\",\n\"Verify that the calculator can handle multiple subtraction cases with different inputs\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Given I am in calc mode\", \"Given the service is healthy\", \"Given I have numbers <a> and <b>\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 42,
+          "seconds": 1.075,
+          "wall_seconds": 1.079
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 39,
+          "seconds": 0.997,
+          "wall_seconds": 1.0
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 36,
+          "seconds": 0.922,
+          "wall_seconds": 0.925
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

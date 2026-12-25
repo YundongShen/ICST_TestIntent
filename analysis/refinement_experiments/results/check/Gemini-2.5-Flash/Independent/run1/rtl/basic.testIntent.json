@@ -1,0 +1,62 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/basic.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "intent": {
+        "objects": [
+          "App",
+          "listitem",
+          "button (name: /add item/i)",
+          "text matching /no items yet/i",
+          "text 'Item 1'"
+        ],
+        "goals": [
+          "The `App` component initially displays zero list items.",
+          "The `App` component initially displays a 'no items yet' message.",
+          "The `App` component adds one list item when the 'Add Item' button is clicked.",
+          "The `App` component's first added item has the text content 'Item 1'.",
+          "The `App` component hides the 'no items yet' message after an item is added."
+        ],
+        "activities": [
+          "Set up user event simulation.",
+          "Render the App component.",
+          "Inspect the rendered component to verify that no list items are present.",
+          "Inspect the rendered component to verify that the \"no items yet\" message is visible.",
+          "Trigger an interaction by clicking the \"Add Item\" button.",
+          "Inspect the rendered component to verify that one list item is present.",
+          "Inspect the first list item's text content to verify it is \"Item 1\".",
+          "Inspect the document to verify that the \"no items yet\" message is no longer present."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 624,
+          "output_tokens": 17,
+          "seconds": 2.232,
+          "wall_seconds": 2.239
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 361,
+          "output_tokens": 11,
+          "seconds": 1.561,
+          "wall_seconds": 1.567
+        }
+      ]
+    }
+  ]
+}

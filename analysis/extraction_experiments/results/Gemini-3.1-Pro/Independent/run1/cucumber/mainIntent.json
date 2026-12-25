@@ -1,0 +1,235 @@
+{
+  "test_case_id": "tc_main",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/main.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:27:12.134069+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "objects": [
+        "wood processing machine",
+        "power button",
+        "indicator light"
+      ],
+      "goals": [
+        "Verify that pressing the power button when the wood processing machine is turned off turns the machine on and sets the indicator light to green."
+      ],
+      "activities": [
+        "Ensure the wood processing machine is turned off",
+        "Press the power button",
+        "Verify the machine turns on",
+        "Verify the indicator light is green"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"wood processing machine\",\n    \"power button\",\n    \"indicator light\"\n  ]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that pressing the power button when the wood processing machine is turned off turns the machine on and sets the indicator light to green.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Ensure the wood processing machine is turned off\",\n    \"Press the power button\",\n    \"Verify the machine turns on\",\n    \"Verify the indicator light is green\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 334,
+          "output_tokens": 31,
+          "thinking_tokens": 202,
+          "seconds": 3.779,
+          "attempts": 1,
+          "wall_seconds": 8.779
+        },
+        {
+          "input_tokens": 296,
+          "output_tokens": 31,
+          "thinking_tokens": 261,
+          "seconds": 4.438,
+          "attempts": 1,
+          "wall_seconds": 9.438
+        },
+        {
+          "input_tokens": 288,
+          "output_tokens": 51,
+          "thinking_tokens": 652,
+          "seconds": 9.142,
+          "attempts": 1,
+          "wall_seconds": 14.142
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "objects": [
+        "wood processing machine",
+        "machine display",
+        "cutting thickness",
+        "machine",
+        "blade"
+      ],
+      "goals": [
+        "Verify that setting the cutting thickness to 2 inches updates the machine display to \"2 inches\" and adjusts the blade to 2 inches"
+      ],
+      "activities": [
+        "Ensure the wood processing machine is on",
+        "Ensure the machine display shows the default thickness",
+        "Set the cutting thickness to 2 inches",
+        "Verify the machine displays \"2 inches\"",
+        "Verify the blade adjusts to 2 inches"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"wood processing machine\", \"machine display\", \"cutting thickness\", \"machine\", \"blade\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that setting the cutting thickness to 2 inches updates the machine display to \\\"2 inches\\\" and adjusts the blade to 2 inches\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Ensure the wood processing machine is on\",\n    \"Ensure the machine display shows the default thickness\",\n    \"Set the cutting thickness to 2 inches\",\n    \"Verify the machine displays \\\"2 inches\\\"\",\n    \"Verify the blade adjusts to 2 inches\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 356,
+          "output_tokens": 22,
+          "thinking_tokens": 548,
+          "seconds": 7.345,
+          "attempts": 1,
+          "wall_seconds": 12.345
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 43,
+          "thinking_tokens": 361,
+          "seconds": 5.707,
+          "attempts": 1,
+          "wall_seconds": 10.708
+        },
+        {
+          "input_tokens": 310,
+          "output_tokens": 70,
+          "thinking_tokens": 801,
+          "seconds": 10.799,
+          "attempts": 1,
+          "wall_seconds": 15.799
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "objects": [
+        "machine",
+        "machine feeder",
+        "screen"
+      ],
+      "goals": [
+        "Verify that the machine detects a loaded wood piece and displays 'Wood detected' on the screen when the machine is on, ready, and in processing mode"
+      ],
+      "activities": [
+        "Ensure the machine is on and ready",
+        "Select the processing mode",
+        "Load a wood piece onto the machine feeder",
+        "Verify the machine detects the wood",
+        "Verify the screen displays \"Wood detected\""
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"machine\", \"machine feeder\", \"screen\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the machine detects a loaded wood piece and displays 'Wood detected' on the screen when the machine is on, ready, and in processing mode\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Ensure the machine is on and ready\",\n    \"Select the processing mode\",\n    \"Load a wood piece onto the machine feeder\",\n    \"Verify the machine detects the wood\",\n    \"Verify the screen displays \\\"Wood detected\\\"\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 352,
+          "output_tokens": 13,
+          "thinking_tokens": 342,
+          "seconds": 5.105,
+          "attempts": 1,
+          "wall_seconds": 10.105
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 35,
+          "thinking_tokens": 246,
+          "seconds": 5.182,
+          "attempts": 1,
+          "wall_seconds": 10.182
+        },
+        {
+          "input_tokens": 306,
+          "output_tokens": 65,
+          "thinking_tokens": 679,
+          "seconds": 9.067,
+          "attempts": 1,
+          "wall_seconds": 14.067
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "objects": [
+        "wood",
+        "machine",
+        "\"Start Processing\" button"
+      ],
+      "goals": [
+        "Verify that the machine processes a loaded wood plank and outputs it at the set desired thickness when the user presses the Start Processing button."
+      ],
+      "activities": [
+        "Load the wood onto the machine",
+        "Set the desired thickness",
+        "Press the Start Processing button",
+        "Verify that the machine processes the wood",
+        "Verify that the wood comes out at the specified thickness"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"wood\", \"machine\", \"\\\"Start Processing\\\" button\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the machine processes a loaded wood plank and outputs it at the set desired thickness when the user presses the Start Processing button.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the wood onto the machine\",\n    \"Set the desired thickness\",\n    \"Press the Start Processing button\",\n    \"Verify that the machine processes the wood\",\n    \"Verify that the wood comes out at the specified thickness\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 349,
+          "output_tokens": 15,
+          "thinking_tokens": 471,
+          "seconds": 7.272,
+          "attempts": 1,
+          "wall_seconds": 12.272
+        },
+        {
+          "input_tokens": 311,
+          "output_tokens": 41,
+          "thinking_tokens": 521,
+          "seconds": 7.04,
+          "attempts": 1,
+          "wall_seconds": 12.04
+        },
+        {
+          "input_tokens": 303,
+          "output_tokens": 64,
+          "thinking_tokens": 776,
+          "seconds": 9.897,
+          "attempts": 1,
+          "wall_seconds": 14.898
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

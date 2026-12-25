@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/k6/Auth.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "intent": {
+        "objects": [
+          "https://dummyjson.com/auth/login"
+        ],
+        "goals": [
+          "Verify that the auth/login endpoint returns an HTTP 200 status code when a POST request is submitted with valid user credentials"
+        ],
+        "activities": [
+          "Send an HTTP POST request to 'https://dummyjson.com/auth/login' with a JSON payload containing a username and password and a 'Content-Type: application/json' header",
+          "Log the response body to the console",
+          "Check that the response status code is 200",
+          "Pause execution for 1 second"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 475,
+          "output_tokens": 17,
+          "seconds": 2.178,
+          "wall_seconds": 2.185
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 229,
+          "output_tokens": 11,
+          "seconds": 1.527,
+          "wall_seconds": 1.533
+        }
+      ]
+    }
+  ]
+}

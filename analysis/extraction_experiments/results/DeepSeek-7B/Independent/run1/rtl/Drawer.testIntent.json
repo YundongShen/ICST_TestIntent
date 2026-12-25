@@ -1,0 +1,60 @@
+{
+  "test_case_id": "tc_Drawer.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Drawer.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T16:08:43.373363+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "objects": [
+        "Drawer",
+        "DrawerItems",
+        "DrawerHeader"
+      ],
+      "goals": [
+        "Verify that the Drawer component correctly hides and shows when the external toggle button is clicked"
+      ],
+      "activities": [
+        "should hide/show Drawer when external toggle is clicked",
+        "hide/show Drawer when external toggle is clicked"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Drawer\", \"DrawerItems\", \"DrawerHeader\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is:\n\n\"Verify that the Drawer component correctly hides and shows when the external toggle button is clicked\"\n\nThe output JSON object with the specified fields is:\n\n{\"goals\": [\"Verify that the Drawer component correctly hides and shows when the external toggle button is clicked\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"should hide/show Drawer when external toggle is clicked\",\n\"hide/show Drawer when external toggle is clicked\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 771,
+          "output_tokens": 19,
+          "seconds": 0.514,
+          "wall_seconds": 0.52
+        },
+        {
+          "input_tokens": 733,
+          "output_tokens": 69,
+          "seconds": 1.75,
+          "wall_seconds": 1.754
+        },
+        {
+          "input_tokens": 724,
+          "output_tokens": 36,
+          "seconds": 0.927,
+          "wall_seconds": 0.932
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

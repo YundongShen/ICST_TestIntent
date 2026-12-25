@@ -1,0 +1,182 @@
+{
+  "test_case_id": "tc_ADD_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:51:19.819056+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "objects": [
+        "ADD.ADD",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the ADD function correctly performs element-wise addition of two Vector objects when the first argument 'a' is a Vector and the second argument 'b' is a list containing a Vector."
+      ],
+      "activities": [
+        "Import the ADD module.",
+        "Create a Vector object 'x' from a numpy array ranging from -10 to 9.",
+        "Create a Vector object 'y' from a numpy array ranging from -20 to 18 with a step of 2.",
+        "Execute the ADD function with 'x' as input 'a' and 'y' as input 'b', storing the result in 'res'.",
+        "Assert that the vector attribute of 'res' is approximately equal to the element-wise sum of the vector attributes of 'x' and 'y'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"ADD.ADD\", \"Vector\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the ADD function correctly performs element-wise addition of two Vector objects when the first argument 'a' is a Vector and the second argument 'b' is a list containing a Vector.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Import the ADD module.\", \"Create a Vector object 'x' from a numpy array ranging from -10 to 9.\", \"Create a Vector object 'y' from a numpy array ranging from -20 to 18 with a step of 2.\", \"Execute the ADD function with 'x' as input 'a' and 'y' as input 'b', storing the result in 'res'.\", \"Assert that the vector attribute of 'res' is approximately equal to the element-wise sum of the vector attributes of 'x' and 'y'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 403,
+          "output_tokens": 16,
+          "thinking_tokens": 2127,
+          "seconds": 11.101,
+          "attempts": 1,
+          "wall_seconds": 16.101
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 44,
+          "thinking_tokens": 840,
+          "seconds": 5.24,
+          "attempts": 1,
+          "wall_seconds": 10.24
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 126,
+          "thinking_tokens": 741,
+          "seconds": 4.999,
+          "attempts": 1,
+          "wall_seconds": 9.999
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__2",
+      "objects": [
+        "ADD.ADD",
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that the ADD function correctly adds a Vector object to multiple Scalar objects by summing the scalar values and performing element-wise addition on the vector's elements."
+      ],
+      "activities": [
+        "Import the 'ADD' module.",
+        "Create a Vector object `x` with values from -10 to 9.",
+        "Execute the 'ADD' function with a Vector `x` and two Scalar inputs (2 and 3).",
+        "Assert that the vector component of the result `res` is approximately equal to `x.v + 2 + 3`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"Vector\", \"Scalar\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the ADD function correctly adds a Vector object to multiple Scalar objects by summing the scalar values and performing element-wise addition on the vector's elements.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the 'ADD' module.\", \"Create a Vector object `x` with values from -10 to 9.\", \"Execute the 'ADD' function with a Vector `x` and two Scalar inputs (2 and 3).\", \"Assert that the vector component of the result `res` is approximately equal to `x.v + 2 + 3`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 393,
+          "output_tokens": 14,
+          "thinking_tokens": 1097,
+          "seconds": 7.076,
+          "attempts": 1,
+          "wall_seconds": 12.076
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 37,
+          "thinking_tokens": 624,
+          "seconds": 4.767,
+          "attempts": 1,
+          "wall_seconds": 9.767
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 82,
+          "thinking_tokens": 777,
+          "seconds": 5.02,
+          "attempts": 1,
+          "wall_seconds": 10.02
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "objects": [
+        "ADD.ADD",
+        "OrderedPair",
+        "Vector",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that the 'ADD' function, when called with an 'OrderedPair' and a list containing a 'Vector', returns an 'OrderedPair' whose 'x' component is equal to the 'x' component of the input 'OrderedPair'.",
+        "Verify that the 'ADD' function, when called with an 'OrderedPair' and a list containing a 'Vector', returns an 'OrderedPair' whose 'y' component is the sum of the 'y' component of the input 'OrderedPair' and the 'v' component of the input 'Vector'."
+      ],
+      "activities": [
+        "Import the ADD module.",
+        "Define a NumPy array 'x' ranging from -10 to 9 with a step of 1.",
+        "Define a NumPy array 'y' ranging from -20 to 18 with a step of 2.",
+        "Define a NumPy array 'z' ranging from -30 to 27 with a step of 3.",
+        "Call the ADD function with an OrderedPair (x=x, y=y) and a list containing a Vector (v=z) as inputs, storing the output in 'res'.",
+        "Assert that the 'x' component of the result 'res' is approximately equal to the input array 'x'.",
+        "Assert that the 'y' component of the result 'res' is approximately equal to the sum of the input array 'y' and array 'z'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"OrderedPair\", \"Vector\", \"res.x\", \"res.y\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'ADD' function, when called with an 'OrderedPair' and a list containing a 'Vector', returns an 'OrderedPair' whose 'x' component is equal to the 'x' component of the input 'OrderedPair'.\", \"Verify that the 'ADD' function, when called with an 'OrderedPair' and a list containing a 'Vector', returns an 'OrderedPair' whose 'y' component is the sum of the 'y' component of the input 'OrderedPair' and the 'v' component of the input 'Vector'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the ADD module.\", \"Define a NumPy array 'x' ranging from -10 to 9 with a step of 1.\", \"Define a NumPy array 'y' ranging from -20 to 18 with a step of 2.\", \"Define a NumPy array 'z' ranging from -30 to 27 with a step of 3.\", \"Call the ADD function with an OrderedPair (x=x, y=y) and a list containing a Vector (v=z) as inputs, storing the output in 'res'.\", \"Assert that the 'x' component of the result 'res' is approximately equal to the input array 'x'.\", \"Assert that the 'y' component of the result 'res' is approximately equal to the sum of the input array 'y' and array 'z'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 440,
+          "output_tokens": 25,
+          "thinking_tokens": 1879,
+          "seconds": 9.148,
+          "attempts": 1,
+          "wall_seconds": 14.149
+        },
+        {
+          "input_tokens": 402,
+          "output_tokens": 120,
+          "thinking_tokens": 1198,
+          "seconds": 6.572,
+          "attempts": 1,
+          "wall_seconds": 11.572
+        },
+        {
+          "input_tokens": 394,
+          "output_tokens": 178,
+          "thinking_tokens": 605,
+          "seconds": 4.599,
+          "attempts": 1,
+          "wall_seconds": 9.6
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

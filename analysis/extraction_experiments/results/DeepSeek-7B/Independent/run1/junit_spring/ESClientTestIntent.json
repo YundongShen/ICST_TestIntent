@@ -1,0 +1,198 @@
+{
+  "test_case_id": "tc_ESClientTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ESClientTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:43.149617+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "objects": [
+        "Document",
+        "H�seyin",
+        "Akdoğan",
+        "Hello!"
+      ],
+      "goals": [
+        "Ensure that the ElasticSearchStarter class is properly configured and can index a document",
+        "Verify that the QueryDAO class can index the provided document"
+      ],
+      "activities": [
+        "testA: test case to verify the functionality of the QueryDAO class by indexing a document",
+        "indexRequest: index a document to ElasticSearch",
+        "assertNotNull: verify that the index request is not null"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Document\",\n\"H�seyin\",\n\"Akdoğan\",\n\"Hello!\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the ElasticSearchStarter class is properly configured and can index a document\",\n\"Verify that the QueryDAO class can index the provided document\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided Test Artifact and the given definitions and rules, the output JSON object with the required fields will be:\n\n```json\n{\n  \"activities\": [\n    \"testA: test case to verify the functionality of the QueryDAO class by indexing a document\",\n    \"indexRequest: index a document to ElasticSearch\",\n    \"assertNotNull: verify that the index request is not null\"\n  ]\n}\n```\n\nThis output follows the extraction procedure by identifying discrete actions in the test case, describing them in concise natural language, and preserving their execution order. The specific operations are separated by default, and only adjacent operations are aggregated when a more general description is explicitly requested."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 33,
+          "seconds": 0.852,
+          "wall_seconds": 0.857
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 44,
+          "seconds": 1.119,
+          "wall_seconds": 1.123
+        },
+        {
+          "input_tokens": 614,
+          "output_tokens": 147,
+          "seconds": 3.687,
+          "wall_seconds": 3.691
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "objects": [
+        "Document"
+      ],
+      "goals": [
+        "Verifying the functionality of the Elastic Search Query DAO"
+      ],
+      "activities": [
+        "Initialize Document object",
+        "Call matchAllQuery method on QueryDAO",
+        "Check if matchAllQuery result is not empty"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Document\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifying the functionality of the Elastic Search Query DAO\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following activities can be extracted:\n\n1. Test setup:\n\t* Initialize the Document object\n2. Test execution:\n\t* Call the matchAllQuery method on the QueryDAO\n3. Test assertion:\n\t* Check if the matchAllQuery method result is not empty\n\nThe supported Test Activities as an array of strings are:\n```json\n{\n    \"activities\": [\n        \"Initialize Document object\",\n        \"Call matchAllQuery method on QueryDAO\",\n        \"Check if matchAllQuery result is not empty\"\n    ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 662,
+          "output_tokens": 15,
+          "seconds": 0.407,
+          "wall_seconds": 0.411
+        },
+        {
+          "input_tokens": 624,
+          "output_tokens": 21,
+          "seconds": 0.549,
+          "wall_seconds": 0.553
+        },
+        {
+          "input_tokens": 615,
+          "output_tokens": 128,
+          "seconds": 3.21,
+          "wall_seconds": 3.214
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "objects": [
+        "Document"
+      ],
+      "goals": [
+        "Verifying the functionality of the QueryDAO's wildcardQuery method"
+      ],
+      "activities": [
+        "Identified and executed the test setup for the ESClientTest class.",
+        "Created an instance of the Document class with values 'H�seyin', 'Akdoğan', and 'Hello!'.",
+        "Declared and instantiated the QueryDAO class with Spring Boot Test context.",
+        "Checked if the wildcardQuery method on the QueryDAO class returns an empty list by calling assertFalse on the result.",
+        "Asserted that the Document instance has a non-null value for its 'firstName' property using assertNotNull."
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided definitions and procedure, here's the output for the given test artifact:\n\n```json\n{\n  \"objects\": [\n    \"Document\"\n  ]\n}\n```\n\nThe output only contains the name of the class `Document` as a Test Object, as it is the only entity in the system under test whose behavior is inspected during the test."
+        },
+        {
+          "response": "Based on the provided test artifact, the extraction of the test intent would be as follows:\n\n{\n\"goals\": [\"Verifying the functionality of the QueryDAO's wildcardQuery method\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and rules, here is the output JSON object:\n\n```json\n{\n  \"activities\": [\n    \"Identified and executed the test setup for the ESClientTest class.\",\n    \"Created an instance of the Document class with values 'H�seyin', 'Akdoğan', and 'Hello!'.\",\n    \"Declared and instantiated the QueryDAO class with Spring Boot Test context.\",\n    \"Checked if the wildcardQuery method on the QueryDAO class returns an empty list by calling assertFalse on the result.\",\n    \"Asserted that the Document instance has a non-null value for its 'firstName' property using assertNotNull.\"\n  ]\n}\n```\n\nThis output follows the given definitions and rules, as it extracts the discrete actions from the test artifact, describes them in concise natural language, and preserves their execution order."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 664,
+          "output_tokens": 82,
+          "seconds": 2.072,
+          "wall_seconds": 2.077
+        },
+        {
+          "input_tokens": 626,
+          "output_tokens": 43,
+          "seconds": 1.098,
+          "wall_seconds": 1.102
+        },
+        {
+          "input_tokens": 617,
+          "output_tokens": 186,
+          "seconds": 4.672,
+          "wall_seconds": 4.676
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "objects": [
+        "Document"
+      ],
+      "goals": [
+        "verify that the Elasticsearch query returns no results"
+      ],
+      "activities": [
+        "testD"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Document\"\n]\n}"
+        },
+        {
+          "response": "Here's the extraction of the test goal from the provided test artifact:\n```json\n{\n  \"goals\": [\"verify that the Elasticsearch query returns no results\"]\n}\n```\nThe test goal is to verify that the Elasticsearch query returns no results. This is accomplished by running a matchAll query on the Elasticsearch cluster and checking if the result set is empty."
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are as follows:\n\n{\"activities\": [\"testD\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 707,
+          "output_tokens": 15,
+          "seconds": 0.408,
+          "wall_seconds": 0.412
+        },
+        {
+          "input_tokens": 669,
+          "output_tokens": 80,
+          "seconds": 2.029,
+          "wall_seconds": 2.033
+        },
+        {
+          "input_tokens": 660,
+          "output_tokens": 26,
+          "seconds": 0.681,
+          "wall_seconds": 0.685
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

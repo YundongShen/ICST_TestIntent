@@ -1,0 +1,370 @@
+{
+  "test_case_id": "tc_opts.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/opts.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:44:43.598669+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "opts.spec_1",
+      "objects": [
+        "getSizes",
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that the `getSizes` function returns its default values when no options are provided.",
+        "Verify that the `getVariances` function returns its default values when no options are provided."
+      ],
+      "activities": [
+        "Call `getSizes` and assert its return value matches a snapshot.",
+        "Call `getVariances` and assert its return value matches a snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\", \"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getSizes` function returns its default values when no options are provided.\", \"Verify that the `getVariances` function returns its default values when no options are provided.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `getSizes` and assert its return value matches a snapshot.\", \"Call `getVariances` and assert its return value matches a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 358,
+          "output_tokens": 12,
+          "thinking_tokens": 526,
+          "seconds": 4.137,
+          "attempts": 1,
+          "wall_seconds": 9.137
+        },
+        {
+          "input_tokens": 320,
+          "output_tokens": 42,
+          "thinking_tokens": 619,
+          "seconds": 4.528,
+          "attempts": 1,
+          "wall_seconds": 9.528
+        },
+        {
+          "input_tokens": 312,
+          "output_tokens": 34,
+          "thinking_tokens": 481,
+          "seconds": 3.999,
+          "attempts": 1,
+          "wall_seconds": 8.999
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_2",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "The test verifies that the `getSizes` function correctly parses a single resolution string in the format 'WIDTHxHEIGHT' (e.g., '200x200') into an array containing a single object with `h` and `w` properties representing the height and width, respectively."
+      ],
+      "activities": [
+        "Call the getSizes function with the argument '200x200'.",
+        "Assert that the result of the getSizes function call is deeply equal to [{ h: 200, w: 200 }]."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the `getSizes` function correctly parses a single resolution string in the format 'WIDTHxHEIGHT' (e.g., '200x200') into an array containing a single object with `h` and `w` properties representing the height and width, respectively.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the getSizes function with the argument '200x200'.\", \"Assert that the result of the getSizes function call is deeply equal to [{ h: 200, w: 200 }].\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 367,
+          "output_tokens": 7,
+          "thinking_tokens": 456,
+          "seconds": 3.937,
+          "attempts": 1,
+          "wall_seconds": 8.937
+        },
+        {
+          "input_tokens": 329,
+          "output_tokens": 67,
+          "thinking_tokens": 498,
+          "seconds": 4.135,
+          "attempts": 1,
+          "wall_seconds": 9.135
+        },
+        {
+          "input_tokens": 321,
+          "output_tokens": 54,
+          "thinking_tokens": 818,
+          "seconds": 5.246,
+          "attempts": 1,
+          "wall_seconds": 10.246
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_3",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "Verify that the `getSizes` function correctly parses an array containing multiple 'WxH' formatted resolution strings (e.g., ['100x200', '300x400']) into an array of objects, each with corresponding numeric 'w' and 'h' properties (e.g., [{ w: 100, h: 200 }, { w: 300, h: 400 }])."
+      ],
+      "activities": [
+        "Call the `getSizes` function with the input `['100x200', '300x400']`.",
+        "Verify that the output of the `getSizes` function is `[{ w: 100, h: 200}, { w: 300, h: 400 }]`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getSizes` function correctly parses an array containing multiple 'WxH' formatted resolution strings (e.g., ['100x200', '300x400']) into an array of objects, each with corresponding numeric 'w' and 'h' properties (e.g., [{ w: 100, h: 200 }, { w: 300, h: 400 }]).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `getSizes` function with the input `['100x200', '300x400']`.\", \"Verify that the output of the `getSizes` function is `[{ w: 100, h: 200}, { w: 300, h: 400 }]`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 391,
+          "output_tokens": 7,
+          "thinking_tokens": 461,
+          "seconds": 4.016,
+          "attempts": 1,
+          "wall_seconds": 9.016
+        },
+        {
+          "input_tokens": 353,
+          "output_tokens": 103,
+          "thinking_tokens": 775,
+          "seconds": 5.289,
+          "attempts": 1,
+          "wall_seconds": 10.289
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 82,
+          "thinking_tokens": 1606,
+          "seconds": 8.187,
+          "attempts": 1,
+          "wall_seconds": 13.187
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_4",
+      "objects": [
+        "getSizes"
+      ],
+      "goals": [
+        "Verify that the `getSizes` function throws an error when called with a malformed resolution option '100xFoo'."
+      ],
+      "activities": [
+        "Call the `getSizes` function with the argument '100xFoo'.",
+        "Assert that the `getSizes` function call throws an error."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getSizes\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getSizes` function throws an error when called with a malformed resolution option '100xFoo'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `getSizes` function with the argument '100xFoo'.\", \"Assert that the `getSizes` function call throws an error.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 357,
+          "output_tokens": 7,
+          "thinking_tokens": 528,
+          "seconds": 4.335,
+          "attempts": 1,
+          "wall_seconds": 9.335
+        },
+        {
+          "input_tokens": 319,
+          "output_tokens": 30,
+          "thinking_tokens": 444,
+          "seconds": 3.965,
+          "attempts": 1,
+          "wall_seconds": 8.965
+        },
+        {
+          "input_tokens": 311,
+          "output_tokens": 37,
+          "thinking_tokens": 495,
+          "seconds": 4.43,
+          "attempts": 1,
+          "wall_seconds": 9.43
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_5",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that the `getVariances` function correctly parses a single variance option provided as a string (e.g., '0.61') into an array containing a single numeric value (e.g., [0.61])."
+      ],
+      "activities": [
+        "Call the `getVariances` function with the string '0.61'.",
+        "Assert that the returned value is an array containing the number 0.61."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getVariances` function correctly parses a single variance option provided as a string (e.g., '0.61') into an array containing a single numeric value (e.g., [0.61]).\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the `getVariances` function with the string '0.61'.\", \"Assert that the returned value is an array containing the number 0.61.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 356,
+          "output_tokens": 8,
+          "thinking_tokens": 512,
+          "seconds": 4.058,
+          "attempts": 1,
+          "wall_seconds": 9.058
+        },
+        {
+          "input_tokens": 318,
+          "output_tokens": 54,
+          "thinking_tokens": 620,
+          "seconds": 4.492,
+          "attempts": 1,
+          "wall_seconds": 9.492
+        },
+        {
+          "input_tokens": 310,
+          "output_tokens": 41,
+          "thinking_tokens": 442,
+          "seconds": 3.871,
+          "attempts": 1,
+          "wall_seconds": 8.871
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_6",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that the `getVariances` function correctly parses an array of string representations of numbers into an array of numerical values."
+      ],
+      "activities": [
+        "Call the 'getVariances' function with the array of strings ['0.333', '0.1', '1'] as input.",
+        "Verify that the returned value from 'getVariances' is strictly equal to the array of numbers [0.333, 0.1, 1]."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getVariances` function correctly parses an array of string representations of numbers into an array of numerical values.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call the 'getVariances' function with the array of strings ['0.333', '0.1', '1'] as input.\", \"Verify that the returned value from 'getVariances' is strictly equal to the array of numbers [0.333, 0.1, 1].\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 374,
+          "output_tokens": 8,
+          "thinking_tokens": 468,
+          "seconds": 3.95,
+          "attempts": 1,
+          "wall_seconds": 8.95
+        },
+        {
+          "input_tokens": 336,
+          "output_tokens": 30,
+          "thinking_tokens": 494,
+          "seconds": 4.141,
+          "attempts": 1,
+          "wall_seconds": 9.141
+        },
+        {
+          "input_tokens": 328,
+          "output_tokens": 71,
+          "thinking_tokens": 628,
+          "seconds": 4.806,
+          "attempts": 1,
+          "wall_seconds": 9.806
+        }
+      ]
+    },
+    {
+      "test_case": "opts.spec_7",
+      "objects": [
+        "getVariances"
+      ],
+      "goals": [
+        "Verify that the `getVariances` function throws an error when given a variance option as a string representing a number greater than 1 (e.g., '1.1').",
+        "Verify that the `getVariances` function throws an error when given a variance option as a string representing a negative number (e.g., '-1').",
+        "Verify that the `getVariances` function throws an error when given a variance option as a non-numeric string (e.g., 'foo')."
+      ],
+      "activities": [
+        "Import `getVariances` function from `./opts`.",
+        "Call `getVariances` with input '1.1' and verify that it throws an error.",
+        "Call `getVariances` with input '-1' and verify that it throws an error.",
+        "Call `getVariances` with input 'foo' and verify that it throws an error."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getVariances\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `getVariances` function throws an error when given a variance option as a string representing a number greater than 1 (e.g., '1.1').\", \"Verify that the `getVariances` function throws an error when given a variance option as a string representing a negative number (e.g., '-1').\", \"Verify that the `getVariances` function throws an error when given a variance option as a non-numeric string (e.g., 'foo').\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import `getVariances` function from `./opts`.\", \"Call `getVariances` with input '1.1' and verify that it throws an error.\", \"Call `getVariances` with input '-1' and verify that it throws an error.\", \"Call `getVariances` with input 'foo' and verify that it throws an error.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 8,
+          "thinking_tokens": 673,
+          "seconds": 4.328,
+          "attempts": 1,
+          "wall_seconds": 9.328
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 109,
+          "thinking_tokens": 1377,
+          "seconds": 7.943,
+          "attempts": 1,
+          "wall_seconds": 12.943
+        },
+        {
+          "input_tokens": 337,
+          "output_tokens": 79,
+          "thinking_tokens": 651,
+          "seconds": 4.864,
+          "attempts": 1,
+          "wall_seconds": 9.864
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

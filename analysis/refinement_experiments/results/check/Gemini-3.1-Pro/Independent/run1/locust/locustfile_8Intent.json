@@ -1,0 +1,62 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_8.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "intent": {
+        "objects": [
+          "\"/\"",
+          "\"/login/\"",
+          "\"/nosotros/\"",
+          "f\"/apunte/{apunte_id}/\"",
+          "f\"/perfil/{usuario_id}/\""
+        ],
+        "goals": [
+          "Simulate user load on the home endpoint ('/')",
+          "Simulate user load on the login endpoint ('/login/')",
+          "Simulate user load on the 'nosotros' endpoint ('/nosotros/')",
+          "Simulate user load on the 'apunte' endpoint ('/apunte/{apunte_id}/') using random note IDs",
+          "Simulate user load on the 'perfil' endpoint ('/perfil/{usuario_id}/') using random user IDs"
+        ],
+        "activities": [
+          "Wait between 1 and 3 seconds between requests to simulate real usage",
+          "Send a GET request to '/'",
+          "Send a GET request to '/login/'",
+          "Send a GET request to '/nosotros/'",
+          "Generate a random apunte ID between 1 and 10",
+          "Send a GET request to '/apunte/{apunte_id}/'",
+          "Generate a random usuario ID between 1 and 10",
+          "Send a GET request to '/perfil/{usuario_id}/'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 593,
+          "output_tokens": 17,
+          "seconds": 2.189,
+          "wall_seconds": 2.196
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 363,
+          "output_tokens": 15,
+          "seconds": 1.946,
+          "wall_seconds": 1.951
+        }
+      ]
+    }
+  ]
+}

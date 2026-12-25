@@ -1,0 +1,149 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Frames.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "0.contentDocument.body",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify the iframe body is visible",
+          "Verify the ability to type text and click buttons within the iframe context"
+        ],
+        "activities": [
+          "Visit the URL https://the-internet.herokuapp.com/iframe",
+          "Locate the element with selector #mce_0_ifr",
+          "Access the content document body of the iframe",
+          "Assert the element is visible",
+          "Type \"Hello {cmd+a}\" into the iframe body",
+          "Click the element with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 414,
+          "output_tokens": 17,
+          "seconds": 2.185,
+          "wall_seconds": 2.191
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 252,
+          "output_tokens": 17,
+          "seconds": 2.123,
+          "wall_seconds": 2.128
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "intent": {
+        "objects": [
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify typing into iFrame using custom command and clicking Bold button"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Type Hello {cmd+a} into iframe #mce_0_ifr",
+          "Click element with aria-label='Bold'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The goal 'Verify typing into iFrame using custom command and clicking Bold button' is not supported because the test artifact contains no assertions to confirm that the text was typed successfully or that the Bold button action resulted in the expected state."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The goal 'Verify typing into iFrame using custom command and clicking Bold button' is not supported because the test artifact contains no assertions to confirm that the text was typed successfully or that the Bold button action resulted in the expected state.\"\n  ]\n}",
+          "input_tokens": 281,
+          "output_tokens": 69,
+          "seconds": 7.328,
+          "wall_seconds": 7.333
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.528,
+          "wall_seconds": 1.533
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "intent": {
+        "objects": [
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify the iframe '#mce_0_ifr' loads successfully",
+          "Verify typing and selecting text within the iframe",
+          "Verify clicking the Bold button within the iframe"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Wait for iframe #mce_0_ifr to load",
+          "Type Hello {cmd+a} into iframe #mce_0_ifr",
+          "Click element with aria-label Bold"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: Verify the iframe '#mce_0_ifr' loads successfully: The code calls `cy.frameLoaded` but lacks an explicit assertion to verify the load state or handle failures.",
+          "not supported by the artifact: Verify typing and selecting text within the iframe: The code performs the action `type` but includes no assertion to verify that the text was successfully entered or selected.",
+          "not supported by the artifact: Verify clicking the Bold button within the iframe: The code performs the action `click` but includes no assertion to verify that the click was successful or that the text formatting changed.",
+          "inconsistent: Activity 'Type Hello {cmd+a}' does not include an explicit verification step for the 'Verify typing and selecting text' goal",
+          "inconsistent: Activity 'Click element with aria-label Bold' lacks a subsequent check to verify the text formatting change, failing to fully assess the 'Verify clicking the Bold button' goal"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify the iframe '#mce_0_ifr' loads successfully: The code calls `cy.frameLoaded` but lacks an explicit assertion to verify the load state or handle failures.\",\n\"Verify typing and selecting text within the iframe: The code performs the action `type` but includes no assertion to verify that the text was successfully entered or selected.\",\n\"Verify clicking the Bold button within the iframe: The code performs the action `click` but includes no assertion to verify that the click was successful or that the text formatting changed.\"\n]\n}",
+          "input_tokens": 331,
+          "output_tokens": 126,
+          "seconds": 13.003,
+          "wall_seconds": 13.009
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Activity 'Type Hello {cmd+a}' does not include an explicit verification step for the 'Verify typing and selecting text' goal\", \"Activity 'Click element with aria-label Bold' lacks a subsequent check to verify the text formatting change, failing to fully assess the 'Verify clicking the Bold button' goal\"]}",
+          "input_tokens": 229,
+          "output_tokens": 71,
+          "seconds": 7.516,
+          "wall_seconds": 7.521
+        }
+      ]
+    }
+  ]
+}

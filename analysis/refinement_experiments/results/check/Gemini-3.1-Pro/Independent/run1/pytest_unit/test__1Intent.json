@@ -1,0 +1,129 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__1.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "intent": {
+        "objects": [
+          "myCode.build_url"
+        ],
+        "goals": [
+          "Verify that build_url constructs the correct URL string by appending the provided query parameters to the BASE_URL"
+        ],
+        "activities": [
+          "Patch the BASE_URL object in myCode to 'http://localhost/products'",
+          "Call myCode.build_url with minPrice=100, maxPrice=500, and order='desc'",
+          "Assert that the actual result equals the expected URL 'http://localhost/products?minPrice=100&maxPrice=500&order=desc'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 337,
+          "output_tokens": 11,
+          "seconds": 1.539,
+          "wall_seconds": 1.545
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 231,
+          "output_tokens": 11,
+          "seconds": 1.503,
+          "wall_seconds": 1.508
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "intent": {
+        "objects": [
+          "myCode.get_meaning_of_life"
+        ],
+        "goals": [
+          "Verify that get_meaning_of_life returns 'The meaning of life is wibble' when calculate_meaning_of_life returns 'wibble'"
+        ],
+        "activities": [
+          "Patch 'mockdemo.myCode.calculate_meaning_of_life' to return 'wibble'",
+          "Execute 'myCode.get_meaning_of_life()' and record the actual result",
+          "Assert that the actual result equals 'The meaning of life is wibble'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 310,
+          "output_tokens": 11,
+          "seconds": 1.528,
+          "wall_seconds": 1.533
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 219,
+          "output_tokens": 11,
+          "seconds": 1.509,
+          "wall_seconds": 1.514
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "intent": {
+        "objects": [
+          "myCode.get_product"
+        ],
+        "goals": [
+          "Verify that get_product returns a formatted string containing the product value loaded by DataLoader.load_product."
+        ],
+        "activities": [
+          "Patch mockdemo.myCode.DataLoader.load_product to return 'wibble'",
+          "Call myCode.get_product()",
+          "Assert that the actual result equals 'Product is wibble'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 272,
+          "output_tokens": 15,
+          "seconds": 1.925,
+          "wall_seconds": 1.931
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 190,
+          "output_tokens": 11,
+          "seconds": 1.497,
+          "wall_seconds": 1.502
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_unit_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/unit_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:47:38.548514+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "unit_test_",
+      "objects": [
+        "/login",
+        "/obtainUserNameEmail",
+        "server.obtainUserNameEmail",
+        "User"
+      ],
+      "goals": [
+        "Verify that the `obtainUserNameEmail` backend endpoint successfully returns the authenticated user's first name, last name, and email with an HTTP 200 status code."
+      ],
+      "activities": [
+        "Configure the test application's database to use 'sqlite:///db.sqlite'.",
+        "Define test input variables for first name 'John', last name 'Doe', email 'jared@gmail.com', password 'password123', and the expected output dictionary containing these details.",
+        "Send a POST request to 'http://localhost:5000/login' with JSON payload {'email': 'jared@gmail.com', 'password': 'password123'} to log in.",
+        "Extract the 'session_token' from the JSON response of the login request.",
+        "Prepare HTTP headers including an Authorization header with the extracted session token.",
+        "Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the prepared Authorization header.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the JSON response body matches the defined expected output {'first_name': 'John', 'last_name': 'Doe', 'email': 'jared@gmail.com'}."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/login\", \"/obtainUserNameEmail\", \"server.obtainUserNameEmail\", \"User\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `obtainUserNameEmail` backend endpoint successfully returns the authenticated user's first name, last name, and email with an HTTP 200 status code.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Configure the test application's database to use 'sqlite:///db.sqlite'.\", \"Define test input variables for first name 'John', last name 'Doe', email 'jared@gmail.com', password 'password123', and the expected output dictionary containing these details.\", \"Send a POST request to 'http://localhost:5000/login' with JSON payload {'email': 'jared@gmail.com', 'password': 'password123'} to log in.\", \"Extract the 'session_token' from the JSON response of the login request.\", \"Prepare HTTP headers including an Authorization header with the extracted session token.\", \"Send a POST request to 'http://localhost:5000/obtainUserNameEmail' with the prepared Authorization header.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the JSON response body matches the defined expected output {'first_name': 'John', 'last_name': 'Doe', 'email': 'jared@gmail.com'}.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 727,
+          "output_tokens": 22,
+          "thinking_tokens": 2802,
+          "seconds": 14.427,
+          "attempts": 1,
+          "wall_seconds": 19.427
+        },
+        {
+          "input_tokens": 689,
+          "output_tokens": 40,
+          "thinking_tokens": 851,
+          "seconds": 5.801,
+          "attempts": 1,
+          "wall_seconds": 10.801
+        },
+        {
+          "input_tokens": 681,
+          "output_tokens": 219,
+          "thinking_tokens": 778,
+          "seconds": 5.087,
+          "attempts": 1,
+          "wall_seconds": 10.087
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

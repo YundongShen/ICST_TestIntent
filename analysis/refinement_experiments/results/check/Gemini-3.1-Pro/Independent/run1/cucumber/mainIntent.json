@@ -1,0 +1,192 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/main.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "power button",
+          "indicator light"
+        ],
+        "goals": [
+          "Verify that pressing the power button when the wood processing machine is turned off turns the machine on and sets the indicator light to green."
+        ],
+        "activities": [
+          "Ensure the wood processing machine is turned off",
+          "Press the power button",
+          "Verify the machine turns on",
+          "Verify the indicator light is green"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 261,
+          "output_tokens": 11,
+          "seconds": 1.537,
+          "wall_seconds": 1.543
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 199,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.525
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "machine display",
+          "cutting thickness",
+          "machine",
+          "blade"
+        ],
+        "goals": [
+          "Verify that setting the cutting thickness to 2 inches updates the machine display to \"2 inches\" and adjusts the blade to 2 inches"
+        ],
+        "activities": [
+          "Ensure the wood processing machine is on",
+          "Ensure the machine display shows the default thickness",
+          "Set the cutting thickness to 2 inches",
+          "Verify the machine displays \"2 inches\"",
+          "Verify the blade adjusts to 2 inches"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact defines expected behavior for a physical 'blade' adjustment, but contains no code, assertions, or implementation details to verify the actual physical state of the blade; the artifact only describes the intent without providing the mechanism to establish the claim."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": false, \"unsupported\": [\"The test artifact defines expected behavior for a physical 'blade' adjustment, but contains no code, assertions, or implementation details to verify the actual physical state of the blade; the artifact only describes the intent without providing the mechanism to establish the claim.\"]}",
+          "input_tokens": 308,
+          "output_tokens": 60,
+          "seconds": 6.368,
+          "wall_seconds": 6.373
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 224,
+          "output_tokens": 11,
+          "seconds": 1.525,
+          "wall_seconds": 1.53
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "intent": {
+        "objects": [
+          "machine",
+          "machine feeder",
+          "screen"
+        ],
+        "goals": [
+          "Verify that the machine detects a loaded wood piece and displays 'Wood detected' on the screen when the machine is on, ready, and in processing mode"
+        ],
+        "activities": [
+          "Ensure the machine is on and ready",
+          "Select the processing mode",
+          "Load a wood piece onto the machine feeder",
+          "Verify the machine detects the wood",
+          "Verify the screen displays \"Wood detected\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 292,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.547
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 212,
+          "output_tokens": 11,
+          "seconds": 1.517,
+          "wall_seconds": 1.522
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "intent": {
+        "objects": [
+          "wood",
+          "machine",
+          "\"Start Processing\" button"
+        ],
+        "goals": [
+          "Verify that the machine processes a loaded wood plank and outputs it at the set desired thickness when the user presses the Start Processing button."
+        ],
+        "activities": [
+          "Load the wood onto the machine",
+          "Set the desired thickness",
+          "Press the Start Processing button",
+          "Verify that the machine processes the wood",
+          "Verify that the wood comes out at the specified thickness"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact contains only Gherkin steps describing expected behavior but lacks actual implementation code, assertions, or verification logic to establish that the machine processes the wood or outputs it at the specified thickness.",
+          "not supported by the artifact: The artifact does not contain evidence of the 'Start Processing' button interaction being implemented or validated, only a description of the action.",
+          "not supported by the artifact: The goals and activities listed in the intent describe verification steps that cannot be confirmed as executed or checked because the artifact is purely declarative without executable checks."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test artifact contains only Gherkin steps describing expected behavior but lacks actual implementation code, assertions, or verification logic to establish that the machine processes the wood or outputs it at the specified thickness.\",\n    \"The artifact does not contain evidence of the 'Start Processing' button interaction being implemented or validated, only a description of the action.\",\n    \"The goals and activities listed in the intent describe verification steps that cannot be confirmed as executed or checked because the artifact is purely declarative without executable checks.\"\n  ]\n}",
+          "input_tokens": 286,
+          "output_tokens": 124,
+          "seconds": 12.721,
+          "wall_seconds": 12.726
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 209,
+          "output_tokens": 11,
+          "seconds": 1.525,
+          "wall_seconds": 1.531
+        }
+      ]
+    }
+  ]
+}

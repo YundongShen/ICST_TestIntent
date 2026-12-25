@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/k6/simian.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "intent": {
+        "objects": [
+          "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+        ],
+        "goals": [
+          "Verify that the HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the specified JSON payload results in an HTTP status code of 200.",
+          "Verify that the total number of HTTP requests made during the test execution is less than 1200."
+        ],
+        "activities": [
+          "Prepare a JSON payload with a DNA sequence array: [\"ATGCGA\", \"CAGTGC\", \"TTATGT\", \"AGAAGG\", \"CCCCTA\", \"TCACTG\"].",
+          "Prepare HTTP request headers including 'Content-Type: application/json'.",
+          "Send an HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the prepared JSON payload and headers.",
+          "Pause execution for 1 second.",
+          "Verify that the HTTP response status code is 200."
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Goal to verify total HTTP requests < 1200 is not addressed by any activity; no mechanism exists to count or assert request volume.",
+          "inconsistent: Activity 'Pause execution for 1 second' is irrelevant to the stated goals and does not contribute to verification."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 694,
+          "output_tokens": 17,
+          "seconds": 2.263,
+          "wall_seconds": 2.27
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Goal to verify total HTTP requests < 1200 is not addressed by any activity; no mechanism exists to count or assert request volume.\",\n\"Activity 'Pause execution for 1 second' is irrelevant to the stated goals and does not contribute to verification.\"\n]\n}",
+          "input_tokens": 338,
+          "output_tokens": 72,
+          "seconds": 7.683,
+          "wall_seconds": 7.689
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "Verify that find_data returns a non-None result for a valid search query",
+          "Verify that the result name attribute matches the search value"
+        ],
+        "activities": [
+          "Setup mock Google Sheets client with predefined records",
+          "Set search value to 'Иванов Иван Иванович'",
+          "Invoke find_data with mock sheet and search value",
+          "Assert result is not None",
+          "Assert result name equals search value"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 424,
+          "output_tokens": 15,
+          "seconds": 2.021,
+          "wall_seconds": 2.028
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.557
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "Verify that find_data returns None when the search value is not found in the mocked sheet records"
+        ],
+        "activities": [
+          "Retrieve mock_sheet from mock_google_sheets fixture",
+          "Assign 'Николай Николаев' to search_value_not_found",
+          "Call find_data with mock_sheet and search_value_not_found",
+          "Assert result_not_found is None"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 410,
+          "output_tokens": 17,
+          "seconds": 2.217,
+          "wall_seconds": 2.223
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.541,
+          "wall_seconds": 1.546
+        }
+      ]
+    }
+  ]
+}

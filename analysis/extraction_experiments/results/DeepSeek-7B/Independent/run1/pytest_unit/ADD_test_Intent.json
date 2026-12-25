@@ -1,0 +1,166 @@
+{
+  "test_case_id": "tc_ADD_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:06:31.853751+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "objects": [
+        "Vector",
+        "ADD",
+        "x",
+        "y"
+      ],
+      "goals": [
+        "Verify that the sum of two vectors is calculated correctly"
+      ],
+      "activities": [
+        "import numpy as np",
+        "import ADD",
+        "x = Vector(v=np.arange(-10, 10, 1))",
+        "y = Vector(v=np.arange(-20, 20, 2))",
+        "res = ADD.ADD(a=x, b=[y])",
+        "np.testing.assert_allclose(res.v, x.v + y.v)"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"ADD\", \"x\", \"y\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the sum of two vectors is calculated correctly\"\n]\n}"
+        },
+        {
+          "response": "Here is the output based on the provided definitions and rules:\n\n```json\n{\n  \"activities\": [\n    \"import numpy as np\",\n    \"import ADD\",\n    \"x = Vector(v=np.arange(-10, 10, 1))\",\n    \"y = Vector(v=np.arange(-20, 20, 2))\",\n    \"res = ADD.ADD(a=x, b=[y])\",\n    \"np.testing.assert_allclose(res.v, x.v + y.v)\"\n  ]\n}\n```\n\nThis output contains the list of test activities extracted from the provided test artifact. Each activity is a string describing the import statement, the variable assignment, and the operation performed on the objects."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 431,
+          "output_tokens": 20,
+          "seconds": 0.518,
+          "wall_seconds": 0.522
+        },
+        {
+          "input_tokens": 393,
+          "output_tokens": 24,
+          "seconds": 0.618,
+          "wall_seconds": 0.621
+        },
+        {
+          "input_tokens": 384,
+          "output_tokens": 177,
+          "seconds": 4.439,
+          "wall_seconds": 4.443
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__2",
+      "objects": [
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [],
+      "activities": [
+        "Create test environment and import necessary modules",
+        "Initialize Vector object x with numpy array",
+        "Initialize Scalar object b with values 2 and 3",
+        "Invoke ADD.ADD function with x and b",
+        "Check if result.v is close to x.v + 2 + 3",
+        "Assert that the result is close to the expected value"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"Scalar\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the result of adding a vector and scalar values is equal to the sum of the vector values plus the scalar values\",\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Create test environment and import necessary modules\",\n\"Initialize Vector object x with numpy array\",\n\"Initialize Scalar object b with values 2 and 3\",\n\"Invoke ADD.ADD function with x and b\",\n\"Check if result.v is close to x.v + 2 + 3\",\n\"Assert that the result is close to the expected value\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 14,
+          "seconds": 0.368,
+          "wall_seconds": 0.371
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 38,
+          "seconds": 0.96,
+          "wall_seconds": 0.963
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 90,
+          "seconds": 2.263,
+          "wall_seconds": 2.267
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "objects": [
+        "x",
+        "y",
+        "z"
+      ],
+      "goals": [
+        "Test Goal: Verify the addition of an OrderedPair and a Vector in the 'flojoy' package."
+      ],
+      "activities": [
+        "Initialize numpy array x",
+        "Initialize numpy array y",
+        "Initialize numpy array z",
+        "Create ADD.ADD object with a=OrderedPair(x=x, y=y)",
+        "Create ADD.ADD object with b=[Vector(v=z)]",
+        "Invoke ADD.ADD.a.x",
+        "Invoke ADD.ADD.a.y",
+        "Invoke ADD.ADD.b.v",
+        "Check result.x",
+        "Check result.y"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"x\", \"y\", \"z\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test Goal: Verify the addition of an OrderedPair and a Vector in the 'flojoy' package.\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Initialize numpy array x\",\n\"Initialize numpy array y\",\n\"Initialize numpy array z\",\n\"Create ADD.ADD object with a=OrderedPair(x=x, y=y)\",\n\"Create ADD.ADD object with b=[Vector(v=z)]\",\n\"Invoke ADD.ADD.a.x\",\n\"Invoke ADD.ADD.a.y\",\n\"Invoke ADD.ADD.b.v\",\n\"Check result.x\",\n\"Check result.y\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 471,
+          "output_tokens": 17,
+          "seconds": 0.444,
+          "wall_seconds": 0.447
+        },
+        {
+          "input_tokens": 433,
+          "output_tokens": 34,
+          "seconds": 0.869,
+          "wall_seconds": 0.872
+        },
+        {
+          "input_tokens": 424,
+          "output_tokens": 117,
+          "seconds": 2.949,
+          "wall_seconds": 2.952
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

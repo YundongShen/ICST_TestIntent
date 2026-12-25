@@ -1,0 +1,62 @@
+{
+  "test_case_id": "tc_test__9",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__9.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-24T16:06:05.645518+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__9",
+      "objects": [
+        "File",
+        "PostWorkshopFiles",
+        "PostWorkshopFilesRepBody"
+      ],
+      "goals": [
+        "Verify that files are added to the workshop API",
+        "Verify that the response status code is 201",
+        "Verify that the response Content-Type header is 'application/json'",
+        "Verify that the response message is 'success'",
+        "Verify that the response data contains the workshop data",
+        "Verify that the response detail contains the added files"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"File\",\n\"PostWorkshopFiles\",\n\"PostWorkshopFilesRepBody\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following is the extracted test goal:\n\n```\n{\"goals\": \n[\n    \"Verify that files are added to the workshop API\",\n    \"Verify that the response status code is 201\",\n    \"Verify that the response Content-Type header is 'application/json'\",\n    \"Verify that the response message is 'success'\",\n    \"Verify that the response data contains the workshop data\",\n    \"Verify that the response detail contains the added files\"\n]\n}\n```"
+        },
+        {
+          "response": "Based on the provided test artifact, the following are the discrete actions defined in the test:\n\n1. env\n2. call api\n3. add_files\n4. assert\n5. check bdd\n6. check storage\n\nHere is the supported Test Activities as an array of strings:\n\n[\"env\", \"call api\", \"add_files\", \"assert\", \"check bdd\", \"check storage\"]"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 908,
+          "output_tokens": 31,
+          "seconds": 0.825,
+          "wall_seconds": 0.831
+        },
+        {
+          "input_tokens": 870,
+          "output_tokens": 115,
+          "seconds": 2.921,
+          "wall_seconds": 2.926
+        },
+        {
+          "input_tokens": 861,
+          "output_tokens": 90,
+          "seconds": 2.295,
+          "wall_seconds": 2.3
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

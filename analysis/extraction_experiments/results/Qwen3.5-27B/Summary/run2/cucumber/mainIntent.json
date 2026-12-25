@@ -1,0 +1,90 @@
+{
+  "test_case_id": "tc_main",
+  "source_file": "Data/Test_Suite/cucumber/main.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-25T00:00:40.325769+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "summary": "This test scenario verifies the startup process of a wood processing machine. It assumes the machine is initially turned off. When the user presses the power button, the test expects the machine to turn on and the indicator light to become green.",
+      "raw_responses": [
+        {
+          "response": "This test scenario verifies the startup process of a wood processing machine. It assumes the machine is initially turned off. When the user presses the power button, the test expects the machine to turn on and the indicator light to become green."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 125,
+          "output_tokens": 700,
+          "seconds": 68.881,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n    *   Input Data:\n        *   File: `main.feature`\n        *   Feature: `Start wood processing machine`\n        *   Scenario: `User starts the machine`\n        *   Steps:\n            *   Given: the wood processing machine is turned off\n            *   When: the user presses the power button\n            *   Then: the machine should turn on\n            *   And: the indicator light should be green\n\n2.  **Analyze the Test Case:**\n    *   **Context/Setup:** The wood processing machine starts in an \"off\" state.\n    *   **Action:** The user interacts with the machine by pressing the power button.\n    *   **Expected Outcome 1:** The machine changes state to \"on\".\n    *   **Expected Outcome 2:** The indicator light changes color to \"green\".\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks if the wood processing machine turns on when the user presses the power button. It starts with the machine off. After pressing the button, the machine should be on and the light should be green.\n    *   *Refinement for conciseness and flow:* The test verifies that pressing the power button on a turned-off wood processing machine causes it to turn on and display a green indicator light.\n    *   *Check against constraints:*\n        *   Natural language? Yes.\n        *   Only what the test shows? Yes (off state, press button, on state, green light).\n        *   English? Yes.\n        *   No emoji? Yes.\n\n4.  **Final Polish:**\n    *   \"This test case verifies the startup behavior of a wood processing machine. It begins with the machine in an off state. When the user presses the power button, the machine is expected to turn on and the indicator light should turn green.\"\n\n5.  **Final Review:** Does it add anything not there? No. Does it miss anything important? No. Is it clear? Yes.\n\n    *   *Alternative shorter version:* This scenario verifies that pressing the power button on an off wood processing machine turns it on and changes the indicator light to green.\n\n    Let's go with a version that clearly outlines the pre-condition, action, and post-conditions.\n\n    *   *Selected Version:* This test scenario verifies the startup process of a wood processing machine. It assumes the machine is initially turned off. When the user presses the power button, the test expects the machine to turn on and the indicator light to become green.\n\n6.  **Final Output Generation** (matching the selected version).",
+          "thinking_finished": true,
+          "wall_seconds": 68.887
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "summary": "This test scenario validates the cutting thickness setting feature on a wood processing machine. It assumes the machine is on and currently displays the default thickness. Upon the user setting the cutting thickness to 2 inches, the test expects the display to show \"2 inches\" and the blade to adjust to 2 inches.",
+      "raw_responses": [
+        {
+          "response": "This test scenario validates the cutting thickness setting feature on a wood processing machine. It assumes the machine is on and currently displays the default thickness. Upon the user setting the cutting thickness to 2 inches, the test expects the display to show \"2 inches\" and the blade to adjust to 2 inches."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 147,
+          "output_tokens": 817,
+          "seconds": 80.423,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (Gherkin format, `.feature` file).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n    *   Input Content:\n        *   Feature: Set cutting thickness\n        *   Scenario: User sets the cutting thickness to 2 inches\n        *   Steps:\n            *   Given the wood processing machine is on\n            *   And the machine display shows the default thickness\n            *   When the user sets the cutting thickness to 2 inches\n            *   Then the machine should display \"2 inches\"\n            *   And the blade should adjust to 2 inches\n\n2.  **Analyze the Test Case:**\n    *   **Context/Precondition:** A wood processing machine is turned on, and the display currently shows the default thickness.\n    *   **Action:** The user changes the cutting thickness setting to 2 inches.\n    *   **Expected Outcome:** The display updates to show \"2 inches\", and the physical blade adjusts to match that 2-inch setting.\n\n3.  **Draft the Summary:**\n    *   *Draft 1:* This test checks if a user can set the cutting thickness to 2 inches on a wood processing machine. It starts with the machine on and showing default thickness. When the user sets it to 2 inches, the display should say \"2 inches\" and the blade should move to 2 inches.\n    *   *Refinement (making it more natural and concise):* This test verifies the functionality of setting the cutting thickness on a wood processing machine. Starting with the machine powered on and displaying the default thickness, the scenario confirms that when a user sets the thickness to 2 inches, the display updates to reflect \"2 inches\" and the blade physically adjusts to that measurement.\n\n4.  **Check Constraints:**\n    *   Use only what the test shows? Yes. (No mention of error handling, other thicknesses, or specific button presses).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n5.  **Final Polish:**\n    This test case verifies the process of setting the cutting thickness on a wood processing machine. It begins with the machine powered on and displaying the default thickness. When the user sets the cutting thickness to 2 inches, the test expects the machine display to update to show \"2 inches\" and the blade to physically adjust to 2 inches.\n\n6.  **Final Review against \"Do not invent behavior\":**\n    *   \"physically adjust\" -> The test says \"blade should adjust\". This is accurate enough without inventing *how* it adjusts (motor, manual, etc.).\n    *   \"powered on\" -> Test says \"is on\". Accurate.\n    *   \"default thickness\" -> Test says \"default thickness\". Accurate.\n\n    Let's make it slightly more direct.\n\n    *Revised:* This test scenario validates the cutting thickness setting feature on a wood processing machine. It assumes the machine is on and currently displays the default thickness. Upon the user setting the cutting thickness to 2 inches, the test expects the display to show \"2 inches\" and the blade to adjust to 2 inches.\n\n    This looks good.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 80.428
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "summary": "This test case verifies the wood loading process under the feature Load wood for processing. It assumes the machine is turned on, ready, and the processing mode is selected. When a user places a wood piece on the machine feeder, the expected behavior is for the machine to detect the wood and display the message \"Wood detected\" on the screen.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the wood loading process under the feature Load wood for processing. It assumes the machine is turned on, ready, and the processing mode is selected. When a user places a wood piece on the machine feeder, the expected behavior is for the machine to detect the wood and display the message \"Wood detected\" on the screen."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 143,
+          "output_tokens": 1109,
+          "seconds": 108.86,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin feature file snippet).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Input file: `main.feature`.\n        *   Content: A Feature \"Load wood for processing\" with a Scenario \"User loads wood onto the machine\".\n\n2.  **Analyze the Test Case:**\n    *   **Feature:** Load wood for processing.\n    *   **Scenario:** User loads wood onto the machine.\n    *   **Given (Preconditions):**\n        *   The machine is on and ready.\n        *   The user has selected the processing mode.\n    *   **When (Action):**\n        *   The user loads a wood piece onto the machine feeder.\n    *   **Then (Expected Outcomes):**\n        *   The machine should detect the wood.\n        *   Display \"Wood detected\" on the screen.\n\n3.  **Draft the Summary:**\n    *   *Attempt 1:* This test checks if the machine loads wood. It starts with the machine on and mode selected. Then the user puts wood on the feeder. The machine should detect it and show a message.\n    *   *Attempt 2 (More formal):* This scenario verifies the wood loading process. Assuming the machine is powered on, ready, and in processing mode, the test confirms that placing a wood piece on the feeder results in the machine detecting the wood and displaying the message \"Wood detected\" on the screen.\n    *   *Attempt 3 (Refining for constraints):* Ensure no invented behavior. Stick strictly to the steps.\n\n4.  **Final Polish:**\n    *   Combine the preconditions, action, and expected results into a coherent paragraph.\n    *   Check for emojis (none).\n    *   Check for English (yes).\n    *   Check for accuracy (matches the Gherkin steps).\n\n    *Draft:* This test case verifies the process of loading wood for processing. It assumes the machine is powered on, ready, and set to the processing mode. When a user places a wood piece onto the machine feeder, the system is expected to detect the wood and display the message \"Wood detected\" on the screen.\n\n5.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Construct Output.** (Selecting the draft from step 4).\n\n    *Wait, looking closer at the prompt:* \"Below is one test case from a project's test suite, with the imports and shared setup it uses.\"\n    *Observation:* The provided text *only* shows the feature file content. There are no actual imports or shared setup code visible in the prompt text provided (just the Gherkin syntax). I must summarize based *only* on the provided text.\n    *Correction:* The prompt says \"with the imports and shared setup it uses\" but the input block only contains the Gherkin feature file. I should not hallucinate imports or setup code that isn't there. I will summarize the Gherkin content provided.\n\n    *Revised Draft:* This test scenario validates the wood loading functionality within the processing feature. It begins with the machine in an on and ready state with the processing mode selected. Upon a user loading a wood piece onto the machine feeder, the test expects the machine to detect the wood and display the specific message \"Wood detected\" on the screen.\n\n    *Simpler version:* This test verifies that when a machine is on, ready, and set to processing mode, loading a wood piece onto the feeder causes the machine to detect the wood and display \"Wood detected\" on the screen.\n\n    Let's go with a clear, concise paragraph.\n\n    *Final Plan:*\n    1. Identify the feature context (Load wood for processing).\n    2. Identify the preconditions (Machine on/ready, mode selected).\n    3. Identify the trigger (User loads wood on feeder).\n    4. Identify the outcomes (Detect wood, display message).\n    5. Combine into text.\n\n    *Final Text:* This test case verifies the wood loading process under the feature Load wood for processing. It assumes the machine is turned on, ready, and the processing mode is selected. When a user places a wood piece on the machine feeder, the expected behavior is for the machine to detect the wood and display the message \"Wood detected\" on the screen.cw",
+          "thinking_finished": true,
+          "wall_seconds": 108.866
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "summary": "This test case validates the scenario where a user processes a wood plank. It verifies that after loading the wood onto the machine and setting the desired thickness, pressing the \"Start Processing\" button results in the machine processing the wood and producing it at the specified thickness.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the scenario where a user processes a wood plank. It verifies that after loading the wood onto the machine and setting the desired thickness, pressing the \"Start Processing\" button results in the machine processing the wood and producing it at the specified thickness."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 140,
+          "output_tokens": 699,
+          "seconds": 68.826,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Test file: `main.feature`.\n\n2.  **Analyze the Input Data:**\n    *   Feature: `Process wood plank`\n    *   Scenario: `User processes a wood plank`\n    *   Steps:\n        *   Given: `the wood is loaded onto the machine`\n        *   And: `the desired thickness is set`\n        *   When: `the user presses the \"Start Processing\" button`\n        *   Then: `the machine should process the wood`\n        *   And: `the wood should come out at the specified thickness`\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test verifies in plain English based *only* on the provided steps.\n    *   *Context:* It's a test for processing a wood plank.\n    *   *Preconditions:* Wood is loaded, thickness is set.\n    *   *Action:* User presses \"Start Processing\".\n    *   *Expected Outcome:* Machine processes wood, output matches specified thickness.\n\n    *Draft 1:* This test checks the process wood plank feature. It verifies that when wood is loaded and thickness is set, pressing the Start Processing button makes the machine process the wood and output it at the specified thickness.\n\n    *Refining for constraints:* Ensure no emoji, strictly based on text.\n\n    *Draft 2:* This test scenario verifies the process wood plank feature. It confirms that after loading wood onto the machine and setting the desired thickness, pressing the Start Processing button results in the machine processing the wood and producing it at the specified thickness.\n\n4.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes (no extra details about error handling, speed, etc.).\n    *   Write in English? Yes.\n    *   Use no emoji? Yes.\n\n5.  **Final Polish:**\n    This test case verifies the functionality of processing a wood plank. It confirms that when wood is loaded onto the machine and the desired thickness is set, pressing the \"Start Processing\" button causes the machine to process the wood and output it at the specified thickness.\n\n    *Self-Correction:* Keep it concise.\n\n    *Revised:* This test case validates the scenario where a user processes a wood plank. It verifies that after loading the wood onto the machine and setting the desired thickness, pressing the \"Start Processing\" button results in the machine processing the wood and producing it at the specified thickness.\n\n6.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 68.831
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

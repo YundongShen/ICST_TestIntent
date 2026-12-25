@@ -1,0 +1,221 @@
+{
+  "test_case_id": "tc_cli.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/cli.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:35:43.981827+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "cli.spec_1",
+      "objects": [
+        "cli.parseCozyURL"
+      ],
+      "goals": [
+        "Verify that `cli.parseCozyURL` returns the input URL unchanged when the input URL does not contain a trailing slash."
+      ],
+      "activities": [
+        "Import the 'cli' module.",
+        "Define the input URL as 'https://toto.mycozy.cloud'.",
+        "Call the 'cli.parseCozyURL' function with the input URL 'https://toto.mycozy.cloud'.",
+        "Assert that the returned value from 'cli.parseCozyURL' is 'https://toto.mycozy.cloud'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cli.parseCozyURL\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `cli.parseCozyURL` returns the input URL unchanged when the input URL does not contain a trailing slash.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the 'cli' module.\", \"Define the input URL as 'https://toto.mycozy.cloud'.\", \"Call the 'cli.parseCozyURL' function with the input URL 'https://toto.mycozy.cloud'.\", \"Assert that the returned value from 'cli.parseCozyURL' is 'https://toto.mycozy.cloud'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 368,
+          "output_tokens": 11,
+          "thinking_tokens": 375,
+          "seconds": 3.592,
+          "attempts": 1,
+          "wall_seconds": 8.592
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 31,
+          "thinking_tokens": 942,
+          "seconds": 5.474,
+          "attempts": 1,
+          "wall_seconds": 10.474
+        },
+        {
+          "input_tokens": 373,
+          "output_tokens": 85,
+          "thinking_tokens": 792,
+          "seconds": 5.315,
+          "attempts": 1,
+          "wall_seconds": 10.316
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_2",
+      "objects": [
+        "cli.parseCozyURL"
+      ],
+      "goals": [
+        "Verify that cli.parseCozyURL removes a trailing slash from a URL."
+      ],
+      "activities": [
+        "Define the input URL as 'https://toto.mycozy.cloud/'.",
+        "Call `cli.parseCozyURL` with the input URL.",
+        "Assert that the result of `cli.parseCozyURL` is 'https://toto.mycozy.cloud'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cli.parseCozyURL\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that cli.parseCozyURL removes a trailing slash from a URL.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define the input URL as 'https://toto.mycozy.cloud/'.\", \"Call `cli.parseCozyURL` with the input URL.\", \"Assert that the result of `cli.parseCozyURL` is 'https://toto.mycozy.cloud'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 365,
+          "output_tokens": 11,
+          "thinking_tokens": 466,
+          "seconds": 4.158,
+          "attempts": 1,
+          "wall_seconds": 9.158
+        },
+        {
+          "input_tokens": 343,
+          "output_tokens": 21,
+          "thinking_tokens": 352,
+          "seconds": 3.541,
+          "attempts": 1,
+          "wall_seconds": 8.542
+        },
+        {
+          "input_tokens": 360,
+          "output_tokens": 64,
+          "thinking_tokens": 736,
+          "seconds": 4.868,
+          "attempts": 1,
+          "wall_seconds": 9.868
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_3",
+      "objects": [
+        "cli",
+        "cli.parseCozyURL"
+      ],
+      "goals": [
+        "Verifies that cli.parseCozyURL removes the app suffix from a Cozy URL, specifically removing '-drive' from 'https://toto-drive.mycozy.cloud/' to produce 'https://toto.mycozy.cloud'."
+      ],
+      "activities": [
+        "Import the 'cli' module.",
+        "Define the input URL as 'https://toto-drive.mycozy.cloud/'.",
+        "Call the `cli.parseCozyURL` function with the input URL.",
+        "Assert that the result of `cli.parseCozyURL` is 'https://toto.mycozy.cloud'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cli\", \"cli.parseCozyURL\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that cli.parseCozyURL removes the app suffix from a Cozy URL, specifically removing '-drive' from 'https://toto-drive.mycozy.cloud/' to produce 'https://toto.mycozy.cloud'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the 'cli' module.\", \"Define the input URL as 'https://toto-drive.mycozy.cloud/'.\", \"Call the `cli.parseCozyURL` function with the input URL.\", \"Assert that the result of `cli.parseCozyURL` is 'https://toto.mycozy.cloud'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 367,
+          "output_tokens": 14,
+          "thinking_tokens": 1956,
+          "seconds": 11.233,
+          "attempts": 1,
+          "wall_seconds": 16.233
+        },
+        {
+          "input_tokens": 348,
+          "output_tokens": 54,
+          "thinking_tokens": 745,
+          "seconds": 5.098,
+          "attempts": 1,
+          "wall_seconds": 10.098
+        },
+        {
+          "input_tokens": 400,
+          "output_tokens": 76,
+          "thinking_tokens": 618,
+          "seconds": 4.611,
+          "attempts": 1,
+          "wall_seconds": 9.611
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_4",
+      "objects": [
+        "cli.parseCozyURL"
+      ],
+      "goals": [
+        "Verify that `cli.parseCozyURL` throws an error with the message 'Cozy url must start with `http`' when the input URL does not begin with 'http'."
+      ],
+      "activities": [
+        "Define a test URL variable 'cozyUrl' with the value 'toto.mycozy.cloud'.",
+        "Attempt to call 'cli.parseCozyURL' with 'cozyUrl' and catch any thrown error.",
+        "Verify that the caught error's message matches 'Cozy url must start with `http`'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"cli.parseCozyURL\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `cli.parseCozyURL` throws an error with the message 'Cozy url must start with `http`' when the input URL does not begin with 'http'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define a test URL variable 'cozyUrl' with the value 'toto.mycozy.cloud'.\", \"Attempt to call 'cli.parseCozyURL' with 'cozyUrl' and catch any thrown error.\", \"Verify that the caught error's message matches 'Cozy url must start with `http`'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 393,
+          "output_tokens": 11,
+          "thinking_tokens": 601,
+          "seconds": 4.649,
+          "attempts": 1,
+          "wall_seconds": 9.65
+        },
+        {
+          "input_tokens": 371,
+          "output_tokens": 43,
+          "thinking_tokens": 654,
+          "seconds": 4.439,
+          "attempts": 1,
+          "wall_seconds": 9.439
+        },
+        {
+          "input_tokens": 411,
+          "output_tokens": 73,
+          "thinking_tokens": 802,
+          "seconds": 6.125,
+          "attempts": 1,
+          "wall_seconds": 11.125
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

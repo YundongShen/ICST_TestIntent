@@ -1,0 +1,45 @@
+{
+  "test_case_id": "tc_AssertTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/AssertTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:32:32.526504+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "objects": [
+        "List<String> mockList",
+        "mockList.size()"
+      ],
+      "goals": [
+        "Verify that `mockList.size()` returns the configured value of 999."
+      ],
+      "activities": [
+        "Configure `mockList.size()` to return the integer value 999.",
+        "Invoke `mockList.size()` and assert that its return value is equal to 999 using `MatcherAssert.assertThat`.",
+        "Invoke `mockList.size()` and assert that its return value is equal to 999 using `Assertions.assertThat`.",
+        "Invoke `mockList.size()` and assert that its return value is equal to 999 using `org.junit.jupiter.api.Assertions.assertEquals`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"List<String> mockList\", \"mockList.size()\"], \"goals\": [\"Verify that `mockList.size()` returns the configured value of 999.\"], \"activities\": [\"Configure `mockList.size()` to return the integer value 999.\", \"Invoke `mockList.size()` and assert that its return value is equal to 999 using `MatcherAssert.assertThat`.\", \"Invoke `mockList.size()` and assert that its return value is equal to 999 using `Assertions.assertThat`.\", \"Invoke `mockList.size()` and assert that its return value is equal to 999 using `org.junit.jupiter.api.Assertions.assertEquals`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 926,
+          "output_tokens": 155,
+          "thinking_tokens": 1367,
+          "seconds": 7.307,
+          "attempts": 1,
+          "wall_seconds": 12.307
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,109 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/US10.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "intent": {
+        "objects": [
+          "cultivo de papa",
+          "gasto",
+          "base de datos",
+          "total invertido"
+        ],
+        "goals": [
+          "Verificar que el gasto se asocia al cultivo de papa",
+          "Verificar que el gasto se suma al total invertido",
+          "Verificar el registro de gastos en la base de datos"
+        ],
+        "activities": [
+          "Establecer que el usuario compró fertilizante",
+          "Registrar el gasto “Compra de fertilizante – S/ 150” en el cultivo de papa",
+          "Verificar que el gasto se asocia al cultivo de papa",
+          "Verificar el registro de gastos en la base de datos",
+          "Verificar que el gasto se suma al total invertido"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verificar el registro de gastos en la base de datos: The artifact contains a table header mentioning 'Registro de gastos en la base de datos' but provides no executable steps, assertions, or code to actually verify this database operation.",
+          "not supported by the artifact: Verificar que el gasto se suma al total invertido: The artifact states this as a 'Then' condition but lacks the specific assertion logic or code to mathematically verify the summation.",
+          "not supported by the artifact: Verificar que el gasto se asocia al cultivo de papa: The artifact states this as a 'Then' condition but lacks the specific assertion logic or code to verify the association relationship."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verificar el registro de gastos en la base de datos: The artifact contains a table header mentioning 'Registro de gastos en la base de datos' but provides no executable steps, assertions, or code to actually verify this database operation.\",\n\"Verificar que el gasto se suma al total invertido: The artifact states this as a 'Then' condition but lacks the specific assertion logic or code to mathematically verify the summation.\",\n\"Verificar que el gasto se asocia al cultivo de papa: The artifact states this as a 'Then' condition but lacks the specific assertion logic or code to verify the association relationship.\"\n]\n}",
+          "input_tokens": 445,
+          "output_tokens": 146,
+          "seconds": 14.719,
+          "wall_seconds": 14.726
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.536
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "intent": {
+        "objects": [
+          "cultivo",
+          "panel financiero",
+          "Periodo",
+          "Reporte",
+          "gastos"
+        ],
+        "goals": [
+          "Verify that selecting a crop and accessing the financial panel displays a summary of all expenses made with dates, concepts, and amounts",
+          "Verify that the report table includes expense concepts, amounts, and total investment"
+        ],
+        "activities": [
+          "Select a crop",
+          "Access the financial panel",
+          "Verify that a summary of all expenses is displayed with dates, concepts, and amounts",
+          "Verify that the report table includes expense concepts, amounts, and total investment"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact specifies verifying 'dates' in the summary (Then step), but the provided 'Tabla dada en el Reporte' example table only lists 'Concepto de gasto' and 'Monto del consepto', omitting any column or data for dates.",
+          "not supported by the artifact: The 'Examples' section defines input parameters for 'Periodo deseado' (start and end dates), but the test steps do not include an activity to apply or filter by this period, nor does the assertion verify that the report respects this date range."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test artifact specifies verifying 'dates' in the summary (Then step), but the provided 'Tabla dada en el Reporte' example table only lists 'Concepto de gasto' and 'Monto del consepto', omitting any column or data for dates.\",\n    \"The 'Examples' section defines input parameters for 'Periodo deseado' (start and end dates), but the test steps do not include an activity to apply or filter by this period, nor does the assertion verify that the report respects this date range.\"\n  ]\n}",
+          "input_tokens": 442,
+          "output_tokens": 130,
+          "seconds": 13.125,
+          "wall_seconds": 13.132
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 234,
+          "output_tokens": 11,
+          "seconds": 1.504,
+          "wall_seconds": 1.509
+        }
+      ]
+    }
+  ]
+}

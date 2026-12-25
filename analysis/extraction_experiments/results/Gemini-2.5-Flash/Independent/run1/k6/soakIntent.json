@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_soak",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/soak.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:19:31.170768+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "objects": [
+        "http://localhost:5249/urls/test",
+        "response",
+        "r.status"
+      ],
+      "goals": [
+        "Verify that the HTTP GET request to 'http://localhost:5249/urls/test' returns an HTTP status code of 301."
+      ],
+      "activities": [
+        "Send an HTTP GET request to 'http://localhost:5249/urls/test'.",
+        "Check that the HTTP response from the previous request has a status code of 301.",
+        "Pause test execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"http://localhost:5249/urls/test\", \"response\", \"r.status\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the HTTP GET request to 'http://localhost:5249/urls/test' returns an HTTP status code of 301.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Send an HTTP GET request to 'http://localhost:5249/urls/test'.\", \"Check that the HTTP response from the previous request has a status code of 301.\", \"Pause test execution for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 443,
+          "output_tokens": 30,
+          "thinking_tokens": 2168,
+          "seconds": 10.825,
+          "attempts": 1,
+          "wall_seconds": 15.825
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 37,
+          "thinking_tokens": 446,
+          "seconds": 4.26,
+          "attempts": 1,
+          "wall_seconds": 9.26
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 55,
+          "thinking_tokens": 824,
+          "seconds": 5.952,
+          "attempts": 1,
+          "wall_seconds": 10.952
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

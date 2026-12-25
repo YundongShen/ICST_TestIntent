@@ -1,0 +1,53 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "initial_intent": {
+        "objects": [
+          "cssCode directive",
+          "element"
+        ],
+        "goals": [
+          "Verify that the text content of the element is 'this is the cssCode directive'"
+        ],
+        "activities": [
+          "Create an angular element with the css-code tag",
+          "Compile the element with the scope using $compile",
+          "Apply the scope using $apply",
+          "Assert that the element text equals 'this is the cssCode directive'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "cssCode directive",
+          "element"
+        ],
+        "goals": [
+          "Verify that the text content of the element is 'this is the cssCode directive'"
+        ],
+        "activities": [
+          "Create an angular element with the css-code tag",
+          "Compile the element with the scope using $compile",
+          "Apply the scope using $apply",
+          "Assert that the element text equals 'this is the cssCode directive'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

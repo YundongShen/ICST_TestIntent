@@ -1,0 +1,54 @@
+{
+  "test_case_id": "tc_vlSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:29:30.562202+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "objects": [
+        "vlSpecEditor directive",
+        "Spec service's chart property",
+        "element with class '.vlspec' within the vlSpecEditor directive",
+        "element with class '.shorthand' within the vlSpecEditor directive"
+      ],
+      "goals": [
+        "Verify that the vlSpecEditor directive displays the 'cleanSpec' value from Spec.chart in its '.vlspec' element.",
+        "Verify that the vlSpecEditor directive displays the 'shorthand' value from Spec.chart in its '.shorthand' element."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide the 'vl' constant to the 'polestar' module.",
+        "Mock the 'uiZeroclipDirective' factory.",
+        "Mock the 'Spec' service to return an object with 'cleanSpec: {}' and 'shorthand: 'point.'' for its 'chart' property.",
+        "Create a new Angular scope.",
+        "Instantiate the 'vl-spec-editor' directive element.",
+        "Compile the 'vl-spec-editor' directive element with the scope.",
+        "Trigger an Angular digest cycle on the scope.",
+        "Verify that the value of the '.vlspec' element within the 'vl-spec-editor' directive is '{}'.",
+        "Verify that the value of the '.shorthand' element within the 'vl-spec-editor' directive is 'point.'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vlSpecEditor directive\", \"Spec service's chart property\", \"element with class '.vlspec' within the vlSpecEditor directive\", \"element with class '.shorthand' within the vlSpecEditor directive\"], \"goals\": [\"Verify that the vlSpecEditor directive displays the 'cleanSpec' value from Spec.chart in its '.vlspec' element.\", \"Verify that the vlSpecEditor directive displays the 'shorthand' value from Spec.chart in its '.shorthand' element.\"], \"activities\": [\"Load the 'polestar' module.\", \"Provide the 'vl' constant to the 'polestar' module.\", \"Mock the 'uiZeroclipDirective' factory.\", \"Mock the 'Spec' service to return an object with 'cleanSpec: {}' and 'shorthand: 'point.'' for its 'chart' property.\", \"Create a new Angular scope.\", \"Instantiate the 'vl-spec-editor' directive element.\", \"Compile the 'vl-spec-editor' directive element with the scope.\", \"Trigger an Angular digest cycle on the scope.\", \"Verify that the value of the '.vlspec' element within the 'vl-spec-editor' directive is '{}'.\", \"Verify that the value of the '.shorthand' element within the 'vl-spec-editor' directive is 'point.'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 904,
+          "output_tokens": 284,
+          "thinking_tokens": 2566,
+          "seconds": 14.443,
+          "attempts": 1,
+          "wall_seconds": 19.443
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

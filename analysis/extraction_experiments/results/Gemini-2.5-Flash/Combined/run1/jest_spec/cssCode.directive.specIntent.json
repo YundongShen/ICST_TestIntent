@@ -1,0 +1,48 @@
+{
+  "test_case_id": "tc_cssCode.directive.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:20:08.693250+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "objects": [
+        "Directive: cssCode",
+        "css-code directive instance"
+      ],
+      "goals": [
+        "Verify that the cssCode directive renders the text 'this is the cssCode directive'"
+      ],
+      "activities": [
+        "Load the 'googleWebfontsHelperApp' module",
+        "Load the 'app/cssCode/cssCode.html' template",
+        "Create a new Angular scope",
+        "Create an HTML element for the 'css-code' directive",
+        "Compile the 'css-code' element with the created scope",
+        "Apply the scope changes to render the directive",
+        "Assert that the text content of the compiled 'css-code' element is 'this is the cssCode directive'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Directive: cssCode\", \"css-code directive instance\"], \"goals\": [\"Verify that the cssCode directive renders the text 'this is the cssCode directive'\"], \"activities\": [\"Load the 'googleWebfontsHelperApp' module\", \"Load the 'app/cssCode/cssCode.html' template\", \"Create a new Angular scope\", \"Create an HTML element for the 'css-code' directive\", \"Compile the 'css-code' element with the created scope\", \"Apply the scope changes to render the directive\", \"Assert that the text content of the compiled 'css-code' element is 'this is the cssCode directive'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 749,
+          "output_tokens": 139,
+          "thinking_tokens": 2617,
+          "seconds": 12.975,
+          "attempts": 1,
+          "wall_seconds": 17.975
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

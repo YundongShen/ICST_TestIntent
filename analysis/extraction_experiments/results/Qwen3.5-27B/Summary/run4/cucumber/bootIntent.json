@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_boot",
+  "source_file": "Data/Test_Suite/cucumber/boot.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T23:57:14.754392+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "summary": "This test case validates the basic boot process for a Fedora virtual machine. It downloads a VM image from a provided URL, turns the VM on, and checks for specific boot milestones. The test expects the bootloader prompt to appear within 30 seconds, the kernel to load within 60 seconds, systemd to be running, and a login prompt to appear within 480 seconds. The scenario is executed using two example URLs corresponding to Fedora 20 images for x86_64 and i386 architectures.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the basic boot process for a Fedora virtual machine. It downloads a VM image from a provided URL, turns the VM on, and checks for specific boot milestones. The test expects the bootloader prompt to appear within 30 seconds, the kernel to load within 60 seconds, systemd to be running, and a login prompt to appear within 480 seconds. The scenario is executed using two example URLs corresponding to Fedora 20 images for x86_64 and i386 architectures."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 311,
+          "output_tokens": 1299,
+          "seconds": 127.001,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (specifically a Gherkin-style feature file named `boot.feature`).\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Input Data:**\n    *   **File:** `boot.feature`\n    *   **Feature:** Basic bootability\n    *   **Description:** Cover the basic boot process. Ensure that we see a bootloader and a login prompt is displayed.\n    *   **Background:** Some virtual machine with Fedora.\n    *   **Scenario Outline:** Login prompt\n    *   **Steps:**\n        *   Given a VM is downloaded from \"<URL>\"\n        *   When the VM is turned on\n        *   Then we expect the bootloader prompt to appear in 30 seconds at most\n        *   And we expect the kernel to be loaded in 60 seconds at most\n        *   And systemd to be running\n        *   And we expect a login prompt to appear in 480 seconds at most\n    *   **Examples:** Two specific URLs for Fedora 20 images (x86_64 and i386).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the provided text.\n    *   *Key Elements:*\n        *   It tests basic bootability.\n        *   It uses Fedora virtual machines (specifically version 20 images from the provided URLs).\n        *   It downloads a VM image.\n        *   It turns on the VM.\n        *   It checks for specific events within specific time limits:\n            *   Bootloader prompt (max 30s).\n            *   Kernel loaded (max 60s).\n            *   Systemd running (no time limit specified in the step, just state).\n            *   Login prompt (max 480s).\n    *   *Constraint Check:* Do not invent behavior. For example, don't say \"it verifies network connectivity\" because that's not in the text. Don't say \"it installs packages\". Stick to the Gherkin steps.\n\n4.  **Refining the Summary:**\n    *   *Draft 1:* This test checks basic bootability for Fedora VMs. It downloads a VM from a URL, turns it on, and checks that the bootloader appears within 30 seconds. It also checks the kernel loads within 60 seconds, systemd is running, and a login prompt appears within 480 seconds. It runs this for two specific Fedora 20 URLs.\n    *   *Critique 1:* Accurate. Covers the Feature, Scenario, Steps, and Examples.\n    *   *Draft 2 (More formal):* The test case verifies the basic boot process of a Fedora virtual machine. It downloads a specific VM image, starts the machine, and validates that the bootloader prompt appears within 30 seconds, the kernel loads within 60 seconds, systemd is running, and a login prompt is displayed within 480 seconds. The test is executed against two Fedora 20 image URLs for x86_64 and i386 architectures.\n\n5.  **Final Polish:**\n    *   Ensure no emoji.\n    *   Ensure English.\n    *   Ensure no hallucinations.\n\n    *Selected Version:*\n    This test case verifies the basic bootability of a Fedora virtual machine. It downloads a VM image from a specified URL, powers on the machine, and validates the boot sequence. Specifically, it asserts that the bootloader prompt appears within 30 seconds, the kernel loads within 60 seconds, systemd is running, and a login prompt is displayed within 480 seconds. The test is parameterized to run against two Fedora 20 image URLs for x86_64 and i386 architectures.\n\n6.  **Final Review against Constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n    *Self-Correction on \"Background\":* The background says \"Some virtual machine with Fedora\". The examples specify Fedora 20. I should mention Fedora generally or specifically based on the examples. The examples are specific, so mentioning Fedora 20 is accurate based on the provided text.\n\n    *Refining the \"systemd\" part:* The step says \"And systemd to be running\". It doesn't specify a time limit for that specific check, unlike the others. I should reflect that accurately.\n\n    *Revised Draft:*\n    This test case validates the basic boot process for a Fedora virtual machine. It downloads a VM image from a provided URL, turns the VM on, and checks for specific boot milestones. The test expects the bootloader prompt to appear within 30 seconds, the kernel to load within 60 seconds, systemd to be running, and a login prompt to appear within 480 seconds. The scenario is executed using two example URLs corresponding to Fedora 20 images for x86_64 and i386 architectures.\n\n    This looks solid.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 127.008
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

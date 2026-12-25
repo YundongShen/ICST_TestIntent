@@ -1,0 +1,165 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cypress/teste2e.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "intent": {
+        "objects": [
+          ".ml-auto.items-center > .flex",
+          "#user",
+          "#password",
+          ".z-0"
+        ],
+        "goals": [
+          "Verify the existence of the element #user after visiting the home page and clicking .ml-auto.items-center > .flex",
+          "Verify the existence of the element #password after visiting the home page and clicking .ml-auto.items-center > .flex",
+          "Verify the visibility of the element .z-0 after visiting the home page and clicking .ml-auto.items-center > .flex"
+        ],
+        "activities": [
+          "Visit http://localhost:3000",
+          "Click .ml-auto.items-center > .flex",
+          "Verify the existence of the element #user",
+          "Verify the existence of the element #password",
+          "Verify the visibility of the element .z-0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 387,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.572
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 279,
+          "output_tokens": 15,
+          "seconds": 1.921,
+          "wall_seconds": 1.932
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_2",
+      "intent": {
+        "objects": [
+          "http://localhost:3000",
+          ".ml-auto.items-center > .flex",
+          "#user",
+          "#password",
+          ".z-0",
+          "[data-content=\"\"] > div"
+        ],
+        "goals": [
+          "Verify that the element [data-content=\"\"] > div is visible after visiting http://localhost:3000, clicking .ml-auto.items-center > .flex, typing '9999999' into #user, typing '9999' into #password, and clicking .z-0"
+        ],
+        "activities": [
+          "Visit http://localhost:3000",
+          "Click .ml-auto.items-center > .flex",
+          "Type '9999999' into #user",
+          "Type '9999' into #password",
+          "Click .z-0",
+          "Verify that [data-content=\"\"] > div is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 437,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.578
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 301,
+          "output_tokens": 17,
+          "seconds": 2.091,
+          "wall_seconds": 2.097
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_3",
+      "intent": {
+        "objects": [
+          "http://localhost:3000",
+          ".ml-auto.items-center > .flex",
+          "#user",
+          "#password",
+          ".z-0",
+          "[href=\"/finos/v1/11/management\"] > .gap-2",
+          ":nth-child(2) > .h-auto > .tap-highlight-transparent",
+          ".sm\\:flex-col > .z-0",
+          "form > :nth-child(1) > .group > .relative",
+          ":nth-child(2) > .group > .relative",
+          "form > .flex-row > .z-0"
+        ],
+        "goals": [
+          "Verify the Golden Path journey for creating a new role, including login with user '99999999', navigation to the management section, and submission of role name 'Administrador' with description 'Se encarga de dar permisos'."
+        ],
+        "activities": [
+          "Visit http://localhost:3000",
+          "Click .ml-auto.items-center > .flex",
+          "Type 99999999 into #user",
+          "Type 99999999 into #password",
+          "Click .z-0",
+          "Click [href=\"/finos/v1/11/management\"] > .gap-2",
+          "Click :nth-child(2) > .h-auto > .tap-highlight-transparent",
+          "Click .sm\\:flex-col > .z-0",
+          "Type Administrador into form > :nth-child(1) > .group > .relative",
+          "Type Se encarga de dar permisos into :nth-child(2) > .group > .relative",
+          "Click form > .flex-row > .z-0"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The intent claims to verify the 'submission' of the role, but the test artifact only performs a click on the submit button ('form > .flex-row > .z-0') without any assertions to confirm the role was successfully created or the form was processed.",
+          "not supported by the artifact: The intent states the goal is to 'Verify the Golden Path journey', implying a complete end-to-end validation, but the artifact lacks assertions to verify login success, navigation success, or data persistence, making the verification claim unsupported by the actual checks."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The intent claims to verify the 'submission' of the role, but the test artifact only performs a click on the submit button ('form > .flex-row > .z-0') without any assertions to confirm the role was successfully created or the form was processed.\",\n    \"The intent states the goal is to 'Verify the Golden Path journey', implying a complete end-to-end validation, but the artifact lacks assertions to verify login success, navigation success, or data persistence, making the verification claim unsupported by the actual checks.\"\n  ]\n}",
+          "input_tokens": 802,
+          "output_tokens": 128,
+          "seconds": 12.971,
+          "wall_seconds": 12.987
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 467,
+          "output_tokens": 15,
+          "seconds": 1.957,
+          "wall_seconds": 1.964
+        }
+      ]
+    }
+  ]
+}

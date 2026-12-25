@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T22:24:21.140818+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "summary": "The test case validates the BUTTER function from the BUTTER module. It generates a sine wave signal `y` over a linear range `x` from 0.0 to 10.0, adding a constant value of 1 to the sine output. The test first asserts that the mean of this input signal is between 0.9 and 1.1. The signal is then wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, critical frequency of 12, btype set to \"highpass\", and sample rate of 25. Finally, the test asserts that the mean of the filtered output `y` values is close to 0 within an absolute tolerance of 0.01.",
+      "raw_responses": [
+        {
+          "response": "The test case validates the BUTTER function from the BUTTER module. It generates a sine wave signal `y` over a linear range `x` from 0.0 to 10.0, adding a constant value of 1 to the sine output. The test first asserts that the mean of this input signal is between 0.9 and 1.1. The signal is then wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, critical frequency of 12, btype set to \"highpass\", and sample rate of 25. Finally, the test asserts that the mean of the filtered output `y` values is close to 0 within an absolute tolerance of 0.01."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 271,
+          "output_tokens": 1435,
+          "seconds": 141.989,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case (`test_BUTTER`) from a file `BUTTER_test_.py`, including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Imports:** `numpy as np`, `OrderedPair` from `flojoy`.\n    *   **Function:** `test_BUTTER(mock_flojoy_decorator)`.\n    *   **Module Import:** `import BUTTER`.\n    *   **Setup:**\n        *   Creates an array `x` using `np.linspace` from 0.0 to 10.0 with 1000 points.\n        *   Creates an array `y` as a sine wave (`np.sin(2.0 * np.pi * x)`) shifted up by 1 (`+ 1`).\n        *   **Assertion 1:** Checks that the mean of `y` is between 0.9 and 1.1 (verifying the shift).\n    *   **Execution:**\n        *   Wraps `x` and `y` into an `OrderedPair` element.\n        *   Calls `BUTTER.BUTTER` with specific arguments:\n            *   `element`: the OrderedPair.\n            *   `filter_order`: 1.\n            *   `critical_frequency`: 12.\n            *   `btype`: \"highpass\".\n            *   `sample_rate`: 25.\n        *   Stores the result in `res`.\n    *   **Assertion 2:**\n        *   Checks that the mean of `res.y` is close to 0 (within absolute tolerance 0.01).\n        *   Comment indicates this expects the DC offset (the +1 shift) to be removed by the highpass filter.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does without adding external knowledge not present in the code.\n    *   *Step 1:* Identify the purpose. It tests the `BUTTER` function from the `BUTTER` module.\n    *   *Step 2:* Describe the input data. It generates a sine wave signal with a DC offset of 1.\n    *   *Step 3:* Describe the verification of input. It asserts the mean of the input signal is approximately 1.\n    *   *Step 4:* Describe the operation. It applies a highpass Butterworth filter with specific parameters (order 1, critical frequency 12, sample rate 25).\n    *   *Step 5:* Describe the expected output. It asserts the mean of the filtered signal is close to zero, implying the DC offset was removed.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No emoji? Yes. English? Yes. No invented behavior? Yes.\n    *   *Draft:* The test verifies the BUTTER function by generating a sine wave signal shifted by 1. It first confirms the input signal's mean is approximately 1. Then, it passes the signal as an OrderedPair to the BUTTER function configured as a highpass filter with a filter order of 1, critical frequency of 12, and sample rate of 25. Finally, it asserts that the mean of the filtered output is close to zero, indicating the DC offset was removed.\n\n5.  **Final Polish:** Make it concise and flow well.\n    *   \"This test case validates the BUTTER function from the BUTTER module.\"\n    *   \"It creates a sine wave signal with a DC offset of 1 and verifies the input mean is between 0.9 and 1.1.\"\n    *   \"The signal is wrapped in an OrderedPair and processed by the BUTTER function using a highpass filter configuration with a filter order of 1, critical frequency of 12, and sample rate of 25.\"\n    *   \"The test concludes by asserting that the mean of the filtered output is approximately zero within a tolerance of 0.01.\"\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n    *Self-Correction on \"DC offset\":* The code comment says \"Sine mean should be between -1 and 1\" (which is actually incorrect for a standard sine, but the code adds 1, so mean is 1). The code comment says \"Butter'ed sine mean should be close to zero.\" I should reflect the code's logic rather than interpreting \"DC offset\" too heavily, though \"shifted by 1\" is explicit in the code `+ 1`. I will stick to describing the values.\n\n    *Revised Draft:*\n    The test case imports the BUTTER module and creates a sine wave signal `y` based on a linear space `x` from 0.0 to 10.0, adding 1 to the sine values. It asserts that the mean of this input signal is between 0.9 and 1.1. The signal is then packaged into an OrderedPair and passed to the BUTTER function with a filter order of 1, critical frequency of 12, btype set to \"highpass\", and sample rate of 25. Finally, the test asserts that the mean of the resulting y-values is close to 0 with an absolute tolerance of 0.01.\n\n    This looks accurate and strictly follows the code.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 141.997
+        }
+      ]
+    }
+  ],
+  "run": 2,
+  "seed": 2,
+  "task": "summary"
+}

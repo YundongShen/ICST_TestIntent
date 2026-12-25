@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_locustfile_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_3.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:32:49.919649+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "objects": [
+        "GET /",
+        "POST /predict"
+      ],
+      "goals": [
+        "Simulate user load and evaluate the performance of the index page via GET requests and the predict endpoint via POST requests containing sample hotel booking data."
+      ],
+      "activities": [
+        "Configure the simulated user to wait between 1 and 5 seconds between tasks",
+        "Send an HTTP GET request to the '/' endpoint",
+        "Send an HTTP POST request to the '/predict' endpoint with a data payload containing specific values for hotel, market_segment, deposit_type, lead_time, days_in_waiting_list, previous_cancellations, previous_bookings_not_canceled, booking_changes, and total_of_special_requests"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"GET /\", \"POST /predict\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Simulate user load and evaluate the performance of the index page via GET requests and the predict endpoint via POST requests containing sample hotel booking data.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Configure the simulated user to wait between 1 and 5 seconds between tasks\",\n    \"Send an HTTP GET request to the '/' endpoint\",\n    \"Send an HTTP POST request to the '/predict' endpoint with a data payload containing specific values for hotel, market_segment, deposit_type, lead_time, days_in_waiting_list, previous_cancellations, previous_bookings_not_canceled, booking_changes, and total_of_special_requests\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 12,
+          "thinking_tokens": 320,
+          "seconds": 6.482,
+          "attempts": 1,
+          "wall_seconds": 11.482
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 43,
+          "thinking_tokens": 441,
+          "seconds": 6.826,
+          "attempts": 1,
+          "wall_seconds": 11.826
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 115,
+          "thinking_tokens": 1462,
+          "seconds": 18.533,
+          "attempts": 1,
+          "wall_seconds": 23.533
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,181 @@
+{
+  "test_case_id": "tc_ADD_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:48:14.628234+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "objects": [
+        "ADD.ADD",
+        "Vector"
+      ],
+      "goals": [
+        "The ADD.ADD function correctly performs element-wise addition of two Vector objects, ensuring the 'v' attribute of the output Vector matches the element-wise sum of the 'v' attributes of the input Vector objects."
+      ],
+      "activities": [
+        "Create a Vector object `x` with its `v` attribute initialized to `np.arange(-10, 10, 1)`.",
+        "Create a Vector object `y` with its `v` attribute initialized to `np.arange(-20, 20, 2)`.",
+        "Call the `ADD.ADD` function with `x` as the input `a` and `y` as the input `b` (passed as `[y]`), storing the returned Vector object in `res`.",
+        "Verify that the `v` attribute of the resulting Vector object `res` is approximately equal to the element-wise sum of the `v` attributes of the input Vector objects `x` and `y`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"Vector\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The ADD.ADD function correctly performs element-wise addition of two Vector objects, ensuring the 'v' attribute of the output Vector matches the element-wise sum of the 'v' attributes of the input Vector objects.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a Vector object `x` with its `v` attribute initialized to `np.arange(-10, 10, 1)`.\", \"Create a Vector object `y` with its `v` attribute initialized to `np.arange(-20, 20, 2)`.\", \"Call the `ADD.ADD` function with `x` as the input `a` and `y` as the input `b` (passed as `[y]`), storing the returned Vector object in `res`.\", \"Verify that the `v` attribute of the resulting Vector object `res` is approximately equal to the element-wise sum of the `v` attributes of the input Vector objects `x` and `y`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 403,
+          "output_tokens": 11,
+          "thinking_tokens": 658,
+          "seconds": 4.964,
+          "attempts": 1,
+          "wall_seconds": 9.964
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 49,
+          "thinking_tokens": 643,
+          "seconds": 4.552,
+          "attempts": 1,
+          "wall_seconds": 9.552
+        },
+        {
+          "input_tokens": 426,
+          "output_tokens": 159,
+          "thinking_tokens": 1508,
+          "seconds": 8.268,
+          "attempts": 1,
+          "wall_seconds": 13.268
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__2",
+      "objects": [
+        "ADD.ADD",
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [
+        "The test verifies that the ADD.ADD function correctly performs element-wise addition of multiple Scalar values to a Vector, asserting that the resulting Vector's values are equal to the input Vector's values plus the sum of all Scalar input values."
+      ],
+      "activities": [
+        "Import the numpy library.",
+        "Import specific data types (OrderedPair, Vector, Scalar) from the flojoy library.",
+        "Import the ADD module.",
+        "Initialize a Vector object 'x' with values ranging from -10 to 9.",
+        "Execute the ADD.ADD function with 'x' as the first operand and a list containing two Scalar objects (with values 2 and 3) as the second operand, storing the output in 'res'.",
+        "Verify that the vector component of 'res' (i.e., 'res.v') is approximately equal to the sum of the vector component of 'x' (i.e., 'x.v') and the values of the two Scalar inputs (2 and 3)."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"Vector\", \"Scalar\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the ADD.ADD function correctly performs element-wise addition of multiple Scalar values to a Vector, asserting that the resulting Vector's values are equal to the input Vector's values plus the sum of all Scalar input values.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Import the numpy library.\", \"Import specific data types (OrderedPair, Vector, Scalar) from the flojoy library.\", \"Import the ADD module.\", \"Initialize a Vector object 'x' with values ranging from -10 to 9.\", \"Execute the ADD.ADD function with 'x' as the first operand and a list containing two Scalar objects (with values 2 and 3) as the second operand, storing the output in 'res'.\", \"Verify that the vector component of 'res' (i.e., 'res.v') is approximately equal to the sum of the vector component of 'x' (i.e., 'x.v') and the values of the two Scalar inputs (2 and 3).\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 393,
+          "output_tokens": 14,
+          "thinking_tokens": 1122,
+          "seconds": 6.492,
+          "attempts": 1,
+          "wall_seconds": 11.492
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 54,
+          "thinking_tokens": 850,
+          "seconds": 4.053,
+          "attempts": 1,
+          "wall_seconds": 9.054
+        },
+        {
+          "input_tokens": 424,
+          "output_tokens": 161,
+          "thinking_tokens": 1007,
+          "seconds": 6.308,
+          "attempts": 1,
+          "wall_seconds": 11.308
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "objects": [
+        "ADD.ADD",
+        "OrderedPair",
+        "Vector"
+      ],
+      "goals": [
+        "The `ADD.ADD` function correctly preserves the `x` component of the input `OrderedPair` when adding a `Vector`.",
+        "The `ADD.ADD` function correctly adds the `v` component of the input `Vector` to the `y` component of the input `OrderedPair`."
+      ],
+      "activities": [
+        "Import the ADD module.",
+        "Define input array `x` as `np.arange(-10, 10, 1)`.",
+        "Define input array `y` as `np.arange(-20, 20, 2)`.",
+        "Define input array `z` as `np.arange(-30, 30, 3)`.",
+        "Call the `ADD.ADD` function with `a=OrderedPair(x=x, y=y)` and `b=[Vector(v=z)]`.",
+        "Assert that the `x` component of the result `res` is approximately equal to `x`.",
+        "Assert that the `y` component of the result `res` is approximately equal to `y + z`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"ADD.ADD\", \"OrderedPair\", \"Vector\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The `ADD.ADD` function correctly preserves the `x` component of the input `OrderedPair` when adding a `Vector`.\", \"The `ADD.ADD` function correctly adds the `v` component of the input `Vector` to the `y` component of the input `OrderedPair`.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Import the ADD module.\", \"Define input array `x` as `np.arange(-10, 10, 1)`.\", \"Define input array `y` as `np.arange(-20, 20, 2)`.\", \"Define input array `z` as `np.arange(-30, 30, 3)`.\", \"Call the `ADD.ADD` function with `a=OrderedPair(x=x, y=y)` and `b=[Vector(v=z)]`.\", \"Assert that the `x` component of the result `res` is approximately equal to `x`.\", \"Assert that the `y` component of the result `res` is approximately equal to `y + z`.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 440,
+          "output_tokens": 15,
+          "thinking_tokens": 1006,
+          "seconds": 6.036,
+          "attempts": 1,
+          "wall_seconds": 11.036
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 68,
+          "thinking_tokens": 1066,
+          "seconds": 6.454,
+          "attempts": 1,
+          "wall_seconds": 11.454
+        },
+        {
+          "input_tokens": 486,
+          "output_tokens": 169,
+          "thinking_tokens": 852,
+          "seconds": 5.341,
+          "attempts": 1,
+          "wall_seconds": 10.341
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

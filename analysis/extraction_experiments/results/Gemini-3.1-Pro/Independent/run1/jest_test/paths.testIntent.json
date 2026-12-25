@@ -1,0 +1,214 @@
+{
+  "test_case_id": "tc_paths.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/paths.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:06:04.183844+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "paths.test_1",
+      "objects": [
+        "treeviewString"
+      ],
+      "goals": [
+        "Verify that treeviewString returns the correct path string formatted as 'owner/repo/tree' when provided with an owner and repo."
+      ],
+      "activities": [
+        "Call treeviewString with { owner: 'foo', repo: 'bar' }",
+        "Assert that the result is 'foo/bar/tree'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"treeviewString\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that treeviewString returns the correct path string formatted as 'owner/repo/tree' when provided with an owner and repo.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call treeviewString with { owner: 'foo', repo: 'bar' }\",\n    \"Assert that the result is 'foo/bar/tree'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 372,
+          "output_tokens": 8,
+          "thinking_tokens": 209,
+          "seconds": 3.751,
+          "attempts": 1,
+          "wall_seconds": 8.751
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 42,
+          "thinking_tokens": 355,
+          "seconds": 5.567,
+          "attempts": 1,
+          "wall_seconds": 10.567
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 48,
+          "thinking_tokens": 639,
+          "seconds": 8.859,
+          "attempts": 1,
+          "wall_seconds": 13.859
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_2",
+      "objects": [
+        "fileviewString"
+      ],
+      "goals": [
+        "Verify that fileviewString returns the formatted string 'foo/bar/blob' when provided with an object containing owner 'foo' and repo 'bar'."
+      ],
+      "activities": [
+        "Call fileviewString with the object { owner: 'foo', repo: 'bar' }",
+        "Assert that the returned value is 'foo/bar/blob'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"fileviewString\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that fileviewString returns the formatted string 'foo/bar/blob' when provided with an object containing owner 'foo' and repo 'bar'.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call fileviewString with the object { owner: 'foo', repo: 'bar' }\",\n    \"Assert that the returned value is 'foo/bar/blob'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 372,
+          "output_tokens": 8,
+          "thinking_tokens": 210,
+          "seconds": 3.727,
+          "attempts": 1,
+          "wall_seconds": 8.727
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 46,
+          "thinking_tokens": 475,
+          "seconds": 6.333,
+          "attempts": 1,
+          "wall_seconds": 11.334
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 51,
+          "thinking_tokens": 884,
+          "seconds": 11.04,
+          "attempts": 1,
+          "wall_seconds": 16.041
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_3",
+      "objects": [
+        "pullTreeviewString"
+      ],
+      "goals": [
+        "Verify that pullTreeviewString returns the correctly formatted pull treeview path string given an owner, repo, and pullId"
+      ],
+      "activities": [
+        "Call pullTreeviewString with owner 'foo', repo 'bar', and pullId '123'",
+        "Assert that the result is 'foo/bar/pull/123/tree'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"pullTreeviewString\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that pullTreeviewString returns the correctly formatted pull treeview path string given an owner, repo, and pullId\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call pullTreeviewString with owner 'foo', repo 'bar', and pullId '123'\",\n    \"Assert that the result is 'foo/bar/pull/123/tree'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 9,
+          "thinking_tokens": 259,
+          "seconds": 4.136,
+          "attempts": 1,
+          "wall_seconds": 9.136
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 40,
+          "thinking_tokens": 237,
+          "seconds": 4.495,
+          "attempts": 1,
+          "wall_seconds": 9.496
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 58,
+          "thinking_tokens": 947,
+          "seconds": 11.907,
+          "attempts": 1,
+          "wall_seconds": 16.907
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_4",
+      "objects": [
+        "pullFileviewString"
+      ],
+      "goals": [
+        "Verify that pullFileviewString returns the correctly formatted path string given an object containing owner, repo, and pullId."
+      ],
+      "activities": [
+        "Call pullFileviewString with owner 'foo', repo 'bar', and pullId '123'",
+        "Assert that the returned value is 'foo/bar/pull/123/blob'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"pullFileviewString\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that pullFileviewString returns the correctly formatted path string given an object containing owner, repo, and pullId.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call pullFileviewString with owner 'foo', repo 'bar', and pullId '123'\",\n    \"Assert that the returned value is 'foo/bar/pull/123/blob'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 9,
+          "thinking_tokens": 210,
+          "seconds": 3.892,
+          "attempts": 1,
+          "wall_seconds": 8.892
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 29,
+          "thinking_tokens": 484,
+          "seconds": 6.408,
+          "attempts": 1,
+          "wall_seconds": 11.408
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 59,
+          "thinking_tokens": 1038,
+          "seconds": 13.499,
+          "attempts": 1,
+          "wall_seconds": 18.499
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

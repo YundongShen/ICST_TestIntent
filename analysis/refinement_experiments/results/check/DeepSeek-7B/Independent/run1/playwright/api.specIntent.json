@@ -1,0 +1,101 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/api.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "intent": {
+        "objects": [
+          "window",
+          "page"
+        ],
+        "goals": [
+          "renders the first page"
+        ],
+        "activities": [
+          "import @playwright/test",
+          "import semver/functions/compare",
+          "import electronTest from './helpers'",
+          "declare window.api = import('../src/preload/api').default",
+          "electronTest('renders the first page', async (app, page) => {",
+          "  await expect(page).toHaveTitle('Heroic Games Launcher')"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 306,
+          "output_tokens": 17,
+          "seconds": 2.154,
+          "wall_seconds": 2.159
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 209,
+          "output_tokens": 15,
+          "seconds": 1.938,
+          "wall_seconds": 1.944
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "intent": {
+        "objects": [
+          "window.api",
+          "heroicVersion",
+          "legendaryVersion",
+          "gogdlVersion"
+        ],
+        "goals": [
+          "verify that the heroic version of the application is newer or equal to 2.6.3",
+          "verify that the legendary version of the application is newer or equal to 0.20.32",
+          "verify that the gogdl version of the application is newer or equal to 0.7.1"
+        ],
+        "activities": [
+          "get heroic version",
+          "get legendary version",
+          "get gogdl version"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Goal specifies version comparison (newer or equal) but Test Activities only retrieve versions without performing the comparison logic",
+          "inconsistent: Test Object 'window.api' is listed but not referenced in any Test Goal or Test Activity"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 556,
+          "output_tokens": 17,
+          "seconds": 2.234,
+          "wall_seconds": 2.24
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Goal specifies version comparison (newer or equal) but Test Activities only retrieve versions without performing the comparison logic\", \"Test Object 'window.api' is listed but not referenced in any Test Goal or Test Activity\"]}",
+          "input_tokens": 231,
+          "output_tokens": 53,
+          "seconds": 5.797,
+          "wall_seconds": 5.802
+        }
+      ]
+    }
+  ]
+}

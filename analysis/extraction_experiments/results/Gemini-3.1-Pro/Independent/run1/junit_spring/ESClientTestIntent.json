@@ -1,0 +1,218 @@
+{
+  "test_case_id": "tc_ESClientTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ESClientTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:14:33.629022+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "objects": [
+        "QueryDAO.indexRequest"
+      ],
+      "goals": [
+        "Verify that calling indexRequest on QueryDAO with a Document returns a non-null result"
+      ],
+      "activities": [
+        "Invoke dao.indexRequest with a Document instance",
+        "Assert that the result is not null"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.indexRequest\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that calling indexRequest on QueryDAO with a Document returns a non-null result\"\n  ]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"Invoke dao.indexRequest with a Document instance\", \"Assert that the result is not null\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 618,
+          "output_tokens": 10,
+          "thinking_tokens": 216,
+          "seconds": 3.917,
+          "attempts": 1,
+          "wall_seconds": 8.917
+        },
+        {
+          "input_tokens": 580,
+          "output_tokens": 33,
+          "thinking_tokens": 654,
+          "seconds": 8.767,
+          "attempts": 1,
+          "wall_seconds": 13.767
+        },
+        {
+          "input_tokens": 572,
+          "output_tokens": 23,
+          "thinking_tokens": 561,
+          "seconds": 8.334,
+          "attempts": 1,
+          "wall_seconds": 13.335
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "objects": [
+        "QueryDAO.matchAllQuery()"
+      ],
+      "goals": [
+        "Verify that QueryDAO.matchAllQuery() returns a non-empty collection of results"
+      ],
+      "activities": [
+        "Execute matchAllQuery on the QueryDAO",
+        "Assert that the returned result is not empty"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.matchAllQuery()\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that QueryDAO.matchAllQuery() returns a non-empty collection of results\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Execute matchAllQuery on the QueryDAO\",\n    \"Assert that the returned result is not empty\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 12,
+          "thinking_tokens": 262,
+          "seconds": 4.921,
+          "attempts": 1,
+          "wall_seconds": 9.921
+        },
+        {
+          "input_tokens": 581,
+          "output_tokens": 33,
+          "thinking_tokens": 234,
+          "seconds": 4.505,
+          "attempts": 1,
+          "wall_seconds": 9.505
+        },
+        {
+          "input_tokens": 573,
+          "output_tokens": 36,
+          "thinking_tokens": 1126,
+          "seconds": 14.265,
+          "attempts": 1,
+          "wall_seconds": 19.265
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "objects": [
+        "QueryDAO.wildcardQuery"
+      ],
+      "goals": [
+        "Verify that QueryDAO.wildcardQuery returns a non-empty result when queried with a matching wildcard string."
+      ],
+      "activities": [
+        "Execute a wildcard query on the DAO with the input 'akd'.",
+        "Assert that the returned query result is not empty."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.wildcardQuery\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that QueryDAO.wildcardQuery returns a non-empty result when queried with a matching wildcard string.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Execute a wildcard query on the DAO with the input 'akd'.\",\n    \"Assert that the returned query result is not empty.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 621,
+          "output_tokens": 11,
+          "thinking_tokens": 136,
+          "seconds": 3.664,
+          "attempts": 1,
+          "wall_seconds": 8.664
+        },
+        {
+          "input_tokens": 583,
+          "output_tokens": 27,
+          "thinking_tokens": 381,
+          "seconds": 6.107,
+          "attempts": 1,
+          "wall_seconds": 11.108
+        },
+        {
+          "input_tokens": 575,
+          "output_tokens": 43,
+          "thinking_tokens": 845,
+          "seconds": 10.104,
+          "attempts": 1,
+          "wall_seconds": 15.104
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "objects": [
+        "QueryDAO.matchAllQuery",
+        "QueryDAO.deleteDocument",
+        "QueryDAO.refreshRequest"
+      ],
+      "goals": [
+        "Verify that deleting all documents retrieved by a match-all query and refreshing the request results in an empty list for subsequent match-all queries."
+      ],
+      "activities": [
+        "Retrieve a list of all documents by executing matchAllQuery on the DAO",
+        "Iterate through the retrieved documents and delete each document by its ID using deleteDocument on the DAO",
+        "Execute a refresh request on the DAO",
+        "Verify that executing matchAllQuery on the DAO returns an empty list"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QueryDAO.matchAllQuery\", \"QueryDAO.deleteDocument\", \"QueryDAO.refreshRequest\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that deleting all documents retrieved by a match-all query and refreshing the request results in an empty list for subsequent match-all queries.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Retrieve a list of all documents by executing matchAllQuery on the DAO\",\n    \"Iterate through the retrieved documents and delete each document by its ID using deleteDocument on the DAO\",\n    \"Execute a refresh request on the DAO\",\n    \"Verify that executing matchAllQuery on the DAO returns an empty list\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 25,
+          "thinking_tokens": 640,
+          "seconds": 7.844,
+          "attempts": 1,
+          "wall_seconds": 12.844
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 42,
+          "thinking_tokens": 568,
+          "seconds": 7.295,
+          "attempts": 1,
+          "wall_seconds": 12.295
+        },
+        {
+          "input_tokens": 615,
+          "output_tokens": 81,
+          "thinking_tokens": 861,
+          "seconds": 11.427,
+          "attempts": 1,
+          "wall_seconds": 16.427
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

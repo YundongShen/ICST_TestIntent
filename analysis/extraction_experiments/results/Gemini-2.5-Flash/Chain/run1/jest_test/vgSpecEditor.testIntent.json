@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:57:50.215988+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "objects": [
+        "vgSpecEditor",
+        "Spec",
+        "Spec.chart.vgSpec",
+        ".vgspec"
+      ],
+      "goals": [
+        "Verify that the `vgSpecEditor` directive displays the string representation of an empty `Spec.chart.vgSpec` object as its source code in the `.vgspec` element."
+      ],
+      "activities": [
+        "Create an Angular element for the 'vg-spec-editor' directive.",
+        "Compile the 'vg-spec-editor' element with the test scope.",
+        "Trigger an Angular digest cycle on the scope.",
+        "Assert that the value of the '.vgspec' element within the 'vg-spec-editor' is the string representation of an empty JSON object, '{}'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"vgSpecEditor\", \"Spec\", \"Spec.chart.vgSpec\", \".vgspec\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `vgSpecEditor` directive displays the string representation of an empty `Spec.chart.vgSpec` object as its source code in the `.vgspec` element.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create an Angular element for the 'vg-spec-editor' directive.\", \"Compile the 'vg-spec-editor' element with the test scope.\", \"Trigger an Angular digest cycle on the scope.\", \"Assert that the value of the '.vgspec' element within the 'vg-spec-editor' is the string representation of an empty JSON object, '{}'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 577,
+          "output_tokens": 28,
+          "thinking_tokens": 2431,
+          "seconds": 11.368,
+          "attempts": 1,
+          "wall_seconds": 16.368
+        },
+        {
+          "input_tokens": 567,
+          "output_tokens": 42,
+          "thinking_tokens": 797,
+          "seconds": 5.483,
+          "attempts": 1,
+          "wall_seconds": 10.483
+        },
+        {
+          "input_tokens": 605,
+          "output_tokens": 79,
+          "thinking_tokens": 848,
+          "seconds": 6.559,
+          "attempts": 1,
+          "wall_seconds": 11.559
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

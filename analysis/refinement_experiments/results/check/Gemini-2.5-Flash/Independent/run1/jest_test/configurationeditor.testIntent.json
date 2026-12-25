@@ -1,0 +1,78 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "intent": {
+        "objects": [
+          "configurationEditor",
+          "Config"
+        ],
+        "goals": [
+          "Verify that the 'configurationEditor' directive renders exactly one HTML form element."
+        ],
+        "activities": [
+          "Load the 'polestar' AngularJS module.",
+          "Provide a mock 'Config' service to the 'polestar' module.",
+          "Create a new child scope.",
+          "Create a DOM element for the 'configuration-editor' directive.",
+          "Compile the 'configuration-editor' directive element with the scope.",
+          "Trigger a digest cycle on the scope.",
+          "Assert that the compiled directive element contains exactly one 'form' element."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 413,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 236,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.526
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "intent": {
+        "objects": [
+          "configurationEditor",
+          "Config"
+        ],
+        "goals": [
+          "Verify that the 'configurationEditor' directive attaches the 'Config' service to its isolate scope."
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

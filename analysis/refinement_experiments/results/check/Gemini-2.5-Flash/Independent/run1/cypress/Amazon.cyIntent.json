@@ -1,0 +1,110 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "intent": {
+        "objects": [
+          "#nav-link-accountList",
+          "[type=email",
+          ".a-button-input",
+          "#ap_password",
+          "#signInSubmit"
+        ],
+        "goals": [
+          "Verify the execution of the email login process on Amazon.in."
+        ],
+        "activities": [
+          "Navigate to the Amazon India website.",
+          "Hover over the account list link.",
+          "Click on the account list link.",
+          "Type 'grewal.pukhraj@gmail.com' into the email input field.",
+          "Click on the button.",
+          "Type 'Password@1' into the password input field.",
+          "Click on the sign-in submit button."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 360,
+          "output_tokens": 17,
+          "seconds": 2.172,
+          "wall_seconds": 2.179
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 237,
+          "output_tokens": 15,
+          "seconds": 1.936,
+          "wall_seconds": 1.941
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "intent": {
+        "objects": [
+          "https://www.amazon.in/",
+          "#twotabsearchtextbox",
+          "#nav-search-submit-button",
+          "//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']",
+          "#add-to-cart-button",
+          "//span[@class='a-button-inner']//input[@value='Proceed to checkout']"
+        ],
+        "goals": [
+          "Verify that a user can successfully perform a product search for 'T-shirt' on Amazon.in.",
+          "Verify that a user can successfully select a product from the search results on Amazon.in.",
+          "Verify that a user can successfully add the selected product to the cart on Amazon.in.",
+          "Verify that a user can successfully initiate the checkout process after adding a product to the cart on Amazon.in."
+        ],
+        "activities": [
+          "Navigate to the Amazon India website.",
+          "Type 'T-shirt' into the search textbox.",
+          "Click the search submit button.",
+          "Click the first product link in the search results.",
+          "Click the 'Add to Cart' button.",
+          "Click the 'Proceed to checkout' button."
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "could not confirm support from the artifact"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    {\n      \"description\": \"Verify that a user can successfully perform a product search for 'T-shirt' on Amazon.in.\",\n      \"reason\": \"The test performs the search action but lacks any assertion to verify the search results page loaded or that the query was processed successfully.\"\n    },\n    {\n      \"description\": \"Verify that a user can successfully select a product from the search results on Amazon.in.\",\n      \"reason\": \"The test clicks a product link but contains no assertion to confirm the product detail page loaded or that the correct product was selected.\"\n    },\n    {\n      \"description\": \"Verify that a user can successfully add the selected product to the cart on Amazon.in.\",\n      \"reason\": \"The test clicks the 'Add to Cart' button but includes no assertion to verify the item was actually added to the cart (e.g., checking cart count or success message).\"\n    },\n    {\n      \"description\": \"Verify that a user can successfully initiate the checkout process after adding a product to the cart on Amazon.in.\",\n      \"reason\": \"The test clicks the 'Proceed to checkout' button but lacks any assertion to confirm the checkout flow was initiated or the user was redirected to the checkout page.\"\n    }\n  ]\n}",
+          "input_tokens": 548,
+          "output_tokens": 282,
+          "seconds": 28.779,
+          "wall_seconds": 28.786
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 365,
+          "output_tokens": 11,
+          "seconds": 1.578,
+          "wall_seconds": 1.585
+        }
+      ]
+    }
+  ]
+}

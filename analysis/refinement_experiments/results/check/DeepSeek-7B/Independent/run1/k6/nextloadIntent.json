@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/k6/nextload.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "intent": {
+        "objects": [
+          "http",
+          "res1",
+          "res2",
+          "check"
+        ],
+        "goals": [
+          "Website performance verification",
+          "Response status and response time check"
+        ],
+        "activities": [
+          "Test the home page endpoint",
+          "Test the Api endpoint",
+          "Sleep 1 second before the next iteration"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 621,
+          "output_tokens": 11,
+          "seconds": 1.643,
+          "wall_seconds": 1.651
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 177,
+          "output_tokens": 15,
+          "seconds": 1.925,
+          "wall_seconds": 1.93
+        }
+      ]
+    }
+  ]
+}

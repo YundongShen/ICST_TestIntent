@@ -1,0 +1,184 @@
+{
+  "test_case_id": "tc_POPULATE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/POPULATE_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:07:16.883397+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "POPULATE_test__1",
+      "objects": [
+        "Vector",
+        "x",
+        "res",
+        "np.arange",
+        "0",
+        "99",
+        "2",
+        "POPULATE",
+        "default",
+        "distribution",
+        "uniform",
+        "lower_bound",
+        "upper_bound",
+        "y"
+      ],
+      "goals": [
+        "Verify that the populated array values are uniform within the given range"
+      ],
+      "activities": [
+        "Import numpy and flojoy",
+        "Create Vector object x with values 0 to 98",
+        "Create Vector object res with uniform distribution and values between 0 and 1",
+        "Check if x and res.x are equal",
+        "Check if y values in res are greater than 0 and less than 1",
+        "Assert that x and res.x are equal"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"x\", \"res\", \"np.arange\", \"0\", \"99\", \"2\", \"POPULATE\", \"default\", \"distribution\", \"uniform\", \"lower_bound\", \"upper_bound\", \"y\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verify that the populated array values are uniform within the given range\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Import numpy and flojoy\",\n\"Create Vector object x with values 0 to 98\",\n\"Create Vector object res with uniform distribution and values between 0 and 1\",\n\"Check if x and res.x are equal\",\n\"Check if y values in res are greater than 0 and less than 1\",\n\"Assert that x and res.x are equal\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 448,
+          "output_tokens": 60,
+          "seconds": 1.517,
+          "wall_seconds": 1.521
+        },
+        {
+          "input_tokens": 410,
+          "output_tokens": 22,
+          "seconds": 0.568,
+          "wall_seconds": 0.571
+        },
+        {
+          "input_tokens": 401,
+          "output_tokens": 95,
+          "seconds": 2.397,
+          "wall_seconds": 2.4
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__2",
+      "objects": [
+        "Vector",
+        "x",
+        "res",
+        "np",
+        "POPULATE",
+        "x.v",
+        "res.y",
+        "x.v.shape",
+        "np.mean",
+        "np.std"
+      ],
+      "goals": [
+        "Verify that the populated array has the correct shape",
+        "Verify that the populated array has the correct mean",
+        "Verify that the populated array has the correct standard deviation"
+      ],
+      "activities": [
+        "Create and import necessary modules",
+        "Initialize the x variable with a numpy array",
+        "Create an instance of Vector",
+        "Populate the Vector instance with data using the POPULATE function",
+        "Test the shape of the resulting y variable",
+        "Test the mean and standard deviation of the resulting y variable",
+        "Assert that the resulting y variable is close to the input x variable"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"x\", \"res\", \"np\", \"POPULATE\", \"x.v\", \"res.y\", \"x.v.shape\", \"np.mean\", \"np.std\"]\n}"
+        },
+        {
+          "response": "Here is the output JSON object with the supported verification purposes:\n\n```json\n{\n  \"goals\": [\n    \"Verify that the populated array has the correct shape\",\n    \"Verify that the populated array has the correct mean\",\n    \"Verify that the populated array has the correct standard deviation\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Create and import necessary modules\",\n\"Initialize the x variable with a numpy array\",\n\"Create an instance of Vector\",\n\"Populate the Vector instance with data using the POPULATE function\",\n\"Test the shape of the resulting y variable\",\n\"Test the mean and standard deviation of the resulting y variable\",\n\"Assert that the resulting y variable is close to the input x variable\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 498,
+          "output_tokens": 52,
+          "seconds": 1.324,
+          "wall_seconds": 1.328
+        },
+        {
+          "input_tokens": 460,
+          "output_tokens": 72,
+          "seconds": 1.819,
+          "wall_seconds": 1.822
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 95,
+          "seconds": 2.394,
+          "wall_seconds": 2.397
+        }
+      ]
+    },
+    {
+      "test_case": "POPULATE_test__3",
+      "objects": [
+        "x",
+        "y",
+        "res.x",
+        "res.y"
+      ],
+      "goals": [
+        "Verify that the populated array has the same values as the input array with a mean value close to 1"
+      ],
+      "activities": [
+        "Test_import_numpy",
+        "Test_import_flojoy",
+        "Test_create_Vector_object",
+        "Test_populate_array_value_poisson"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"x\", \"y\", \"res.x\", \"res.y\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the populated array has the same values as the input array with a mean value close to 1\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Test_import_numpy\", \"Test_import_flojoy\", \"Test_create_Vector_object\", \"Test_populate_array_value_poisson\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 457,
+          "output_tokens": 24,
+          "seconds": 0.619,
+          "wall_seconds": 0.622
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 35,
+          "seconds": 0.893,
+          "wall_seconds": 0.896
+        },
+        {
+          "input_tokens": 410,
+          "output_tokens": 44,
+          "seconds": 1.118,
+          "wall_seconds": 1.121
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

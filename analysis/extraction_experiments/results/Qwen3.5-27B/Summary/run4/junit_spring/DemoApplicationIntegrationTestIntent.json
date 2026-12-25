@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T20:54:21.771503+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "summary": "This integration test class, DemoApplicationIntegrationTest, configures the Spring Boot application context to start on a random port. The test method contextLoads uses a RestTemplate to perform an HTTP GET request to the root path of the localhost server running on the injected port. It then asserts that the returned string response is exactly equal to \"Hello world\".",
+      "raw_responses": [
+        {
+          "response": "This integration test class, DemoApplicationIntegrationTest, configures the Spring Boot application context to start on a random port. The test method contextLoads uses a RestTemplate to perform an HTTP GET request to the root path of the localhost server running on the injected port. It then asserts that the returned string response is exactly equal to \"Hello world\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 254,
+          "output_tokens": 909,
+          "seconds": 87.281,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`DemoApplicationIntegrationTest.java`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Class Name:** `DemoApplicationIntegrationTest`\n    *   **Annotations:**\n        *   `@RunWith(SpringJUnit4ClassRunner.class)`: Uses JUnit 4 runner for Spring.\n        *   `@SpringBootTest(classes = { DemoApplication.class }, webEnvironment = WebEnvironment.RANDOM_PORT)`: This is an integration test for a Spring Boot application (`DemoApplication`). It starts the web environment on a random port.\n    *   **Fields:**\n        *   `private RestTemplate restTemplate;`: Used for making HTTP requests. (Note: It's not initialized in the snippet, but typically Spring injects it or it's assumed available. However, strictly looking at the code provided, it's declared but not initialized via `@Autowired` in the snippet. I should focus on what the test *does* rather than critique the missing annotation unless it affects the summary of intent. The intent is clearly to use `RestTemplate`.)\n        *   `@LocalServerPort private int port;`: Injects the random port number used by the embedded server.\n    *   **Test Method:** `contextLoads()`\n        *   **Action:** Constructs a URL using `http://localhost:` + `port` + `/`.\n        *   **Request:** `restTemplate.getForObject(..., String.class)` performs an HTTP GET request.\n        *   **Assertion:** `assertThat(result).isEqualTo(\"Hello world\")` checks if the response body equals the string \"Hello world\".\n    *   **Imports:** Standard Spring Boot testing imports (`SpringBootTest`, `RestTemplate`, etc.).\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test verifies.\n    *   *Subject:* `DemoApplicationIntegrationTest`.\n    *   *Setup:* Starts the Spring Boot application (`DemoApplication`) on a random port.\n    *   *Action:* Sends an HTTP GET request to the root path (`/`) of the running application.\n    *   *Expectation:* Expects the response body to be exactly \"Hello world\".\n    *   *Constraint Check:* Do not invent behavior. The code shows a GET request to `/` expecting \"Hello world\".\n\n4.  **Refining the Summary:**\n    *   \"This integration test verifies the DemoApplication.\"\n    *   \"It starts the Spring Boot web context on a random port.\"\n    *   \"It uses a RestTemplate to send a GET request to the root URL.\"\n    *   \"It asserts that the response string matches 'Hello world'.\"\n\n5.  **Final Polish (adhering to constraints):**\n    *   Ensure no emojis.\n    *   Ensure natural language.\n    *   Ensure accuracy based *only* on the provided snippet.\n\n    *Draft:*\n    This integration test class, DemoApplicationIntegrationTest, configures a Spring Boot application context to start on a random port. The test method contextLoads uses a RestTemplate to perform an HTTP GET request to the root path of the localhost server running on the injected port. It then asserts that the returned string response is exactly equal to \"Hello world\".\n\n6.  **Review against constraints:**\n    *   Use only what the test shows? Yes.\n    *   Do not invent behavior? Yes.\n    *   Write in English? Yes.\n    *   Use no emoji? Yes.\n\n7.  **Final Output Generation** (matching the draft).",
+          "thinking_finished": true,
+          "wall_seconds": 87.289
+        }
+      ]
+    }
+  ],
+  "run": 4,
+  "seed": 4,
+  "task": "summary"
+}

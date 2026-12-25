@@ -1,0 +1,145 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cucumber/Login.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "intent": {
+        "objects": [
+          "/login\" page",
+          "\"Username\" field",
+          "\"Password\" field",
+          "\"Login\" button",
+          "/profile\" page",
+          "\"Welcome, admin\" message"
+        ],
+        "goals": [
+          "Verify redirection to \"/profile\" upon successful login",
+          "Verify \"Welcome, admin\" message is displayed upon successful login"
+        ],
+        "activities": [
+          "Navigate to \"/login\" page",
+          "Fill \"Username\" field with \"admin\"",
+          "Fill \"Password\" field with \"admin123\"",
+          "Press \"Login\" button",
+          "Verify redirection to \"/profile\"",
+          "Verify \"Welcome, admin\" text is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 336,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 244,
+          "output_tokens": 11,
+          "seconds": 1.584,
+          "wall_seconds": 1.589
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that the system displays 'Invalid credentials' when incorrect credentials are submitted"
+        ],
+        "activities": [
+          "Navigate to '/login'",
+          "Fill in 'Username' with 'admin'",
+          "Fill in 'Password' with 'wrongpassword'",
+          "Press 'Login'",
+          "Verify 'Invalid credentials' is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 278,
+          "output_tokens": 11,
+          "seconds": 1.563,
+          "wall_seconds": 1.569
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 201,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.555
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "intent": {
+        "objects": [
+          "/profile",
+          "User login status"
+        ],
+        "goals": [
+          "Verify that accessing '/profile' without being logged in displays the message \"Please log in to access your profile.\""
+        ],
+        "activities": [
+          "Set user login status to not logged in",
+          "Navigate to '/profile'",
+          "Assert page displays \"Please log in to access your profile.\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 249,
+          "output_tokens": 11,
+          "seconds": 1.556,
+          "wall_seconds": 1.562
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 190,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

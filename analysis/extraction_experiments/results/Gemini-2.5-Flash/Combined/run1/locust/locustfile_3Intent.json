@@ -1,0 +1,44 @@
+{
+  "test_case_id": "tc_locustfile_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_3.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T20:37:49.713327+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "objects": [
+        "the system's '/' endpoint",
+        "the system's '/predict' endpoint"
+      ],
+      "goals": [
+        "Verify that the system's '/' endpoint is accessible and responds to GET requests.",
+        "Verify that the system's '/predict' endpoint is accessible and responds to POST requests with prediction input data."
+      ],
+      "activities": [
+        "Send a GET request to the system's '/' endpoint.",
+        "Send a POST request to the system's '/predict' endpoint with specific prediction input data (hotel: 'City Hotel', market_segment: 'Online TA', deposit_type: 'No Deposit', lead_time: 1, days_in_waiting_list: 1, previous_cancellations: 1, previous_bookings_not_canceled: 1, booking_changes: 1, total_of_special_requests: 1)."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the system's '/' endpoint\", \"the system's '/predict' endpoint\"], \"goals\": [\"Verify that the system's '/' endpoint is accessible and responds to GET requests.\", \"Verify that the system's '/predict' endpoint is accessible and responds to POST requests with prediction input data.\"], \"activities\": [\"Send a GET request to the system's '/' endpoint.\", \"Send a POST request to the system's '/predict' endpoint with specific prediction input data (hotel: 'City Hotel', market_segment: 'Online TA', deposit_type: 'No Deposit', lead_time: 1, days_in_waiting_list: 1, previous_cancellations: 1, previous_bookings_not_canceled: 1, booking_changes: 1, total_of_special_requests: 1).\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 786,
+          "output_tokens": 179,
+          "thinking_tokens": 922,
+          "seconds": 6.046,
+          "attempts": 1,
+          "wall_seconds": 11.047
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

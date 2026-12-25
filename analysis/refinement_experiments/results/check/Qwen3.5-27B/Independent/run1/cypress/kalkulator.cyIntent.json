@@ -1,0 +1,148 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "intent": {
+        "objects": [
+          "[data-key=\"2\"]",
+          "[data-key=\"+\"]",
+          "[data-key=\"3\"]",
+          "[data-key=\"=\"]",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that the display output text is '5' after adding 2 and 3"
+        ],
+        "activities": [
+          "Visit http://127.0.0.1:8080",
+          "Click element with data-key '2'",
+          "Click element with data-key '+'",
+          "Click element with data-key '3'",
+          "Click element with data-key '='",
+          "Assert element .display .output has text '5'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 388,
+          "output_tokens": 11,
+          "seconds": 1.578,
+          "wall_seconds": 1.584
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 246,
+          "output_tokens": 17,
+          "seconds": 2.121,
+          "wall_seconds": 2.127
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "intent": {
+        "objects": [
+          "Element [data-key=\"6\"]",
+          "Element [data-key=\"*\"]",
+          "Element [data-key=\"7\"]",
+          "Element [data-key=\"=\"]",
+          "Element .display .output"
+        ],
+        "goals": [
+          "Verify that the calculator displays 42 after multiplying 6 by 7"
+        ],
+        "activities": [
+          "Visit the application at http://127.0.0.1:8080",
+          "Click the button with data-key '6'",
+          "Click the button with data-key '*'",
+          "Click the button with data-key '7'",
+          "Click the button with data-key '='",
+          "Verify the display output text is '42'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 405,
+          "output_tokens": 17,
+          "seconds": 2.183,
+          "wall_seconds": 2.189
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 259,
+          "output_tokens": 11,
+          "seconds": 1.552,
+          "wall_seconds": 1.557
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "intent": {
+        "objects": [
+          "[data-key=\"9\"]",
+          "[data-key=\"clear\"]",
+          ".display .input",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that clicking the clear key sets both the input and output display text to empty."
+        ],
+        "activities": [
+          "Visit the application URL http://127.0.0.1:8080",
+          "Click the element with data-key attribute 9",
+          "Click the element with data-key attribute clear",
+          "Verify the .display .input element text is empty",
+          "Verify the .display .output element text is empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 366,
+          "output_tokens": 11,
+          "seconds": 1.567,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 238,
+          "output_tokens": 15,
+          "seconds": 1.93,
+          "wall_seconds": 1.935
+        }
+      ]
+    }
+  ]
+}

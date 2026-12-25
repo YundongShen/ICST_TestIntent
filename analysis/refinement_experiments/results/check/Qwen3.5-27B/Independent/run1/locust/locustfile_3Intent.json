@@ -1,0 +1,34 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the index page endpoint is accessible via a GET request to '/'",
+          "Verify the predict page endpoint accepts POST requests to '/predict' with the provided data payload"
+        ],
+        "activities": [
+          "Send HTTP GET request to URL /",
+          "Send HTTP POST request to URL /predict with hotel booking parameters"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "test_case_id": "tc_dog.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/dog.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:15:57.322919+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "dog.test_1",
+      "objects": [
+        "app",
+        "User"
+      ],
+      "goals": [
+        "The `app`'s `/users/connection` endpoint returns a 200 status, `result: true`, the correct `token`, and `username` in the response body when a `User` logs in with valid credentials."
+      ],
+      "activities": [
+        "Disconnect Mongoose from any existing database connection.",
+        "Initialize an in-memory MongoDB server.",
+        "Connect Mongoose to the in-memory MongoDB server.",
+        "Define a `User`'s `username`, `email`, `password`, and `token` for testing.",
+        "Hash the `User`'s `password`.",
+        "Create a `User` in the database with the `email`, hashed `password`, `token`, and `username`.",
+        "Send a POST request to the `app`'s `/users/connection` endpoint with the `User`'s `email` and `password`.",
+        "Assert that the `response.status` is 200.",
+        "Assert that `response.body.result` is `true`.",
+        "Assert that `response.body.token` matches the expected `token`.",
+        "Assert that `response.body.username` matches the expected `username`.",
+        "Close the Mongoose database connection.",
+        "Stop the in-memory MongoDB server."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"User\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The `app`'s `/users/connection` endpoint returns a 200 status, `result: true`, the correct `token`, and `username` in the response body when a `User` logs in with valid credentials.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Disconnect Mongoose from any existing database connection.\", \"Initialize an in-memory MongoDB server.\", \"Connect Mongoose to the in-memory MongoDB server.\", \"Define a `User`'s `username`, `email`, `password`, and `token` for testing.\", \"Hash the `User`'s `password`.\", \"Create a `User` in the database with the `email`, hashed `password`, `token`, and `username`.\", \"Send a POST request to the `app`'s `/users/connection` endpoint with the `User`'s `email` and `password`.\", \"Assert that the `response.status` is 200.\", \"Assert that `response.body.result` is `true`.\", \"Assert that `response.body.token` matches the expected `token`.\", \"Assert that `response.body.username` matches the expected `username`.\", \"Close the Mongoose database connection.\", \"Stop the in-memory MongoDB server.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 716,
+          "output_tokens": 9,
+          "thinking_tokens": 1178,
+          "seconds": 7.305,
+          "attempts": 1,
+          "wall_seconds": 12.305
+        },
+        {
+          "input_tokens": 692,
+          "output_tokens": 54,
+          "thinking_tokens": 870,
+          "seconds": 5.751,
+          "attempts": 1,
+          "wall_seconds": 10.751
+        },
+        {
+          "input_tokens": 742,
+          "output_tokens": 211,
+          "thinking_tokens": 1563,
+          "seconds": 8.436,
+          "attempts": 1,
+          "wall_seconds": 13.436
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_2",
+      "objects": [
+        "app",
+        "User"
+      ],
+      "goals": [
+        "Verify that the `app`'s `POST /users/connection` endpoint returns a 200 status, a `false` result, and the error message 'Missing or empty fields' when the email field is missing from the request body."
+      ],
+      "activities": [
+        "Send a POST request to the `app`'s `/users/connection` endpoint with a request body containing only the `password`.",
+        "Assert that the `app`'s response status is 200.",
+        "Assert that the `app`'s response body `result` field is `false`.",
+        "Assert that the `app`'s response body `error` field is 'Missing or empty fields'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"app\", \"User\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `app`'s `POST /users/connection` endpoint returns a 200 status, a `false` result, and the error message 'Missing or empty fields' when the email field is missing from the request body.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Send a POST request to the `app`'s `/users/connection` endpoint with a request body containing only the `password`.\",\n    \"Assert that the `app`'s response status is 200.\",\n    \"Assert that the `app`'s response body `result` field is `false`.\",\n    \"Assert that the `app`'s response body `error` field is 'Missing or empty fields'.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 696,
+          "output_tokens": 14,
+          "thinking_tokens": 1195,
+          "seconds": 8.22,
+          "attempts": 1,
+          "wall_seconds": 13.22
+        },
+        {
+          "input_tokens": 672,
+          "output_tokens": 56,
+          "thinking_tokens": 936,
+          "seconds": 5.834,
+          "attempts": 1,
+          "wall_seconds": 10.834
+        },
+        {
+          "input_tokens": 724,
+          "output_tokens": 113,
+          "thinking_tokens": 1488,
+          "seconds": 8.554,
+          "attempts": 1,
+          "wall_seconds": 13.554
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_3",
+      "objects": [
+        "app",
+        "User"
+      ],
+      "goals": [
+        "Verify that the `app`'s `POST /users/connection` endpoint returns a 200 status, `result: false`, and the error message 'User not found or wrong password' when a login attempt is made with a registered `User` email and an incorrect password."
+      ],
+      "activities": [
+        "Disconnect from any existing Mongoose database connection.",
+        "Create and connect to an in-memory MongoDB server.",
+        "Define `User` data including `username` 'Ranni', `email` 'ranni@mail.fr', `password` '123', and `token` '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS'.",
+        "Hash the `User`'s password '123'.",
+        "Create a `User` in the database with `email` 'ranni@mail.fr', the hashed password, `token` '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS', and `username` 'Ranni'.",
+        "Send a `POST` request to the `app`'s `/users/connection` endpoint with `email` 'ranni@mail.fr' and `password` 'wrongpassword'.",
+        "Assert that the `response`'s `status` is `200`.",
+        "Assert that the `response`'s `body.result` is `false`.",
+        "Assert that the `response`'s `body.error` message is 'User not found or wrong password'.",
+        "Close the Mongoose database connection.",
+        "Stop the in-memory MongoDB server."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"User\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `app`'s `POST /users/connection` endpoint returns a 200 status, `result: false`, and the error message 'User not found or wrong password' when a login attempt is made with a registered `User` email and an incorrect password.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Disconnect from any existing Mongoose database connection.\", \"Create and connect to an in-memory MongoDB server.\", \"Define `User` data including `username` 'Ranni', `email` 'ranni@mail.fr', `password` '123', and `token` '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS'.\", \"Hash the `User`'s password '123'.\", \"Create a `User` in the database with `email` 'ranni@mail.fr', the hashed password, `token` '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS', and `username` 'Ranni'.\", \"Send a `POST` request to the `app`'s `/users/connection` endpoint with `email` 'ranni@mail.fr' and `password` 'wrongpassword'.\", \"Assert that the `response`'s `status` is `200`.\", \"Assert that the `response`'s `body.result` is `false`.\", \"Assert that the `response`'s `body.error` message is 'User not found or wrong password'.\", \"Close the Mongoose database connection.\", \"Stop the in-memory MongoDB server.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 9,
+          "thinking_tokens": 1558,
+          "seconds": 9.17,
+          "attempts": 1,
+          "wall_seconds": 14.17
+        },
+        {
+          "input_tokens": 682,
+          "output_tokens": 64,
+          "thinking_tokens": 790,
+          "seconds": 5.695,
+          "attempts": 1,
+          "wall_seconds": 10.695
+        },
+        {
+          "input_tokens": 742,
+          "output_tokens": 296,
+          "thinking_tokens": 2701,
+          "seconds": 10.984,
+          "attempts": 1,
+          "wall_seconds": 15.984
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_4",
+      "objects": [
+        "app",
+        "User",
+        "/users/connection"
+      ],
+      "goals": [
+        "Verify that the `POST /users/connection` endpoint returns an error response with status 200, `result: false`, and the message 'User not found or wrong password' when a connection attempt is made with an email that does not exist in the system."
+      ],
+      "activities": [
+        "Disconnect from any existing Mongoose database connection.",
+        "Create an in-memory MongoDB server.",
+        "Obtain the connection URI from the in-memory MongoDB server.",
+        "Connect Mongoose to the in-memory MongoDB server using the obtained URI.",
+        "Close the Mongoose database connection.",
+        "Stop the in-memory MongoDB server.",
+        "Define a user's username as 'Ranni'.",
+        "Define a user's email as 'ranni@mail.fr'.",
+        "Define a user's password as '123'.",
+        "Define a user's token as '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS'.",
+        "Hash the user's password using bcrypt.",
+        "Create a new User record in the database with the defined email, hashed password, token, and username.",
+        "Send a POST request to the '/users/connection' endpoint of the app with a nonexistent email 'nonexistent@example.com' and the predefined user password.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the 'result' field in the response body is 'false'.",
+        "Assert that the 'error' field in the response body is 'User not found or wrong password'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"User\", \"/users/connection\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `POST /users/connection` endpoint returns an error response with status 200, `result: false`, and the message 'User not found or wrong password' when a connection attempt is made with an email that does not exist in the system.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Disconnect from any existing Mongoose database connection.\", \"Create an in-memory MongoDB server.\", \"Obtain the connection URI from the in-memory MongoDB server.\", \"Connect Mongoose to the in-memory MongoDB server using the obtained URI.\", \"Close the Mongoose database connection.\", \"Stop the in-memory MongoDB server.\", \"Define a user's username as 'Ranni'.\", \"Define a user's email as 'ranni@mail.fr'.\", \"Define a user's password as '123'.\", \"Define a user's token as '6lHCyi-6Vg8QDMhR3ZXBKlQNU070hQvS'.\", \"Hash the user's password using bcrypt.\", \"Create a new User record in the database with the defined email, hashed password, token, and username.\", \"Send a POST request to the '/users/connection' endpoint of the app with a nonexistent email 'nonexistent@example.com' and the predefined user password.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the 'result' field in the response body is 'false'.\", \"Assert that the 'error' field in the response body is 'User not found or wrong password'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 711,
+          "output_tokens": 14,
+          "thinking_tokens": 942,
+          "seconds": 6.002,
+          "attempts": 1,
+          "wall_seconds": 11.002
+        },
+        {
+          "input_tokens": 692,
+          "output_tokens": 59,
+          "thinking_tokens": 844,
+          "seconds": 5.933,
+          "attempts": 1,
+          "wall_seconds": 10.933
+        },
+        {
+          "input_tokens": 748,
+          "output_tokens": 273,
+          "thinking_tokens": 1535,
+          "seconds": 7.479,
+          "attempts": 1,
+          "wall_seconds": 12.479
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

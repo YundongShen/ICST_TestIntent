@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T22:30:02.056003+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "summary": "This test case validates the highpass filtering functionality of the BUTTER function. It generates a sine wave signal shifted by 1 unit and confirms that the input mean is approximately 1. The signal is wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, a critical frequency of 12, a sample rate of 25, and the filter type set to highpass. The test asserts that the mean of the resulting filtered signal is close to zero within an absolute tolerance of 0.01.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the highpass filtering functionality of the BUTTER function. It generates a sine wave signal shifted by 1 unit and confirms that the input mean is approximately 1. The signal is wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, a critical frequency of 12, a sample rate of 25, and the filter type set to highpass. The test asserts that the mean of the resulting filtered signal is close to zero within an absolute tolerance of 0.01."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 271,
+          "output_tokens": 1301,
+          "seconds": 124.405,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Python test case (`test_BUTTER`) from a file named `BUTTER_test_.py`, including imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **Imports:** `numpy as np`, `OrderedPair` from `flojoy`, `BUTTER` module (imported inside the function).\n    *   **Function Name:** `test_BUTTER`.\n    *   **Setup:**\n        *   Creates an array `x` from 0.0 to 10.0 with 1000 points.\n        *   Creates an array `y` which is a sine wave (`np.sin(2.0 * np.pi * x)`) shifted up by 1 (`+ 1`).\n        *   Asserts that the mean of the original `y` is approximately 1 (between 0.9 and 1.1). This confirms the DC offset is present.\n        *   Wraps `x` and `y` into an `OrderedPair` object named `element`.\n    *   **Action:**\n        *   Calls `BUTTER.BUTTER` with the following arguments:\n            *   `element`: The input data.\n            *   `filter_order`: 1\n            *   `critical_frequency`: 12\n            *   `btype`: \"highpass\"\n            *   `sample_rate`: 25\n        *   Stores the result in `res`.\n    *   **Verification:**\n        *   Asserts that the mean of the resulting `res.y` is close to 0 (within absolute tolerance of 0.01).\n    *   **Implicit Logic:** The test checks if a highpass Butterworth filter removes the DC offset (the mean value of 1) from a sine wave, resulting in a signal centered around zero.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does without adding external knowledge about Butterworth filters beyond what the code implies (highpass filter removing mean).\n    *   *Step 1:* Identify the input. A sine wave shifted by 1 (mean ~1).\n    *   *Step 2:* Identify the operation. Applying the `BUTTER` function with specific parameters (highpass filter).\n    *   *Step 3:* Identify the expectation. The output mean should be close to 0.\n    *   *Draft:* The test creates a sine wave signal with a mean value of approximately 1. It passes this signal to the BUTTER function configured as a highpass filter with a specific order, frequency, and sample rate. Finally, it verifies that the mean of the filtered output is close to zero.\n\n4.  **Refining the Summary (checking constraints):**\n    *   *Constraint:* Use only what the test shows.\n    *   *Constraint:* No emoji.\n    *   *Constraint:* English.\n    *   *Refinement:* Ensure I mention the specific parameters used in the call, as that's part of \"what the test shows\".\n    *   *Revised Draft:* This test verifies the behavior of the BUTTER function when applied to a sine wave with a DC offset. It generates a sine wave shifted by 1, confirming the initial mean is approximately 1. The data is wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, critical frequency of 12, highpass type, and sample rate of 25. The test asserts that the mean of the resulting filtered signal is close to zero within a tolerance of 0.01.\n\n5.  **Final Polish:** Make it concise and flow well.\n    *   \"The test case validates the highpass filtering capability of the BUTTER function.\"\n    *   \"It generates a sine wave signal shifted by 1 unit, ensuring the input mean is approximately 1.\"\n    *   \"The signal is processed using the BUTTER function with a filter order of 1, critical frequency of 12, sample rate of 25, and type set to highpass.\"\n    *   \"The test concludes by asserting that the mean of the output signal is close to zero with an absolute tolerance of 0.01.\"\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   No invented behavior? Yes (doesn't claim *why* it works, just that it checks the mean).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (combining the points into a paragraph).\n\n    This test case validates the highpass filtering functionality of the BUTTER function. It generates a sine wave signal shifted by 1 unit and confirms that the input mean is approximately 1. The signal is wrapped in an OrderedPair and passed to the BUTTER function with a filter order of 1, a critical frequency of 12, a sample rate of 25, and the filter type set to highpass. The test asserts that the mean of the resulting filtered signal is close to zero within an absolute tolerance of 0.01.cw",
+          "thinking_finished": true,
+          "wall_seconds": 124.42
+        }
+      ]
+    }
+  ],
+  "run": 5,
+  "seed": 5,
+  "task": "summary"
+}

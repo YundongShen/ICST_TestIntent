@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_boot",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/boot.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-24T15:53:31.299602+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "objects": [
+        "bootloader",
+        "systemd"
+      ],
+      "goals": [
+        "Verify the basic boot process of the virtual machine",
+        "Ensure a bootloader prompt appears within 30 seconds",
+        "Verify kernel loading within 60 seconds",
+        "Verify systemd running",
+        "Verify the appearance of a login prompt within 480 seconds"
+      ],
+      "activities": [
+        "Given a VM is downloaded from <URL>",
+        "When the VM is turned on",
+        "Then we expect the bootloader prompt to appear in 30 seconds at most",
+        "And we expect the kernel to be loaded in 60 seconds at most",
+        "And systemd to be running",
+        "And we expect a login prompt to appear in 480 seconds at most",
+        "Examples:",
+        "| URL                                                                                                             |"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"bootloader\",\n\"systemd\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the basic boot process of the virtual machine\",\n\"Ensure a bootloader prompt appears within 30 seconds\",\n\"Verify kernel loading within 60 seconds\",\n\"Verify systemd running\",\n\"Verify the appearance of a login prompt within 480 seconds\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Given a VM is downloaded from <URL>\",\n    \"When the VM is turned on\",\n    \"Then we expect the bootloader prompt to appear in 30 seconds at most\",\n    \"And we expect the kernel to be loaded in 60 seconds at most\",\n    \"And systemd to be running\",\n    \"And we expect a login prompt to appear in 480 seconds at most\",\n    \"Examples:\",\n    \"| URL                                                                                                             |\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 567,
+          "output_tokens": 20,
+          "seconds": 0.524,
+          "wall_seconds": 0.528
+        },
+        {
+          "input_tokens": 529,
+          "output_tokens": 69,
+          "seconds": 1.752,
+          "wall_seconds": 1.755
+        },
+        {
+          "input_tokens": 520,
+          "output_tokens": 116,
+          "seconds": 2.93,
+          "wall_seconds": 2.934
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,180 @@
+{
+  "test_case_id": "tc_kalkulator.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/kalkulator.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:26:49.178009+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "objects": [],
+      "goals": [
+        "Verify that the 'Kalkulatora' (Calculator) correctly performs the addition operation '2 + 3' and displays the result '5'."
+      ],
+      "activities": [
+        "Navigate to the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the button labeled '2'.",
+        "Click the button labeled '+'.",
+        "Click the button labeled '3'.",
+        "Click the button labeled '='.",
+        "Assert that the text content of the display output element is '5'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"2\\\"]\", \"[data-key=\\'+\\']\", \"[data-key=\\\"3\\\"]\", \"[data-key=\\\"=\\\"]\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'Kalkulatora' (Calculator) correctly performs the addition operation '2 + 3' and displays the result '5'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the calculator application at 'http://127.0.0.1:8080'.\", \"Click the button labeled '2'.\", \"Click the button labeled '+'.\", \"Click the button labeled '3'.\", \"Click the button labeled '='.\", \"Assert that the text content of the display output element is '5'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 426,
+          "output_tokens": 41,
+          "thinking_tokens": 957,
+          "seconds": 5.84,
+          "attempts": 1,
+          "wall_seconds": 10.84
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 35,
+          "thinking_tokens": 599,
+          "seconds": 4.454,
+          "attempts": 1,
+          "wall_seconds": 9.454
+        },
+        {
+          "input_tokens": 429,
+          "output_tokens": 78,
+          "thinking_tokens": 445,
+          "seconds": 3.809,
+          "attempts": 1,
+          "wall_seconds": 8.809
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "objects": [
+        "[data-key=\"6\"]",
+        "[data-key=\"*\"]",
+        "[data-key=\"7\"]",
+        "[data-key=\"=\"]",
+        ".display .output"
+      ],
+      "goals": [
+        "Verify that performing the multiplication operation 6 × 7 results in the display showing '42'."
+      ],
+      "activities": [
+        "Visit the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the button with data-key \"6\".",
+        "Click the button with data-key \"*\".",
+        "Click the button with data-key \"7\".",
+        "Click the button with data-key \"=\".",
+        "Assert that the element with class 'display' and 'output' displays the text '42'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"6\\\"]\", \"[data-key=\\\"*\\\"]\", \"[data-key=\\\"7\\\"]\", \"[data-key=\\\"=\\\"]\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that performing the multiplication operation 6 × 7 results in the display showing '42'.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Visit the calculator application at 'http://127.0.0.1:8080'.\", \"Click the button with data-key \\\"6\\\".\", \"Click the button with data-key \\\"*\\\".\", \"Click the button with data-key \\\"7\\\".\", \"Click the button with data-key \\\"=\\\".\", \"Assert that the element with class 'display' and 'output' displays the text '42'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 429,
+          "output_tokens": 40,
+          "thinking_tokens": 1180,
+          "seconds": 7.245,
+          "attempts": 1,
+          "wall_seconds": 12.245
+        },
+        {
+          "input_tokens": 437,
+          "output_tokens": 25,
+          "thinking_tokens": 663,
+          "seconds": 4.739,
+          "attempts": 1,
+          "wall_seconds": 9.739
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 103,
+          "thinking_tokens": 576,
+          "seconds": 4.211,
+          "attempts": 1,
+          "wall_seconds": 9.211
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "objects": [
+        "[data-key=\"9\"]",
+        "[data-key=\"clear\"]",
+        ".display .input",
+        ".display .output"
+      ],
+      "goals": [
+        "Verify that pressing the 'clear' button, after entering a digit like '9', results in both the input display (`.display .input`) and the output display (`.display .output`) being empty."
+      ],
+      "activities": [
+        "Visit the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the button identified by '[data-key=\"9\"]'.",
+        "Click the button identified by '[data-key=\"clear\"]'.",
+        "Assert that the element '.display .input' has no text.",
+        "Assert that the element '.display .output' has no text."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"9\\\"]\", \"[data-key=\\\"clear\\\"]\", \".display .input\", \".display .output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that pressing the 'clear' button, after entering a digit like '9', results in both the input display (`.display .input`) and the output display (`.display .output`) being empty.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Visit the calculator application at 'http://127.0.0.1:8080'.\", \"Click the button identified by '[data-key=\\\"9\\\"]'.\", \"Click the button identified by '[data-key=\\\"clear\\\"]'.\", \"Assert that the element '.display .input' has no text.\", \"Assert that the element '.display .output' has no text.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 408,
+          "output_tokens": 29,
+          "thinking_tokens": 738,
+          "seconds": 4.964,
+          "attempts": 1,
+          "wall_seconds": 9.964
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 47,
+          "thinking_tokens": 695,
+          "seconds": 5.444,
+          "attempts": 1,
+          "wall_seconds": 10.444
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 87,
+          "thinking_tokens": 588,
+          "seconds": 4.741,
+          "attempts": 1,
+          "wall_seconds": 9.741
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

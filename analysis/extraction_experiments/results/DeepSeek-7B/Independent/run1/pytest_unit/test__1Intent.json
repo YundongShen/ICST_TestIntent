@@ -1,0 +1,146 @@
+{
+  "test_case_id": "tc_test__1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/test__1.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:07:36.662119+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__1_1",
+      "objects": [
+        "myCode.BASE_URL"
+      ],
+      "goals": [
+        "verify that the build URL is constructed correctly"
+      ],
+      "activities": [
+        "Patch BASE_URL in myCode with value http://localhost/products"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"myCode.BASE_URL\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify that the build URL is constructed correctly\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Patch BASE_URL in myCode with value http://localhost/products\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 416,
+          "output_tokens": 20,
+          "seconds": 0.518,
+          "wall_seconds": 0.522
+        },
+        {
+          "input_tokens": 378,
+          "output_tokens": 18,
+          "seconds": 0.461,
+          "wall_seconds": 0.464
+        },
+        {
+          "input_tokens": 369,
+          "output_tokens": 28,
+          "seconds": 0.711,
+          "wall_seconds": 0.714
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_2",
+      "objects": [
+        "calculate_meaning_of_life"
+      ],
+      "goals": [
+        "Verify that the calculate_meaning_of_life function returns the correct value for the meaning of life"
+      ],
+      "activities": [
+        "mock a 'calculate_meaning_of_life' method with a return value of 'wibble'",
+        "check the returned value of 'calculate_meaning_of_life' is equal to 'wibble'",
+        "assert the expected value is equal to the actual value"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"calculate_meaning_of_life\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the calculate_meaning_of_life function returns the correct value for the meaning of life\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"mock a 'calculate_meaning_of_life' method with a return value of 'wibble'\",\n\"check the returned value of 'calculate_meaning_of_life' is equal to 'wibble'\",\n\"assert the expected value is equal to the actual value\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 402,
+          "output_tokens": 17,
+          "seconds": 0.442,
+          "wall_seconds": 0.445
+        },
+        {
+          "input_tokens": 364,
+          "output_tokens": 34,
+          "seconds": 0.862,
+          "wall_seconds": 0.864
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 70,
+          "seconds": 1.76,
+          "wall_seconds": 1.763
+        }
+      ]
+    },
+    {
+      "test_case": "test__1_3",
+      "objects": [
+        "wibble"
+      ],
+      "goals": [
+        "Verify that the get_product function returns the correct product",
+        "Verify that the DataLoader.load_product method returns the expected value"
+      ],
+      "activities": [
+        "mocked 'DataLoader.load_product' method with return value 'wibble'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"wibble\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the get_product function returns the correct product\",\n\"Verify that the DataLoader.load_product method returns the expected value\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided definition and procedure, the extracted test intent from the given test artifact is:\n\n{\"activities\": [\"mocked 'DataLoader.load_product' method with return value 'wibble'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 12,
+          "seconds": 0.318,
+          "wall_seconds": 0.321
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 42,
+          "seconds": 1.062,
+          "wall_seconds": 1.065
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 45,
+          "seconds": 1.136,
+          "wall_seconds": 1.139
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

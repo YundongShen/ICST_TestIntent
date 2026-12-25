@@ -1,0 +1,167 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/sample.test_3.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "initial_intent": {
+        "objects": [
+          "config"
+        ],
+        "goals": [
+          "Verify that the config object is defined"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config variable",
+          "Assert that the config object is defined"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "config"
+        ],
+        "goals": [
+          "Verify that the config object is defined"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config variable",
+          "Assert that the config object is defined"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "initial_intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.clientID"
+        ],
+        "goals": [
+          "Verify that the configuration credentials clientID does not match the GUID regex pattern"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global.config",
+          "Assert that config.credentials.clientID does not match a GUID regular expression pattern"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.clientID"
+        ],
+        "goals": [
+          "Verify that the configuration credentials clientID does not match the GUID regex pattern"
+        ],
+        "activities": [
+          "Load authConfig module and assign to global.config",
+          "Assert that config.credentials.clientID does not match a GUID regular expression pattern"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "initial_intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.tenantId"
+        ],
+        "goals": [
+          "Verify that config.credentials.tenantId does not match a GUID format."
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config object",
+          "Verify config credentials tenant ID does not match GUID regex pattern"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "./authConfig.js",
+          "config.credentials.tenantId"
+        ],
+        "goals": [
+          "Verify that config.credentials.tenantId does not match a GUID format."
+        ],
+        "activities": [
+          "Load authConfig module and assign to global config object",
+          "Verify config credentials tenant ID does not match GUID regex pattern"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "initial_intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to the /api endpoint returns a 401 status code."
+        ],
+        "activities": [
+          "Set environment variable NODE_ENV to test",
+          "Send GET request to /api endpoint",
+          "Assert response status code is 401"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to the /api endpoint returns a 401 status code."
+        ],
+        "activities": [
+          "Set environment variable NODE_ENV to test",
+          "Send GET request to /api endpoint",
+          "Assert response status code is 401"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

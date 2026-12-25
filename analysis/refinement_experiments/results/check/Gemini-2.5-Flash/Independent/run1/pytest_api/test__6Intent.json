@@ -1,0 +1,68 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__6.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "intent": {
+        "objects": [
+          "WorkshopTest",
+          "DeleteWorkshop",
+          "DeleteWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify that the DeleteWorkshop API endpoint successfully deletes an existing workshop from the system.",
+          "Verify that the DeleteWorkshop API endpoint returns an HTTP 200 status code upon successful deletion.",
+          "Verify that the DeleteWorkshop API endpoint returns a JSON response with 'Content-Type: application/json' upon successful deletion.",
+          "Verify that the DeleteWorkshop API endpoint's response body for a successful deletion includes a status of 200, the expected success message, and the data of the deleted workshop.",
+          "Verify that the DeleteWorkshop API endpoint's response body for a successful deletion does not contain an error 'detail' field.",
+          "Verify that the DeleteWorkshop API endpoint only deletes the specified workshop and does not affect other existing workshops."
+        ],
+        "activities": [
+          "Clean up all workshop data.",
+          "Insert a workshop named \"qaRHR_name1\" into the database.",
+          "Insert a workshop named \"qaRHR_name2\" into the database.",
+          "Get the ID of the first inserted workshop.",
+          "Construct the API URL for deleting the workshop with the obtained ID.",
+          "Send a DELETE request to the constructed URL to delete the workshop.",
+          "Parse the JSON response body.",
+          "Assert that the HTTP response status code is 200.",
+          "Assert that the HTTP response Content-Type header is \"application/json\".",
+          "Assert that the status field in the response body is 200.",
+          "Assert that the message field in the response body indicates success.",
+          "Assert that the data field in the response body matches the expected data for the deleted workshop.",
+          "Assert that the response body does not contain a \"detail\" field.",
+          "Verify that the first workshop no longer exists in the database by its ID.",
+          "Verify that the second workshop still exists in the database by its ID and its data is correct."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 863,
+          "output_tokens": 17,
+          "seconds": 2.333,
+          "wall_seconds": 2.34
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 509,
+          "output_tokens": 17,
+          "seconds": 2.202,
+          "wall_seconds": 2.209
+        }
+      ]
+    }
+  ]
+}

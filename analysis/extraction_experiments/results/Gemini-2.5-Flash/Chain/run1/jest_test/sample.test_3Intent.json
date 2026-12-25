@@ -1,0 +1,222 @@
+{
+  "test_case_id": "tc_sample.test_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/sample.test_3.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:57:11.792914+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "objects": [
+        "config",
+        "authConfig.js"
+      ],
+      "goals": [
+        "Verify that the `config` object, loaded from `authConfig.js`, is defined."
+      ],
+      "activities": [
+        "Load the `authConfig.js` module and assign its exports to the global `config` variable.",
+        "Check if the `config` object is defined."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config\", \"authConfig.js\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `config` object, loaded from `authConfig.js`, is defined.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the `authConfig.js` module and assign its exports to the global `config` variable.\", \"Check if the `config` object is defined.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 363,
+          "output_tokens": 12,
+          "thinking_tokens": 1726,
+          "seconds": 9.634,
+          "attempts": 1,
+          "wall_seconds": 14.634
+        },
+        {
+          "input_tokens": 342,
+          "output_tokens": 24,
+          "thinking_tokens": 393,
+          "seconds": 3.676,
+          "attempts": 1,
+          "wall_seconds": 8.676
+        },
+        {
+          "input_tokens": 362,
+          "output_tokens": 37,
+          "thinking_tokens": 386,
+          "seconds": 3.872,
+          "attempts": 1,
+          "wall_seconds": 8.873
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "objects": [
+        "authConfig.js",
+        "config"
+      ],
+      "goals": [
+        "Verify that the `config.credentials.clientID` property, loaded from `authConfig.js`, does not contain a value formatted as a GUID."
+      ],
+      "activities": [
+        "Load the 'authConfig.js' module.",
+        "Assign the loaded configuration from 'authConfig.js' to 'global.config'.",
+        "Define a regular expression 'regexGuid' to match a GUID format.",
+        "Test the 'config.credentials.clientID' value against the 'regexGuid'.",
+        "Assert that the 'config.credentials.clientID' value does not match the GUID format."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"authConfig.js\", \"config\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `config.credentials.clientID` property, loaded from `authConfig.js`, does not contain a value formatted as a GUID.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the 'authConfig.js' module.\", \"Assign the loaded configuration from 'authConfig.js' to 'global.config'.\", \"Define a regular expression 'regexGuid' to match a GUID format.\", \"Test the 'config.credentials.clientID' value against the 'regexGuid'.\", \"Assert that the 'config.credentials.clientID' value does not match the GUID format.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 438,
+          "output_tokens": 12,
+          "thinking_tokens": 3353,
+          "seconds": 17.679,
+          "attempts": 1,
+          "wall_seconds": 22.679
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 35,
+          "thinking_tokens": 873,
+          "seconds": 5.49,
+          "attempts": 1,
+          "wall_seconds": 10.491
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 86,
+          "thinking_tokens": 1190,
+          "seconds": 6.578,
+          "attempts": 1,
+          "wall_seconds": 11.578
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "objects": [
+        "config.credentials.tenantId"
+      ],
+      "goals": [
+        "Verify that the value of `config.credentials.tenantId` does not match the format of a GUID."
+      ],
+      "activities": [
+        "Load the authentication configuration from `authConfig.js` into the global `config` object.",
+        "Define a regular expression `regexGuid` for matching GUID format.",
+        "Assert that the `tenantId` property within `config.credentials` does not match the `regexGuid` pattern."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config.credentials.tenantId\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the value of `config.credentials.tenantId` does not match the format of a GUID.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the authentication configuration from `authConfig.js` into the global `config` object.\", \"Define a regular expression `regexGuid` for matching GUID format.\", \"Assert that the `tenantId` property within `config.credentials` does not match the `regexGuid` pattern.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 439,
+          "output_tokens": 11,
+          "thinking_tokens": 1229,
+          "seconds": 7.429,
+          "attempts": 1,
+          "wall_seconds": 12.429
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 27,
+          "thinking_tokens": 1151,
+          "seconds": 7.084,
+          "attempts": 1,
+          "wall_seconds": 12.084
+        },
+        {
+          "input_tokens": 440,
+          "output_tokens": 63,
+          "thinking_tokens": 605,
+          "seconds": 4.395,
+          "attempts": 1,
+          "wall_seconds": 9.395
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "objects": [
+        "app",
+        "/api"
+      ],
+      "goals": [
+        "Verify that the `/api` endpoint of the `app` returns an HTTP status code of `401` when accessed via a GET request."
+      ],
+      "activities": [
+        "Set the Node.js environment variable NODE_ENV to 'test'.",
+        "Send a GET request to the '/api' endpoint of the 'app'.",
+        "Assert that the status code of the response is '401'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"app\", \"/api\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `/api` endpoint of the `app` returns an HTTP status code of `401` when accessed via a GET request.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set the Node.js environment variable NODE_ENV to 'test'.\", \"Send a GET request to the '/api' endpoint of the 'app'.\", \"Assert that the status code of the response is '401'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 385,
+          "output_tokens": 13,
+          "thinking_tokens": 1473,
+          "seconds": 8.487,
+          "attempts": 1,
+          "wall_seconds": 13.487
+        },
+        {
+          "input_tokens": 361,
+          "output_tokens": 35,
+          "thinking_tokens": 702,
+          "seconds": 4.869,
+          "attempts": 1,
+          "wall_seconds": 9.87
+        },
+        {
+          "input_tokens": 392,
+          "output_tokens": 52,
+          "thinking_tokens": 448,
+          "seconds": 3.85,
+          "attempts": 1,
+          "wall_seconds": 8.85
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

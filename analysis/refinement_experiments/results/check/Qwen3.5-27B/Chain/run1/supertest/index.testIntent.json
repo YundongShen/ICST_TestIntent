@@ -1,0 +1,92 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/supertest/index.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "intent": {
+        "objects": [
+          "index"
+        ],
+        "goals": [
+          "Verify the index route returns HTTP status 200 for a GET request to '/'",
+          "Verify the index route returns Content-Type header matching JSON for a GET request to '/'",
+          "Verify the index route returns response body { name: 'frodo' } for a GET request to '/'"
+        ],
+        "activities": [
+          "Send a GET request to the root path '/'",
+          "Verify the Content-Type header matches a JSON pattern",
+          "Verify the response body matches { name: 'frodo' }",
+          "Verify the HTTP status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 356,
+          "output_tokens": 11,
+          "seconds": 1.508,
+          "wall_seconds": 1.514
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 239,
+          "output_tokens": 11,
+          "seconds": 1.486,
+          "wall_seconds": 1.496
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "intent": {
+        "objects": [
+          "index"
+        ],
+        "goals": [
+          "Verify that the index module returns { array: [\"hey\"] } in response to a GET request to /test after a POST request to /test sends form data { item: \"hey\" }."
+        ],
+        "activities": [
+          "Send POST request to /test with form data { item: \"hey\" }",
+          "Send GET request to /test",
+          "Assert response matches { array: [\"hey\"] }"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 350,
+          "output_tokens": 11,
+          "seconds": 1.512,
+          "wall_seconds": 1.518
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 212,
+          "output_tokens": 11,
+          "seconds": 1.484,
+          "wall_seconds": 1.493
+        }
+      ]
+    }
+  ]
+}

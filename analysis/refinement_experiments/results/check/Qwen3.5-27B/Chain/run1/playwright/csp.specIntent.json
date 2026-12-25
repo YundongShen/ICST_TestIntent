@@ -1,0 +1,165 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/playwright/csp.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "intent": {
+        "objects": [
+          "server HTTP response",
+          "content-security-policy header"
+        ],
+        "goals": [
+          "Verify the server HTTP response is not null",
+          "Verify the content-security-policy header is defined and contains the directives default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none'"
+        ],
+        "activities": [
+          "Navigate to the root path and capture the server HTTP response",
+          "Verify the server HTTP response is not null",
+          "Retrieve the headers from the server HTTP response",
+          "Extract the content-security-policy header value",
+          "Verify the content-security-policy header is defined",
+          "Verify the content-security-policy header contains default-src 'none'",
+          "Verify the content-security-policy header contains script-src 'self'",
+          "Verify the content-security-policy header contains style-src 'self'",
+          "Verify the content-security-policy header contains img-src 'self' data:",
+          "Verify the content-security-policy header contains frame-src blob:",
+          "Verify the content-security-policy header contains object-src blob:",
+          "Verify the content-security-policy header contains form-action 'none'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 544,
+          "output_tokens": 11,
+          "seconds": 2.067,
+          "wall_seconds": 25.069
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 342,
+          "output_tokens": 17,
+          "seconds": 2.146,
+          "wall_seconds": 2.152
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the HTTP response for '/' contains the 'x-content-type-options' header set to 'nosniff'",
+          "Verify the HTTP response for '/' contains the 'x-frame-options' header set to 'DENY'",
+          "Verify the HTTP response for '/' contains the 'referrer-policy' header set to 'strict-origin-when-cross-origin'",
+          "Verify the HTTP response for '/' contains the 'permissions-policy' header containing 'camera=()'"
+        ],
+        "activities": [
+          "Navigate the page to the path '/'",
+          "Verify the HTTP response is not null",
+          "Retrieve the headers from the HTTP response",
+          "Verify the 'x-content-type-options' header is 'nosniff'",
+          "Verify the 'x-frame-options' header is 'DENY'",
+          "Verify the 'referrer-policy' header is 'strict-origin-when-cross-origin'",
+          "Verify the 'permissions-policy' header contains 'camera=()'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "csp.spec_3",
+      "intent": {
+        "objects": [
+          "/",
+          "[data-testid=\"items-container\"]",
+          "Content-Security-Policy",
+          "CSP"
+        ],
+        "goals": [
+          "Verify that navigating to '/' does not produce Content-Security-Policy violations or page errors after '[data-testid=\"items-container\"]' loads."
+        ],
+        "activities": [
+          "Register a console listener to capture messages containing 'Content-Security-Policy' or 'CSP'.",
+          "Register a page error listener to capture errors.",
+          "Navigate the page to '/'.",
+          "Wait for the selector '[data-testid=\"items-container\"]' to appear.",
+          "Wait for 500 milliseconds.",
+          "Assert that the violations array has a length of 0."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 445,
+          "output_tokens": 17,
+          "seconds": 2.149,
+          "wall_seconds": 2.156
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 258,
+          "output_tokens": 11,
+          "seconds": 1.51,
+          "wall_seconds": 1.515
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the HTML body content served at the root endpoint does not contain inline style attributes"
+        ],
+        "activities": [
+          "Send a GET request to the root endpoint",
+          "Retrieve the response text content",
+          "Extract the HTML content enclosed by body tags",
+          "Search the body content for inline style attributes",
+          "Assert that no inline style attributes are present"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

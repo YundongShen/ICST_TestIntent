@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_configurationeditor.test",
+  "source_file": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T22:02:09.590913+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "summary": "This test case verifies the behavior of the `configurationEditor` directive within the `polestar` module. The setup mocks the `Config` service and compiles an instance of the `<configuration-editor>` element within a new scope. The test asserts that the compiled element contains exactly one `form` element.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the `configurationEditor` directive within the `polestar` module. The setup mocks the `Config` service and compiles an instance of the `<configuration-editor>` element within a new scope. The test asserts that the compiled element contains exactly one `form` element."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 242,
+          "output_tokens": 869,
+          "seconds": 87.771,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (`configurationeditor.test.js`) including imports and shared setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **File:** `configurationeditor.test.js`\n    *   **Framework:** Mocha/Chai (implied by `describe`, `it`, `expect`, `to.eql`) and AngularJS (implied by `module`, `inject`, `$rootScope`, `$compile`, `angular.element`, `scope.$digest()`).\n    *   **Subject:** `Directive: configurationEditor`\n    *   **Setup (`beforeEach`):**\n        *   Loads the `polestar` module.\n        *   Mocks the `Config` service as an empty object (`{}`).\n        *   Creates a new scope (`$rootScope.$new()`).\n        *   Compiles an HTML element `<configuration-editor></configuration-editor>` using `$compile` and links it to the scope.\n        *   Runs a digest cycle (`scope.$digest()`).\n    *   **Test Case (`it`):**\n        *   Title: `should insert form`\n        *   Assertion: `expect(element.find('form').length).to.eql(1);`\n        *   Meaning: It checks that the compiled `element` contains exactly one `<form>` tag.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the code provided.\n    *   *Context:* This is a unit test for an AngularJS directive named `configurationEditor`.\n    *   *Setup:* It mocks the `Config` service, creates an isolated scope, and compiles the `<configuration-editor>` directive.\n    *   *Action/Assertion:* It verifies that the resulting DOM element contains exactly one form element.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No emoji? Yes. English? Yes. No invented behavior? Yes (don't say what the form *does*, just that it *exists*).\n    *   *Draft 1:* This test checks the configurationEditor directive. It sets up the polestar module and mocks Config. It compiles the directive and checks if there is one form inside.\n    *   *Draft 2 (More formal):* This test suite validates the `configurationEditor` directive within the `polestar` module. During setup, the `Config` service is mocked, and the directive is compiled within a new scope. The specific test case asserts that the compiled element contains exactly one `form` tag.\n\n5.  **Final Polish:**\n    *   Make it concise and direct.\n    *   Ensure it reflects the `describe` and `it` blocks accurately.\n\n    *Revised Draft:*\n    This test case verifies the behavior of the `configurationEditor` directive within the `polestar` module. The setup mocks the `Config` service and compiles an instance of the `<configuration-editor>` element within a new scope. The test asserts that the compiled element contains exactly one `form` element.\n\n6.  **Final Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (doesn't assume form content).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 87.779
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "summary": "This test case validates the behavior of the `configurationEditor` directive within the `polestar` module. During setup, the `Config` service is mocked with an empty object, and a `<configuration-editor>` element is compiled and digested. The test asserts that the directive successfully attaches the `Config` service to its isolate scope by verifying that the `Config` property is defined.",
+      "raw_responses": [
+        {
+          "response": "This test case validates the behavior of the `configurationEditor` directive within the `polestar` module. During setup, the `Config` service is mocked with an empty object, and a `<configuration-editor>` element is compiled and digested. The test asserts that the directive successfully attaches the `Config` service to its isolate scope by verifying that the `Config` property is defined."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 252,
+          "output_tokens": 888,
+          "seconds": 89.573,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A JavaScript test case file (`configurationeditor.test.js`) using Jasmine/Mocha syntax with AngularJS testing utilities.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows, do not invent behavior, write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File Name:** `configurationeditor.test.js`\n    *   **Framework:** AngularJS (indicated by `module`, `inject`, `$rootScope`, `$compile`, `angular.element`, `describe`, `it`, `expect`, `to.be.defined`).\n    *   **Subject:** Directive named `configurationEditor`.\n    *   **Setup (`beforeEach`):**\n        *   Loads the module `'polestar'`.\n        *   Mocks the service `'Config'` with an empty object `{}` using `$provide.value`.\n        *   Creates a new scope (`$rootScope.$new()`).\n        *   Compiles an HTML element `<configuration-editor></configuration-editor>` using `$compile`.\n        *   Triggers a digest cycle (`scope.$digest()`).\n    *   **Test Case (`it`):**\n        *   Description: `'should attach config to scope'`.\n        *   Action: Gets the isolate scope of the compiled element (`element.isolateScope()`).\n        *   Assertion: Expects `isolateScope.Config` to be defined.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what is being tested and what the expectation is.\n    *   *Subject:* The `configurationEditor` directive.\n    *   *Context:* It runs within the `polestar` module. The `Config` service is mocked.\n    *   *Action:* The test compiles the directive and checks its isolate scope.\n    *   *Expectation:* The `Config` property should exist on the isolate scope.\n\n    *Draft 1:* This test checks the configurationEditor directive. It loads the polestar module and mocks the Config service. It compiles the configuration-editor element. Then it checks if the isolate scope has a Config property defined.\n\n    *Refining for flow and constraints:*\n    This test suite verifies the behavior of the `configurationEditor` directive within the `polestar` module. During setup, the `Config` service is mocked with an empty object. The test compiles a `<configuration-editor>` element and triggers a digest cycle. It then asserts that the directive's isolate scope successfully attaches the `Config` service, ensuring the `Config` property is defined on that scope.\n\n    *Checking constraints:*\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (doesn't claim what Config does, just that it's attached).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n4.  **Final Polish:**\n    Make it concise and direct.\n\n    \"This test case validates the `configurationEditor` directive within the `polestar` module. It sets up a mock `Config` service and compiles a `<configuration-editor>` element. The test asserts that the directive correctly attaches the `Config` service to its isolate scope by verifying that the `Config` property is defined.\"\n\n5.  **Final Review against \"Do not invent behavior\":**\n    *   Does it say Config is used for configuration? The name implies it, but the test only checks existence. I should stick to \"attaches Config\".\n    *   Does it say it works with specific data? No, just `to.be.defined`.\n    *   The draft looks safe.\n\n6.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 89.581
+        }
+      ]
+    }
+  ],
+  "run": 5,
+  "seed": 5,
+  "task": "summary"
+}

@@ -1,0 +1,149 @@
+{
+  "test_case_id": "tc_server.spec_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/server.spec_1.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:57:36.317614+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "objects": [
+        "request",
+        "response"
+      ],
+      "goals": [
+        "Verifies that the server.js index route returns a 200 status code"
+      ],
+      "activities": [
+        "describe server.js index route",
+        "assert response status 200"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"request\",\n    \"response\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifies that the server.js index route returns a 200 status code\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"describe server.js index route\", \"assert response status 200\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 388,
+          "output_tokens": 23,
+          "seconds": 0.594,
+          "wall_seconds": 0.597
+        },
+        {
+          "input_tokens": 350,
+          "output_tokens": 27,
+          "seconds": 0.685,
+          "wall_seconds": 0.689
+        },
+        {
+          "input_tokens": 341,
+          "output_tokens": 25,
+          "seconds": 0.636,
+          "wall_seconds": 0.639
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "objects": [
+        "Text",
+        "server.js index route"
+      ],
+      "goals": [
+        "returns a response in text format"
+      ],
+      "activities": [
+        "should return a response in text format"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"Text\",\n    \"server.js index route\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"returns a response in text format\"]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"should return a response in text format\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 388,
+          "output_tokens": 27,
+          "seconds": 0.692,
+          "wall_seconds": 0.695
+        },
+        {
+          "input_tokens": 350,
+          "output_tokens": 16,
+          "seconds": 0.41,
+          "wall_seconds": 0.413
+        },
+        {
+          "input_tokens": 341,
+          "output_tokens": 18,
+          "seconds": 0.46,
+          "wall_seconds": 0.463
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "objects": [
+        "Hello City"
+      ],
+      "goals": [
+        "test server index route"
+      ],
+      "activities": [
+        "Execute the supertest module to make a GET request to the server's index route",
+        "Set the expected content of the response to 'Hello City'",
+        "Make the GET request to the server's index route and store the response",
+        "Check if the actual content of the response matches the expected content"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Hello City\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"test server index route\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Execute the supertest module to make a GET request to the server's index route\",\n\"Set the expected content of the response to 'Hello City'\",\n\"Make the GET request to the server's index route and store the response\",\n\"Check if the actual content of the response matches the expected content\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 396,
+          "output_tokens": 12,
+          "seconds": 0.318,
+          "wall_seconds": 0.321
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 14,
+          "seconds": 0.361,
+          "wall_seconds": 0.364
+        },
+        {
+          "input_tokens": 349,
+          "output_tokens": 79,
+          "seconds": 1.989,
+          "wall_seconds": 1.993
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

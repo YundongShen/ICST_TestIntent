@@ -1,0 +1,152 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/xhr.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify HTTP response status is 200",
+          "Verify response body length is 500",
+          "Verify response includes headers property",
+          "Verify content-type header is application/json; charset=utf-8"
+        ],
+        "activities": [
+          "Send HTTP request to https://jsonplaceholder.cypress.io/comments",
+          "Assert response status equals 200",
+          "Assert response body length equals 500",
+          "Assert response has property headers",
+          "Assert response headers content-type equals application/json; charset=utf-8"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Goal 'Verify response body length is 500' is inconsistent with the actual API behavior; the endpoint returns an array of 500 items, not a body length of 500 bytes.",
+          "inconsistent: Test Goal 'Verify response includes headers property' is invalid; HTTP responses do not have a 'headers' property in the response body, headers are part of the response metadata.",
+          "inconsistent: Test Activity 'Assert response has property headers' attempts to assert a non-existent property in the response body, contradicting standard HTTP response structure."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 365,
+          "output_tokens": 11,
+          "seconds": 1.555,
+          "wall_seconds": 1.561
+        },
+        {
+          "response": "{\n  \"consistent\": false,\n  \"issues\": [\n    \"Test Goal 'Verify response body length is 500' is inconsistent with the actual API behavior; the endpoint returns an array of 500 items, not a body length of 500 bytes.\",\n    \"Test Goal 'Verify response includes headers property' is invalid; HTTP responses do not have a 'headers' property in the response body, headers are part of the response metadata.\",\n    \"Test Activity 'Assert response has property headers' attempts to assert a non-existent property in the response body, contradicting standard HTTP response structure.\"\n  ]\n}",
+          "input_tokens": 237,
+          "output_tokens": 136,
+          "seconds": 13.904,
+          "wall_seconds": 13.909
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments",
+          "response.status",
+          "response.body",
+          "response.headers",
+          "response.headers['content-type']"
+        ],
+        "goals": [
+          "Verify the GET request to https://jsonplaceholder.cypress.io/comments returns status 200",
+          "Verify the response body contains 500 items",
+          "Verify the response object contains a headers property",
+          "Verify the content-type header value is application/json; charset=utf-8"
+        ],
+        "activities": [
+          "Send HTTP GET request to https://jsonplaceholder.cypress.io/comments",
+          "Assert response.status equals 200",
+          "Assert response.body length equals 500",
+          "Assert response has property headers",
+          "Assert response.headers['content-type'] equals application/json; charset=utf-8"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 419,
+          "output_tokens": 17,
+          "seconds": 2.174,
+          "wall_seconds": 2.186
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 276,
+          "output_tokens": 17,
+          "seconds": 2.142,
+          "wall_seconds": 2.147
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "intent": {
+        "objects": [
+          "https://jsonplaceholder.cypress.io/comments"
+        ],
+        "goals": [
+          "Verify response content-type header includes application/json",
+          "Verify response status equals 200"
+        ],
+        "activities": [
+          "Send request to https://jsonplaceholder.cypress.io/comments",
+          "Assert response content-type header includes application/json",
+          "Send request to https://jsonplaceholder.cypress.io/comments",
+          "Assert response status equals 200"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Activities contain redundant duplicate request steps instead of a single request followed by multiple assertions",
+          "inconsistent: Activities list separate request actions for each goal rather than operating on a single response object for all checks"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 323,
+          "output_tokens": 11,
+          "seconds": 1.567,
+          "wall_seconds": 1.577
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Activities contain redundant duplicate request steps instead of a single request followed by multiple assertions\", \"Activities list separate request actions for each goal rather than operating on a single response object for all checks\"]}",
+          "input_tokens": 203,
+          "output_tokens": 47,
+          "seconds": 5.105,
+          "wall_seconds": 5.114
+        }
+      ]
+    }
+  ]
+}

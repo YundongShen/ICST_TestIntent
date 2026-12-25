@@ -1,0 +1,64 @@
+{
+  "test_case_id": "tc_SampleSmokeTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/SampleSmokeTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:16:56.066341+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SampleSmokeTest",
+      "objects": [],
+      "goals": [
+        "Verify that a GET request to the application's base URL returns a 200 status code and a response body starting with 'Welcome'"
+      ],
+      "activities": [
+        "Set the RestAssured base URI to the configured test URL and enable relaxed HTTPS validation",
+        "Send a GET request with JSON content type and extract the response",
+        "Assert that the response status code is equal to 200",
+        "Assert that the response string starts with 'Welcome'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": []}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the application's base URL returns a 200 status code and a response body starting with 'Welcome'\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Set the RestAssured base URI to the configured test URL and enable relaxed HTTPS validation\",\n    \"Send a GET request with JSON content type and extract the response\",\n    \"Assert that the response status code is equal to 200\",\n    \"Assert that the response string starts with 'Welcome'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 674,
+          "output_tokens": 5,
+          "thinking_tokens": 724,
+          "seconds": 10.487,
+          "attempts": 1,
+          "wall_seconds": 15.487
+        },
+        {
+          "input_tokens": 636,
+          "output_tokens": 44,
+          "thinking_tokens": 316,
+          "seconds": 5.343,
+          "attempts": 1,
+          "wall_seconds": 10.343
+        },
+        {
+          "input_tokens": 628,
+          "output_tokens": 78,
+          "thinking_tokens": 857,
+          "seconds": 20.695,
+          "attempts": 1,
+          "wall_seconds": 25.695
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

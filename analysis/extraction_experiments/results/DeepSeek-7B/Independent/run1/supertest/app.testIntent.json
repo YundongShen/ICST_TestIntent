@@ -1,0 +1,151 @@
+{
+  "test_case_id": "tc_app.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/app.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:10:39.265956+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "app.test_1",
+      "objects": [
+        "/",
+        "Helllooooo",
+        "200"
+      ],
+      "goals": [
+        "Test the response status code and content"
+      ],
+      "activities": [
+        "require 'supertest';",
+        "const app = require('./app');",
+        "describe('', () => {});",
+        "test('should return response 200 and helloo', done => {});",
+        "request(app).get('/').expect('Helllooooo').expect(200, done);"
+      ],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact, the following are the test objects:\n\n```json\n{\n  \"objects\": [\"/\", \"Helllooooo\", \"200\"]\n}\n```\n\nExplanation:\n\n1. The \"/\" represents the root URL of the system under test.\n2. \"Helllooooo\" is the expected response from the server.\n3. \"200\" is the expected HTTP status code."
+        },
+        {
+          "response": "{\n\"goals\": [\"Test the response status code and content\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following test activities can be extracted:\n\n1. \"require 'supertest';\"\n2. \"const app = require('./app');\"\n3. \"describe(\"\", () => {});\"\n4. \"test(\"should return response 200 and helloo\", done => {});\"\n5. \"request(app).get(\"/\").expect('Helllooooo').expect(200, done);\"\n\nOutput:\n\n{\n  \"activities\": [\n    \"require 'supertest';\",\n    \"const app = require('./app');\",\n    \"describe('', () => {});\",\n    \"test('should return response 200 and helloo', done => {});\",\n    \"request(app).get('/').expect('Helllooooo').expect(200, done);\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 384,
+          "output_tokens": 95,
+          "seconds": 2.384,
+          "wall_seconds": 2.387
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 17,
+          "seconds": 0.434,
+          "wall_seconds": 0.437
+        },
+        {
+          "input_tokens": 337,
+          "output_tokens": 188,
+          "seconds": 4.704,
+          "wall_seconds": 4.707
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_2",
+      "objects": [
+        "watermelon"
+      ],
+      "goals": [
+        "verify the response of a GET request to the '/watermelon' endpoint"
+      ],
+      "activities": [
+        "describe test suite",
+        "run test 'should return wm '",
+        "send get request to /watermelon endpoint",
+        "expect status code 200",
+        "expect response to contain 'watermelon 🐓'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"watermelon\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the response of a GET request to the '/watermelon' endpoint\"]\n}"
+        },
+        {
+          "response": "Based on the given definitions and rules, I will extract the test activities from the test artifact.\n\nTest Artifact:\n```javascript\nconst request = require(\"supertest\");\nconst app = require(\"./app\");\ndescribe(\"\", () => {\n\n  test(\"should return wm \", done => {\n    request(app)\n      .get(\"/watermelon\")\n      .expect(\"watermelon 🐓\")\n      .expect(200, done);\n  });\n});\n```\n\nExtracted Test Activities:\n```json\n{\n  \"activities\": [\n    \"describe test suite\",\n    \"run test 'should return wm '\",\n    \"send get request to /watermelon endpoint\",\n    \"expect status code 200\",\n    \"expect response to contain 'watermelon 🐓'\"\n  ]\n}\n```\n\nExplanation:\n\n1. First, I identified each discrete action defined in the test, including relevant setup, execution, state changes, intermediate observations, and assertions.\n2. I described the semantic meaning of each action in concise natural language and preserved their execution order.\n3. I kept the specific operations separate by default, but aggregated adjacent operations only when a more general description was explicitly requested.\n4. I output the supported test activities as an array of strings.\n\nOutput Constraints:\n\n* Return only one JSON object with exactly these fields: \"activities\".\n* Every value must be an array of strings.\n* Do not output placeholders, reasoning, or markdown fences.\n* Use an empty array if an element has no support."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 13,
+          "seconds": 0.335,
+          "wall_seconds": 0.339
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 25,
+          "seconds": 0.633,
+          "wall_seconds": 0.636
+        },
+        {
+          "input_tokens": 336,
+          "output_tokens": 348,
+          "seconds": 8.694,
+          "wall_seconds": 8.697
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_3",
+      "objects": [
+        "watermelon"
+      ],
+      "goals": [
+        "Test the functionality of the /watermelon endpoint"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"watermelon\"]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\"Test the functionality of the /watermelon endpoint\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test activities are:\n```css\nconst activities = [\n  \"require('supertest'),\",\n  \"require('./app'),\",\n  \"describe('', () => {\",\n    \"test('should return wm', async () => {\",\n      \"await request(app)...\",\n      \"expect(200)\",\n      \"expect('watermelon 🐓')\"\n    \"})\"\n  \"})\"\n];\n\nconst supportedDescriptions = [\n  \"Testing HTTP GET request to /watermelon endpoint\",\n  \"Checking response status code 200\",\n  \"Verifying response contains 'watermelon 🐓'\"\n];\n```\nOutput:\n```css\n{\n  \"activities\": [\"require('supertest'),\",\n                \"require('./app'),\",\n                \"describe('', () => {\",\n                  \"test('should return wm', async () => {\",\n                    \"await request(app)...\",\n                    \"expect(200)\",\n                    \"expect('watermelon 🐓')\"\n                  \"})\"\n                \"})\"],\n  \"supportedDescriptions\": [\n    \"Testing HTTP GET request to /watermelon endpoint\",\n    \"Checking response status code 200\",\n    \"Verifying response contains 'watermelon 🐓'\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 383,
+          "output_tokens": 13,
+          "seconds": 0.335,
+          "wall_seconds": 0.338
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 21,
+          "seconds": 0.534,
+          "wall_seconds": 0.537
+        },
+        {
+          "input_tokens": 336,
+          "output_tokens": 310,
+          "seconds": 7.762,
+          "wall_seconds": 7.766
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

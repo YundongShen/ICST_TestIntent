@@ -1,0 +1,173 @@
+{
+  "test_case_id": "tc_app.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/app.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:16:56.891097+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "app.test_1",
+      "objects": [
+        "app"
+      ],
+      "goals": [
+        "Verify that a GET request to the root path ('/') of the application returns an HTTP status code of 200 and a response body of 'Helllooooo'."
+      ],
+      "activities": [
+        "Initialize a request to the application.",
+        "Perform an HTTP GET request to the \"/\" endpoint.",
+        "Assert that the response body is \"Helllooooo\".",
+        "Assert that the HTTP status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"app\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the root path ('/') of the application returns an HTTP status code of 200 and a response body of 'Helllooooo'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a request to the application.\", \"Perform an HTTP GET request to the \\\"/\\\" endpoint.\", \"Assert that the response body is \\\"Helllooooo\\\".\", \"Assert that the HTTP status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 360,
+          "output_tokens": 11,
+          "thinking_tokens": 3351,
+          "seconds": 18.464,
+          "attempts": 1,
+          "wall_seconds": 23.464
+        },
+        {
+          "input_tokens": 322,
+          "output_tokens": 39,
+          "thinking_tokens": 568,
+          "seconds": 4.673,
+          "attempts": 1,
+          "wall_seconds": 9.673
+        },
+        {
+          "input_tokens": 314,
+          "output_tokens": 51,
+          "thinking_tokens": 309,
+          "seconds": 3.486,
+          "attempts": 1,
+          "wall_seconds": 8.486
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_2",
+      "objects": [
+        "app",
+        "/watermelon"
+      ],
+      "goals": [
+        "Verify that a GET request to the `/watermelon` endpoint of the application returns a response with status code 200 and body 'watermelon 🐓'."
+      ],
+      "activities": [
+        "Initialize a request to the application.",
+        "Send an HTTP GET request to the \"/watermelon\" endpoint.",
+        "Assert that the response body is \"watermelon 🐓\".",
+        "Assert that the HTTP status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"/watermelon\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the `/watermelon` endpoint of the application returns a response with status code 200 and body 'watermelon 🐓'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a request to the application.\", \"Send an HTTP GET request to the \\\"/watermelon\\\" endpoint.\", \"Assert that the response body is \\\"watermelon 🐓\\\".\", \"Assert that the HTTP status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 355,
+          "output_tokens": 9,
+          "thinking_tokens": 959,
+          "seconds": 6.161,
+          "attempts": 1,
+          "wall_seconds": 11.161
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 36,
+          "thinking_tokens": 496,
+          "seconds": 4.295,
+          "attempts": 1,
+          "wall_seconds": 9.295
+        },
+        {
+          "input_tokens": 309,
+          "output_tokens": 52,
+          "thinking_tokens": 442,
+          "seconds": 3.883,
+          "attempts": 1,
+          "wall_seconds": 8.883
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_3",
+      "objects": [
+        "app",
+        "/watermelon"
+      ],
+      "goals": [
+        "Verify that a GET request to the '/watermelon' endpoint of the application returns an HTTP status code of 200.",
+        "Verify that a GET request to the '/watermelon' endpoint of the application returns the response body 'watermelon 🐓'."
+      ],
+      "activities": [
+        "Initialize a request agent for the application.",
+        "Send an HTTP GET request to the '/watermelon' endpoint.",
+        "Verify that the response status code is 200.",
+        "Verify that the response body is 'watermelon 🐓'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"/watermelon\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the '/watermelon' endpoint of the application returns an HTTP status code of 200.\", \"Verify that a GET request to the '/watermelon' endpoint of the application returns the response body 'watermelon 🐓'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a request agent for the application.\", \"Send an HTTP GET request to the '/watermelon' endpoint.\", \"Verify that the response status code is 200.\", \"Verify that the response body is 'watermelon 🐓'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 355,
+          "output_tokens": 9,
+          "thinking_tokens": 2086,
+          "seconds": 11.687,
+          "attempts": 1,
+          "wall_seconds": 16.687
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 54,
+          "thinking_tokens": 637,
+          "seconds": 4.916,
+          "attempts": 1,
+          "wall_seconds": 9.916
+        },
+        {
+          "input_tokens": 309,
+          "output_tokens": 51,
+          "thinking_tokens": 387,
+          "seconds": 3.512,
+          "attempts": 1,
+          "wall_seconds": 8.512
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

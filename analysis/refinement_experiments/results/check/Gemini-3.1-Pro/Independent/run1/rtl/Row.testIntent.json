@@ -1,0 +1,182 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Row.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component calculates and displays the correct conversion result when the user changes the input value"
+        ],
+        "activities": [
+          "Render the Row component with the scale prop set to 1",
+          "Retrieve the spinbutton input element",
+          "Type the value '2' into the input element",
+          "Find the element containing the text '232.0 g'",
+          "Assert that the found element is not null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 368,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.567
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 210,
+          "output_tokens": 11,
+          "seconds": 1.52,
+          "wall_seconds": 1.525
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component recalculates and updates the displayed result when the unit is changed."
+        ],
+        "activities": [
+          "Render the Row component with scale 1",
+          "Type '1' into the spinbutton input",
+          "Verify that the text '116.0 g' is displayed",
+          "Click the first combobox",
+          "Click the 'Ounce' option",
+          "Verify that the text '14.5 g' is displayed"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: The Test Goal specifies verifying the update when the 'unit' is changed, but the Test Objects only list 'Row', missing the 'Unit' or 'Combobox' object required to perform the change.",
+          "inconsistent: The Test Activities verify a specific result ('14.5 g') after changing to 'Ounce', but the logic implies a conversion from a base unit (likely grams based on '116.0 g') which is not explicitly defined in the setup or objects, making the verification condition ambiguous without context.",
+          "inconsistent: The Test Activities include clicking a combobox and selecting an option, which are valid actions, but the initial setup does not explicitly state the initial unit, making the transition and expected result verification less clear in isolation."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 493,
+          "output_tokens": 17,
+          "seconds": 2.181,
+          "wall_seconds": 2.187
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"The Test Goal specifies verifying the update when the 'unit' is changed, but the Test Objects only list 'Row', missing the 'Unit' or 'Combobox' object required to perform the change.\", \"The Test Activities verify a specific result ('14.5 g') after changing to 'Ounce', but the logic implies a conversion from a base unit (likely grams based on '116.0 g') which is not explicitly defined in the setup or objects, making the verification condition ambiguous without context.\", \"The Test Activities include clicking a combobox and selecting an option, which are valid actions, but the initial setup does not explicitly state the initial unit, making the transition and expected result verification less clear in isolation.\"]}",
+          "input_tokens": 219,
+          "output_tokens": 159,
+          "seconds": 16.148,
+          "wall_seconds": 16.153
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component recalculates and displays the updated result when the selected ingredient is changed"
+        ],
+        "activities": [
+          "Render the Row component with scale set to 1",
+          "Type '1' into the spinbutton input",
+          "Verify that the text '116.0 g' is displayed",
+          "Click the second combobox to open the ingredient select",
+          "Click the 'Agave syrup' option",
+          "Verify that the updated text '336.0 g' is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 499,
+          "output_tokens": 11,
+          "seconds": 1.597,
+          "wall_seconds": 1.603
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 229,
+          "output_tokens": 11,
+          "seconds": 1.525,
+          "wall_seconds": 1.53
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component correctly applies the scale prop to its calculated result when a value is entered"
+        ],
+        "activities": [
+          "Render the Row component with the scale prop set to 2",
+          "Retrieve the spinbutton input element",
+          "Type '1' into the spinbutton input element",
+          "Assert that text matching /232.0 g/i is present on the screen"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 380,
+          "output_tokens": 17,
+          "seconds": 2.153,
+          "wall_seconds": 2.158
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 204,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.529
+        }
+      ]
+    }
+  ]
+}

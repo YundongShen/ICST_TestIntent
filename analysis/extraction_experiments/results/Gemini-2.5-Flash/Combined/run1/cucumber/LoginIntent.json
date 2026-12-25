@@ -1,0 +1,118 @@
+{
+  "test_case_id": "tc_Login",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/Login.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:09:19.874593+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "objects": [
+        "/login path",
+        "Username input field",
+        "Password input field",
+        "Login button",
+        "/profile path",
+        "UI content"
+      ],
+      "goals": [
+        "Verify that providing correct credentials leads to successful redirection to the /profile page.",
+        "Verify that after successful login, the /profile page displays a 'Welcome, admin' message."
+      ],
+      "activities": [
+        "Navigate to the /login page.",
+        "Enter 'admin' into the 'Username' input field.",
+        "Enter 'admin123' into the 'Password' input field.",
+        "Click the 'Login' button.",
+        "Verify that the current URL is /profile.",
+        "Verify that the text 'Welcome, admin' is visible on the page."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/login path\", \"Username input field\", \"Password input field\", \"Login button\", \"/profile path\", \"UI content\"], \"goals\": [\"Verify that providing correct credentials leads to successful redirection to the /profile page.\", \"Verify that after successful login, the /profile page displays a 'Welcome, admin' message.\"], \"activities\": [\"Navigate to the /login page.\", \"Enter 'admin' into the 'Username' input field.\", \"Enter 'admin123' into the 'Password' input field.\", \"Click the 'Login' button.\", \"Verify that the current URL is /profile.\", \"Verify that the text 'Welcome, admin' is visible on the page.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 670,
+          "output_tokens": 144,
+          "thinking_tokens": 1340,
+          "seconds": 8.419,
+          "attempts": 1,
+          "wall_seconds": 13.419
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "objects": [
+        "Login page",
+        "Username input field",
+        "Password input field",
+        "Login button",
+        "Authentication system",
+        "Error message display mechanism"
+      ],
+      "goals": [
+        "Verify that the system displays 'Invalid credentials' when attempting to log in with incorrect credentials."
+      ],
+      "activities": [
+        "Navigate to the '/login' page",
+        "Fill in the 'Username' field with 'admin'",
+        "Fill in the 'Password' field with 'wrongpassword'",
+        "Press the 'Login' button",
+        "Assert that 'Invalid credentials' is visible on the page"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Login page\", \"Username input field\", \"Password input field\", \"Login button\", \"Authentication system\", \"Error message display mechanism\"], \"goals\": [\"Verify that the system displays 'Invalid credentials' when attempting to log in with incorrect credentials.\"], \"activities\": [\"Navigate to the '/login' page\", \"Fill in the 'Username' field with 'admin'\", \"Fill in the 'Password' field with 'wrongpassword'\", \"Press the 'Login' button\", \"Assert that 'Invalid credentials' is visible on the page\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 655,
+          "output_tokens": 111,
+          "thinking_tokens": 1577,
+          "seconds": 9.869,
+          "attempts": 1,
+          "wall_seconds": 14.869
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "objects": [
+        "Profile page",
+        "User authentication status"
+      ],
+      "goals": [
+        "Verify that an unauthenticated user attempting to access the profile page is prevented and receives a prompt to log in."
+      ],
+      "activities": [
+        "Set the user's authentication state to unauthenticated.",
+        "Navigate to the '/profile' page.",
+        "Assert that the text 'Please log in to access your profile.' is displayed."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Profile page\", \"User authentication status\"], \"goals\": [\"Verify that an unauthenticated user attempting to access the profile page is prevented and receives a prompt to log in.\"], \"activities\": [\"Set the user's authentication state to unauthenticated.\", \"Navigate to the '/profile' page.\", \"Assert that the text 'Please log in to access your profile.' is displayed.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 636,
+          "output_tokens": 80,
+          "thinking_tokens": 1469,
+          "seconds": 8.928,
+          "attempts": 1,
+          "wall_seconds": 13.928
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

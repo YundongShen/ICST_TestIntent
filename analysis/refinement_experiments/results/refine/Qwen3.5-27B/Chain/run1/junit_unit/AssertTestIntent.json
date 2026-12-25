@@ -1,0 +1,51 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/AssertTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "initial_intent": {
+        "objects": [
+          "mockList"
+        ],
+        "goals": [
+          "Verify that mockList.size() returns 999"
+        ],
+        "activities": [
+          "Configure mockList.size() to return 999",
+          "Assert mockList.size() equals 999 using Hamcrest",
+          "Assert mockList.size() equals 999 using AssertJ",
+          "Assert mockList.size() equals 999 using JUnit"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "mockList"
+        ],
+        "goals": [
+          "Verify that mockList.size() returns 999"
+        ],
+        "activities": [
+          "Configure mockList.size() to return 999",
+          "Assert mockList.size() equals 999 using Hamcrest",
+          "Assert mockList.size() equals 999 using AssertJ",
+          "Assert mockList.size() equals 999 using JUnit"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "test_case_id": "tc_server.spec_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/server.spec_1.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:47:06.245227+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "objects": [
+        "server",
+        "/"
+      ],
+      "goals": [
+        "Verify that a GET request to the '/' route of the server returns an HTTP status code of 200."
+      ],
+      "activities": [
+        "Send an HTTP GET request to the root path ('/') of the server.",
+        "Assert that the response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\", \"/\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the '/' route of the server returns an HTTP status code of 200.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Send an HTTP GET request to the root path ('/') of the server.\", \"Assert that the response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 362,
+          "output_tokens": 8,
+          "thinking_tokens": 1362,
+          "seconds": 9.253,
+          "attempts": 1,
+          "wall_seconds": 14.253
+        },
+        {
+          "input_tokens": 324,
+          "output_tokens": 28,
+          "thinking_tokens": 593,
+          "seconds": 5.769,
+          "attempts": 1,
+          "wall_seconds": 10.77
+        },
+        {
+          "input_tokens": 316,
+          "output_tokens": 33,
+          "thinking_tokens": 259,
+          "seconds": 4.162,
+          "attempts": 1,
+          "wall_seconds": 9.163
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "objects": [
+        "./server.js",
+        "/"
+      ],
+      "goals": [
+        "Verify that the '/' route of the server returns a response with a content type of 'text/html'."
+      ],
+      "activities": [
+        "Send a GET request to the server's root path.",
+        "Assert that the response's content type is 'text/html'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"./server.js\", \"/\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the '/' route of the server returns a response with a content type of 'text/html'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Send a GET request to the server's root path.\", \"Assert that the response's content type is 'text/html'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 361,
+          "output_tokens": 11,
+          "thinking_tokens": 1790,
+          "seconds": 12.018,
+          "attempts": 1,
+          "wall_seconds": 17.018
+        },
+        {
+          "input_tokens": 323,
+          "output_tokens": 26,
+          "thinking_tokens": 286,
+          "seconds": 4.055,
+          "attempts": 1,
+          "wall_seconds": 9.055
+        },
+        {
+          "input_tokens": 315,
+          "output_tokens": 32,
+          "thinking_tokens": 520,
+          "seconds": 4.293,
+          "attempts": 1,
+          "wall_seconds": 9.293
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "objects": [
+        "server",
+        "server.js index route"
+      ],
+      "goals": [
+        "Verify that a GET request to the root endpoint (`/`) of the server returns a response containing the string 'Hello City'."
+      ],
+      "activities": [
+        "Define the expected string content 'Hello City'.",
+        "Send an HTTP GET request to the server's root path '/'.",
+        "Verify that the response text from the server matches 'Hello City'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\", \"server.js index route\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a GET request to the root endpoint (`/`) of the server returns a response containing the string 'Hello City'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Define the expected string content 'Hello City'.\", \"Send an HTTP GET request to the server's root path '/'.\", \"Verify that the response text from the server matches 'Hello City'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 368,
+          "output_tokens": 13,
+          "thinking_tokens": 1681,
+          "seconds": 12.259,
+          "attempts": 1,
+          "wall_seconds": 17.26
+        },
+        {
+          "input_tokens": 330,
+          "output_tokens": 30,
+          "thinking_tokens": 493,
+          "seconds": 4.195,
+          "attempts": 1,
+          "wall_seconds": 9.195
+        },
+        {
+          "input_tokens": 322,
+          "output_tokens": 45,
+          "thinking_tokens": 432,
+          "seconds": 3.988,
+          "attempts": 1,
+          "wall_seconds": 8.988
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

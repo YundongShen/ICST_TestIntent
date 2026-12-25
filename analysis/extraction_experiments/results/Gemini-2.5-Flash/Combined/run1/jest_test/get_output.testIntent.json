@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_get_output.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/get_output.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:26:10.866438+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "objects": [
+        "getOutput",
+        "this.output",
+        "this.task"
+      ],
+      "goals": [
+        "Verify that getOutput populates the output array with a single entry whose name property matches the input task's name when the groups parameter is an empty object."
+      ],
+      "activities": [
+        "Initialize an empty array for this.output.",
+        "Initialize this.task object with a 'name' property set to 'mocha'.",
+        "Call the getOutput function with this.output, an empty object, and this.task.",
+        "Assert that the this.output array contains exactly one element.",
+        "Assert that the 'name' property of the first element in this.output is 'mocha'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getOutput\", \"this.output\", \"this.task\"], \"goals\": [\"Verify that getOutput populates the output array with a single entry whose name property matches the input task's name when the groups parameter is an empty object.\"], \"activities\": [\"Initialize an empty array for this.output.\", \"Initialize this.task object with a 'name' property set to 'mocha'.\", \"Call the getOutput function with this.output, an empty object, and this.task.\", \"Assert that the this.output array contains exactly one element.\", \"Assert that the 'name' property of the first element in this.output is 'mocha'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 741,
+          "output_tokens": 138,
+          "thinking_tokens": 2920,
+          "seconds": 14.31,
+          "attempts": 1,
+          "wall_seconds": 19.31
+        }
+      ]
+    },
+    {
+      "test_case": "get_output.test_2",
+      "objects": [
+        "getOutput",
+        "this.output"
+      ],
+      "goals": [
+        "Verify getOutput appends the correct number of items to the output array when processing tasks with defined groups.",
+        "Verify getOutput correctly assigns the group name to items in the output array based on the provided groups configuration."
+      ],
+      "activities": [
+        "Initialize an empty array named this.output.",
+        "Initialize an object this.task with a name property set to 'mocha'.",
+        "Define a groups object mapping 'Lint tools' to an array containing 'jshint' and 'mocha'.",
+        "Invoke getOutput with the current this.output array, the defined groups, and this.task.",
+        "Invoke getOutput with the current this.output array, the defined groups, and a new task object with name 'jshint'.",
+        "Assert that the this.output array contains 2 elements.",
+        "Assert that the 'group' property of the second element in the this.output array is 'Lint tools'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getOutput\", \"this.output\"], \"goals\": [\"Verify getOutput appends the correct number of items to the output array when processing tasks with defined groups.\", \"Verify getOutput correctly assigns the group name to items in the output array based on the provided groups configuration.\"], \"activities\": [\"Initialize an empty array named this.output.\", \"Initialize an object this.task with a name property set to 'mocha'.\", \"Define a groups object mapping 'Lint tools' to an array containing 'jshint' and 'mocha'.\", \"Invoke getOutput with the current this.output array, the defined groups, and this.task.\", \"Invoke getOutput with the current this.output array, the defined groups, and a new task object with name 'jshint'.\", \"Assert that the this.output array contains 2 elements.\", \"Assert that the 'group' property of the second element in the this.output array is 'Lint tools'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 786,
+          "output_tokens": 196,
+          "thinking_tokens": 2757,
+          "seconds": 12.884,
+          "attempts": 1,
+          "wall_seconds": 17.884
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

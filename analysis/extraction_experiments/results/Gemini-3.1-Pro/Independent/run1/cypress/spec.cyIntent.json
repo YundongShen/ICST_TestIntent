@@ -1,0 +1,180 @@
+{
+  "test_case_id": "tc_spec.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/spec.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:36:07.464870+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "objects": [
+        "https://the-internet.herokuapp.com/login",
+        "#username",
+        "#password",
+        "button[type=\"submit\"]",
+        ".flash.success"
+      ],
+      "goals": [
+        "Verify that submitting the login form with valid credentials successfully logs the user in and displays a success flash message."
+      ],
+      "activities": [
+        "Visit 'https://the-internet.herokuapp.com/login'",
+        "Type 'tomsmith' into the username field",
+        "Type 'SuperSecretPassword!' into the password field",
+        "Click the submit button",
+        "Verify that the success message contains 'You logged into a secure area!'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://the-internet.herokuapp.com/login\", \"#username\", \"#password\", \"button[type=\\\"submit\\\"]\", \".flash.success\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that submitting the login form with valid credentials successfully logs the user in and displays a success flash message.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Visit 'https://the-internet.herokuapp.com/login'\",\n    \"Type 'tomsmith' into the username field\",\n    \"Type 'SuperSecretPassword!' into the password field\",\n    \"Click the submit button\",\n    \"Verify that the success message contains 'You logged into a secure area!'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 454,
+          "output_tokens": 35,
+          "thinking_tokens": 407,
+          "seconds": 6.161,
+          "attempts": 1,
+          "wall_seconds": 11.161
+        },
+        {
+          "input_tokens": 416,
+          "output_tokens": 36,
+          "thinking_tokens": 491,
+          "seconds": 7.241,
+          "attempts": 1,
+          "wall_seconds": 12.241
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 82,
+          "thinking_tokens": 477,
+          "seconds": 7.485,
+          "attempts": 1,
+          "wall_seconds": 12.485
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_2",
+      "objects": [
+        "https://the-internet.herokuapp.com/login",
+        "#username",
+        "#password",
+        "button[type=\"submit\"]",
+        ".flash.error"
+      ],
+      "goals": [
+        "Verify that an error message indicating an invalid username is displayed when attempting to log in with incorrect credentials."
+      ],
+      "activities": [
+        "Visit 'https://the-internet.herokuapp.com/login'",
+        "Type 'invalidUser' into the '#username' element",
+        "Type 'invalidPassword' into the '#password' element",
+        "Click the 'button[type=\"submit\"]' element",
+        "Assert that the '.flash.error' element contains 'Your username is invalid!'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://the-internet.herokuapp.com/login\",\n    \"#username\",\n    \"#password\",\n    \"button[type=\\\"submit\\\"]\",\n    \".flash.error\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that an error message indicating an invalid username is displayed when attempting to log in with incorrect credentials.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Visit 'https://the-internet.herokuapp.com/login'\",\n    \"Type 'invalidUser' into the '#username' element\",\n    \"Type 'invalidPassword' into the '#password' element\",\n    \"Click the 'button[type=\\\"submit\\\"]' element\",\n    \"Assert that the '.flash.error' element contains 'Your username is invalid!'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 54,
+          "thinking_tokens": 537,
+          "seconds": 7.401,
+          "attempts": 1,
+          "wall_seconds": 12.401
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 35,
+          "thinking_tokens": 176,
+          "seconds": 3.663,
+          "attempts": 1,
+          "wall_seconds": 8.663
+        },
+        {
+          "input_tokens": 409,
+          "output_tokens": 94,
+          "thinking_tokens": 756,
+          "seconds": 10.168,
+          "attempts": 1,
+          "wall_seconds": 15.168
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "objects": [
+        "button[type=\"submit\"]",
+        ".flash.error"
+      ],
+      "goals": [
+        "Verify that submitting the login form without providing credentials displays an error message indicating that the username is invalid"
+      ],
+      "activities": [
+        "Visit 'https://the-internet.herokuapp.com/login'",
+        "Click the submit button ('button[type=\"submit\"]')",
+        "Assert that the element '.flash.error' contains 'Your username is invalid!'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"button[type=\\\"submit\\\"]\",\n    \".flash.error\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that submitting the login form without providing credentials displays an error message indicating that the username is invalid\"\n  ]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"Visit 'https://the-internet.herokuapp.com/login'\", \"Click the submit button ('button[type=\\\"submit\\\"]')\", \"Assert that the element '.flash.error' contains 'Your username is invalid!'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 427,
+          "output_tokens": 29,
+          "thinking_tokens": 289,
+          "seconds": 4.914,
+          "attempts": 1,
+          "wall_seconds": 9.914
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 35,
+          "thinking_tokens": 289,
+          "seconds": 5.056,
+          "attempts": 1,
+          "wall_seconds": 10.056
+        },
+        {
+          "input_tokens": 381,
+          "output_tokens": 49,
+          "thinking_tokens": 433,
+          "seconds": 6.358,
+          "attempts": 1,
+          "wall_seconds": 11.358
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,187 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/playwright/qa.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_1",
+      "intent": {
+        "objects": [
+          "QA View",
+          "page URL",
+          "body element"
+        ],
+        "goals": [
+          "Verify page URL is '/qa'",
+          "Verify body element is visible"
+        ],
+        "activities": [
+          "Mock API routes",
+          "Navigate to /qa",
+          "Wait for app to load",
+          "Assert page URL is '/qa'",
+          "Assert body element is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 350,
+          "output_tokens": 17,
+          "seconds": 2.149,
+          "wall_seconds": 2.155
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 187,
+          "output_tokens": 11,
+          "seconds": 1.508,
+          "wall_seconds": 1.513
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_2",
+      "intent": {
+        "objects": [
+          "QA View page",
+          "QA metrics cards"
+        ],
+        "goals": [
+          "Verify QA metrics or cards are displayed on the QA View"
+        ],
+        "activities": [
+          "Mock API routes",
+          "Navigate to /qa page",
+          "Wait for application to load",
+          "Locate elements with classes containing qa, metric, card, or quality",
+          "Count the located elements",
+          "Assert element count is greater than or equal to 0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 405,
+          "output_tokens": 17,
+          "seconds": 2.178,
+          "wall_seconds": 2.184
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 204,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.574
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_3",
+      "intent": {
+        "objects": [
+          "QA View page at /qa",
+          "UI elements with classes containing 'test', 'result', 'status', or 'gate'"
+        ],
+        "goals": [
+          "Verify that the QA View displays test results or status",
+          "Verify that the count of matching elements is greater than or equal to 0"
+        ],
+        "activities": [
+          "Mock API routes",
+          "Navigate to the /qa page",
+          "Wait for the application to load",
+          "Locate elements with classes containing 'test', 'result', 'status', or 'gate'",
+          "Count the located elements",
+          "Assert that the element count is greater than or equal to 0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 447,
+          "output_tokens": 17,
+          "seconds": 2.228,
+          "wall_seconds": 2.24
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 246,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.58
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_4",
+      "intent": {
+        "objects": [
+          "QA View page",
+          "coverage or chart elements"
+        ],
+        "goals": [
+          "Verify that the QA View displays coverage or chart elements"
+        ],
+        "activities": [
+          "Mock API routes",
+          "Navigate to the QA View page",
+          "Wait for the application to load",
+          "Locate coverage or chart elements",
+          "Count the located elements",
+          "Assert the element count is greater than or equal to zero"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 398,
+          "output_tokens": 17,
+          "seconds": 2.228,
+          "wall_seconds": 2.239
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.569,
+          "wall_seconds": 1.578
+        }
+      ]
+    }
+  ]
+}

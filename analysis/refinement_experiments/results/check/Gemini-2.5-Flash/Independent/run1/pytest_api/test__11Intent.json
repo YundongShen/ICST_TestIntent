@@ -1,0 +1,66 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__11.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "intent": {
+        "objects": [
+          "Workshop",
+          "UpdateWorkshop"
+        ],
+        "goals": [
+          "Verify that an existing workshop can be successfully updated via the API when valid parameters (name, description, categories) are provided.",
+          "Verify that the API responds with an HTTP status code 200 and a JSON body indicating a successful update, containing the correctly updated workshop data.",
+          "Verify that the workshop's data is persistently updated in the system's backend after a successful API call.",
+          "Verify that the API ignores extraneous or unrecognized fields included in the update request body, processing only the valid parameters for the workshop update."
+        ],
+        "activities": [
+          "Clean up the test environment.",
+          "Insert a workshop into the database.",
+          "Retrieve the ID of the inserted workshop.",
+          "Define the request body to update the workshop, including new name, description, categories, and invalid fields.",
+          "Construct the API endpoint URL for updating the workshop using its ID.",
+          "Send a PUT request to update the workshop with the defined request body.",
+          "Prepare the expected updated workshop object based on the original workshop and the request body.",
+          "Parse the JSON response from the API.",
+          "Assert that the HTTP response status code is 200.",
+          "Assert that the response header Content-Type is 'application/json'.",
+          "Assert that the response body's 'status' field is 200.",
+          "Assert that the response body's 'msg' field matches the success message.",
+          "Assert that the response body's 'data' field matches the expected updated workshop data.",
+          "Assert that the response body does not contain a 'detail' field.",
+          "Check the workshop data in the database by its ID to confirm the update.",
+          "Clean up the test environment after all tests."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 891,
+          "output_tokens": 17,
+          "seconds": 2.326,
+          "wall_seconds": 2.334
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 466,
+          "output_tokens": 11,
+          "seconds": 1.599,
+          "wall_seconds": 1.605
+        }
+      ]
+    }
+  ]
+}

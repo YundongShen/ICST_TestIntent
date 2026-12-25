@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "intent": {
+        "objects": [
+          "BUTTER.BUTTER"
+        ],
+        "goals": [
+          "Verify that the BUTTER function, when configured as a highpass filter, successfully removes the DC offset from an input signal, resulting in an output signal with a mean close to zero."
+        ],
+        "activities": [
+          "Generate an array x of 1000 evenly spaced values from 0.0 to 10.0",
+          "Generate an array y as the sine of 2.0 * pi * x plus 1",
+          "Assert that the mean of y is greater than 0.9 and less than 1.1",
+          "Create an OrderedPair element using x and y",
+          "Execute BUTTER.BUTTER with the OrderedPair element, filter_order=1, critical_frequency=12, btype='highpass', and sample_rate=25",
+          "Assert that the mean of the resulting y is close to 0 with an absolute tolerance of 0.01"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 521,
+          "output_tokens": 17,
+          "seconds": 2.173,
+          "wall_seconds": 2.18
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 316,
+          "output_tokens": 17,
+          "seconds": 2.11,
+          "wall_seconds": 2.115
+        }
+      ]
+    }
+  ]
+}

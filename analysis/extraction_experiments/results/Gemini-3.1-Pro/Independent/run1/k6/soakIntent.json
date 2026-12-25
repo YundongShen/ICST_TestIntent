@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_soak",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/soak.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:29:17.719389+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "objects": [
+        "http://localhost:5249/urls/test"
+      ],
+      "goals": [
+        "Verify that the '/urls/test' endpoint returns an HTTP 301 redirect status code for GET requests under a simulated load of up to 5000 concurrent users."
+      ],
+      "activities": [
+        "Configure load test stages to ramp up to 5000 virtual users over 5 seconds, hold at 5000 virtual users for 1 minute, and ramp down to 0 virtual users over 5 seconds",
+        "Send an HTTP GET request to 'http://localhost:5249/urls/test'",
+        "Check that the response status is 301",
+        "Sleep for 1 second"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://localhost:5249/urls/test\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the '/urls/test' endpoint returns an HTTP 301 redirect status code for GET requests under a simulated load of up to 5000 concurrent users.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Configure load test stages to ramp up to 5000 virtual users over 5 seconds, hold at 5000 virtual users for 1 minute, and ramp down to 0 virtual users over 5 seconds\",\n    \"Send an HTTP GET request to 'http://localhost:5249/urls/test'\",\n    \"Check that the response status is 301\",\n    \"Sleep for 1 second\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 443,
+          "output_tokens": 17,
+          "thinking_tokens": 483,
+          "seconds": 6.257,
+          "attempts": 1,
+          "wall_seconds": 11.257
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 52,
+          "thinking_tokens": 424,
+          "seconds": 6.957,
+          "attempts": 1,
+          "wall_seconds": 11.957
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 108,
+          "thinking_tokens": 577,
+          "seconds": 8.787,
+          "attempts": 1,
+          "wall_seconds": 13.787
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

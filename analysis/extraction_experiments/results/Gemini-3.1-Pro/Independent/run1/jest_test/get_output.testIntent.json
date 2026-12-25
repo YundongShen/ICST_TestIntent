@@ -1,0 +1,120 @@
+{
+  "test_case_id": "tc_get_output.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/get_output.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:01:47.446719+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "objects": [
+        "getOutput"
+      ],
+      "goals": [
+        "Verify that getOutput adds the task to the output array when no groups are provided."
+      ],
+      "activities": [
+        "Initialize the output array to empty and the task object with name 'mocha'",
+        "Execute getOutput with the output array, an empty object, and the task object",
+        "Assert that the output array has a length of 1",
+        "Assert that the name of the first element in the output array equals 'mocha'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"getOutput\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that getOutput adds the task to the output array when no groups are provided.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize the output array to empty and the task object with name 'mocha'\",\n    \"Execute getOutput with the output array, an empty object, and the task object\",\n    \"Assert that the output array has a length of 1\",\n    \"Assert that the name of the first element in the output array equals 'mocha'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 435,
+          "output_tokens": 18,
+          "thinking_tokens": 332,
+          "seconds": 6.869,
+          "attempts": 1,
+          "wall_seconds": 11.869
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 32,
+          "thinking_tokens": 328,
+          "seconds": 5.593,
+          "attempts": 1,
+          "wall_seconds": 10.593
+        },
+        {
+          "input_tokens": 389,
+          "output_tokens": 84,
+          "thinking_tokens": 617,
+          "seconds": 8.675,
+          "attempts": 1,
+          "wall_seconds": 13.676
+        }
+      ]
+    },
+    {
+      "test_case": "get_output.test_2",
+      "objects": [
+        "getOutput"
+      ],
+      "goals": [
+        "Verify that getOutput correctly populates the output array and assigns the appropriate group property to items when a groups mapping is provided"
+      ],
+      "activities": [
+        "Initialize an empty output array and a task object with name 'mocha'",
+        "Define a groups object mapping 'Lint tools' to an array containing 'jshint' and 'mocha'",
+        "Call getOutput with the output array, the groups object, and the 'mocha' task",
+        "Call getOutput with the output array, the groups object, and a task object with name 'jshint'",
+        "Assert that the output array has a length of 2",
+        "Assert that the group property of the second element in the output array equals 'Lint tools'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"getOutput\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that getOutput correctly populates the output array and assigns the appropriate group property to items when a groups mapping is provided\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize an empty output array and a task object with name 'mocha'\",\n    \"Define a groups object mapping 'Lint tools' to an array containing 'jshint' and 'mocha'\",\n    \"Call getOutput with the output array, the groups object, and the 'mocha' task\",\n    \"Call getOutput with the output array, the groups object, and a task object with name 'jshint'\",\n    \"Assert that the output array has a length of 2\",\n    \"Assert that the group property of the second element in the output array equals 'Lint tools'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 18,
+          "thinking_tokens": 456,
+          "seconds": 6.113,
+          "attempts": 1,
+          "wall_seconds": 11.113
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 40,
+          "thinking_tokens": 370,
+          "seconds": 6.598,
+          "attempts": 1,
+          "wall_seconds": 11.598
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 134,
+          "thinking_tokens": 1145,
+          "seconds": 14.313,
+          "attempts": 1,
+          "wall_seconds": 19.314
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

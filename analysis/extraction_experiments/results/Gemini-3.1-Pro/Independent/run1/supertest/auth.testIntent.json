@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_auth.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/auth.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:30:39.264990+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "objects": [
+        "app",
+        "POST /api/auth/register"
+      ],
+      "goals": [
+        "Verify that sending a POST request with a valid username, email, and password to the /api/auth/register endpoint returns a 201 status code and includes a token in the response body."
+      ],
+      "activities": [
+        "Connect to the MongoDB database using the configured environment URI",
+        "Send a POST request to '/api/auth/register' with a payload containing username 'testuser', email 'test@example.com', and password 'password123'",
+        "Verify that the response status code equals 201",
+        "Verify that the response body has a 'token' property",
+        "Close the MongoDB database connection"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"app\",\n    \"POST /api/auth/register\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that sending a POST request with a valid username, email, and password to the /api/auth/register endpoint returns a 201 status code and includes a token in the response body.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Connect to the MongoDB database using the configured environment URI\",\n    \"Send a POST request to '/api/auth/register' with a payload containing username 'testuser', email 'test@example.com', and password 'password123'\",\n    \"Verify that the response status code equals 201\",\n    \"Verify that the response body has a 'token' property\",\n    \"Close the MongoDB database connection\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 496,
+          "output_tokens": 28,
+          "thinking_tokens": 638,
+          "seconds": 7.835,
+          "attempts": 1,
+          "wall_seconds": 12.835
+        },
+        {
+          "input_tokens": 458,
+          "output_tokens": 56,
+          "thinking_tokens": 851,
+          "seconds": 10.396,
+          "attempts": 1,
+          "wall_seconds": 15.396
+        },
+        {
+          "input_tokens": 450,
+          "output_tokens": 105,
+          "thinking_tokens": 583,
+          "seconds": 8.096,
+          "attempts": 1,
+          "wall_seconds": 13.096
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

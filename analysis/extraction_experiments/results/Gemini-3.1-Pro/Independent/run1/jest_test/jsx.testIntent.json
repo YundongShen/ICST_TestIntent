@@ -1,0 +1,116 @@
+{
+  "test_case_id": "tc_jsx.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/jsx.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:03:03.725028+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "objects": [
+        "createNano",
+        "nano.jsx"
+      ],
+      "goals": [
+        "Verify that the jsx addon installs the jsx interface as a function on the nano instance."
+      ],
+      "activities": [
+        "Create a nano instance",
+        "Verify that the type of the nano.jsx property is 'function'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"createNano\", \"nano.jsx\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the jsx addon installs the jsx interface as a function on the nano instance.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Create a nano instance\",\n    \"Verify that the type of the nano.jsx property is 'function'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 12,
+          "thinking_tokens": 690,
+          "seconds": 8.903,
+          "attempts": 1,
+          "wall_seconds": 13.903
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 32,
+          "thinking_tokens": 283,
+          "seconds": 5.314,
+          "attempts": 1,
+          "wall_seconds": 10.314
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 37,
+          "thinking_tokens": 701,
+          "seconds": 8.921,
+          "attempts": 1,
+          "wall_seconds": 13.921
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "objects": [
+        "nano.jsx"
+      ],
+      "goals": [
+        "Verify that jsx() returns a function when creating a styling block."
+      ],
+      "activities": [
+        "Create a nano instance",
+        "Call nano.jsx() with 'button' and {color: 'red'}",
+        "Assert that the type of the returned component is 'function'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"nano.jsx\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that jsx() returns a function when creating a styling block.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Create a nano instance\",\n    \"Call nano.jsx() with 'button' and {color: 'red'}\",\n    \"Assert that the type of the returned component is 'function'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 460,
+          "output_tokens": 8,
+          "thinking_tokens": 382,
+          "seconds": 5.715,
+          "attempts": 1,
+          "wall_seconds": 10.715
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 28,
+          "thinking_tokens": 351,
+          "seconds": 5.749,
+          "attempts": 1,
+          "wall_seconds": 10.749
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 55,
+          "thinking_tokens": 937,
+          "seconds": 11.666,
+          "attempts": 1,
+          "wall_seconds": 16.666
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

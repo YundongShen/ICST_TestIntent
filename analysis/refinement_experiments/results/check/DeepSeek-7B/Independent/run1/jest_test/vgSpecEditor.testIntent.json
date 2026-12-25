@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vgSpecEditor"
+        ],
+        "goals": [
+          "verify the vgSpecEditor directive's ability to display the initial state of a vgSpec object"
+        ],
+        "activities": [
+          "Initialize directive module",
+          "Mock uiZeroclipDirective",
+          "Define mock Spec object",
+          "Compile and insert vgSpecEditor into the DOM",
+          "Check the initial value of the .vgspec input"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 479,
+          "output_tokens": 17,
+          "seconds": 2.233,
+          "wall_seconds": 2.239
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.556,
+          "wall_seconds": 1.561
+        }
+      ]
+    }
+  ]
+}

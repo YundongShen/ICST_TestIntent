@@ -1,0 +1,38 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__5.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__5",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the CustomerManager.add_customer method returns a dictionary containing the keys 'name', 'email', 'age', 'country', and 'id'"
+        ],
+        "activities": [
+          "Instantiate CustomerManager instance",
+          "Invoke add_customer method with name 'John Doe', email 'john@example.com', age 30, and country 'USA'",
+          "Assert that customer_info contains the key 'name'",
+          "Assert that customer_info contains the key 'email'",
+          "Assert that customer_info contains the key 'age'",
+          "Assert that customer_info contains the key 'country'",
+          "Assert that customer_info contains the key 'id'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

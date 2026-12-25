@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T16:00:06.836451+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "objects": [
+        "vgSpecEditor"
+      ],
+      "goals": [
+        "verify the vgSpecEditor directive's ability to display the initial state of a vgSpec object"
+      ],
+      "activities": [
+        "Initialize directive module",
+        "Mock uiZeroclipDirective",
+        "Define mock Spec object",
+        "Compile and insert vgSpecEditor into the DOM",
+        "Check the initial value of the .vgspec input"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"vgSpecEditor\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"verify the vgSpecEditor directive's ability to display the initial state of a vgSpec object\"\n  ]\n}"
+        },
+        {
+          "response": "Here's the JSON object with the required fields:\n\n```json\n{\n  \"activities\": [\n    \"Initialize directive module\",\n    \"Mock uiZeroclipDirective\",\n    \"Define mock Spec object\",\n    \"Compile and insert vgSpecEditor into the DOM\",\n    \"Check the initial value of the .vgspec input\"\n  ]\n}\n```\n\nExplanation of each activity:\n\n1. Initialize directive module: Loads the 'polestar' module containing the 'vgSpecEditor' directive.\n2. Mock uiZeroclipDirective: Creates a mock version of the uiZeroclipDirective for testing purposes.\n3. Define mock Spec object: Defines a mock Spec object with an empty chart property.\n4. Compile and insert vgSpecEditor into the DOM: Compiles the vgSpecEditor directive and inserts it into the DOM.\n5. Check the initial value of the .vgspec input: Verifies that the initial value of the .vgspec input is an empty object."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 609,
+          "output_tokens": 20,
+          "seconds": 0.518,
+          "wall_seconds": 0.522
+        },
+        {
+          "input_tokens": 571,
+          "output_tokens": 38,
+          "seconds": 0.997,
+          "wall_seconds": 1.001
+        },
+        {
+          "input_tokens": 562,
+          "output_tokens": 226,
+          "seconds": 5.634,
+          "wall_seconds": 5.639
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

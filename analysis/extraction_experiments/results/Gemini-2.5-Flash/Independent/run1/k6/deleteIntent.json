@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_delete",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/delete.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:17:10.422178+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "delete",
+      "objects": [
+        "/books/title",
+        "/books/{isbn}"
+      ],
+      "goals": [
+        "Verify that the HTTP DELETE operation on `/books/{isbn}` (when an ISBN is successfully retrieved via a title lookup) returns an HTTP status code of either 200 or 404."
+      ],
+      "activities": [
+        "Load titles from the 'titles.json' file.",
+        "Prepare a list of 200 titles by repeating titles from the loaded list.",
+        "Select a random title from the prepared list.",
+        "Send an HTTP GET request to the `/books/title` endpoint with the selected title.",
+        "Check if the HTTP GET request returns a 200 (OK) status.",
+        "If the GET request is successful, parse its JSON response body.",
+        "Extract the 'isbn' field from the parsed JSON body.",
+        "If an ISBN is present, send an HTTP DELETE request to the `/books/{isbn}` endpoint using the extracted ISBN.",
+        "Verify that the HTTP DELETE request returns a 200 (OK) or 404 (Not Found) status.",
+        "Pause execution for 0.5 seconds."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/books/title\", \"/books/{isbn}\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the HTTP DELETE operation on `/books/{isbn}` (when an ISBN is successfully retrieved via a title lookup) returns an HTTP status code of either 200 or 404.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Load titles from the 'titles.json' file.\", \"Prepare a list of 200 titles by repeating titles from the loaded list.\", \"Select a random title from the prepared list.\", \"Send an HTTP GET request to the `/books/title` endpoint with the selected title.\", \"Check if the HTTP GET request returns a 200 (OK) status.\", \"If the GET request is successful, parse its JSON response body.\", \"Extract the 'isbn' field from the parsed JSON body.\", \"If an ISBN is present, send an HTTP DELETE request to the `/books/{isbn}` endpoint using the extracted ISBN.\", \"Verify that the HTTP DELETE request returns a 200 (OK) or 404 (Not Found) status.\", \"Pause execution for 0.5 seconds.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 607,
+          "output_tokens": 15,
+          "thinking_tokens": 1088,
+          "seconds": 5.97,
+          "attempts": 1,
+          "wall_seconds": 10.97
+        },
+        {
+          "input_tokens": 569,
+          "output_tokens": 46,
+          "thinking_tokens": 1206,
+          "seconds": 7.664,
+          "attempts": 1,
+          "wall_seconds": 12.664
+        },
+        {
+          "input_tokens": 561,
+          "output_tokens": 175,
+          "thinking_tokens": 2717,
+          "seconds": 11.942,
+          "attempts": 1,
+          "wall_seconds": 16.942
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

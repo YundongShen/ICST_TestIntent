@@ -1,0 +1,105 @@
+{
+  "test_case_id": "tc_MapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/MapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:46.925298+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "objects": [
+        "TestModel",
+        "TestModelMapper",
+        "TestModelService"
+      ],
+      "goals": [
+        "verify the ability to insert a new test model with specified attributes"
+      ],
+      "activities": [
+        "testMapper"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"TestModel\", \"TestModelMapper\", \"TestModelService\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test intent is:\n\n{\"goals\": [\"verify the ability to insert a new test model with specified attributes\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\"testMapper\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 652,
+          "output_tokens": 22,
+          "seconds": 0.583,
+          "wall_seconds": 0.588
+        },
+        {
+          "input_tokens": 614,
+          "output_tokens": 34,
+          "seconds": 0.872,
+          "wall_seconds": 0.876
+        },
+        {
+          "input_tokens": 605,
+          "output_tokens": 12,
+          "seconds": 0.321,
+          "wall_seconds": 0.325
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "objects": [
+        "TestModel",
+        "TestModelMapper",
+        "TestModelService"
+      ],
+      "goals": [
+        "Verify that the TestModelMapper can insert a new TestModel with valid properties"
+      ],
+      "activities": [
+        "testModelMapper.insert",
+        "testModelService.findByIdGreaterThanWithPage"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"TestModel\", \"TestModelMapper\", \"TestModelService\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the TestModelMapper can insert a new TestModel with valid properties\"\n]\n}"
+        },
+        {
+          "response": "{\"activities\": [\"testModelMapper.insert\", \"testModelService.findByIdGreaterThanWithPage\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 760,
+          "output_tokens": 22,
+          "seconds": 0.582,
+          "wall_seconds": 0.586
+        },
+        {
+          "input_tokens": 722,
+          "output_tokens": 29,
+          "seconds": 0.753,
+          "wall_seconds": 0.758
+        },
+        {
+          "input_tokens": 713,
+          "output_tokens": 24,
+          "seconds": 0.628,
+          "wall_seconds": 0.632
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

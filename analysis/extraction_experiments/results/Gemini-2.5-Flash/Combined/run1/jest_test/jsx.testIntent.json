@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_jsx.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/jsx.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:26:45.342761+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "objects": [
+        "addonJsx",
+        "nano",
+        "nano.jsx"
+      ],
+      "goals": [
+        "Verify that the nano.jsx interface is installed as a function."
+      ],
+      "activities": [
+        "Create a nano object instance.",
+        "Apply the addonRule function to the nano object.",
+        "Apply the addonCache function to the nano object.",
+        "Apply the addonJsx function to the nano object.",
+        "Inspect the type of the nano.jsx property.",
+        "Assert that the type of nano.jsx is 'function'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"addonJsx\", \"nano\", \"nano.jsx\"], \"goals\": [\"Verify that the nano.jsx interface is installed as a function.\"], \"activities\": [\"Create a nano object instance.\", \"Apply the addonRule function to the nano object.\", \"Apply the addonCache function to the nano object.\", \"Apply the addonJsx function to the nano object.\", \"Inspect the type of the nano.jsx property.\", \"Assert that the type of nano.jsx is 'function'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 750,
+          "output_tokens": 102,
+          "thinking_tokens": 3194,
+          "seconds": 14.984,
+          "attempts": 1,
+          "wall_seconds": 19.984
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "objects": [
+        "create",
+        "addonRule",
+        "addonCache",
+        "addonJsx",
+        "nano.jsx",
+        "Comp"
+      ],
+      "goals": [
+        "Verify that the value returned by `nano.jsx` is a function."
+      ],
+      "activities": [
+        "Create a `nano` instance configured with rule, cache, and jsx addons.",
+        "Call the `jsx` method on the `nano` instance with 'button' and a style object `{color: 'red'}`.",
+        "Assert that the type of the returned value is 'function'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"create\", \"addonRule\", \"addonCache\", \"addonJsx\", \"nano.jsx\", \"Comp\"], \"goals\": [\"Verify that the value returned by `nano.jsx` is a function.\"], \"activities\": [\"Create a `nano` instance configured with rule, cache, and jsx addons.\", \"Call the `jsx` method on the `nano` instance with 'button' and a style object `{color: 'red'}`.\", \"Assert that the type of the returned value is 'function'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 766,
+          "output_tokens": 109,
+          "thinking_tokens": 1852,
+          "seconds": 9.479,
+          "attempts": 1,
+          "wall_seconds": 14.479
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

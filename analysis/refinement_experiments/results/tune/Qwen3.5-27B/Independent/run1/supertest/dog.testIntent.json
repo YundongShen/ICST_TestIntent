@@ -1,0 +1,68 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/dog.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "dog.test_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "app",
+          "User"
+        ],
+        "goals": [
+          "Verify that the POST /users/connection endpoint returns a 200 status code, a false result, and the error message 'User not found or wrong password' when the provided email address is not found in the database."
+        ],
+        "activities": [
+          "Initialize MongoDB memory server and connect Mongoose to the database",
+          "Create a user record in the database with the defined credentials",
+          "Send a POST request to /users/connection with a nonexistent email and the defined password",
+          "Assert that the response status is 200",
+          "Assert that the response body result is false",
+          "Assert that the response body error is 'User not found or wrong password'",
+          "Close the database connection and stop the MongoDB memory server"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "application components",
+          "user data"
+        ],
+        "goals": [
+          "Verify the system handles invalid user authentication requests appropriately"
+        ],
+        "activities": [
+          "Prepare the testing environment and data",
+          "Execute an authentication request with invalid credentials",
+          "Validate the system response",
+          "Clean up the testing environment"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: The original intent explicitly requires verifying a 200 status code, but the rewritten version only broadly states 'Validate the system response' without specifying the expected status.; Missing specific verification claim: The original intent requires verifying the exact error message 'User not found or wrong password', which is lost in the rewritten version's general description.; Missing specific verification claim: The original intent specifies the condition of a 'nonexistent email', whereas the rewritten version uses the broader 'invalid credentials', which could imply wrong passwords or other validation failures not covered by the original test.; Missing specific verification claim: The original intent requires asserting the result field is 'false', which is not explicitly preserved in the rewritten version.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"application components\", \"user data\"],\n  \"goals\": [\"Verify the system handles invalid user authentication requests appropriately\"],\n  \"activities\": [\"Prepare the testing environment and data\", \"Execute an authentication request with invalid credentials\", \"Validate the system response\", \"Clean up the testing environment\"]\n}",
+          "input_tokens": 344,
+          "output_tokens": 68,
+          "seconds": 7.226,
+          "wall_seconds": 7.233
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification claim: The original intent explicitly requires verifying a 200 status code, but the rewritten version only broadly states 'Validate the system response' without specifying the expected status.\",\n\"Missing specific verification claim: The original intent requires verifying the exact error message 'User not found or wrong password', which is lost in the rewritten version's general description.\",\n\"Missing specific verification claim: The original intent specifies the condition of a 'nonexistent email', whereas the rewritten version uses the broader 'invalid credentials', which could imply wrong passwords or other validation failures not covered by the original test.\",\n\"Missing specific verification claim: The original intent requires asserting the result field is 'false', which is not explicitly preserved in the rewritten version.\"\n]\n}",
+          "input_tokens": 420,
+          "output_tokens": 169,
+          "seconds": 17.187,
+          "wall_seconds": 17.2
+        }
+      ]
+    }
+  ]
+}

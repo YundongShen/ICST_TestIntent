@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:06:40.771714+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "objects": [
+        "np",
+        "flojoy",
+        "OrderedPair",
+        "BUTTER"
+      ],
+      "goals": [
+        "Verify the Butter filter's ability to remove DC component"
+      ],
+      "activities": [
+        "import BUTTER",
+        "import numpy",
+        "import flojoy",
+        "np.linspace(0.0, 10.0, 1000)",
+        "np.sin(2.0 * np.pi * x) + 1",
+        "assert np.mean(y) > 0.9 and np.mean(y) < 1.1",
+        "element = OrderedPair(x=x, y=y)",
+        "BUTTER.BUTTER(element, filter_order=1, critical_frequency=12, btype=\"highpass\", sample_rate=25)",
+        "assert np.isclose(np.mean(res.y), 0, atol=0.01)",
+        "res.y"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"np\",\n\"flojoy\",\n\"OrderedPair\",\n\"BUTTER\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the extraction procedure, here is the output JSON object:\n\n```json\n{\n  \"goals\": [\"Verify the Butter filter's ability to remove DC component\"]\n}\n```\n\nExplanation:\n\n1. The primary Test Objects in this test are the `x` and `y` arrays, and the `element` object returned by the `BUTTER` function.\n2. The expected behavior is that the mean of the `y` array after applying the Butter filter should be close to zero.\n3. The verification purpose is to verify the Butter filter's ability to remove the DC component from the input sine wave."
+        },
+        {
+          "response": "{\n\"activities\": [\n\"import BUTTER\",\n\"import numpy\",\n\"import flojoy\",\n\"np.linspace(0.0, 10.0, 1000)\",\n\"np.sin(2.0 * np.pi * x) + 1\",\n\"assert np.mean(y) > 0.9 and np.mean(y) < 1.1\",\n\"element = OrderedPair(x=x, y=y)\",\n\"BUTTER.BUTTER(element, filter_order=1, critical_frequency=12, btype=\\\"highpass\\\", sample_rate=25)\",\n\"assert np.isclose(np.mean(res.y), 0, atol=0.01)\",\n\"res.y\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 527,
+          "output_tokens": 30,
+          "seconds": 0.773,
+          "wall_seconds": 0.777
+        },
+        {
+          "input_tokens": 489,
+          "output_tokens": 141,
+          "seconds": 3.543,
+          "wall_seconds": 3.546
+        },
+        {
+          "input_tokens": 480,
+          "output_tokens": 182,
+          "seconds": 4.579,
+          "wall_seconds": 4.583
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,124 @@
+{
+  "test_case_id": "tc_jsx.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/jsx.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:55:41.815315+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "objects": [
+        "create",
+        "addonRule",
+        "addonCache",
+        "addonJsx",
+        "nano.jsx"
+      ],
+      "goals": [
+        "The test verifies that the `jsx` property on the `nano` instance is a function after `addonJsx` has been applied."
+      ],
+      "activities": [
+        "create a nano instance",
+        "assert that the 'jsx' property of the nano instance is a function"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"create\", \"addonRule\", \"addonCache\", \"addonJsx\", \"nano.jsx\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the `jsx` property on the `nano` instance is a function after `addonJsx` has been applied.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"create a nano instance\", \"assert that the 'jsx' property of the nano instance is a function\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 24,
+          "thinking_tokens": 2397,
+          "seconds": 11.954,
+          "attempts": 1,
+          "wall_seconds": 16.954
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 33,
+          "thinking_tokens": 515,
+          "seconds": 4.286,
+          "attempts": 1,
+          "wall_seconds": 9.286
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 25,
+          "thinking_tokens": 322,
+          "seconds": 3.461,
+          "attempts": 1,
+          "wall_seconds": 8.461
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "objects": [
+        "../../index.create",
+        "../../addon/rule.addon",
+        "../../addon/cache.addon",
+        "../../addon/jsx.addon",
+        "nano.jsx",
+        "Comp"
+      ],
+      "goals": [
+        "Verify that the `nano.jsx` function returns a function when invoked with a tag name and style properties."
+      ],
+      "activities": [
+        "Initialize a `nano` instance.",
+        "Call the `jsx` method on the `nano` instance with tag `'button'` and style `{color: 'red'}`.",
+        "Verify that the type of the returned component `Comp` is a function."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"../../index.create\", \"../../addon/rule.addon\", \"../../addon/cache.addon\", \"../../addon/jsx.addon\", \"nano.jsx\", \"Comp\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `nano.jsx` function returns a function when invoked with a tag name and style properties.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a `nano` instance.\", \"Call the `jsx` method on the `nano` instance with tag `'button'` and style `{color: 'red'}`.\", \"Verify that the type of the returned component `Comp` is a function.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 460,
+          "output_tokens": 43,
+          "thinking_tokens": 1888,
+          "seconds": 10.579,
+          "attempts": 1,
+          "wall_seconds": 15.579
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 26,
+          "thinking_tokens": 360,
+          "seconds": 3.853,
+          "attempts": 1,
+          "wall_seconds": 8.853
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 56,
+          "thinking_tokens": 640,
+          "seconds": 3.516,
+          "attempts": 1,
+          "wall_seconds": 8.516
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,57 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "initial_intent": {
+        "objects": [
+          "BUTTER.BUTTER"
+        ],
+        "goals": [
+          "Verify the mean of the input signal y is greater than 0.9 and less than 1.1",
+          "Verify the mean of the output signal res.y from the BUTTER function is close to 0 with an absolute tolerance of 0.01"
+        ],
+        "activities": [
+          "Generate input array x using linspace from 0.0 to 10.0 with 1000 points",
+          "Generate input array y as sine of 2.0 * pi * x plus 1",
+          "Verify mean of y is between 0.9 and 1.1",
+          "Instantiate OrderedPair element with x and y",
+          "Invoke BUTTER.BUTTER on element with filter_order 1, critical_frequency 12, btype highpass, and sample_rate 25",
+          "Verify mean of result y is close to 0 with absolute tolerance 0.01"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "BUTTER.BUTTER"
+        ],
+        "goals": [
+          "Verify the mean of the input signal y is greater than 0.9 and less than 1.1",
+          "Verify the mean of the output signal res.y from the BUTTER function is close to 0 with an absolute tolerance of 0.01"
+        ],
+        "activities": [
+          "Generate input array x using linspace from 0.0 to 10.0 with 1000 points",
+          "Generate input array y as sine of 2.0 * pi * x plus 1",
+          "Verify mean of y is between 0.9 and 1.1",
+          "Instantiate OrderedPair element with x and y",
+          "Invoke BUTTER.BUTTER on element with filter_order 1, critical_frequency 12, btype highpass, and sample_rate 25",
+          "Verify mean of result y is close to 0 with absolute tolerance 0.01"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

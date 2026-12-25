@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:14:05.878171+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "objects": [
+        "https://lol.com/",
+        "https://lol.com/api/hello"
+      ],
+      "goals": [
+        "The test verifies that the 'https://lol.com/' endpoint returns an HTTP 200 status code under a load of up to 10 concurrent users.",
+        "The test verifies that the 'https://lol.com/' endpoint responds within 500ms under a load of up to 10 concurrent users.",
+        "The test verifies that the 'https://lol.com/api/hello' endpoint returns an HTTP 200 status code under a load of up to 10 concurrent users.",
+        "The test verifies that the 'https://lol.com/api/hello' endpoint responds within 500ms under a load of up to 10 concurrent users."
+      ],
+      "activities": [
+        "Perform an HTTP GET request to 'https://lol.com/'.",
+        "Verify that the HTTP response status for 'https://lol.com/' is 200.",
+        "Verify that the HTTP response time for 'https://lol.com/' is less than 500ms.",
+        "Perform an HTTP GET request to 'https://lol.com/api/hello'.",
+        "Verify that the HTTP response status for 'https://lol.com/api/hello' is 200.",
+        "Verify that the HTTP response time for 'https://lol.com/api/hello' is less than 500ms.",
+        "Pause execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://lol.com/\", \"https://lol.com/api/hello\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that the 'https://lol.com/' endpoint returns an HTTP 200 status code under a load of up to 10 concurrent users.\", \"The test verifies that the 'https://lol.com/' endpoint responds within 500ms under a load of up to 10 concurrent users.\", \"The test verifies that the 'https://lol.com/api/hello' endpoint returns an HTTP 200 status code under a load of up to 10 concurrent users.\", \"The test verifies that the 'https://lol.com/api/hello' endpoint responds within 500ms under a load of up to 10 concurrent users.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Perform an HTTP GET request to 'https://lol.com/'.\", \"Verify that the HTTP response status for 'https://lol.com/' is 200.\", \"Verify that the HTTP response time for 'https://lol.com/' is less than 500ms.\", \"Perform an HTTP GET request to 'https://lol.com/api/hello'.\", \"Verify that the HTTP response status for 'https://lol.com/api/hello' is 200.\", \"Verify that the HTTP response time for 'https://lol.com/api/hello' is less than 500ms.\", \"Pause execution for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 789,
+          "output_tokens": 21,
+          "thinking_tokens": 426,
+          "seconds": 3.644,
+          "attempts": 1,
+          "wall_seconds": 8.644
+        },
+        {
+          "input_tokens": 777,
+          "output_tokens": 148,
+          "thinking_tokens": 1148,
+          "seconds": 6.243,
+          "attempts": 1,
+          "wall_seconds": 11.243
+        },
+        {
+          "input_tokens": 921,
+          "output_tokens": 145,
+          "thinking_tokens": 1490,
+          "seconds": 7.645,
+          "attempts": 1,
+          "wall_seconds": 12.645
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

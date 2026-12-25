@@ -1,0 +1,178 @@
+{
+  "test_case_id": "tc_REMOTE_FILE_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/REMOTE_FILE_test_.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:40:04.755502+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "REMOTE_FILE_test__1",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE",
+        "Image",
+        "DataFrame",
+        "Grayscale"
+      ],
+      "goals": [
+        "Verify that REMOTE_FILE.REMOTE_FILE can load a remote PNG image specified as 'Image' and return an Image object.",
+        "Verify that REMOTE_FILE.REMOTE_FILE can load a remote PNG image specified as 'Grayscale' and return a Grayscale object.",
+        "Verify that REMOTE_FILE.REMOTE_FILE can load a remote CSV file specified as 'CSV' and return a DataFrame object.",
+        "Verify that REMOTE_FILE.REMOTE_FILE can load a remote JSON file specified as 'JSON' and return a DataFrame object.",
+        "Verify that REMOTE_FILE.REMOTE_FILE can load a remote XML file specified as 'XML' and return a DataFrame object."
+      ],
+      "activities": [
+        "Import the REMOTE_FILE module.",
+        "Call the REMOTE_FILE function from the REMOTE_FILE module with a file_url and file_type to load a remote file, and store the result in output.",
+        "Assert that the output is an instance of the output_type."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\", \"Image\", \"DataFrame\", \"Grayscale\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that REMOTE_FILE.REMOTE_FILE can load a remote PNG image specified as 'Image' and return an Image object.\", \"Verify that REMOTE_FILE.REMOTE_FILE can load a remote PNG image specified as 'Grayscale' and return a Grayscale object.\", \"Verify that REMOTE_FILE.REMOTE_FILE can load a remote CSV file specified as 'CSV' and return a DataFrame object.\", \"Verify that REMOTE_FILE.REMOTE_FILE can load a remote JSON file specified as 'JSON' and return a DataFrame object.\", \"Verify that REMOTE_FILE.REMOTE_FILE can load a remote XML file specified as 'XML' and return a DataFrame object.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the REMOTE_FILE module.\", \"Call the REMOTE_FILE function from the REMOTE_FILE module with a file_url and file_type to load a remote file, and store the result in output.\", \"Assert that the output is an instance of the output_type.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 646,
+          "output_tokens": 24,
+          "thinking_tokens": 1013,
+          "seconds": 6.637,
+          "attempts": 1,
+          "wall_seconds": 11.637
+        },
+        {
+          "input_tokens": 637,
+          "output_tokens": 146,
+          "thinking_tokens": 1566,
+          "seconds": 7.614,
+          "attempts": 1,
+          "wall_seconds": 12.614
+        },
+        {
+          "input_tokens": 779,
+          "output_tokens": 61,
+          "thinking_tokens": 1464,
+          "seconds": 7.94,
+          "attempts": 1,
+          "wall_seconds": 12.94
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__2",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "Verify that REMOTE_FILE.REMOTE_FILE raises a ValueError when called with invalid or malformed file_url parameters, including generic invalid strings, local file paths, unsupported protocols (e.g., 'ftp'), or mistyped protocols (e.g., 'htp')."
+      ],
+      "activities": [
+        "Import the `REMOTE_FILE` module.",
+        "Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'not_valid' and `file_type` set to 'Image', and assert that it raises a `ValueError`.",
+        "Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to '/not/a/valid/url' and `file_type` set to 'Image', and assert that it raises a `ValueError`.",
+        "Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'ftp://not_existing.url' and `file_type` set to 'Image', and assert that it raises a `ValueError`.",
+        "Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'htp://misstyped.url' and `file_type` set to 'Image', and assert that it raises a `ValueError`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that REMOTE_FILE.REMOTE_FILE raises a ValueError when called with invalid or malformed file_url parameters, including generic invalid strings, local file paths, unsupported protocols (e.g., 'ftp'), or mistyped protocols (e.g., 'htp').\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the `REMOTE_FILE` module.\", \"Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'not_valid' and `file_type` set to 'Image', and assert that it raises a `ValueError`.\", \"Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to '/not/a/valid/url' and `file_type` set to 'Image', and assert that it raises a `ValueError`.\", \"Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'ftp://not_existing.url' and `file_type` set to 'Image', and assert that it raises a `ValueError`.\", \"Call `REMOTE_FILE.REMOTE_FILE` with `file_url` set to 'htp://misstyped.url' and `file_type` set to 'Image', and assert that it raises a `ValueError`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 517,
+          "output_tokens": 14,
+          "thinking_tokens": 742,
+          "seconds": 4.705,
+          "attempts": 1,
+          "wall_seconds": 9.705
+        },
+        {
+          "input_tokens": 498,
+          "output_tokens": 62,
+          "thinking_tokens": 973,
+          "seconds": 5.701,
+          "attempts": 1,
+          "wall_seconds": 10.701
+        },
+        {
+          "input_tokens": 557,
+          "output_tokens": 216,
+          "thinking_tokens": 1385,
+          "seconds": 7.517,
+          "attempts": 1,
+          "wall_seconds": 12.518
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__3",
+      "objects": [
+        "REMOTE_FILE.REMOTE_FILE"
+      ],
+      "goals": [
+        "The `REMOTE_FILE.REMOTE_FILE` function raises a `requests.exceptions.InvalidSchema` with the message \"No connection adapters were found for '{file_url}'\" when provided with a `file_url` using an unsupported schema such as \"gcp://\" or \"s3://\"."
+      ],
+      "activities": [
+        "Import the REMOTE_FILE module.",
+        "Define the expected error message string as \"No connection adapters were found for '{file_url}'\".",
+        "Call the REMOTE_FILE.REMOTE_FILE function with the provided file_url (e.g., \"gcp://not_yet_supported\" or \"s3://not_yet_supported\") and file_type=\"Image\".",
+        "Assert that calling the function raises a requests.exceptions.InvalidSchema exception.",
+        "Assert that the message of the raised exception matches the expected error message."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"REMOTE_FILE.REMOTE_FILE\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The `REMOTE_FILE.REMOTE_FILE` function raises a `requests.exceptions.InvalidSchema` with the message \\\"No connection adapters were found for '{file_url}'\\\" when provided with a `file_url` using an unsupported schema such as \\\"gcp://\\\" or \\\"s3://\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Import the REMOTE_FILE module.\", \"Define the expected error message string as \\\"No connection adapters were found for '{file_url}'\\\".\", \"Call the REMOTE_FILE.REMOTE_FILE function with the provided file_url (e.g., \\\"gcp://not_yet_supported\\\" or \\\"s3://not_yet_supported\\\") and file_type=\\\"Image\\\".\", \"Assert that calling the function raises a requests.exceptions.InvalidSchema exception.\", \"Assert that the message of the raised exception matches the expected error message.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 523,
+          "output_tokens": 14,
+          "thinking_tokens": 637,
+          "seconds": 4.703,
+          "attempts": 1,
+          "wall_seconds": 9.703
+        },
+        {
+          "input_tokens": 504,
+          "output_tokens": 71,
+          "thinking_tokens": 662,
+          "seconds": 4.664,
+          "attempts": 1,
+          "wall_seconds": 9.664
+        },
+        {
+          "input_tokens": 571,
+          "output_tokens": 117,
+          "thinking_tokens": 543,
+          "seconds": 4.329,
+          "attempts": 1,
+          "wall_seconds": 9.329
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

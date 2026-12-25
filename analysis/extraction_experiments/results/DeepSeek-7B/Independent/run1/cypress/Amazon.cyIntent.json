@@ -1,0 +1,114 @@
+{
+  "test_case_id": "tc_Amazon.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Amazon.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:54:41.085170+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "objects": [],
+      "goals": [
+        "Email Login"
+      ],
+      "activities": [
+        "Mouseover on #nav-link-accountList",
+        "Click on #nav-link-accountList",
+        "Type email in [type=email]",
+        "Click on .a-button-input",
+        "Type Password@1 in #ap_password",
+        "Click on #signInSubmit"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get\", \"cy.get"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"Email Login\"]}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Mouseover on #nav-link-accountList\", \"Click on #nav-link-accountList\", \"Type email in [type=email]\", \"Click on .a-button-input\", \"Type Password@1 in #ap_password\", \"Click on #signInSubmit\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 1604,
+          "seconds": 40.407,
+          "wall_seconds": 40.412
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 13,
+          "seconds": 0.345,
+          "wall_seconds": 0.349
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 69,
+          "seconds": 1.75,
+          "wall_seconds": 1.754
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "objects": [
+        "cy.get",
+        "cy.visit",
+        "cy.get",
+        "cy.xpath",
+        "cy.get",
+        "cy.get",
+        "cy.xpath"
+      ],
+      "goals": [
+        "Test Goal 1: Verify successful product search and addition to cart"
+      ],
+      "activities": [
+        "Visit Amazon website",
+        "Navigate to the search bar and type 'T-shirt'",
+        "Click on the search button",
+        "Click on a product link",
+        "Click on the 'Add to Cart' button",
+        "Click on the 'Proceed to checkout' button"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"cy.get\", \"cy.visit\", \"cy.get\", \"cy.xpath\", \"cy.get\", \"cy.get\", \"cy.xpath\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Test Goal 1: Verify successful product search and addition to cart\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Visit Amazon website\",\n\"Navigate to the search bar and type 'T-shirt'\",\n\"Click on the search button\",\n\"Click on a product link\",\n\"Click on the 'Add to Cart' button\",\n\"Click on the 'Proceed to checkout' button\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 43,
+          "seconds": 1.103,
+          "wall_seconds": 1.108
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 23,
+          "seconds": 0.597,
+          "wall_seconds": 0.6
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 71,
+          "seconds": 1.802,
+          "wall_seconds": 1.805
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

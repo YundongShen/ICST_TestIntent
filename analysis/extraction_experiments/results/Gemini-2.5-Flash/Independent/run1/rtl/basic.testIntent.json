@@ -1,0 +1,78 @@
+{
+  "test_case_id": "tc_basic.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/basic.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:07:54.793313+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "objects": [
+        "App",
+        "listitem",
+        "button (name: /add item/i)",
+        "text matching /no items yet/i",
+        "text 'Item 1'"
+      ],
+      "goals": [
+        "The `App` component initially displays zero list items.",
+        "The `App` component initially displays a 'no items yet' message.",
+        "The `App` component adds one list item when the 'Add Item' button is clicked.",
+        "The `App` component's first added item has the text content 'Item 1'.",
+        "The `App` component hides the 'no items yet' message after an item is added."
+      ],
+      "activities": [
+        "Set up user event simulation.",
+        "Render the App component.",
+        "Inspect the rendered component to verify that no list items are present.",
+        "Inspect the rendered component to verify that the \"no items yet\" message is visible.",
+        "Trigger an interaction by clicking the \"Add Item\" button.",
+        "Inspect the rendered component to verify that one list item is present.",
+        "Inspect the first list item's text content to verify it is \"Item 1\".",
+        "Inspect the document to verify that the \"no items yet\" message is no longer present."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"App\", \"listitem\", \"button (name: /add item/i)\", \"text matching /no items yet/i\", \"text 'Item 1'\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"The `App` component initially displays zero list items.\", \"The `App` component initially displays a 'no items yet' message.\", \"The `App` component adds one list item when the 'Add Item' button is clicked.\", \"The `App` component's first added item has the text content 'Item 1'.\", \"The `App` component hides the 'no items yet' message after an item is added.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Set up user event simulation.\",\n    \"Render the App component.\",\n    \"Inspect the rendered component to verify that no list items are present.\",\n    \"Inspect the rendered component to verify that the \\\"no items yet\\\" message is visible.\",\n    \"Trigger an interaction by clicking the \\\"Add Item\\\" button.\",\n    \"Inspect the rendered component to verify that one list item is present.\",\n    \"Inspect the first list item's text content to verify it is \\\"Item 1\\\".\",\n    \"Inspect the document to verify that the \\\"no items yet\\\" message is no longer present.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 556,
+          "output_tokens": 44,
+          "thinking_tokens": 1503,
+          "seconds": 7.58,
+          "attempts": 1,
+          "wall_seconds": 12.58
+        },
+        {
+          "input_tokens": 518,
+          "output_tokens": 93,
+          "thinking_tokens": 1279,
+          "seconds": 7.453,
+          "attempts": 1,
+          "wall_seconds": 12.453
+        },
+        {
+          "input_tokens": 510,
+          "output_tokens": 144,
+          "thinking_tokens": 1384,
+          "seconds": 7.551,
+          "attempts": 1,
+          "wall_seconds": 12.551
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

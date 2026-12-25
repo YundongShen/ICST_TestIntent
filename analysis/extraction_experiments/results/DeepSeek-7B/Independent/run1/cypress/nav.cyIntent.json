@@ -1,0 +1,60 @@
+{
+  "test_case_id": "tc_nav.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/nav.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:55:14.357916+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nav.cy",
+      "objects": [
+        "Nav",
+        "Reading List",
+        "Finished Books",
+        "Discover"
+      ],
+      "goals": [
+        "Verify functionality of navigation links"
+      ],
+      "activities": [
+        "Test click through navigation links"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Nav\", \"Reading List\", \"Finished Books\", \"Discover\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to verify the functionality of the navigation links in the \"Nav\" component. The test checks if clicking on the \"Reading List\", \"Finished Books\", and \"Discover\" links redirects the user to the corresponding pages \"/list\", \"/finished\", and \"/discover\" respectively.\n\nOutput:\n\n{\"goals\": [\"Verify functionality of navigation links\"]}"
+        },
+        {
+          "response": "[Output]\n{\"activities\": [\"Test click through navigation links\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 459,
+          "output_tokens": 22,
+          "seconds": 0.57,
+          "wall_seconds": 0.574
+        },
+        {
+          "input_tokens": 421,
+          "output_tokens": 83,
+          "seconds": 2.1,
+          "wall_seconds": 2.103
+        },
+        {
+          "input_tokens": 412,
+          "output_tokens": 16,
+          "seconds": 0.419,
+          "wall_seconds": 0.422
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

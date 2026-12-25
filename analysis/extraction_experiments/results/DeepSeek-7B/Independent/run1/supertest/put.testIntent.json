@@ -1,0 +1,115 @@
+{
+  "test_case_id": "tc_put.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/put.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:11:13.910132+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "put.test_1",
+      "objects": [
+        "testUser"
+      ],
+      "goals": [
+        "Update a comment endpoint integration test",
+        "Delete all test data from the DB",
+        "Close all open connections"
+      ],
+      "activities": [
+        "Test Artifact",
+        "Connect to MongoDB",
+        "Post a test comment",
+        "Get test comment ID",
+        "Clear database",
+        "Update a test comment"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"testUser\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Update a comment endpoint integration test\",\n\"Delete all test data from the DB\",\n\"Close all open connections\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Test Artifact\",\n    \"Connect to MongoDB\",\n    \"Post a test comment\",\n    \"Get test comment ID\",\n    \"Clear database\",\n    \"Update a test comment\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1057,
+          "output_tokens": 12,
+          "seconds": 0.362,
+          "wall_seconds": 0.368
+        },
+        {
+          "input_tokens": 1019,
+          "output_tokens": 37,
+          "seconds": 0.982,
+          "wall_seconds": 0.988
+        },
+        {
+          "input_tokens": 1010,
+          "output_tokens": 56,
+          "seconds": 1.457,
+          "wall_seconds": 1.463
+        }
+      ]
+    },
+    {
+      "test_case": "put.test_2",
+      "objects": [
+        "testUser"
+      ],
+      "goals": [
+        "Update a comment endpoint integration test"
+      ],
+      "activities": [
+        "Test artifact imports the MongoDB module and the json web token module",
+        "Signs a JSON web token with a secret key",
+        "Connects to a MongoDB database",
+        "Inserts a test user into the database",
+        "Posts a comment to the database",
+        "Retrieves the comment's ID",
+        "Clears the database after each test",
+        "Updates the comment's content",
+        "Verifies a missing content 404 response"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"testUser\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Update a comment endpoint integration test\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Test artifact imports the MongoDB module and the json web token module\",\n    \"Signs a JSON web token with a secret key\",\n    \"Connects to a MongoDB database\",\n    \"Inserts a test user into the database\",\n    \"Posts a comment to the database\",\n    \"Retrieves the comment's ID\",\n    \"Clears the database after each test\",\n    \"Updates the comment's content\",\n    \"Verifies a missing content 404 response\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 983,
+          "output_tokens": 12,
+          "seconds": 0.356,
+          "wall_seconds": 0.361
+        },
+        {
+          "input_tokens": 945,
+          "output_tokens": 20,
+          "seconds": 0.549,
+          "wall_seconds": 0.554
+        },
+        {
+          "input_tokens": 936,
+          "output_tokens": 122,
+          "seconds": 3.101,
+          "wall_seconds": 3.107
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

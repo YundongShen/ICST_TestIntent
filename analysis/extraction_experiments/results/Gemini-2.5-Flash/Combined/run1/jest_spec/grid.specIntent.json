@@ -1,0 +1,80 @@
+{
+  "test_case_id": "tc_grid.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/grid.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:20:39.337178+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "grid.spec_1",
+      "objects": [
+        "Grid.create"
+      ],
+      "goals": [
+        "verify that Grid.create throws an error when provided with an invalid seed length"
+      ],
+      "activities": [
+        "invoke Grid.create with width 3, height 3, and seed '1 0 0 1 1 0'",
+        "assert that the invocation of Grid.create throws an error",
+        "assert that the thrown error matches a snapshot"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid.create\"], \"goals\": [\"verify that Grid.create throws an error when provided with an invalid seed length\"], \"activities\": [\"invoke Grid.create with width 3, height 3, and seed '1 0 0 1 1 0'\", \"assert that the invocation of Grid.create throws an error\", \"assert that the thrown error matches a snapshot\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 675,
+          "output_tokens": 83,
+          "thinking_tokens": 1828,
+          "seconds": 9.834,
+          "attempts": 1,
+          "wall_seconds": 14.834
+        }
+      ]
+    },
+    {
+      "test_case": "grid.spec_2",
+      "objects": [
+        "Grid",
+        "grid.neighbors"
+      ],
+      "goals": [
+        "Verify that the `neighbors` method returns the expected array of neighbors for an out-of-range cell index.",
+        "Verify that the `neighbors` method returns the expected array of neighbors for a center cell index.",
+        "Verify that the `neighbors` method returns the expected array of neighbors for edge cell indices."
+      ],
+      "activities": [
+        "Create a Grid instance with dimensions 3x3 and initial state '1 0 0 1 1 0 0 1 0'.",
+        "Invoke `grid.neighbors` with index 7 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index -1 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index 4 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index 0 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index 2 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index 6 and verify its return value against a snapshot.",
+        "Invoke `grid.neighbors` with index 8 and verify its return value against a snapshot."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Grid\", \"grid.neighbors\"], \"goals\": [\"Verify that the `neighbors` method returns the expected array of neighbors for an out-of-range cell index.\", \"Verify that the `neighbors` method returns the expected array of neighbors for a center cell index.\", \"Verify that the `neighbors` method returns the expected array of neighbors for edge cell indices.\"], \"activities\": [\"Create a Grid instance with dimensions 3x3 and initial state '1 0 0 1 1 0 0 1 0'.\", \"Invoke `grid.neighbors` with index 7 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index -1 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index 4 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index 0 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index 2 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index 6 and verify its return value against a snapshot.\", \"Invoke `grid.neighbors` with index 8 and verify its return value against a snapshot.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 783,
+          "output_tokens": 255,
+          "thinking_tokens": 2266,
+          "seconds": 10.798,
+          "attempts": 1,
+          "wall_seconds": 15.798
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

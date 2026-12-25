@@ -1,0 +1,76 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "client",
+          "client.get",
+          "client.call_client.requests",
+          "req"
+        ],
+        "goals": [
+          "Verify that calling client.get increases the number of requests in client.call_client.requests by one",
+          "Verify that the path attribute of the most recent request equals \"/adminer/foo\"",
+          "Verify that the service attribute of the most recent request equals \"localhost:8080\""
+        ],
+        "activities": [
+          "Record the initial length of client.call_client.requests",
+          "Execute client.get with path /adminer/foo",
+          "Assert client.call_client.requests length equals initial count plus one",
+          "Retrieve the last element of client.call_client.requests",
+          "Assert request path attribute equals /adminer/foo",
+          "Assert request service attribute equals localhost:8080"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "the client system",
+          "the request tracking mechanism",
+          "a request record"
+        ],
+        "goals": [
+          "Verify that invoking the client action increments the request count",
+          "Verify that the path of the latest request matches the specified target",
+          "Verify that the service of the latest request matches the specified target"
+        ],
+        "activities": [
+          "Capture the initial request count",
+          "Perform the client action with the specified path",
+          "Confirm the request count has increased by one",
+          "Access the most recent request record",
+          "Validate the path attribute of the request",
+          "Validate the service attribute of the request"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"the client system\", \"the request tracking mechanism\", \"a request record\"],\n  \"goals\": [\"Verify that invoking the client action increments the request count\", \"Verify that the path of the latest request matches the specified target\", \"Verify that the service of the latest request matches the specified target\"],\n  \"activities\": [\"Capture the initial request count\", \"Perform the client action with the specified path\", \"Confirm the request count has increased by one\", \"Access the most recent request record\", \"Validate the path attribute of the request\", \"Validate the service attribute of the request\"]\n}",
+          "input_tokens": 341,
+          "output_tokens": 128,
+          "seconds": 13.843,
+          "wall_seconds": 40.906
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 477,
+          "output_tokens": 18,
+          "seconds": 2.311,
+          "wall_seconds": 2.321
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "intent": {
+        "objects": [
+          "/",
+          "/predict"
+        ],
+        "goals": [
+          "Verify the performance and availability of the web application's root endpoint (`/`) when accessed via an HTTP GET request under simulated user load.",
+          "Verify the performance and availability of the web application's `/predict` endpoint when accessed via an HTTP POST request with specific form data (hotel: 'City Hotel', market_segment: 'Online TA', deposit_type: 'No Deposit', lead_time: 1, days_in_waiting_list: 1, previous_cancellations: 1, previous_bookings_not_canceled: 1, booking_changes: 1, total_of_special_requests: 1) under simulated user load."
+        ],
+        "activities": [
+          "Perform an HTTP GET request to the root URL '/'",
+          "Perform an HTTP POST request to the '/predict' URL with form data containing hotel, market_segment, deposit_type, lead_time, days_in_waiting_list, previous_cancellations, previous_bookings_not_canceled, booking_changes, and total_of_special_requests."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 512,
+          "output_tokens": 17,
+          "seconds": 2.209,
+          "wall_seconds": 2.216
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 326,
+          "output_tokens": 11,
+          "seconds": 1.58,
+          "wall_seconds": 1.586
+        }
+      ]
+    }
+  ]
+}

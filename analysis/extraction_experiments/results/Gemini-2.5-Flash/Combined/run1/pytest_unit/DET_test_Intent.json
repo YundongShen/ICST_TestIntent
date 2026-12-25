@@ -1,0 +1,49 @@
+{
+  "test_case_id": "tc_DET_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/DET_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:51:04.677463+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DET_test_",
+      "objects": [
+        "DET.DET",
+        "Matrix",
+        "Scalar",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that the DET.DET function produces an output that is an instance of Scalar, OrderedPair, or Matrix."
+      ],
+      "activities": [
+        "Import the DET module.",
+        "Create a 5x5 identity NumPy array ('array1').",
+        "Create a 9x9 identity NumPy array ('array2') and reshape it to 3x3x3x3.",
+        "Attempt to call the DET.DET function with 'array1' wrapped in a Matrix object.",
+        "If a 'np.linalg.LinAlgError' occurs, call the DET.DET function with 'array2' wrapped in a Matrix object instead.",
+        "Assert that the final result is an instance of Scalar, OrderedPair, or Matrix."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DET.DET\", \"Matrix\", \"Scalar\", \"OrderedPair\"], \"goals\": [\"Verify that the DET.DET function produces an output that is an instance of Scalar, OrderedPair, or Matrix.\"], \"activities\": [\"Import the DET module.\", \"Create a 5x5 identity NumPy array ('array1').\", \"Create a 9x9 identity NumPy array ('array2') and reshape it to 3x3x3x3.\", \"Attempt to call the DET.DET function with 'array1' wrapped in a Matrix object.\", \"If a 'np.linalg.LinAlgError' occurs, call the DET.DET function with 'array2' wrapped in a Matrix object instead.\", \"Assert that the final result is an instance of Scalar, OrderedPair, or Matrix.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 760,
+          "output_tokens": 167,
+          "thinking_tokens": 2662,
+          "seconds": 14.192,
+          "attempts": 1,
+          "wall_seconds": 19.192
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

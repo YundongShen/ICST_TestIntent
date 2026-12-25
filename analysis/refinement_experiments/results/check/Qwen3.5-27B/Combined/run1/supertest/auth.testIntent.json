@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/supertest/auth.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "intent": {
+        "objects": [
+          "app",
+          "/api/auth/register endpoint"
+        ],
+        "goals": [
+          "Verify the /api/auth/register endpoint returns HTTP status 201",
+          "Verify the /api/auth/register endpoint response includes a token property"
+        ],
+        "activities": [
+          "Connect to MongoDB database using environment configuration",
+          "Send POST request to /api/auth/register with username, email, and password",
+          "Assert response status code equals 201",
+          "Assert response body has token property",
+          "Close MongoDB database connection"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 423,
+          "output_tokens": 17,
+          "seconds": 2.189,
+          "wall_seconds": 2.196
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.539,
+          "wall_seconds": 1.547
+        }
+      ]
+    }
+  ]
+}

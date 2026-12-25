@@ -1,0 +1,99 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "intent": {
+        "objects": [
+          "configuration-editor"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts a form element"
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Config' service and provide it to the module",
+          "Create a new scope",
+          "Create a '<configuration-editor></configuration-editor>' element",
+          "Compile the element with the scope",
+          "Trigger a digest cycle on the scope",
+          "Assert that the compiled element contains exactly 1 'form' element"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 393,
+          "output_tokens": 17,
+          "seconds": 2.189,
+          "wall_seconds": 2.195
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 216,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "intent": {
+        "objects": [
+          "configuration-editor",
+          "isolateScope()",
+          "Config"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches the Config property to its isolated scope."
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Config' service and provide it to the module",
+          "Create a new scope",
+          "Compile the '<configuration-editor></configuration-editor>' element with the scope",
+          "Trigger a digest cycle on the scope",
+          "Retrieve the isolate scope from the compiled element",
+          "Verify that 'Config' is defined on the isolate scope"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 419,
+          "output_tokens": 11,
+          "seconds": 1.592,
+          "wall_seconds": 1.598
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 232,
+          "output_tokens": 15,
+          "seconds": 1.936,
+          "wall_seconds": 1.941
+        }
+      ]
+    }
+  ]
+}

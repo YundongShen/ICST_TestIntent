@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_test__11",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__11.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T20:47:24.889774+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "objects": [
+        "UpdateWorkshop API endpoint",
+        "WorkshopTest entity",
+        "UpdateWorkshopRepBody",
+        "WorkshopCategories"
+      ],
+      "goals": [
+        "Verify that the UpdateWorkshop API endpoint successfully updates an existing WorkshopTest entity with valid input.",
+        "Verify that the UpdateWorkshop API endpoint returns an HTTP 200 status code upon successful update.",
+        "Verify that the UpdateWorkshop API endpoint returns a JSON response with Content-Type: application/json.",
+        "Verify that the UpdateWorkshop API endpoint's response body contains a status of 200, a success msg, and data matching the updated WorkshopTest entity.",
+        "Verify that the UpdateWorkshop API endpoint's response body does not contain an error detail field.",
+        "Verify that the WorkshopTest entity's data is correctly persisted in the system after a successful UpdateWorkshop API call."
+      ],
+      "activities": [
+        "Clean up existing WorkshopTest entities.",
+        "Insert a new WorkshopTest entity and obtain its ID.",
+        "Prepare an update request body for the UpdateWorkshop API endpoint, including valid parameters (name, description, categories) and ignored invalid fields ('files', 'invalid').",
+        "Construct the UpdateWorkshop API endpoint URL using the base URL and the inserted workshop's ID.",
+        "Send a PUT request to the constructed UpdateWorkshop API endpoint URL with the prepared JSON body.",
+        "Generate an expected updated WorkshopTest entity based on the original entity and the request body's valid update fields.",
+        "Parse the JSON response from the API into an UpdateWorkshopRepBody object.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response Content-Type header is 'application/json'.",
+        "Assert that the parsed response body's 'status' field is 200.",
+        "Assert that the parsed response body's 'msg' field matches the expected success message from UpdateWorkshop.",
+        "Assert that the parsed response body's 'data' field matches the expected updated WorkshopTest entity data.",
+        "Assert that the parsed response body does not contain a 'detail' field.",
+        "Verify the updated state of the WorkshopTest entity in the system by its ID.",
+        "Clean up WorkshopTest entities after all tests in the class have completed."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"UpdateWorkshop API endpoint\",\n    \"WorkshopTest entity\",\n    \"UpdateWorkshopRepBody\",\n    \"WorkshopCategories\"\n  ],\n  \"goals\": [\n    \"Verify that the UpdateWorkshop API endpoint successfully updates an existing WorkshopTest entity with valid input.\",\n    \"Verify that the UpdateWorkshop API endpoint returns an HTTP 200 status code upon successful update.\",\n    \"Verify that the UpdateWorkshop API endpoint returns a JSON response with Content-Type: application/json.\",\n    \"Verify that the UpdateWorkshop API endpoint's response body contains a status of 200, a success msg, and data matching the updated WorkshopTest entity.\",\n    \"Verify that the UpdateWorkshop API endpoint's response body does not contain an error detail field.\",\n    \"Verify that the WorkshopTest entity's data is correctly persisted in the system after a successful UpdateWorkshop API call.\"\n  ],\n  \"activities\": [\n    \"Clean up existing WorkshopTest entities.\",\n    \"Insert a new WorkshopTest entity and obtain its ID.\",\n    \"Prepare an update request body for the UpdateWorkshop API endpoint, including valid parameters (name, description, categories) and ignored invalid fields ('files', 'invalid').\",\n    \"Construct the UpdateWorkshop API endpoint URL using the base URL and the inserted workshop's ID.\",\n    \"Send a PUT request to the constructed UpdateWorkshop API endpoint URL with the prepared JSON body.\",\n    \"Generate an expected updated WorkshopTest entity based on the original entity and the request body's valid update fields.\",\n    \"Parse the JSON response from the API into an UpdateWorkshopRepBody object.\",\n    \"Assert that the HTTP response status code is 200.\",\n    \"Assert that the HTTP response Content-Type header is 'application/json'.\",\n    \"Assert that the parsed response body's 'status' field is 200.\",\n    \"Assert that the parsed response body's 'msg' field matches the expected success message from UpdateWorkshop.\",\n    \"Assert that the parsed response body's 'data' field matches the expected updated WorkshopTest entity data.\",\n    \"Assert that the parsed response body does not contain a 'detail' field.\",\n    \"Verify the updated state of the WorkshopTest entity in the system by its ID.\",\n    \"Clean up WorkshopTest entities after all tests in the class have completed.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1060,
+          "output_tokens": 519,
+          "thinking_tokens": 2990,
+          "seconds": 15.055,
+          "attempts": 1,
+          "wall_seconds": 20.055
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

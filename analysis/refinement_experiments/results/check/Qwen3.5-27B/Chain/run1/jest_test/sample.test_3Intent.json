@@ -1,0 +1,138 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/jest_test/sample.test_3.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the config object is defined"
+        ],
+        "activities": [
+          "Assign authConfig module to global config object",
+          "Assert config object is defined"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "intent": {
+        "objects": [
+          "./authConfig.js"
+        ],
+        "goals": [
+          "Verify that the clientID property in the configuration credentials does not match a GUID pattern"
+        ],
+        "activities": [
+          "Load the authentication configuration module and assign it to the global config object",
+          "Verify that the clientID property in the configuration credentials does not match a GUID pattern"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 339,
+          "output_tokens": 17,
+          "seconds": 2.133,
+          "wall_seconds": 2.138
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 184,
+          "output_tokens": 11,
+          "seconds": 1.494,
+          "wall_seconds": 1.499
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "intent": {
+        "objects": [
+          "./authConfig.js"
+        ],
+        "goals": [
+          "Verify that the tenantId in the configuration credentials does not match a GUID pattern"
+        ],
+        "activities": [
+          "Load the authConfig.js module into global config",
+          "Define a regular expression pattern for GUID validation",
+          "Test the tenantId credential against the GUID pattern",
+          "Assert that the test result is false"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 347,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 191,
+          "output_tokens": 11,
+          "seconds": 1.472,
+          "wall_seconds": 1.477
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the /api endpoint is protected by returning a 401 status code"
+        ],
+        "activities": [
+          "Set the NODE_ENV environment variable to test",
+          "Send a GET request to the /api endpoint",
+          "Assert that the response status code equals 401"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

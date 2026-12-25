@@ -1,0 +1,49 @@
+{
+  "test_case_id": "tc_locustfile_2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_2.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T20:37:38.643463+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_2",
+      "objects": [
+        "SUT's root endpoint (\"/\")",
+        "SUT's arbitrary pages/endpoints"
+      ],
+      "goals": [
+        "Verify the SUT's root endpoint returns \"Hello, World!\" in its response body.",
+        "Verify the SUT's root endpoint responds within 0.5 seconds.",
+        "Verify the SUT's arbitrary pages/endpoints are accessible via HTTP GET requests."
+      ],
+      "activities": [
+        "Send an HTTP GET request to the SUT's root endpoint.",
+        "Inspect the HTTP response status code from the SUT's root endpoint.",
+        "Inspect the HTTP response body text from the SUT's root endpoint.",
+        "Assert that the HTTP response body text from the SUT's root endpoint is \"Hello, World!\".",
+        "Assert that the HTTP response time from the SUT's root endpoint is not greater than 0.5 seconds.",
+        "Send an HTTP GET request to a random page of the SUT with specified headers."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"SUT's root endpoint (\\\"/\\\")\", \"SUT's arbitrary pages/endpoints\"], \"goals\": [\"Verify the SUT's root endpoint returns \\\"Hello, World!\\\" in its response body.\", \"Verify the SUT's root endpoint responds within 0.5 seconds.\", \"Verify the SUT's arbitrary pages/endpoints are accessible via HTTP GET requests.\"], \"activities\": [\"Send an HTTP GET request to the SUT's root endpoint.\", \"Inspect the HTTP response status code from the SUT's root endpoint.\", \"Inspect the HTTP response body text from the SUT's root endpoint.\", \"Assert that the HTTP response body text from the SUT's root endpoint is \\\"Hello, World!\\\".\", \"Assert that the HTTP response time from the SUT's root endpoint is not greater than 0.5 seconds.\", \"Send an HTTP GET request to a random page of the SUT with specified headers.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 866,
+          "output_tokens": 201,
+          "thinking_tokens": 2543,
+          "seconds": 12.523,
+          "attempts": 1,
+          "wall_seconds": 17.523
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

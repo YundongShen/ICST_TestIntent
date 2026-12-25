@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:11:07.058281+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "objects": [
+        "post",
+        "user"
+      ],
+      "goals": [
+        "verify that no posts exist and return an empty array"
+      ],
+      "activities": [
+        "Tell Jest to mock Prisma using the ESM method BEFORE anything else loads",
+        "Dynamically import everything else AFTER the mock is in place",
+        "Update this path to match your actual router file",
+        "Create an Express app and set up the routes"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"post\", \"user\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify that no posts exist and return an empty array\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and procedures, the output should be:\n\n```json\n{\n  \"activities\": [\n    \"Tell Jest to mock Prisma using the ESM method BEFORE anything else loads\",\n    \"Dynamically import everything else AFTER the mock is in place\",\n    \"Update this path to match your actual router file\",\n    \"Create an Express app and set up the routes\"\n  ]\n}\n```\n\nThis output represents the test activities described in the given test artifact."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 595,
+          "output_tokens": 15,
+          "seconds": 0.398,
+          "wall_seconds": 0.403
+        },
+        {
+          "input_tokens": 557,
+          "output_tokens": 20,
+          "seconds": 0.522,
+          "wall_seconds": 0.526
+        },
+        {
+          "input_tokens": 548,
+          "output_tokens": 114,
+          "seconds": 2.869,
+          "wall_seconds": 2.873
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

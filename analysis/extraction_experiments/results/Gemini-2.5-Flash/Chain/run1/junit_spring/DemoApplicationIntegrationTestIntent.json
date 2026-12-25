@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:00:41.038252+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "objects": [
+        "DemoApplication"
+      ],
+      "goals": [
+        "Verify that the `DemoApplication`, when run as a Spring Boot web application, responds with the string \"Hello world\" to an HTTP GET request made to its root path (`/`)."
+      ],
+      "activities": [
+        "Start the DemoApplication as a Spring Boot web application on a random port.",
+        "Inject the random port assigned to the running application.",
+        "Send an HTTP GET request to http://localhost:<port>/ and retrieve the response body as a String.",
+        "Assert that the retrieved String response is equal to \"Hello world\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DemoApplication\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `DemoApplication`, when run as a Spring Boot web application, responds with the string \\\"Hello world\\\" to an HTTP GET request made to its root path (`/`).\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Start the DemoApplication as a Spring Boot web application on a random port.\",\n    \"Inject the random port assigned to the running application.\",\n    \"Send an HTTP GET request to http://localhost:<port>/ and retrieve the response body as a String.\",\n    \"Assert that the retrieved String response is equal to \\\"Hello world\\\".\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 501,
+          "output_tokens": 7,
+          "thinking_tokens": 872,
+          "seconds": 6.025,
+          "attempts": 1,
+          "wall_seconds": 11.025
+        },
+        {
+          "input_tokens": 475,
+          "output_tokens": 42,
+          "thinking_tokens": 1339,
+          "seconds": 8.089,
+          "attempts": 1,
+          "wall_seconds": 13.089
+        },
+        {
+          "input_tokens": 514,
+          "output_tokens": 89,
+          "thinking_tokens": 2487,
+          "seconds": 14.655,
+          "attempts": 1,
+          "wall_seconds": 19.655
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

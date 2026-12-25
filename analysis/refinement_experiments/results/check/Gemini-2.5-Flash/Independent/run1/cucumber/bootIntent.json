@@ -1,0 +1,60 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/boot.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "intent": {
+        "objects": [
+          "boot process",
+          "VM",
+          "bootloader prompt",
+          "kernel",
+          "systemd",
+          "login prompt"
+        ],
+        "goals": [
+          "Verify that the bootloader prompt appears on a downloaded Fedora VM within 30 seconds of being turned on.",
+          "Verify that the kernel loads on a downloaded Fedora VM within 60 seconds of being turned on.",
+          "Verify that systemd is running on a downloaded Fedora VM after it is turned on.",
+          "Verify that a login prompt appears on a downloaded Fedora VM within 480 seconds of being turned on."
+        ],
+        "activities": [
+          "Download a VM from a specified URL.",
+          "Turn on the VM.",
+          "Verify that the bootloader prompt appears within 30 seconds.",
+          "Verify that the kernel is loaded within 60 seconds.",
+          "Verify that systemd is running.",
+          "Verify that a login prompt appears within 480 seconds."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 545,
+          "output_tokens": 17,
+          "seconds": 2.225,
+          "wall_seconds": 2.231
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 297,
+          "output_tokens": 17,
+          "seconds": 2.167,
+          "wall_seconds": 2.172
+        }
+      ]
+    }
+  ]
+}

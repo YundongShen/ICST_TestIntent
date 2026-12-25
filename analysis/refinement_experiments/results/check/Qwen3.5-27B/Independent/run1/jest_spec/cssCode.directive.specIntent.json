@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cssCode.directive.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cssCode.directive.spec",
+      "intent": {
+        "objects": [
+          "cssCode"
+        ],
+        "goals": [
+          "Verify that the cssCode directive renders the text 'this is the cssCode directive'"
+        ],
+        "activities": [
+          "Initialize test scope from root scope",
+          "Create angular element with css-code tag",
+          "Compile element with scope",
+          "Apply scope",
+          "Assert element text is 'this is the cssCode directive'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 346,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.551
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 191,
+          "output_tokens": 11,
+          "seconds": 1.531,
+          "wall_seconds": 1.536
+        }
+      ]
+    }
+  ]
+}

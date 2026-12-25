@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/k6/soak.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "intent": {
+        "objects": [
+          "http://localhost:5249/urls/test"
+        ],
+        "goals": [
+          "Verify that the HTTP GET request to http://localhost:5249/urls/test returns a status code of 301"
+        ],
+        "activities": [
+          "Send HTTP GET request to http://localhost:5249/urls/test",
+          "Verify response status is 301",
+          "Wait for 1 second"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 369,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.576
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 204,
+          "output_tokens": 11,
+          "seconds": 1.558,
+          "wall_seconds": 1.563
+        }
+      ]
+    }
+  ]
+}

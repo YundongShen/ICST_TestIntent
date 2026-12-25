@@ -1,0 +1,135 @@
+{
+  "test_case_id": "tc_US13",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US13.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:15:16.594268+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "objects": [
+        "Navegador de cultivos",
+        "Campo de entrada de nombre de planta",
+        "Lista de plantas",
+        "Planta"
+      ],
+      "goals": [
+        "Verify that the 'Navegador de cultivos' displays a 'Lista de plantas' containing 'Planta' whose names match the text entered in the 'Campo de entrada de nombre de planta'."
+      ],
+      "activities": [
+        "Enter the 'Navegador de cultivos'.",
+        "Write a plant name into the 'Campo de entrada de nombre de planta'.",
+        "Verify that a 'Lista de plantas' is displayed in the 'Navegador de cultivos' containing 'Planta' whose names match the text entered in the 'Campo de entrada de nombre de planta'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"Navegador de cultivos\", \"Campo de entrada de nombre de planta\", \"Lista de plantas\", \"Planta\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'Navegador de cultivos' displays a 'Lista de plantas' containing 'Planta' whose names match the text entered in the 'Campo de entrada de nombre de planta'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Enter the 'Navegador de cultivos'.\", \"Write a plant name into the 'Campo de entrada de nombre de planta'.\", \"Verify that a 'Lista de plantas' is displayed in the 'Navegador de cultivos' containing 'Planta' whose names match the text entered in the 'Campo de entrada de nombre de planta'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 33,
+          "thinking_tokens": 5503,
+          "seconds": 26.486,
+          "attempts": 1,
+          "wall_seconds": 31.486
+        },
+        {
+          "input_tokens": 475,
+          "output_tokens": 44,
+          "thinking_tokens": 1059,
+          "seconds": 6.853,
+          "attempts": 1,
+          "wall_seconds": 11.853
+        },
+        {
+          "input_tokens": 516,
+          "output_tokens": 74,
+          "thinking_tokens": 1407,
+          "seconds": 7.633,
+          "attempts": 1,
+          "wall_seconds": 12.633
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "objects": [
+        "planta",
+        "página detallada",
+        "Nombre de la planta seleccionada",
+        "Foto de la plaanta seleccionada",
+        "Datos basicos",
+        "Necesidades de la planta",
+        "Datos especificos de la planta"
+      ],
+      "goals": [
+        "Verify that clicking a planta opens a página detallada about its necesidades y propiedades.",
+        "Verify that the página detallada displays the Nombre de la planta seleccionada.",
+        "Verify that the página detallada displays the Foto de la plaanta seleccionada.",
+        "Verify that the página detallada displays Datos basicos.",
+        "Verify that the página detallada displays Necesidades de la planta.",
+        "Verify that the página detallada displays Datos especificos de la planta."
+      ],
+      "activities": [
+        "User finds a plant in the browser.",
+        "User clicks on the desired plant.",
+        "A detailed page about the plant's needs and properties opens.",
+        "The detailed page displays the selected plant's name.",
+        "The detailed page displays the selected plant's photo.",
+        "The detailed page displays basic data.",
+        "The detailed page displays the plant's needs.",
+        "The detailed page displays specific plant data."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"planta\", \"página detallada\", \"Nombre de la planta seleccionada\", \"Foto de la plaanta seleccionada\", \"Datos basicos\", \"Necesidades de la planta\", \"Datos especificos de la planta\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that clicking a planta opens a página detallada about its necesidades y propiedades.\", \"Verify that the página detallada displays the Nombre de la planta seleccionada.\", \"Verify that the página detallada displays the Foto de la plaanta seleccionada.\", \"Verify that the página detallada displays Datos basicos.\", \"Verify that the página detallada displays Necesidades de la planta.\", \"Verify that the página detallada displays Datos especificos de la planta.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"User finds a plant in the browser.\", \"User clicks on the desired plant.\", \"A detailed page about the plant's needs and properties opens.\", \"The detailed page displays the selected plant's name.\", \"The detailed page displays the selected plant's photo.\", \"The detailed page displays basic data.\", \"The detailed page displays the plant's needs.\", \"The detailed page displays specific plant data.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 401,
+          "output_tokens": 50,
+          "thinking_tokens": 1630,
+          "seconds": 8.193,
+          "attempts": 1,
+          "wall_seconds": 13.193
+        },
+        {
+          "input_tokens": 418,
+          "output_tokens": 95,
+          "thinking_tokens": 1183,
+          "seconds": 6.917,
+          "attempts": 1,
+          "wall_seconds": 11.918
+        },
+        {
+          "input_tokens": 509,
+          "output_tokens": 87,
+          "thinking_tokens": 1109,
+          "seconds": 5.824,
+          "attempts": 1,
+          "wall_seconds": 10.824
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,124 @@
+{
+  "test_case_id": "tc_jsx.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/jsx.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:52:18.808576+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "jsx.test_1",
+      "objects": [
+        "create",
+        "addonJsx",
+        "nano.jsx"
+      ],
+      "goals": [
+        "Verify that the `nano` instance, after `addonJsx` is applied, provides a `jsx` property that is a function."
+      ],
+      "activities": [
+        "Create a nano instance.",
+        "Apply addonRule to the nano instance.",
+        "Apply addonCache to the nano instance.",
+        "Apply addonJsx to the nano instance.",
+        "Check that the jsx property of the nano instance is a function."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"create\", \"addonJsx\", \"nano.jsx\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `nano` instance, after `addonJsx` is applied, provides a `jsx` property that is a function.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Create a nano instance.\", \"Apply addonRule to the nano instance.\", \"Apply addonCache to the nano instance.\", \"Apply addonJsx to the nano instance.\", \"Check that the jsx property of the nano instance is a function.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 16,
+          "thinking_tokens": 3670,
+          "seconds": 17.35,
+          "attempts": 1,
+          "wall_seconds": 22.35
+        },
+        {
+          "input_tokens": 427,
+          "output_tokens": 33,
+          "thinking_tokens": 790,
+          "seconds": 5.315,
+          "attempts": 1,
+          "wall_seconds": 10.315
+        },
+        {
+          "input_tokens": 456,
+          "output_tokens": 57,
+          "thinking_tokens": 2141,
+          "seconds": 10.74,
+          "attempts": 1,
+          "wall_seconds": 15.74
+        }
+      ]
+    },
+    {
+      "test_case": "jsx.test_2",
+      "objects": [
+        "create",
+        "addonRule",
+        "addonCache",
+        "addonJsx",
+        "nano.jsx"
+      ],
+      "goals": [
+        "Verifies that the `nano.jsx` method returns a function when invoked with a tag name and properties."
+      ],
+      "activities": [
+        "Initialize a `nano` instance using the `createNano` helper function.",
+        "Invoke the `nano.jsx` method with tag 'button' and properties '{color: 'red'}' and assign the result to `Comp`.",
+        "Assert that the type of the `Comp` variable is 'function'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"create\", \"addonRule\", \"addonCache\", \"addonJsx\", \"nano.jsx\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verifies that the `nano.jsx` method returns a function when invoked with a tag name and properties.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize a `nano` instance using the `createNano` helper function.\", \"Invoke the `nano.jsx` method with tag 'button' and properties '{color: 'red'}' and assign the result to `Comp`.\", \"Assert that the type of the `Comp` variable is 'function'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 460,
+          "output_tokens": 24,
+          "thinking_tokens": 2083,
+          "seconds": 10.825,
+          "attempts": 1,
+          "wall_seconds": 15.825
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 27,
+          "thinking_tokens": 650,
+          "seconds": 4.96,
+          "attempts": 1,
+          "wall_seconds": 9.96
+        },
+        {
+          "input_tokens": 474,
+          "output_tokens": 67,
+          "thinking_tokens": 1654,
+          "seconds": 8.528,
+          "attempts": 1,
+          "wall_seconds": 13.528
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

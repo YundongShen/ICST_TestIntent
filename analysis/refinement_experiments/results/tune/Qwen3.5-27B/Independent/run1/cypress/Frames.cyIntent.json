@@ -1,0 +1,63 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Frames.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify typing into iFrame using custom command and clicking Bold button"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Type Hello {cmd+a} into iframe #mce_0_ifr",
+          "Click element with aria-label='Bold'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "iframe element",
+          "bold formatting control"
+        ],
+        "goals": [
+          "Verify text input and formatting actions within the target interface"
+        ],
+        "activities": [
+          "Navigate to the test page",
+          "Enter text into the target area",
+          "Activate the formatting control"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"iframe element\", \"bold formatting control\"],\n  \"goals\": [\"Verify text input and formatting actions within the target interface\"],\n  \"activities\": [\"Navigate to the test page\", \"Enter text into the target area\", \"Activate the formatting control\"]\n}",
+          "input_tokens": 266,
+          "output_tokens": 61,
+          "seconds": 6.305,
+          "wall_seconds": 6.311
+        },
+        {
+          "response": "{\n\"preserved\": true,\n\"issues\": []\n}",
+          "input_tokens": 335,
+          "output_tokens": 16,
+          "seconds": 1.992,
+          "wall_seconds": 2.001
+        }
+      ]
+    }
+  ]
+}

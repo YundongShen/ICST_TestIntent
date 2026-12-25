@@ -1,0 +1,53 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "initial_intent": {
+        "objects": [
+          "Estadistiques"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking() returns the added Partida instances in the expected sorted order"
+        ],
+        "activities": [
+          "Configure mock Partida instances p1, p2, and p3 with specific return values",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Invoke afegirPartida on Estadistiques with p1, p2, and p3",
+          "Assert that getRanking returns the expected list solucio"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Estadistiques"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking() returns the added Partida instances in the expected sorted order"
+        ],
+        "activities": [
+          "Configure mock Partida instances p1, p2, and p3 with specific return values",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Invoke afegirPartida on Estadistiques with p1, p2, and p3",
+          "Assert that getRanking returns the expected list solucio"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

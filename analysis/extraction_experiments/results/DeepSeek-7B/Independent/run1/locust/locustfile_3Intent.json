@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_locustfile_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_3.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-24T16:03:11.143624+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_3",
+      "objects": [
+        "Hotel",
+        "market_segment",
+        "deposit_type",
+        "hotel",
+        "market_segment",
+        "deposit_type"
+      ],
+      "goals": [
+        "Verify the functionality of the index page",
+        "Verify the functionality of the prediction page",
+        "Verify the user can input data and receive a response"
+      ],
+      "activities": [
+        "WebUser.index_page",
+        "WebUser.predict_page"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Hotel\", \"market_segment\", \"deposit_type\", \"hotel\", \"market_segment\", \"deposit_type\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the functionality of the index page\",\n\"Verify the functionality of the prediction page\",\n\"Verify the user can input data and receive a response\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"WebUser.index_page\", \"WebUser.predict_page\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 509,
+          "output_tokens": 36,
+          "seconds": 0.924,
+          "wall_seconds": 0.929
+        },
+        {
+          "input_tokens": 471,
+          "output_tokens": 44,
+          "seconds": 1.122,
+          "wall_seconds": 1.125
+        },
+        {
+          "input_tokens": 462,
+          "output_tokens": 24,
+          "seconds": 0.62,
+          "wall_seconds": 0.624
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

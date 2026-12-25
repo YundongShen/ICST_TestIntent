@@ -1,0 +1,154 @@
+{
+  "test_case_id": "tc_ABS_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/ABS_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-24T16:06:18.383937+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ABS_test__1",
+      "objects": [
+        "Scalar",
+        "Vector",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verifies the absolute value of a scalar"
+      ],
+      "activities": [
+        "test_ABS_Scalar"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Scalar\", \"Vector\", \"OrderedPair\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifies the absolute value of a scalar\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"test_ABS_Scalar\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 396,
+          "output_tokens": 18,
+          "seconds": 0.468,
+          "wall_seconds": 0.471
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 18,
+          "seconds": 0.461,
+          "wall_seconds": 0.464
+        },
+        {
+          "input_tokens": 349,
+          "output_tokens": 15,
+          "seconds": 0.385,
+          "wall_seconds": 0.388
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__2",
+      "objects": [
+        "Vector",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Test the ABS function with Vector and Scalar inputs",
+        "Verify the ABS function's ability to handle input vectors and scalars",
+        "Check the ABS function's output for valid ranges"
+      ],
+      "activities": [
+        "test_ABS_vector"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Vector\", \"OrderedPair\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test the ABS function with Vector and Scalar inputs\",\n\"Verify the ABS function's ability to handle input vectors and scalars\",\n\"Check the ABS function's output for valid ranges\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"test_ABS_vector\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 434,
+          "output_tokens": 15,
+          "seconds": 0.395,
+          "wall_seconds": 0.398
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 52,
+          "seconds": 1.319,
+          "wall_seconds": 1.322
+        },
+        {
+          "input_tokens": 387,
+          "output_tokens": 15,
+          "seconds": 0.393,
+          "wall_seconds": 0.396
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__3",
+      "objects": [
+        "Scalar",
+        "Vector",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify the absolute value of a scalar and a vector"
+      ],
+      "activities": [
+        "Initialize numpy array x",
+        "Initialize numpy array y",
+        "Invoke ABS.ABS with default value as OrderedPair",
+        "Check if result.x is equal to x",
+        "Check if result.y is equal to abs(y)"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Scalar\", \"Vector\", \"OrderedPair\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verify the absolute value of a scalar and a vector\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Initialize numpy array x\",\n\"Initialize numpy array y\",\n\"Invoke ABS.ABS with default value as OrderedPair\",\n\"Check if result.x is equal to x\",\n\"Check if result.y is equal to abs(y)\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 456,
+          "output_tokens": 18,
+          "seconds": 0.469,
+          "wall_seconds": 0.472
+        },
+        {
+          "input_tokens": 418,
+          "output_tokens": 20,
+          "seconds": 0.518,
+          "wall_seconds": 0.521
+        },
+        {
+          "input_tokens": 409,
+          "output_tokens": 64,
+          "seconds": 1.62,
+          "wall_seconds": 1.623
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

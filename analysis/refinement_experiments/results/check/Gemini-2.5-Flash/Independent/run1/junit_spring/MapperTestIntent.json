@@ -1,0 +1,97 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/MapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "intent": {
+        "objects": [
+          "TestModelMapper",
+          "TestModel"
+        ],
+        "goals": [
+          "Verify that the `insert` method of `TestModelMapper` can be executed without error when provided with a valid `TestModel` instance."
+        ],
+        "activities": [
+          "Create a new TestModel object.",
+          "Set the age attribute of the TestModel object to 1.",
+          "Set the createdAt attribute of the TestModel object to the current date.",
+          "Set the updatedAt attribute of the TestModel object to the current date.",
+          "Set the userName attribute of the TestModel object to \"lalal\".",
+          "Insert the TestModel object into the database using testModelMapper."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 542,
+          "output_tokens": 15,
+          "seconds": 2.029,
+          "wall_seconds": 2.035
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 250,
+          "output_tokens": 15,
+          "seconds": 1.943,
+          "wall_seconds": 1.948
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "intent": {
+        "objects": [
+          "TestModel",
+          "TestModelMapper.insert",
+          "TestModelService.findByIdGreaterThanWithPage"
+        ],
+        "goals": [
+          "Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` reports a page size (`getPageSize()`) that is greater than or equal to 5.",
+          "Verify that the `Page<TestModel>` object returned by `testModelService.findByIdGreaterThanWithPage` contains exactly 20 elements (`size()`)."
+        ],
+        "activities": [
+          "Populate the database with 100 TestModel records, each having age 1, current date for creation and update, and username 'lalal', by creating TestModel objects and inserting them using testModelMapper.insert.",
+          "Retrieve a paginated list of TestModel objects from the testModelService by calling findByIdGreaterThanWithPage with ID greater than 0, page number 1, and page size 20.",
+          "Assert that the pageSize of the retrieved paginated result is greater than or equal to 5.",
+          "Assert that the size (number of elements on the current page) of the retrieved paginated result is equal to 20."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 733,
+          "output_tokens": 17,
+          "seconds": 2.297,
+          "wall_seconds": 2.304
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 353,
+          "output_tokens": 11,
+          "seconds": 1.569,
+          "wall_seconds": 1.574
+        }
+      ]
+    }
+  ]
+}

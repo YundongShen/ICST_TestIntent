@@ -1,0 +1,128 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/server.spec_1.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "intent": {
+        "objects": [
+          "server",
+          "get(\"/\")"
+        ],
+        "goals": [
+          "Verify that a GET request to the server's index route ('/') returns an HTTP 200 status code"
+        ],
+        "activities": [
+          "Send a GET request to the '/' route of the server",
+          "Assert that the response status is equal to 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 273,
+          "output_tokens": 11,
+          "seconds": 1.555,
+          "wall_seconds": 1.561
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 187,
+          "output_tokens": 11,
+          "seconds": 1.524,
+          "wall_seconds": 1.529
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "intent": {
+        "objects": [
+          "server",
+          "get(\"/\")"
+        ],
+        "goals": [
+          "Verify that a GET request to the index route ('/') returns a response with the 'text/html' content type."
+        ],
+        "activities": [
+          "Send a GET request to the '/' route",
+          "Verify that the response type is 'text/html'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 267,
+          "output_tokens": 11,
+          "seconds": 1.556,
+          "wall_seconds": 1.562
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 183,
+          "output_tokens": 11,
+          "seconds": 1.523,
+          "wall_seconds": 1.528
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "intent": {
+        "objects": [
+          "server"
+        ],
+        "goals": [
+          "Verify that the index route (GET '/') returns a response body containing the string 'Hello City'."
+        ],
+        "activities": [
+          "Send a GET request to the '/' route",
+          "Verify that the response text matches 'Hello City'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 265,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.559
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 174,
+          "output_tokens": 11,
+          "seconds": 1.522,
+          "wall_seconds": 1.527
+        }
+      ]
+    }
+  ]
+}

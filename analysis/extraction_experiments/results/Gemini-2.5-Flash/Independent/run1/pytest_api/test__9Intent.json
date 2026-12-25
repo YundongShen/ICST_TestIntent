@@ -1,0 +1,86 @@
+{
+  "test_case_id": "tc_test__9",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__9.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:46:58.219006+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__9",
+      "objects": [
+        "Workshop",
+        "File",
+        "PostWorkshopFiles"
+      ],
+      "goals": [
+        "Verify that the `POST /workshop/{id}/files` API endpoint returns an HTTP 201 status code when successfully uploading files to an existing workshop.",
+        "Verify that the `POST /workshop/{id}/files` API endpoint returns a JSON response with a success status (201), a success message, and data/detail fields reflecting the updated workshop and uploaded files.",
+        "Verify that the workshop's data in the database is correctly updated to include the newly uploaded files after a successful `POST /workshop/{id}/files` API call.",
+        "Verify that the uploaded files are physically stored in the system's file storage after a successful `POST /workshop/{id}/files` API call."
+      ],
+      "activities": [
+        "Clean up the test environment.",
+        "Insert a new workshop.",
+        "Create a file object named 'qaRHR_text.txt' for the workshop.",
+        "Create a file object named 'qaRHR_image.png' for the workshop.",
+        "Prepare files for upload using their origin paths.",
+        "Construct the API URL for uploading workshop files.",
+        "Send a POST request to the API at the constructed URL with the prepared files.",
+        "Parse the API response as JSON into a response body object.",
+        "Update the local workshop object by adding the created files.",
+        "Assert that the HTTP response status code is 201.",
+        "Assert that the HTTP response Content-Type header is 'application/json'.",
+        "Assert that the response body's status field is 201.",
+        "Assert that the response body's message matches the expected success message.",
+        "Assert that the response body's data matches the expected data for the workshop.",
+        "Assert that the response body's detail matches the expected detail for the workshop and files.",
+        "Verify the workshop data in the database by its ID.",
+        "Verify that 'qaRHR_text.txt' exists in storage.",
+        "Verify that 'qaRHR_image.png' exists in storage.",
+        "Clean up test files from the server."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Workshop\", \"File\", \"PostWorkshopFiles\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `POST /workshop/{id}/files` API endpoint returns an HTTP 201 status code when successfully uploading files to an existing workshop.\", \"Verify that the `POST /workshop/{id}/files` API endpoint returns a JSON response with a success status (201), a success message, and data/detail fields reflecting the updated workshop and uploaded files.\", \"Verify that the workshop's data in the database is correctly updated to include the newly uploaded files after a successful `POST /workshop/{id}/files` API call.\", \"Verify that the uploaded files are physically stored in the system's file storage after a successful `POST /workshop/{id}/files` API call.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Clean up the test environment.\",\n    \"Insert a new workshop.\",\n    \"Create a file object named 'qaRHR_text.txt' for the workshop.\",\n    \"Create a file object named 'qaRHR_image.png' for the workshop.\",\n    \"Prepare files for upload using their origin paths.\",\n    \"Construct the API URL for uploading workshop files.\",\n    \"Send a POST request to the API at the constructed URL with the prepared files.\",\n    \"Parse the API response as JSON into a response body object.\",\n    \"Update the local workshop object by adding the created files.\",\n    \"Assert that the HTTP response status code is 201.\",\n    \"Assert that the HTTP response Content-Type header is 'application/json'.\",\n    \"Assert that the response body's status field is 201.\",\n    \"Assert that the response body's message matches the expected success message.\",\n    \"Assert that the response body's data matches the expected data for the workshop.\",\n    \"Assert that the response body's detail matches the expected detail for the workshop and files.\",\n    \"Verify the workshop data in the database by its ID.\",\n    \"Verify that 'qaRHR_text.txt' exists in storage.\",\n    \"Verify that 'qaRHR_image.png' exists in storage.\",\n    \"Clean up test files from the server.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 859,
+          "output_tokens": 13,
+          "thinking_tokens": 3172,
+          "seconds": 16.204,
+          "attempts": 1,
+          "wall_seconds": 21.204
+        },
+        {
+          "input_tokens": 821,
+          "output_tokens": 148,
+          "thinking_tokens": 1505,
+          "seconds": 7.985,
+          "attempts": 1,
+          "wall_seconds": 12.985
+        },
+        {
+          "input_tokens": 813,
+          "output_tokens": 319,
+          "thinking_tokens": 3237,
+          "seconds": 12.989,
+          "attempts": 1,
+          "wall_seconds": 17.989
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,150 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/Frames.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "0.contentDocument.body",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify that the iframe body is visible.",
+          "Verify that text can be typed into the iframe body and the bold button can be clicked."
+        ],
+        "activities": [
+          "Visit 'https://the-internet.herokuapp.com/iframe'",
+          "Locate the iframe '#mce_0_ifr' and access its document body",
+          "Assert that the iframe document body is visible",
+          "Type 'Hello {cmd+a}' into the iframe document body",
+          "Click the element with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: Verify that text can be typed into the iframe body and the bold button can be clicked. - The test artifact performs the actions of typing and clicking but contains no assertions to verify that the text was successfully entered or that the bold styling was applied. The intent claims a verification of the result, which the code does not establish.",
+          "inconsistent: Activity 'Type Hello {cmd+a}' is invalid syntax; {cmd+a} is a keyboard shortcut for 'Select All', not text content to be typed.",
+          "inconsistent: Activity 'Type Hello {cmd+a}' does not align with the goal of verifying text input, as it executes a selection command rather than entering readable text."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify that text can be typed into the iframe body and the bold button can be clicked. - The test artifact performs the actions of typing and clicking but contains no assertions to verify that the text was successfully entered or that the bold styling was applied. The intent claims a verification of the result, which the code does not establish.\"\n]\n}",
+          "input_tokens": 417,
+          "output_tokens": 84,
+          "seconds": 8.698,
+          "wall_seconds": 8.704
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Activity 'Type Hello {cmd+a}' is invalid syntax; {cmd+a} is a keyboard shortcut for 'Select All', not text content to be typed.\",\n\"Activity 'Type Hello {cmd+a}' does not align with the goal of verifying text input, as it executes a selection command rather than entering readable text.\"\n]\n}",
+          "input_tokens": 255,
+          "output_tokens": 84,
+          "seconds": 8.67,
+          "wall_seconds": 8.675
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify the ability to interact with an iframe using a custom command to input and select text, and subsequently interact with a formatting control."
+        ],
+        "activities": [
+          "Navigate to 'https://the-internet.herokuapp.com/iframe'",
+          "Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'",
+          "Click the element matching '[aria-label='Bold']'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 312,
+          "output_tokens": 17,
+          "seconds": 2.115,
+          "wall_seconds": 2.121
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 227,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.518
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify the ability to load an iframe, type and select text within it using the Iframe plugin, and click the Bold button"
+        ],
+        "activities": [
+          "Visit 'https://the-internet.herokuapp.com/iframe'",
+          "Load the frame '#mce_0_ifr'",
+          "Type 'Hello {cmd+a}' into the iframe '#mce_0_ifr'",
+          "Click the element with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "not supported by the artifact: The intent claims to 'select text', but the implemented check only types 'Hello {cmd+a}' without asserting that the text was successfully selected.",
+          "not supported by the artifact: The intent claims to 'verify the ability' to perform actions, but the test artifact contains no assertions to confirm the success of loading the frame, typing the text, or clicking the button.",
+          "inconsistent: The activity 'Type \"Hello {cmd+a}\"' attempts to type a keyboard shortcut string as literal text rather than executing the select-all action required to verify text selection.",
+          "inconsistent: The goal explicitly requires verifying the ability to 'select text', but the activities lack a distinct step to perform the selection (e.g., pressing Ctrl+A) before clicking the Bold button.",
+          "inconsistent: The activity sequence does not include a verification step to confirm that the text was actually bolded after the click, which is necessary to fulfill the goal of verifying the ability to type, select, and apply formatting."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The intent claims to 'select text', but the implemented check only types 'Hello {cmd+a}' without asserting that the text was successfully selected.\",\n    \"The intent claims to 'verify the ability' to perform actions, but the test artifact contains no assertions to confirm the success of loading the frame, typing the text, or clicking the button.\"\n  ]\n}",
+          "input_tokens": 337,
+          "output_tokens": 93,
+          "seconds": 9.597,
+          "wall_seconds": 9.603
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"The activity 'Type \\\"Hello {cmd+a}\\\"' attempts to type a keyboard shortcut string as literal text rather than executing the select-all action required to verify text selection.\", \"The goal explicitly requires verifying the ability to 'select text', but the activities lack a distinct step to perform the selection (e.g., pressing Ctrl+A) before clicking the Bold button.\", \"The activity sequence does not include a verification step to confirm that the text was actually bolded after the click, which is necessary to fulfill the goal of verifying the ability to type, select, and apply formatting.\"]}",
+          "input_tokens": 235,
+          "output_tokens": 126,
+          "seconds": 12.802,
+          "wall_seconds": 12.807
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/index.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T20:57:28.126422+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "objects": [
+        "SimpleMdeReact component"
+      ],
+      "goals": [
+        "Verify SimpleMdeReact renders a textbox.",
+        "Verify SimpleMdeReact allows typing into its textbox.",
+        "Verify SimpleMdeReact displays the text typed into its textbox."
+      ],
+      "activities": [
+        "Render the Editor component containing SimpleMdeReact.",
+        "Locate the textbox element by its role.",
+        "Simulate typing 'hello' into the located textbox.",
+        "Assert that the text 'hello' is visible on the screen."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"SimpleMdeReact component\"], \"goals\": [\"Verify SimpleMdeReact renders a textbox.\", \"Verify SimpleMdeReact allows typing into its textbox.\", \"Verify SimpleMdeReact displays the text typed into its textbox.\"], \"activities\": [\"Render the Editor component containing SimpleMdeReact.\", \"Locate the textbox element by its role.\", \"Simulate typing 'hello' into the located textbox.\", \"Assert that the text 'hello' is visible on the screen.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 891,
+          "output_tokens": 100,
+          "thinking_tokens": 2520,
+          "seconds": 13.376,
+          "attempts": 1,
+          "wall_seconds": 18.376
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

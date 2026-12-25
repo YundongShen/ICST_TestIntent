@@ -1,0 +1,83 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "initial_intent": {
+        "objects": [
+          "GetWorkshop",
+          "WorkshopTest",
+          "GetWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify HTTP response status code is 200",
+          "Verify HTTP response Content-Type header is application/json",
+          "Verify response body status is 200",
+          "Verify response body message matches GetWorkshop.msg_success",
+          "Verify response body data matches the inserted workshop data",
+          "Verify response body does not contain detail field"
+        ],
+        "activities": [
+          "Clean workshop data using WorkshopTest",
+          "Insert workshop record with name qaRHR_name1",
+          "Insert workshop record with name qaRHR_name2",
+          "Retrieve ID of the first inserted workshop",
+          "Construct URL using Server.main_url, GetWorkshop.url, and workshop ID",
+          "Execute GET request to the URL",
+          "Parse response JSON into GetWorkshopRepBody",
+          "Assert response status code is 200",
+          "Assert response Content-Type header is application/json",
+          "Assert response body status is 200",
+          "Assert response body message matches GetWorkshop.msg_success",
+          "Assert response body data matches expected data for the inserted workshop",
+          "Assert response body does not contain detail field"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "GetWorkshop",
+          "WorkshopTest",
+          "GetWorkshopRepBody"
+        ],
+        "goals": [
+          "Verify HTTP response status code is 200",
+          "Verify HTTP response Content-Type header is application/json",
+          "Verify response body status is 200",
+          "Verify response body message matches GetWorkshop.msg_success",
+          "Verify response body data matches the inserted workshop data",
+          "Verify response body does not contain detail field"
+        ],
+        "activities": [
+          "Clean workshop data using WorkshopTest",
+          "Insert workshop record with name qaRHR_name1",
+          "Insert workshop record with name qaRHR_name2",
+          "Retrieve ID of the first inserted workshop",
+          "Construct URL using Server.main_url, GetWorkshop.url, and workshop ID",
+          "Execute GET request to the URL",
+          "Parse response JSON into GetWorkshopRepBody",
+          "Assert response status code is 200",
+          "Assert response Content-Type header is application/json",
+          "Assert response body status is 200",
+          "Assert response body message matches GetWorkshop.msg_success",
+          "Assert response body data matches expected data for the inserted workshop",
+          "Assert response body does not contain detail field"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

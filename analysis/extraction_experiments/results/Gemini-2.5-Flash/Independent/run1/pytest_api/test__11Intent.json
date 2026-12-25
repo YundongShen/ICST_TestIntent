@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_test__11",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__11.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:43:54.145789+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__11",
+      "objects": [
+        "Workshop",
+        "UpdateWorkshop"
+      ],
+      "goals": [
+        "Verify that an existing workshop can be successfully updated via the API when valid parameters (name, description, categories) are provided.",
+        "Verify that the API responds with an HTTP status code 200 and a JSON body indicating a successful update, containing the correctly updated workshop data.",
+        "Verify that the workshop's data is persistently updated in the system's backend after a successful API call.",
+        "Verify that the API ignores extraneous or unrecognized fields included in the update request body, processing only the valid parameters for the workshop update."
+      ],
+      "activities": [
+        "Clean up the test environment.",
+        "Insert a workshop into the database.",
+        "Retrieve the ID of the inserted workshop.",
+        "Define the request body to update the workshop, including new name, description, categories, and invalid fields.",
+        "Construct the API endpoint URL for updating the workshop using its ID.",
+        "Send a PUT request to update the workshop with the defined request body.",
+        "Prepare the expected updated workshop object based on the original workshop and the request body.",
+        "Parse the JSON response from the API.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the response header Content-Type is 'application/json'.",
+        "Assert that the response body's 'status' field is 200.",
+        "Assert that the response body's 'msg' field matches the success message.",
+        "Assert that the response body's 'data' field matches the expected updated workshop data.",
+        "Assert that the response body does not contain a 'detail' field.",
+        "Check the workshop data in the database by its ID to confirm the update.",
+        "Clean up the test environment after all tests."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"Workshop\", \"UpdateWorkshop\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\n  \"Verify that an existing workshop can be successfully updated via the API when valid parameters (name, description, categories) are provided.\",\n  \"Verify that the API responds with an HTTP status code 200 and a JSON body indicating a successful update, containing the correctly updated workshop data.\",\n  \"Verify that the workshop's data is persistently updated in the system's backend after a successful API call.\",\n  \"Verify that the API ignores extraneous or unrecognized fields included in the update request body, processing only the valid parameters for the workshop update.\"\n]}"
+        },
+        {
+          "response": "{\"activities\": [\"Clean up the test environment.\", \"Insert a workshop into the database.\", \"Retrieve the ID of the inserted workshop.\", \"Define the request body to update the workshop, including new name, description, categories, and invalid fields.\", \"Construct the API endpoint URL for updating the workshop using its ID.\", \"Send a PUT request to update the workshop with the defined request body.\", \"Prepare the expected updated workshop object based on the original workshop and the request body.\", \"Parse the JSON response from the API.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the response header Content-Type is 'application/json'.\", \"Assert that the response body's 'status' field is 200.\", \"Assert that the response body's 'msg' field matches the success message.\", \"Assert that the response body's 'data' field matches the expected updated workshop data.\", \"Assert that the response body does not contain a 'detail' field.\", \"Check the workshop data in the database by its ID to confirm the update.\", \"Clean up the test environment after all tests.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 754,
+          "output_tokens": 15,
+          "thinking_tokens": 4129,
+          "seconds": 20.586,
+          "attempts": 1,
+          "wall_seconds": 25.586
+        },
+        {
+          "input_tokens": 716,
+          "output_tokens": 121,
+          "thinking_tokens": 2080,
+          "seconds": 10.921,
+          "attempts": 1,
+          "wall_seconds": 15.921
+        },
+        {
+          "input_tokens": 708,
+          "output_tokens": 230,
+          "thinking_tokens": 1644,
+          "seconds": 8.596,
+          "attempts": 1,
+          "wall_seconds": 13.597
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

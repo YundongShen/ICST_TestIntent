@@ -1,0 +1,166 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/sample.test_3.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "intent": {
+        "objects": [
+          "config"
+        ],
+        "goals": [
+          "Verify that the configuration object is defined."
+        ],
+        "activities": [
+          "Assign the configuration from './authConfig.js' to global.config",
+          "Assert that the config object is defined"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 249,
+          "output_tokens": 15,
+          "seconds": 1.933,
+          "wall_seconds": 1.939
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 163,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.518
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "intent": {
+        "objects": [
+          "config.credentials.clientID"
+        ],
+        "goals": [
+          "Verify that the configuration object is sanitized by ensuring config.credentials.clientID does not match a valid GUID format."
+        ],
+        "activities": [
+          "Load the authentication configuration object into the global context.",
+          "Verify that the clientID in the configuration credentials does not match a GUID regular expression."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 341,
+          "output_tokens": 17,
+          "seconds": 2.165,
+          "wall_seconds": 2.17
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 186,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.518
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "intent": {
+        "objects": [
+          "config.credentials.tenantId"
+        ],
+        "goals": [
+          "Verify that the tenantId in the configuration credentials is not a valid GUID."
+        ],
+        "activities": [
+          "Set the global configuration to the contents of authConfig.js",
+          "Assert that the tenantId in the configuration credentials does not match a GUID regular expression"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 338,
+          "output_tokens": 17,
+          "seconds": 2.165,
+          "wall_seconds": 2.17
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 182,
+          "output_tokens": 11,
+          "seconds": 1.516,
+          "wall_seconds": 1.521
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "intent": {
+        "objects": [
+          "GET /api"
+        ],
+        "goals": [
+          "Verify that a GET request to the '/api' endpoint returns a 401 status code to ensure the endpoint is protected."
+        ],
+        "activities": [
+          "Set the NODE_ENV environment variable to 'test'",
+          "Send a GET request to the '/api' endpoint",
+          "Verify that the response status code is equal to 401"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 304,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.56
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.532,
+          "wall_seconds": 1.537
+        }
+      ]
+    }
+  ]
+}

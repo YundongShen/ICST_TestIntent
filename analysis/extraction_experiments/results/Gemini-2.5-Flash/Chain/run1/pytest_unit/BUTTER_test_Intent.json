@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:48:51.618413+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "objects": [
+        "BUTTER.BUTTER"
+      ],
+      "goals": [
+        "Verify that the generated sine wave input `y` has a mean between 0.9 and 1.1.",
+        "Verify that the `BUTTER.BUTTER` function, when configured as a high-pass filter (`btype=\"highpass\"`, `filter_order=1`, `critical_frequency=12`, `sample_rate=25`) on an `OrderedPair` input `element`, produces an output `res.y` whose mean is approximately 0 with an absolute tolerance of 0.01."
+      ],
+      "activities": [
+        "Create a NumPy array `x` representing a time series from 0.0 to 10.0 with 1000 points.",
+        "Generate a NumPy array `y` as a sine wave `np.sin(2.0 * np.pi * x) + 1`.",
+        "Verify that the mean of the generated sine wave `y` is greater than 0.9 and less than 1.1.",
+        "Create an `OrderedPair` object `element` using `x` and `y`.",
+        "Execute the `BUTTER.BUTTER` function with the `element` input, configured as a high-pass filter (`btype=\"highpass\"`), with `filter_order=1`, `critical_frequency=12`, and `sample_rate=25`.",
+        "Verify that the mean of the `y` component of the output `res` from `BUTTER.BUTTER` is approximately 0 with an absolute tolerance of 0.01."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"BUTTER.BUTTER\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the generated sine wave input `y` has a mean between 0.9 and 1.1.\", \"Verify that the `BUTTER.BUTTER` function, when configured as a high-pass filter (`btype=\\\"highpass\\\"`, `filter_order=1`, `critical_frequency=12`, `sample_rate=25`) on an `OrderedPair` input `element`, produces an output `res.y` whose mean is approximately 0 with an absolute tolerance of 0.01.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Create a NumPy array `x` representing a time series from 0.0 to 10.0 with 1000 points.\",\n    \"Generate a NumPy array `y` as a sine wave `np.sin(2.0 * np.pi * x) + 1`.\",\n    \"Verify that the mean of the generated sine wave `y` is greater than 0.9 and less than 1.1.\",\n    \"Create an `OrderedPair` object `element` using `x` and `y`.\",\n    \"Execute the `BUTTER.BUTTER` function with the `element` input, configured as a high-pass filter (`btype=\\\"highpass\\\"`), with `filter_order=1`, `critical_frequency=12`, and `sample_rate=25`.\",\n    \"Verify that the mean of the `y` component of the output `res` from `BUTTER.BUTTER` is approximately 0 with an absolute tolerance of 0.01.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 497,
+          "output_tokens": 10,
+          "thinking_tokens": 1016,
+          "seconds": 6.739,
+          "attempts": 1,
+          "wall_seconds": 11.74
+        },
+        {
+          "input_tokens": 474,
+          "output_tokens": 116,
+          "thinking_tokens": 1318,
+          "seconds": 8.036,
+          "attempts": 1,
+          "wall_seconds": 13.036
+        },
+        {
+          "input_tokens": 586,
+          "output_tokens": 239,
+          "thinking_tokens": 1269,
+          "seconds": 7.193,
+          "attempts": 1,
+          "wall_seconds": 12.193
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

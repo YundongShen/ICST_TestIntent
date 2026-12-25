@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/player.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "intent": {
+        "objects": [
+          "player.bet_request"
+        ],
+        "goals": [
+          "Verify that player.bet_request sends a response message of \"0\" when provided with a given state"
+        ],
+        "activities": [
+          "Create a response mock object that captures the message passed to its send method",
+          "Call player.bet_request with the state and the response mock",
+          "Assert that the captured response message is equal to '0'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 352,
+          "output_tokens": 17,
+          "seconds": 2.169,
+          "wall_seconds": 2.175
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 199,
+          "output_tokens": 11,
+          "seconds": 1.533,
+          "wall_seconds": 1.538
+        }
+      ]
+    }
+  ]
+}

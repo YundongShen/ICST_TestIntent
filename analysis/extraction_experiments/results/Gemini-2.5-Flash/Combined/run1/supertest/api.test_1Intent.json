@@ -1,0 +1,255 @@
+{
+  "test_case_id": "tc_api.test_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/api.test_1.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:00:18.479889+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "api.test_1_1",
+      "objects": [
+        "app",
+        "/api/books"
+      ],
+      "goals": [
+        "Verify that the GET /api/books endpoint returns an HTTP status code of 200.",
+        "Verify that the response body from GET /api/books is an array."
+      ],
+      "activities": [
+        "Send a GET request to the '/api/books' endpoint of the application.",
+        "Assert that the response status code is 200.",
+        "Assert that the response body is an array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"/api/books\"], \"goals\": [\"Verify that the GET /api/books endpoint returns an HTTP status code of 200.\", \"Verify that the response body from GET /api/books is an array.\"], \"activities\": [\"Send a GET request to the '/api/books' endpoint of the application.\", \"Assert that the response status code is 200.\", \"Assert that the response body is an array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 690,
+          "output_tokens": 95,
+          "thinking_tokens": 1202,
+          "seconds": 8.076,
+          "attempts": 1,
+          "wall_seconds": 13.076
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_2",
+      "objects": [
+        "GET /api/books/1"
+      ],
+      "goals": [
+        "Verify that GET /api/books/1 successfully retrieves a book, indicated by a 200 status code and an ID of 1 in the response body."
+      ],
+      "activities": [
+        "Send a GET request to /api/books/1.",
+        "Assert that the response status code is 200.",
+        "Assert that the response body's id property is 1."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"GET /api/books/1\"], \"goals\": [\"Verify that GET /api/books/1 successfully retrieves a book, indicated by a 200 status code and an ID of 1 in the response body.\"], \"activities\": [\"Send a GET request to /api/books/1.\", \"Assert that the response status code is 200.\", \"Assert that the response body's id property is 1.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 693,
+          "output_tokens": 94,
+          "thinking_tokens": 2340,
+          "seconds": 13.674,
+          "attempts": 1,
+          "wall_seconds": 18.675
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_3",
+      "objects": [
+        "Books API"
+      ],
+      "goals": [
+        "Verify that the GET /api/books/:id endpoint returns a 404 status code when provided with an invalid ID."
+      ],
+      "activities": [
+        "Send a GET request to the /api/books/999 endpoint.",
+        "Assert that the response status code is 404."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Books API\"], \"goals\": [\"Verify that the GET /api/books/:id endpoint returns a 404 status code when provided with an invalid ID.\"], \"activities\": [\"Send a GET request to the /api/books/999 endpoint.\", \"Assert that the response status code is 404.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 685,
+          "output_tokens": 71,
+          "thinking_tokens": 2483,
+          "seconds": 10.82,
+          "attempts": 1,
+          "wall_seconds": 15.82
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_4",
+      "objects": [
+        "POST /api/books endpoint",
+        "HTTP response status code",
+        "HTTP response body title"
+      ],
+      "goals": [
+        "Verify that the POST /api/books endpoint successfully processes a new book creation request.",
+        "Confirm the HTTP response status code after creating a book is 201.",
+        "Validate that the 'title' attribute in the HTTP response body for the created book is 'Dune'."
+      ],
+      "activities": [
+        "Prepare a new book object with specific details (title: 'Dune', author: 'Frank Herbert', genre: 'Sci-Fi', copiesAvailable: 4).",
+        "Send an HTTP POST request to the '/api/books' endpoint with the prepared book object.",
+        "Check that the HTTP response status code is 201.",
+        "Check that the 'title' field within the HTTP response body is 'Dune'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"POST /api/books endpoint\", \"HTTP response status code\", \"HTTP response body title\"], \"goals\": [\"Verify that the POST /api/books endpoint successfully processes a new book creation request.\", \"Confirm the HTTP response status code after creating a book is 201.\", \"Validate that the 'title' attribute in the HTTP response body for the created book is 'Dune'.\"], \"activities\": [\"Prepare a new book object with specific details (title: 'Dune', author: 'Frank Herbert', genre: 'Sci-Fi', copiesAvailable: 4).\", \"Send an HTTP POST request to the '/api/books' endpoint with the prepared book object.\", \"Check that the HTTP response status code is 201.\", \"Check that the 'title' field within the HTTP response body is 'Dune'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 743,
+          "output_tokens": 181,
+          "thinking_tokens": 2976,
+          "seconds": 14.338,
+          "attempts": 1,
+          "wall_seconds": 19.338
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_5",
+      "objects": [
+        "Books API",
+        "book resource"
+      ],
+      "goals": [
+        "Verify that the Books API successfully updates a book resource via PUT /api/books/:id.",
+        "Verify that a PUT /api/books/:id request returns a 200 status code.",
+        "Verify that the response body for a PUT /api/books/:id request contains the updated title of the book resource."
+      ],
+      "activities": [
+        "Send a PUT request to the /api/books/1 endpoint of the Books API with a payload { title: \"Updated Title\" }.",
+        "Assert that the response status code is 200.",
+        "Assert that the title field in the response body is \"Updated Title\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Books API\", \"book resource\"], \"goals\": [\"Verify that the Books API successfully updates a book resource via PUT /api/books/:id.\", \"Verify that a PUT /api/books/:id request returns a 200 status code.\", \"Verify that the response body for a PUT /api/books/:id request contains the updated title of the book resource.\"], \"activities\": [\"Send a PUT request to the /api/books/1 endpoint of the Books API with a payload { title: \\\"Updated Title\\\" }.\", \"Assert that the response status code is 200.\", \"Assert that the title field in the response body is \\\"Updated Title\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 708,
+          "output_tokens": 143,
+          "thinking_tokens": 2226,
+          "seconds": 11.506,
+          "attempts": 1,
+          "wall_seconds": 16.506
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_6",
+      "objects": [
+        "server application",
+        "PUT /api/books/:id endpoint"
+      ],
+      "goals": [
+        "Verify that the PUT /api/books/:id endpoint returns a 404 status code when attempting to update a book with an ID that does not exist."
+      ],
+      "activities": [
+        "Prepare a PUT request targeting the `/api/books/999` endpoint of the server application.",
+        "Send the request with a JSON body `{ title: 'No Book' }`.",
+        "Assert that the HTTP status code of the response is 404."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server application\", \"PUT /api/books/:id endpoint\"], \"goals\": [\"Verify that the PUT /api/books/:id endpoint returns a 404 status code when attempting to update a book with an ID that does not exist.\"], \"activities\": [\"Prepare a PUT request targeting the `/api/books/999` endpoint of the server application.\", \"Send the request with a JSON body `{ title: 'No Book' }`.\", \"Assert that the HTTP status code of the response is 404.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 700,
+          "output_tokens": 114,
+          "thinking_tokens": 1599,
+          "seconds": 10.013,
+          "attempts": 1,
+          "wall_seconds": 15.014
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_7",
+      "objects": [
+        "the DELETE /api/books/:id endpoint"
+      ],
+      "goals": [
+        "Verify that the DELETE /api/books/:id endpoint successfully deletes a book and returns a 200 status code."
+      ],
+      "activities": [
+        "Send a DELETE request to the /api/books/1 endpoint.",
+        "Verify that the response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"the DELETE /api/books/:id endpoint\"], \"goals\": [\"Verify that the DELETE /api/books/:id endpoint successfully deletes a book and returns a 200 status code.\"], \"activities\": [\"Send a DELETE request to the /api/books/1 endpoint.\", \"Verify that the response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 677,
+          "output_tokens": 75,
+          "thinking_tokens": 2293,
+          "seconds": 11.602,
+          "attempts": 1,
+          "wall_seconds": 16.602
+        }
+      ]
+    },
+    {
+      "test_case": "api.test_1_8",
+      "objects": [
+        "Books API",
+        "DELETE /api/books/:id endpoint"
+      ],
+      "goals": [
+        "Verify that the DELETE /api/books/:id endpoint returns a 404 status code when attempting to delete a book with an ID that does not exist."
+      ],
+      "activities": [
+        "Send a DELETE request to the /api/books/999 endpoint.",
+        "Assert that the response status code is 404."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Books API\", \"DELETE /api/books/:id endpoint\"], \"goals\": [\"Verify that the DELETE /api/books/:id endpoint returns a 404 status code when attempting to delete a book with an ID that does not exist.\"], \"activities\": [\"Send a DELETE request to the /api/books/999 endpoint.\", \"Assert that the response status code is 404.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 685,
+          "output_tokens": 88,
+          "thinking_tokens": 2608,
+          "seconds": 12.383,
+          "attempts": 1,
+          "wall_seconds": 17.383
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

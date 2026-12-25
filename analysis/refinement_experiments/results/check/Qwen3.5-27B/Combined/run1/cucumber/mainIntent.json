@@ -1,0 +1,191 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cucumber/main.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "main_1",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "power button",
+          "indicator light"
+        ],
+        "goals": [
+          "Verify the wood processing machine turns on",
+          "Verify the indicator light is green"
+        ],
+        "activities": [
+          "Set the wood processing machine to turned off",
+          "Press the power button",
+          "Verify the machine turns on",
+          "Verify the indicator light is green"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 250,
+          "output_tokens": 11,
+          "seconds": 1.527,
+          "wall_seconds": 1.533
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 188,
+          "output_tokens": 11,
+          "seconds": 1.514,
+          "wall_seconds": 1.523
+        }
+      ]
+    },
+    {
+      "test_case": "main_2",
+      "intent": {
+        "objects": [
+          "wood processing machine",
+          "machine display",
+          "blade"
+        ],
+        "goals": [
+          "Verify the machine display shows \"2 inches\"",
+          "Verify the blade adjusts to 2 inches"
+        ],
+        "activities": [
+          "Ensure the wood processing machine is on",
+          "Ensure the machine display shows the default thickness",
+          "Set the cutting thickness to 2 inches",
+          "Verify the machine display shows \"2 inches\"",
+          "Verify the blade adjusts to 2 inches"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact is a Gherkin feature file describing user interactions and expected outcomes, but it contains no executable code, assertions, or implementation logic to actually verify that the blade physically adjusts to 2 inches. The statement 'And the blade should adjust to 2 inches' is a declared expectation, not an implemented check.",
+          "not supported by the artifact: There is no evidence in the artifact of a mechanism to measure or assert the physical state of the blade; the artifact only defines the scenario text without the underlying test steps or assertions required to establish the claim."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test artifact is a Gherkin feature file describing user interactions and expected outcomes, but it contains no executable code, assertions, or implementation logic to actually verify that the blade physically adjusts to 2 inches. The statement 'And the blade should adjust to 2 inches' is a declared expectation, not an implemented check.\",\n    \"There is no evidence in the artifact of a mechanism to measure or assert the physical state of the blade; the artifact only defines the scenario text without the underlying test steps or assertions required to establish the claim.\"\n  ]\n}",
+          "input_tokens": 292,
+          "output_tokens": 132,
+          "seconds": 13.648,
+          "wall_seconds": 13.654
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 208,
+          "output_tokens": 11,
+          "seconds": 1.532,
+          "wall_seconds": 1.537
+        }
+      ]
+    },
+    {
+      "test_case": "main_3",
+      "intent": {
+        "objects": [
+          "machine",
+          "machine feeder",
+          "screen"
+        ],
+        "goals": [
+          "Verify the machine detects the wood piece when loaded",
+          "Verify the screen displays \"Wood detected\" message"
+        ],
+        "activities": [
+          "Set machine state to on and ready",
+          "Select processing mode on the machine",
+          "Load wood piece onto the machine feeder",
+          "Verify machine detects the wood",
+          "Verify screen displays \"Wood detected\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 281,
+          "output_tokens": 11,
+          "seconds": 1.534,
+          "wall_seconds": 1.54
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 201,
+          "output_tokens": 11,
+          "seconds": 1.521,
+          "wall_seconds": 1.526
+        }
+      ]
+    },
+    {
+      "test_case": "main_4",
+      "intent": {
+        "objects": [
+          "machine",
+          "wood",
+          "Start Processing button"
+        ],
+        "goals": [
+          "Verify the machine processes the wood",
+          "Verify the wood comes out at the specified thickness"
+        ],
+        "activities": [
+          "Load wood onto the machine",
+          "Set the desired thickness",
+          "Press the \"Start Processing\" button",
+          "Verify the machine processes the wood",
+          "Verify the wood comes out at the specified thickness"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 275,
+          "output_tokens": 11,
+          "seconds": 1.543,
+          "wall_seconds": 1.548
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.521,
+          "wall_seconds": 1.526
+        }
+      ]
+    }
+  ]
+}

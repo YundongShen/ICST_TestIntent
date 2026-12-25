@@ -1,0 +1,63 @@
+{
+  "test_case_id": "tc_ContinentRepositoryTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T16:00:14.067378+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "objects": [
+        "com.example.sqlreports.populationReport.Continent"
+      ],
+      "goals": [
+        "Test Goal: Verify the population distribution in continents based on city and rural populations"
+      ],
+      "activities": [
+        "Set up the test environment",
+        "Load test data",
+        "Test findPopulationInContinentFiltered method",
+        "Verify that the method returns a list of 3 continents",
+        "Verify that the first continent has correct properties",
+        "Verify that the second continent has correct properties",
+        "Verify that the third continent has correct properties"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"com.example.sqlreports.populationReport.Continent\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test Goal: Verify the population distribution in continents based on city and rural populations\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Set up the test environment\",\n\"Load test data\",\n\"Test findPopulationInContinentFiltered method\",\n\"Verify that the method returns a list of 3 continents\",\n\"Verify that the first continent has correct properties\",\n\"Verify that the second continent has correct properties\",\n\"Verify that the third continent has correct properties\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1012,
+          "output_tokens": 26,
+          "seconds": 0.71,
+          "wall_seconds": 0.716
+        },
+        {
+          "input_tokens": 974,
+          "output_tokens": 29,
+          "seconds": 0.778,
+          "wall_seconds": 0.783
+        },
+        {
+          "input_tokens": 965,
+          "output_tokens": 84,
+          "seconds": 2.14,
+          "wall_seconds": 2.145
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_Game.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Game.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:29:30.302628+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Game.cy",
+      "objects": [
+        "Game",
+        "SudokuProvider",
+        "WinProvider",
+        ".game__cell",
+        ".status__number",
+        "You solved it",
+        "/times/*"
+      ],
+      "goals": [
+        "Verify that the Game component correctly renders the initial Sudoku board with three unfilled cells based on the provided initial array.",
+        "Verify that the Game component allows a user to interactively fill empty cells with numbers.",
+        "Verify that the Game component correctly detects when the Sudoku puzzle is solved and displays a 'You solved it' message.",
+        "Verify that a network request to '/times/*' is initiated after the Sudoku puzzle is solved."
+      ],
+      "activities": [
+        "Mount the Game component with initial starting and solved Sudoku arrays.",
+        "Assert that there are 3 unfilled game cells.",
+        "Intercept GET requests to '/times/*' and respond with data from 'times.json', aliasing the request as 'load'.",
+        "Click the first game cell.",
+        "Click the number '1' in the status area.",
+        "Click the second game cell.",
+        "Click the number '4' in the status area.",
+        "Click the third game cell.",
+        "Click the number '5' in the status area.",
+        "Assert that the 'You solved it' overlay is visible.",
+        "Wait for the 'load' network request to complete."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Game\", \"SudokuProvider\", \"WinProvider\", \".game__cell\", \".status__number\", \"You solved it\", \"/times/*\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Game component correctly renders the initial Sudoku board with three unfilled cells based on the provided initial array.\", \"Verify that the Game component allows a user to interactively fill empty cells with numbers.\", \"Verify that the Game component correctly detects when the Sudoku puzzle is solved and displays a 'You solved it' message.\", \"Verify that a network request to '/times/*' is initiated after the Sudoku puzzle is solved.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mount the Game component with initial starting and solved Sudoku arrays.\", \"Assert that there are 3 unfilled game cells.\", \"Intercept GET requests to '/times/*' and respond with data from 'times.json', aliasing the request as 'load'.\", \"Click the first game cell.\", \"Click the number '1' in the status area.\", \"Click the second game cell.\", \"Click the number '4' in the status area.\", \"Click the third game cell.\", \"Click the number '5' in the status area.\", \"Assert that the 'You solved it' overlay is visible.\", \"Wait for the 'load' network request to complete.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 667,
+          "output_tokens": 34,
+          "thinking_tokens": 1015,
+          "seconds": 6.79,
+          "attempts": 1,
+          "wall_seconds": 11.79
+        },
+        {
+          "input_tokens": 629,
+          "output_tokens": 91,
+          "thinking_tokens": 1262,
+          "seconds": 7.864,
+          "attempts": 1,
+          "wall_seconds": 12.864
+        },
+        {
+          "input_tokens": 621,
+          "output_tokens": 138,
+          "thinking_tokens": 890,
+          "seconds": 5.83,
+          "attempts": 1,
+          "wall_seconds": 10.83
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

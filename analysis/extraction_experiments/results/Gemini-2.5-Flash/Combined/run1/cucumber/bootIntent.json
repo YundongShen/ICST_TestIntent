@@ -1,0 +1,54 @@
+{
+  "test_case_id": "tc_boot",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/boot.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:11:38.368383+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "objects": [
+        "VM",
+        "bootloader prompt",
+        "kernel",
+        "systemd",
+        "login prompt"
+      ],
+      "goals": [
+        "Verify the basic boot process of the VM.",
+        "Verify the bootloader prompt appears within 30 seconds.",
+        "Verify the kernel is loaded within 60 seconds.",
+        "Verify systemd is running.",
+        "Verify a login prompt appears within 480 seconds."
+      ],
+      "activities": [
+        "Download a VM image from a specified URL.",
+        "Turn on the VM.",
+        "Observe for the bootloader prompt to appear within 30 seconds.",
+        "Observe for the kernel to be loaded within 60 seconds.",
+        "Verify that systemd is running.",
+        "Observe for a login prompt to appear within 480 seconds."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"VM\", \"bootloader prompt\", \"kernel\", \"systemd\", \"login prompt\"], \"goals\": [\"Verify the basic boot process of the VM.\", \"Verify the bootloader prompt appears within 30 seconds.\", \"Verify the kernel is loaded within 60 seconds.\", \"Verify systemd is running.\", \"Verify a login prompt appears within 480 seconds.\"], \"activities\": [\"Download a VM image from a specified URL.\", \"Turn on the VM.\", \"Observe for the bootloader prompt to appear within 30 seconds.\", \"Observe for the kernel to be loaded within 60 seconds.\", \"Verify that systemd is running.\", \"Observe for a login prompt to appear within 480 seconds.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 851,
+          "output_tokens": 152,
+          "thinking_tokens": 1708,
+          "seconds": 8.02,
+          "attempts": 1,
+          "wall_seconds": 13.02
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

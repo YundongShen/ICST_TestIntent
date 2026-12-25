@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__3.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:45:30.366830+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "objects": [
+        "WorkshopTest",
+        "GetWorkshop",
+        "GetWorkshopRepBody"
+      ],
+      "goals": [
+        "Verify that the GetWorkshop API endpoint returns an HTTP status code of 200 when an existing workshop is requested by its ID.",
+        "Verify that the GetWorkshop API endpoint returns an 'application/json' content type header when an existing workshop is requested by its ID.",
+        "Verify that the JSON response body from the GetWorkshop API endpoint contains a 'status' field with a value of 200 when an existing workshop is requested by its ID.",
+        "Verify that the JSON response body from the GetWorkshop API endpoint contains a 'msg' field with the expected success message when an existing workshop is requested by its ID.",
+        "Verify that the JSON response body from the GetWorkshop API endpoint's 'data' field accurately reflects the details of the requested workshop when an existing workshop is requested by its ID.",
+        "Verify that the JSON response body from the GetWorkshop API endpoint does not contain a 'detail' field when an existing workshop is successfully retrieved by its ID."
+      ],
+      "activities": [
+        "Clean up existing workshop test data.",
+        "Create and insert a workshop with name 'qaRHR_name1', storing its ID.",
+        "Create and insert another workshop with name 'qaRHR_name2'.",
+        "Construct the API URL for retrieving the workshop using its ID.",
+        "Send a GET request to the constructed API URL without SSL verification.",
+        "Parse the JSON response body into a `GetWorkshopRepBody` object.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the 'Content-Type' header in the response is 'application/json'.",
+        "Assert that the 'status' field in the response body is 200.",
+        "Assert that the 'msg' field in the response body matches the expected success message.",
+        "Assert that the 'data' field in the response body matches the expected data for the first created workshop.",
+        "Assert that the 'detail' field is not present in the response body.",
+        "Perform cleanup by calling the setup method on a new instance of the test class."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"WorkshopTest\", \"GetWorkshop\", \"GetWorkshopRepBody\"]}"
+        },
+        {
+          "response": "```json\n{\"goals\": [\"Verify that the GetWorkshop API endpoint returns an HTTP status code of 200 when an existing workshop is requested by its ID.\", \"Verify that the GetWorkshop API endpoint returns an 'application/json' content type header when an existing workshop is requested by its ID.\", \"Verify that the JSON response body from the GetWorkshop API endpoint contains a 'status' field with a value of 200 when an existing workshop is requested by its ID.\", \"Verify that the JSON response body from the GetWorkshop API endpoint contains a 'msg' field with the expected success message when an existing workshop is requested by its ID.\", \"Verify that the JSON response body from the GetWorkshop API endpoint's 'data' field accurately reflects the details of the requested workshop when an existing workshop is requested by its ID.\", \"Verify that the JSON response body from the GetWorkshop API endpoint does not contain a 'detail' field when an existing workshop is successfully retrieved by its ID.\"]}\n```"
+        },
+        {
+          "response": "{\"activities\": [\"Clean up existing workshop test data.\", \"Create and insert a workshop with name 'qaRHR_name1', storing its ID.\", \"Create and insert another workshop with name 'qaRHR_name2'.\", \"Construct the API URL for retrieving the workshop using its ID.\", \"Send a GET request to the constructed API URL without SSL verification.\", \"Parse the JSON response body into a `GetWorkshopRepBody` object.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the 'Content-Type' header in the response is 'application/json'.\", \"Assert that the 'status' field in the response body is 200.\", \"Assert that the 'msg' field in the response body matches the expected success message.\", \"Assert that the 'data' field in the response body matches the expected data for the first created workshop.\", \"Assert that the 'detail' field is not present in the response body.\", \"Perform cleanup by calling the setup method on a new instance of the test class.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 635,
+          "output_tokens": 17,
+          "thinking_tokens": 2946,
+          "seconds": 13.698,
+          "attempts": 1,
+          "wall_seconds": 18.699
+        },
+        {
+          "input_tokens": 597,
+          "output_tokens": 205,
+          "thinking_tokens": 2234,
+          "seconds": 10.971,
+          "attempts": 1,
+          "wall_seconds": 15.971
+        },
+        {
+          "input_tokens": 589,
+          "output_tokens": 217,
+          "thinking_tokens": 1096,
+          "seconds": 8.284,
+          "attempts": 1,
+          "wall_seconds": 13.284
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

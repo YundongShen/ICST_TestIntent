@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_ExampleJMockTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/ExampleJMockTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:12:05.078921+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ExampleJMockTest",
+      "objects": [
+        "UserManagerImpl",
+        "UserDao",
+        "User"
+      ],
+      "goals": [
+        "Verify that `UserManagerImpl.getUser(500)` invokes `UserDao.load(500)` exactly once and returns the `User` object (`emptyUser`) that `UserDao.load` is configured to return."
+      ],
+      "activities": [
+        "Initialize manager with a new UserManagerImpl instance using dao and log.",
+        "Initialize emptyUser with a new User instance.",
+        "Set an expectation that dao.load(500) will be called exactly once.",
+        "Configure dao.load(500) to return emptyUser.",
+        "Call manager.getUser(500).",
+        "Assert that the object returned by manager.getUser(500) is the same instance as emptyUser."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"UserManagerImpl\", \"UserDao\", \"User\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `UserManagerImpl.getUser(500)` invokes `UserDao.load(500)` exactly once and returns the `User` object (`emptyUser`) that `UserDao.load` is configured to return.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize manager with a new UserManagerImpl instance using dao and log.\", \"Initialize emptyUser with a new User instance.\", \"Set an expectation that dao.load(500) will be called exactly once.\", \"Configure dao.load(500) to return emptyUser.\", \"Call manager.getUser(500).\", \"Assert that the object returned by manager.getUser(500) is the same instance as emptyUser.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 645,
+          "output_tokens": 19,
+          "thinking_tokens": 1851,
+          "seconds": 9.972,
+          "attempts": 1,
+          "wall_seconds": 14.972
+        },
+        {
+          "input_tokens": 607,
+          "output_tokens": 53,
+          "thinking_tokens": 839,
+          "seconds": 5.265,
+          "attempts": 1,
+          "wall_seconds": 10.265
+        },
+        {
+          "input_tokens": 599,
+          "output_tokens": 96,
+          "thinking_tokens": 465,
+          "seconds": 4.216,
+          "attempts": 1,
+          "wall_seconds": 9.216
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

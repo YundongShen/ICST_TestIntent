@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/locust/locustfile_8.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "locustfile_8",
+      "intent": {
+        "objects": [
+          "/",
+          "/login/",
+          "/nosotros/",
+          "/apunte/{apunte_id}/",
+          "/perfil/{usuario_id}/"
+        ],
+        "goals": [
+          "Verify system behavior under simulated concurrent user load targeting endpoints /, /login/, /nosotros/, /apunte/{id}/, and /perfil/{id}/ with randomized wait times and IDs."
+        ],
+        "activities": [
+          "Send HTTP GET request to \"/\"",
+          "Send HTTP GET request to \"/login/\"",
+          "Send HTTP GET request to \"/nosotros/\"",
+          "Send HTTP GET request to \"/apunte/{id}/\" with random integer ID between 1 and 10",
+          "Send HTTP GET request to \"/perfil/{id}/\" with random integer ID between 1 and 10"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 507,
+          "output_tokens": 17,
+          "seconds": 2.236,
+          "wall_seconds": 2.243
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 277,
+          "output_tokens": 11,
+          "seconds": 1.553,
+          "wall_seconds": 1.558
+        }
+      ]
+    }
+  ]
+}

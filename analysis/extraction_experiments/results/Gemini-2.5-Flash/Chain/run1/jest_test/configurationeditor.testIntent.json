@@ -1,0 +1,126 @@
+{
+  "test_case_id": "tc_configurationeditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:49:43.635453+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "objects": [
+        "configurationEditor"
+      ],
+      "goals": [
+        "The configurationEditor directive should insert a single form element into its DOM."
+      ],
+      "activities": [
+        "Load the 'polestar' Angular module.",
+        "Provide a mock 'Config' service within the 'polestar' Angular module.",
+        "Create a new Angular scope.",
+        "Create an HTML element representing the 'configuration-editor' directive.",
+        "Compile the created 'configuration-editor' element using the new scope.",
+        "Trigger an Angular digest cycle on the scope.",
+        "Verify that the compiled 'configuration-editor' element contains exactly one 'form' HTML element."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"configurationEditor\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The configurationEditor directive should insert a single form element into its DOM.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Load the 'polestar' Angular module.\", \"Provide a mock 'Config' service within the 'polestar' Angular module.\", \"Create a new Angular scope.\", \"Create an HTML element representing the 'configuration-editor' directive.\", \"Compile the created 'configuration-editor' element using the new scope.\", \"Trigger an Angular digest cycle on the scope.\", \"Verify that the compiled 'configuration-editor' element contains exactly one 'form' HTML element.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 465,
+          "output_tokens": 6,
+          "thinking_tokens": 1548,
+          "seconds": 10.043,
+          "attempts": 1,
+          "wall_seconds": 15.043
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 19,
+          "thinking_tokens": 410,
+          "seconds": 3.902,
+          "attempts": 1,
+          "wall_seconds": 8.902
+        },
+        {
+          "input_tokens": 454,
+          "output_tokens": 102,
+          "thinking_tokens": 807,
+          "seconds": 5.626,
+          "attempts": 1,
+          "wall_seconds": 10.626
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "objects": [
+        "configurationEditor",
+        "Config"
+      ],
+      "goals": [
+        "Verify that the `configurationEditor` directive attaches the `Config` object to its isolated scope."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide a mock 'Config' object to the 'polestar' module.",
+        "Create a new isolated scope for the test.",
+        "Create a 'configurationEditor' DOM element.",
+        "Compile the 'configurationEditor' element with the test scope.",
+        "Trigger a digest cycle on the test scope.",
+        "Obtain the isolated scope of the compiled 'configurationEditor' element.",
+        "Assert that the 'Config' property is defined on the 'configurationEditor's isolated scope."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"configurationEditor\", \"Config\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `configurationEditor` directive attaches the `Config` object to its isolated scope.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Load the 'polestar' module.\",\n    \"Provide a mock 'Config' object to the 'polestar' module.\",\n    \"Create a new isolated scope for the test.\",\n    \"Create a 'configurationEditor' DOM element.\",\n    \"Compile the 'configurationEditor' element with the test scope.\",\n    \"Trigger a digest cycle on the test scope.\",\n    \"Obtain the isolated scope of the compiled 'configurationEditor' element.\",\n    \"Assert that the 'Config' property is defined on the 'configurationEditor's isolated scope.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 474,
+          "output_tokens": 10,
+          "thinking_tokens": 1247,
+          "seconds": 8.015,
+          "attempts": 1,
+          "wall_seconds": 13.015
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 24,
+          "thinking_tokens": 585,
+          "seconds": 4.726,
+          "attempts": 1,
+          "wall_seconds": 9.726
+        },
+        {
+          "input_tokens": 471,
+          "output_tokens": 136,
+          "thinking_tokens": 776,
+          "seconds": 5.183,
+          "attempts": 1,
+          "wall_seconds": 10.183
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

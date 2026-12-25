@@ -1,0 +1,168 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/ESClientTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "intent": {
+        "objects": [
+          "com.kodcu.dao.QueryDAO.indexRequest"
+        ],
+        "goals": [
+          "Verify that QueryDAO.indexRequest returns a non-null value when provided with a Document instance"
+        ],
+        "activities": [
+          "Invoke indexRequest on dao with doc",
+          "Assert that the result is not null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 457,
+          "output_tokens": 17,
+          "seconds": 2.744,
+          "wall_seconds": 25.669
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 175,
+          "output_tokens": 11,
+          "seconds": 1.573,
+          "wall_seconds": 1.58
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "intent": {
+        "objects": [
+          "QueryDAO.matchAllQuery"
+        ],
+        "goals": [
+          "Verify that the QueryDAO matchAllQuery method returns a non-empty collection"
+        ],
+        "activities": [
+          "Invoke matchAllQuery on the QueryDAO instance",
+          "Assert that the returned list is not empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 455,
+          "output_tokens": 17,
+          "seconds": 2.251,
+          "wall_seconds": 2.257
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 171,
+          "output_tokens": 11,
+          "seconds": 1.542,
+          "wall_seconds": 1.548
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "intent": {
+        "objects": [
+          "com.kodcu.dao.QueryDAO",
+          "com.kodcu.dao.QueryDAO.wildcardQuery"
+        ],
+        "goals": [
+          "Verify that QueryDAO.wildcardQuery returns a non-empty result when queried with 'akd'"
+        ],
+        "activities": [
+          "Execute wildcard query on QueryDAO with input 'akd'",
+          "Assert that the query result list is not empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 482,
+          "output_tokens": 11,
+          "seconds": 1.668,
+          "wall_seconds": 1.674
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 195,
+          "output_tokens": 11,
+          "seconds": 1.557,
+          "wall_seconds": 1.563
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "intent": {
+        "objects": [
+          "com.kodcu.dao.QueryDAO"
+        ],
+        "goals": [
+          "Verify that QueryDAO returns an empty document list after deleting all retrieved documents and refreshing the request"
+        ],
+        "activities": [
+          "Retrieve all documents from the QueryDAO using matchAllQuery",
+          "Delete each document in the retrieved list using deleteDocument on the QueryDAO",
+          "Execute refreshRequest on the QueryDAO",
+          "Assert that the result of matchAllQuery on the QueryDAO is empty"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 529,
+          "output_tokens": 11,
+          "seconds": 1.659,
+          "wall_seconds": 1.672
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 210,
+          "output_tokens": 11,
+          "seconds": 1.557,
+          "wall_seconds": 1.562
+        }
+      ]
+    }
+  ]
+}

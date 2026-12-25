@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_TestMapperTest",
+  "source_file": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T20:40:03.654079+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "summary": "This test case, defined in the TestMapperTest class, verifies the version method of the TestMapper component within a Spring Boot application context. The test injects an instance of TestMapper and invokes its version method. It then asserts that the returned string is equal to \"5.7.21\" and prints the result to the console.",
+      "raw_responses": [
+        {
+          "response": "This test case, defined in the TestMapperTest class, verifies the version method of the TestMapper component within a Spring Boot application context. The test injects an instance of TestMapper and invokes its version method. It then asserts that the returned string is equal to \"5.7.21\" and prints the result to the console."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 239,
+          "output_tokens": 903,
+          "seconds": 85.671,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`TestMapperTest.java`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Class Name:** `TestMapperTest`\n    *   **Package:** `com.sssh.controller`\n    *   **Annotations:**\n        *   `@SpringBootTest(classes = TestMapper.class)`: Indicates this is a Spring Boot integration test, loading the context with `TestMapper`.\n        *   `@RunWith(SpringJUnit4ClassRunner.class)`: Uses Spring's JUnit 4 runner.\n        *   `@WebAppConfiguration`: Configures a web application context.\n    *   **Dependencies:**\n        *   `@Resource private TestMapper testMapper;`: Injects an instance of `TestMapper`.\n    *   **Test Method:**\n        *   `@Test public void version()`: Defines a test method named `version`.\n        *   `String version = testMapper.version();`: Calls the `version()` method on the injected `testMapper` object and stores the result.\n        *   `System.out.println(version);`: Prints the version string to the console.\n        *   `Assert.assertEquals(\"5.7.21\", version);`: Asserts that the returned version string equals \"5.7.21\".\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does based *only* on the code.\n    *   *Subject:* The test class `TestMapperTest`.\n    *   *Action:* It tests the `TestMapper` component.\n    *   *Specifics:* It invokes the `version()` method on `TestMapper`.\n    *   *Expectation:* It verifies that the returned string is exactly \"5.7.21\".\n    *   *Context:* It runs within a Spring Boot test context.\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Draft 1:* This test class TestMapperTest checks the TestMapper. It uses Spring Boot annotations. It calls testMapper.version() and checks if it equals \"5.7.21\". It also prints the version.\n    *   *Critique 1:* A bit choppy. Needs to be natural language.\n    *   *Draft 2:* The TestMapperTest class is a Spring Boot integration test that verifies the behavior of the TestMapper component. Specifically, the version test method calls the version method on the injected TestMapper instance. It asserts that the returned string matches \"5.7.21\". It also prints the version to the console.\n    *   *Critique 2:* Good. Accurate. No invented behavior. No emoji. English.\n\n5.  **Final Polish:**\n    *   Make it concise and clear.\n    *   Mention the specific assertion value.\n    *   Mention the method being tested.\n\n    *Revised Draft:* This test case, defined in the TestMapperTest class, verifies the version method of the TestMapper component within a Spring Boot application context. The test injects an instance of TestMapper and invokes its version method. It then asserts that the returned string is equal to \"5.7.21\" and prints the result to the console.\n\n6.  **Final Check against Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the revised draft).",
+          "thinking_finished": true,
+          "wall_seconds": 85.678
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

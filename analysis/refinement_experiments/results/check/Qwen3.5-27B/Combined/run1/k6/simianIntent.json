@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/k6/simian.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "intent": {
+        "objects": [
+          "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+        ],
+        "goals": [
+          "Verify HTTP response status code is 200",
+          "Verify total request count is less than 1200"
+        ],
+        "activities": [
+          "Construct JSON payload with DNA sequences",
+          "Set Content-Type header to application/json",
+          "Send HTTP POST request to the DNA Simian endpoint",
+          "Sleep for 1 second",
+          "Assert response status equals 200"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Goal includes verifying total request count < 1200, but no Test Activity measures or asserts request counts",
+          "inconsistent: Test Activities include constructing a JSON payload and sending a POST request, but the Test Object URL suggests a GET or specific endpoint behavior not aligned with POST payload requirements"
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 576,
+          "output_tokens": 17,
+          "seconds": 2.156,
+          "wall_seconds": 2.163
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Goal includes verifying total request count < 1200, but no Test Activity measures or asserts request counts\", \"Test Activities include constructing a JSON payload and sending a POST request, but the Test Object URL suggests a GET or specific endpoint behavior not aligned with POST payload requirements\"]}",
+          "input_tokens": 220,
+          "output_tokens": 67,
+          "seconds": 6.921,
+          "wall_seconds": 6.931
+        }
+      ]
+    }
+  ]
+}

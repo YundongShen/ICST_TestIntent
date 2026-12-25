@@ -1,0 +1,60 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "intent": {
+        "objects": [
+          "Estadistiques",
+          "Estadistiques.afegirPartida",
+          "Estadistiques.getRanking"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking returns the added Partida instances in the expected order given their specific mocked configurations"
+        ],
+        "activities": [
+          "Assert mock p1 is not null",
+          "Configure mock p1 to return turn 2, four green codes, and finished status",
+          "Assert mock p2 is not null",
+          "Configure mock p2 to return turn 3, four green codes, and finished status",
+          "Assert mock p3 is not null",
+          "Configure mock p3 to return five green codes and finished status",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Add p1 to Estadistiques",
+          "Add p2 to Estadistiques",
+          "Add p3 to Estadistiques",
+          "Assert Estadistiques ranking equals expected list"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 764,
+          "output_tokens": 17,
+          "seconds": 2.726,
+          "wall_seconds": 27.569
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 310,
+          "output_tokens": 17,
+          "seconds": 2.217,
+          "wall_seconds": 2.223
+        }
+      ]
+    }
+  ]
+}

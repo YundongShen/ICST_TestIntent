@@ -1,0 +1,83 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/umd.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "window.globus.logger",
+          "window.globus.authorization",
+          "window.globus",
+          "window.globus.auth",
+          "window.globus.transfer",
+          "window.globus.search",
+          "window.globus.flows",
+          "window.globus.gcs",
+          "window.globus.timers",
+          "window.globus.compute",
+          "window.globus.webapp"
+        ],
+        "goals": [
+          "Verify the page title is '@globus/sdk' after navigating to 'umd'",
+          "Verify that the global window.globus object and its properties (logger, authorization, auth, transfer, search, flows, gcs, timers, compute, webapp) are defined"
+        ],
+        "activities": [
+          "Navigate to 'umd'",
+          "Verify page title is '@globus/sdk'",
+          "Verify window.globus.logger is defined",
+          "Verify window.globus.authorization is defined",
+          "Verify window.globus is defined",
+          "Verify window.globus.auth is defined",
+          "Verify window.globus.transfer is defined",
+          "Verify window.globus.search is defined",
+          "Verify window.globus.flows is defined",
+          "Verify window.globus.gcs is defined",
+          "Verify window.globus.timers is defined",
+          "Verify window.globus.compute is defined",
+          "Verify window.globus.webapp is defined"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Globus SDK global object and its properties"
+        ],
+        "goals": [
+          "Verify the page title matches the expected SDK identifier",
+          "Verify the global SDK object and its components are available"
+        ],
+        "activities": [
+          "Navigate to the target page",
+          "Verify the page title",
+          "Verify the global SDK object and its components are defined"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Globus SDK global object and its properties\"],\n  \"goals\": [\"Verify the page title matches the expected SDK identifier\", \"Verify the global SDK object and its components are available\"],\n  \"activities\": [\"Navigate to the target page\", \"Verify the page title\", \"Verify the global SDK object and its components are defined\"]\n}",
+          "input_tokens": 439,
+          "output_tokens": 77,
+          "seconds": 8.102,
+          "wall_seconds": 8.108
+        },
+        {
+          "response": "{\n\"preserved\": true,\n\"issues\": []\n}",
+          "input_tokens": 524,
+          "output_tokens": 16,
+          "seconds": 2.103,
+          "wall_seconds": 2.11
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/index.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:11:03.246921+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "objects": [
+        "frodo"
+      ],
+      "goals": [
+        "verify that the index route returns a JSON object with a property 'name'"
+      ],
+      "activities": [
+        "Identify the application",
+        "Configure Express",
+        "Add route handler",
+        "Use URL encoded parser",
+        "Create an index file",
+        "Require index file",
+        "Test index route"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"frodo\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify that the index route returns a JSON object with a property 'name'\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the provided definition and procedure:\n\n```json\n{\n  \"activities\": [\"Identify the application\", \"Configure Express\", \"Add route handler\", \"Use URL encoded parser\", \"Create an index file\", \"Require index file\", \"Test index route\"]\n}\n```\n\nExplanation:\n\n1. I identified the test artifact as a set of test activities.\n2. I extracted each discrete action defined in the test, including relevant setup, execution, state changes, intermediate observations, and assertions.\n3. I described the semantic meaning of the actions in concise natural language and preserved their execution order.\n4. I kept the specific operations separate by default, but aggregated adjacent operations only when a more general description is explicitly requested.\n5. I output the supported Test Activities as an array of strings."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 422,
+          "output_tokens": 12,
+          "seconds": 0.318,
+          "wall_seconds": 0.321
+        },
+        {
+          "input_tokens": 384,
+          "output_tokens": 25,
+          "seconds": 0.635,
+          "wall_seconds": 0.638
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 175,
+          "seconds": 4.384,
+          "wall_seconds": 4.388
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "objects": [
+        "/index",
+        "/",
+        "express",
+        "express.urlencoded",
+        "express.use",
+        "index",
+        "request",
+        "request.post",
+        "request.get",
+        "app"
+      ],
+      "goals": [
+        "testing route works"
+      ],
+      "activities": [
+        "testing route works",
+        "POST /test",
+        "expect GET /test with status code 200"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"/index\", \"/\", \"express\", \"express.urlencoded\", \"express.use\", \"index\", \"request\", \"request.post\", \"request.get\", \"app\"]\n}"
+        },
+        {
+          "response": "Here is the output based on the provided test artifact and the given definitions and rules:\n\n{\n  \"goals\": [\"testing route works\"]\n}"
+        },
+        {
+          "response": "[Output]\n\n{\n  \"activities\": [\"testing route works\", \"POST /test\", \"expect GET /test with status code 200\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 442,
+          "output_tokens": 47,
+          "seconds": 1.192,
+          "wall_seconds": 1.195
+        },
+        {
+          "input_tokens": 404,
+          "output_tokens": 33,
+          "seconds": 0.841,
+          "wall_seconds": 0.844
+        },
+        {
+          "input_tokens": 395,
+          "output_tokens": 37,
+          "seconds": 0.939,
+          "wall_seconds": 0.942
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

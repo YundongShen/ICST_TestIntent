@@ -1,0 +1,222 @@
+{
+  "test_case_id": "tc_ESClientTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/ESClientTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:03:21.669283+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ESClientTest_1",
+      "objects": [
+        "com.kodcu.dao.QueryDAO.indexRequest",
+        "com.kodcu.entity.Document"
+      ],
+      "goals": [
+        "Verify that `com.kodcu.dao.QueryDAO.indexRequest` returns a non-null value when invoked with a `com.kodcu.entity.Document` object."
+      ],
+      "activities": [
+        "Create a `Document` object with a null ID, first name 'Hüseyin', last name 'Akdoğan', and message 'Hello!'.",
+        "Invoke the `indexRequest` method on the `dao` object, passing the created `Document` object as an argument.",
+        "Assert that the value returned by `dao.indexRequest(doc)` is not null."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"com.kodcu.dao.QueryDAO.indexRequest\", \"com.kodcu.entity.Document\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `com.kodcu.dao.QueryDAO.indexRequest` returns a non-null value when invoked with a `com.kodcu.entity.Document` object.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Create a `Document` object with a null ID, first name 'Hüseyin', last name 'Akdoğan', and message 'Hello!'.\", \"Invoke the `indexRequest` method on the `dao` object, passing the created `Document` object as an argument.\", \"Assert that the value returned by `dao.indexRequest(doc)` is not null.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 618,
+          "output_tokens": 32,
+          "thinking_tokens": 3457,
+          "seconds": 16.426,
+          "attempts": 1,
+          "wall_seconds": 21.426
+        },
+        {
+          "input_tokens": 612,
+          "output_tokens": 43,
+          "thinking_tokens": 697,
+          "seconds": 4.622,
+          "attempts": 1,
+          "wall_seconds": 9.622
+        },
+        {
+          "input_tokens": 651,
+          "output_tokens": 82,
+          "thinking_tokens": 366,
+          "seconds": 3.726,
+          "attempts": 1,
+          "wall_seconds": 8.726
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_2",
+      "objects": [
+        "QueryDAO",
+        "QueryDAO.matchAllQuery"
+      ],
+      "goals": [
+        "Verify that `QueryDAO.matchAllQuery()` returns a non-empty list of documents."
+      ],
+      "activities": [
+        "Invoke the `matchAllQuery()` method on the `dao` instance.",
+        "Verify that the result of `dao.matchAllQuery()` is not an empty list."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"QueryDAO\", \"QueryDAO.matchAllQuery\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `QueryDAO.matchAllQuery()` returns a non-empty list of documents.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Invoke the `matchAllQuery()` method on the `dao` instance.\", \"Verify that the result of `dao.matchAllQuery()` is not an empty list.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 619,
+          "output_tokens": 20,
+          "thinking_tokens": 3442,
+          "seconds": 17.462,
+          "attempts": 1,
+          "wall_seconds": 22.462
+        },
+        {
+          "input_tokens": 601,
+          "output_tokens": 24,
+          "thinking_tokens": 430,
+          "seconds": 4.061,
+          "attempts": 1,
+          "wall_seconds": 9.062
+        },
+        {
+          "input_tokens": 621,
+          "output_tokens": 39,
+          "thinking_tokens": 658,
+          "seconds": 6.615,
+          "attempts": 1,
+          "wall_seconds": 11.615
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_3",
+      "objects": [
+        "com.kodcu.dao.QueryDAO.wildcardQuery"
+      ],
+      "goals": [
+        "Verify that com.kodcu.dao.QueryDAO.wildcardQuery returns a non-empty list of documents when queried with 'akd'."
+      ],
+      "activities": [
+        "Invoke `com.kodcu.dao.QueryDAO.wildcardQuery` with the argument 'akd'.",
+        "Check if the list returned by `com.kodcu.dao.QueryDAO.wildcardQuery` is empty.",
+        "Assert that the result of checking if the list returned by `com.kodcu.dao.QueryDAO.wildcardQuery` is empty is `false`."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"com.kodcu.dao.QueryDAO.wildcardQuery\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that com.kodcu.dao.QueryDAO.wildcardQuery returns a non-empty list of documents when queried with 'akd'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Invoke `com.kodcu.dao.QueryDAO.wildcardQuery` with the argument 'akd'.\", \"Check if the list returned by `com.kodcu.dao.QueryDAO.wildcardQuery` is empty.\", \"Assert that the result of checking if the list returned by `com.kodcu.dao.QueryDAO.wildcardQuery` is empty is `false`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 621,
+          "output_tokens": 23,
+          "thinking_tokens": 2687,
+          "seconds": 13.819,
+          "attempts": 1,
+          "wall_seconds": 18.819
+        },
+        {
+          "input_tokens": 606,
+          "output_tokens": 35,
+          "thinking_tokens": 634,
+          "seconds": 4.949,
+          "attempts": 1,
+          "wall_seconds": 9.949
+        },
+        {
+          "input_tokens": 638,
+          "output_tokens": 88,
+          "thinking_tokens": 1402,
+          "seconds": 9.49,
+          "attempts": 1,
+          "wall_seconds": 14.49
+        }
+      ]
+    },
+    {
+      "test_case": "ESClientTest_4",
+      "objects": [
+        "com.kodcu.dao.QueryDAO.matchAllQuery",
+        "com.kodcu.dao.QueryDAO.deleteDocument",
+        "com.kodcu.dao.QueryDAO.refreshRequest"
+      ],
+      "goals": [
+        "Verify that com.kodcu.dao.QueryDAO.matchAllQuery returns an empty list after all existing documents have been deleted using com.kodcu.dao.QueryDAO.deleteDocument and the index has been refreshed using com.kodcu.dao.QueryDAO.refreshRequest."
+      ],
+      "activities": [
+        "Call `com.kodcu.dao.QueryDAO.matchAllQuery` to retrieve a list of all documents.",
+        "Iterate through the retrieved document list and for each document, call `com.kodcu.dao.QueryDAO.deleteDocument` with the document's ID.",
+        "Call `com.kodcu.dao.QueryDAO.refreshRequest` to refresh the index.",
+        "Call `com.kodcu.dao.QueryDAO.matchAllQuery` and assert that the returned list is empty."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"com.kodcu.dao.QueryDAO.matchAllQuery\", \"com.kodcu.dao.QueryDAO.deleteDocument\", \"com.kodcu.dao.QueryDAO.refreshRequest\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that com.kodcu.dao.QueryDAO.matchAllQuery returns an empty list after all existing documents have been deleted using com.kodcu.dao.QueryDAO.deleteDocument and the index has been refreshed using com.kodcu.dao.QueryDAO.refreshRequest.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `com.kodcu.dao.QueryDAO.matchAllQuery` to retrieve a list of all documents.\", \"Iterate through the retrieved document list and for each document, call `com.kodcu.dao.QueryDAO.deleteDocument` with the document's ID.\", \"Call `com.kodcu.dao.QueryDAO.refreshRequest` to refresh the index.\", \"Call `com.kodcu.dao.QueryDAO.matchAllQuery` and assert that the returned list is empty.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 661,
+          "output_tokens": 46,
+          "thinking_tokens": 1488,
+          "seconds": 9.279,
+          "attempts": 1,
+          "wall_seconds": 14.279
+        },
+        {
+          "input_tokens": 674,
+          "output_tokens": 64,
+          "thinking_tokens": 641,
+          "seconds": 5.426,
+          "attempts": 1,
+          "wall_seconds": 10.426
+        },
+        {
+          "input_tokens": 734,
+          "output_tokens": 111,
+          "thinking_tokens": 624,
+          "seconds": 4.721,
+          "attempts": 1,
+          "wall_seconds": 9.721
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,116 @@
+{
+  "test_case_id": "tc_LOG_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/LOG_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T20:51:54.766919+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "LOG_test__1",
+      "objects": [
+        "LOG.LOG",
+        "Vector"
+      ],
+      "goals": [
+        "Verify that the LOG.LOG function correctly calculates the element-wise logarithm of input Vector 'a' with Vector 'b' as the base when 'log_base' is set to 'input'."
+      ],
+      "activities": [
+        "Import the LOG module.",
+        "Instantiate Vector 'x' with a numpy array containing values from 10 to 19.",
+        "Instantiate Vector 'y' with a numpy array containing values from 20 to 29.",
+        "Execute the LOG.LOG function with 'x' as input 'a', 'y' as input 'b' (within a list), and 'log_base' set to 'input'.",
+        "Compute the expected element-wise logarithm of 'x.v' with 'y.v' as base using numpy's natural logarithm.",
+        "Assert that the 'v' attribute of the LOG.LOG function's result is approximately equal to the computed expected value."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG\", \"Vector\"], \"goals\": [\"Verify that the LOG.LOG function correctly calculates the element-wise logarithm of input Vector 'a' with Vector 'b' as the base when 'log_base' is set to 'input'.\"], \"activities\": [\"Import the LOG module.\", \"Instantiate Vector 'x' with a numpy array containing values from 10 to 19.\", \"Instantiate Vector 'y' with a numpy array containing values from 20 to 29.\", \"Execute the LOG.LOG function with 'x' as input 'a', 'y' as input 'b' (within a list), and 'log_base' set to 'input'.\", \"Compute the expected element-wise logarithm of 'x.v' with 'y.v' as base using numpy's natural logarithm.\", \"Assert that the 'v' attribute of the LOG.LOG function's result is approximately equal to the computed expected value.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 733,
+          "output_tokens": 206,
+          "thinking_tokens": 2277,
+          "seconds": 12.499,
+          "attempts": 1,
+          "wall_seconds": 17.499
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__2",
+      "objects": [
+        "LOG.LOG",
+        "Vector",
+        "Scalar"
+      ],
+      "goals": [
+        "Verify that the LOG.LOG function correctly computes the base-2 logarithm of a Vector input when 'log_base' is 'input' and the base is provided as a Scalar."
+      ],
+      "activities": [
+        "Import the LOG module.",
+        "Initialize a Vector object 'x' with values from 1 to 10.",
+        "Invoke the LOG.LOG function with Vector 'x' as input 'a', a Scalar with value 2 as input 'b', and 'log_base' set to 'input'.",
+        "Calculate the expected base-2 logarithm of the values in 'x.v'.",
+        "Assert that the 'v' attribute of the result from LOG.LOG is approximately equal to the calculated expected values."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"LOG.LOG\",\n    \"Vector\",\n    \"Scalar\"\n  ],\n  \"goals\": [\n    \"Verify that the LOG.LOG function correctly computes the base-2 logarithm of a Vector input when 'log_base' is 'input' and the base is provided as a Scalar.\"\n  ],\n  \"activities\": [\n    \"Import the LOG module.\",\n    \"Initialize a Vector object 'x' with values from 1 to 10.\",\n    \"Invoke the LOG.LOG function with Vector 'x' as input 'a', a Scalar with value 2 as input 'b', and 'log_base' set to 'input'.\",\n    \"Calculate the expected base-2 logarithm of the values in 'x.v'.\",\n    \"Assert that the 'v' attribute of the result from LOG.LOG is approximately equal to the calculated expected values.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 712,
+          "output_tokens": 208,
+          "thinking_tokens": 2016,
+          "seconds": 10.452,
+          "attempts": 1,
+          "wall_seconds": 15.453
+        }
+      ]
+    },
+    {
+      "test_case": "LOG_test__3",
+      "objects": [
+        "LOG.LOG function",
+        "OrderedPair data structure",
+        "Vector data structure"
+      ],
+      "goals": [
+        "Verify that the LOG.LOG function correctly computes the logarithm of the 'y' component of an OrderedPair with respect to the 'v' component of a Vector as the base, preserving the 'x' component of the OrderedPair, when 'log_base' is set to 'input'."
+      ],
+      "activities": [
+        "Import the LOG module.",
+        "Define input array 'x' as np.arange(10, 20, 1).",
+        "Define input array 'y' as np.arange(20, 30, 1).",
+        "Define input array 'z' as np.arange(30, 40, 1).",
+        "Call LOG.LOG with 'a=OrderedPair(x=x, y=y)', 'b=[Vector(v=z)]', and 'log_base=\"input\"'.",
+        "Calculate the expected 'y' output as np.log(y) / np.log(z).",
+        "Assert that the 'x' component of the LOG.LOG result (res.x) is approximately equal to the input 'x'.",
+        "Assert that the 'y' component of the LOG.LOG result (res.y) is approximately equal to the calculated expected 'y' output."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"LOG.LOG function\", \"OrderedPair data structure\", \"Vector data structure\"], \"goals\": [\"Verify that the LOG.LOG function correctly computes the logarithm of the 'y' component of an OrderedPair with respect to the 'v' component of a Vector as the base, preserving the 'x' component of the OrderedPair, when 'log_base' is set to 'input'.\"], \"activities\": [\"Import the LOG module.\", \"Define input array 'x' as np.arange(10, 20, 1).\", \"Define input array 'y' as np.arange(20, 30, 1).\", \"Define input array 'z' as np.arange(30, 40, 1).\", \"Call LOG.LOG with 'a=OrderedPair(x=x, y=y)', 'b=[Vector(v=z)]', and 'log_base=\\\"input\\\"'.\", \"Calculate the expected 'y' output as np.log(y) / np.log(z).\", \"Assert that the 'x' component of the LOG.LOG result (res.x) is approximately equal to the input 'x'.\", \"Assert that the 'y' component of the LOG.LOG result (res.y) is approximately equal to the calculated expected 'y' output.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 770,
+          "output_tokens": 286,
+          "thinking_tokens": 2325,
+          "seconds": 12.125,
+          "attempts": 1,
+          "wall_seconds": 17.125
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

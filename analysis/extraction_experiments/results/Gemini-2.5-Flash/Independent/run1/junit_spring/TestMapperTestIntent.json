@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_TestMapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:08:37.569586+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "objects": [
+        "TestMapper",
+        "TestMapper.version()"
+      ],
+      "goals": [
+        "Verify that the TestMapper's version() method returns the string \"5.7.21\"."
+      ],
+      "activities": [
+        "Configure the test to run with Spring Boot, loading the TestMapper class.",
+        "Configure the test to run with SpringJUnit4ClassRunner.",
+        "Configure the test for a web application context.",
+        "Inject the TestMapper dependency into the test class.",
+        "Invoke the 'version' method on the 'testMapper' object.",
+        "Print the obtained version string to the console.",
+        "Assert that the obtained version string is equal to '5.7.21'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestMapper\", \"TestMapper.version()\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the TestMapper's version() method returns the string \\\"5.7.21\\\".\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Configure the test to run with Spring Boot, loading the TestMapper class.\", \"Configure the test to run with SpringJUnit4ClassRunner.\", \"Configure the test for a web application context.\", \"Inject the TestMapper dependency into the test class.\", \"Invoke the 'version' method on the 'testMapper' object.\", \"Print the obtained version string to the console.\", \"Assert that the obtained version string is equal to '5.7.21'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 489,
+          "output_tokens": 14,
+          "thinking_tokens": 1451,
+          "seconds": 8.022,
+          "attempts": 1,
+          "wall_seconds": 13.022
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 27,
+          "thinking_tokens": 559,
+          "seconds": 4.299,
+          "attempts": 1,
+          "wall_seconds": 9.299
+        },
+        {
+          "input_tokens": 443,
+          "output_tokens": 97,
+          "thinking_tokens": 924,
+          "seconds": 6.025,
+          "attempts": 1,
+          "wall_seconds": 11.025
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

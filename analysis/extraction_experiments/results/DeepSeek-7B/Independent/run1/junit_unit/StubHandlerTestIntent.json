@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_StubHandlerTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:32.518369+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "objects": [
+        "system.under.test",
+        "entities.invoked",
+        "direct.assessment",
+        "indirect.assessment",
+        "external.drivers",
+        "testing.tools",
+        "framework.constructs",
+        "assertion.apis"
+      ],
+      "goals": [
+        "Test Object A verification"
+      ],
+      "activities": [
+        "Test setup",
+        "Create an instance of {{ pojo_name }}",
+        "Set properties on {{ pojo_name }}",
+        "Invoke method on {{ pojo_name }}",
+        "Assert the result of the method invocation"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"system.under.test\", \"entities.invoked\", \"direct.assessment\", \"indirect.assessment\", \"external.drivers\", \"testing.tools\", \"framework.constructs\", \"assertion.apis\"]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"Test Object A verification\"]}"
+        },
+        {
+          "response": "{\n    \"activities\": [\n        \"Test setup\",\n        \"Create an instance of {{ pojo_name }}\",\n        \"Set properties on {{ pojo_name }}\",\n        \"Invoke method on {{ pojo_name }}\",\n        \"Assert the result of the method invocation\"\n    ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 805,
+          "output_tokens": 52,
+          "seconds": 1.345,
+          "wall_seconds": 1.351
+        },
+        {
+          "input_tokens": 767,
+          "output_tokens": 11,
+          "seconds": 0.309,
+          "wall_seconds": 0.314
+        },
+        {
+          "input_tokens": 758,
+          "output_tokens": 70,
+          "seconds": 1.79,
+          "wall_seconds": 1.794
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

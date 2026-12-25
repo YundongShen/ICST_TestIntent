@@ -1,0 +1,130 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cypress/Frames.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify the iframe body is visible",
+          "Verify text input and selection within the iframe",
+          "Verify clicking the Bold button"
+        ],
+        "activities": [
+          "Visit the URL https://the-internet.herokuapp.com/iframe",
+          "Locate the iframe element with ID #mce_0_ifr",
+          "Access the content document body of the iframe",
+          "Verify the iframe body is visible",
+          "Wrap the iframe body subject",
+          "Type Hello and select all text within the iframe body",
+          "Locate the button with aria-label Bold",
+          "Click the button with aria-label Bold"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify interaction with iframe #mce_0_ifr and [aria-label='Bold'] element using custom command"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Type \"Hello {cmd+a}\" into iframe #mce_0_ifr",
+          "Click element [aria-label='Bold']"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test Goal specifies verifying interaction using a 'custom command', but Test Activities list standard actions (Visit, Type, Click) without evidence of a custom command implementation.",
+          "inconsistent: Typing 'Hello {cmd+a}' inside an iframe requires explicit context switching (e.g., driver.switchTo().frame()) which is missing from the listed activities, making the action invalid without setup.",
+          "inconsistent: The Test Goal mentions verifying the interaction, but the Test Activities lack an explicit verification step (assertion) to confirm the bold formatting was applied after clicking the button."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 302,
+          "output_tokens": 17,
+          "seconds": 2.093,
+          "wall_seconds": 2.099
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test Goal specifies verifying interaction using a 'custom command', but Test Activities list standard actions (Visit, Type, Click) without evidence of a custom command implementation.\", \"Typing 'Hello {cmd+a}' inside an iframe requires explicit context switching (e.g., driver.switchTo().frame()) which is missing from the listed activities, making the action invalid without setup.\", \"The Test Goal mentions verifying the interaction, but the Test Activities lack an explicit verification step (assertion) to confirm the bold formatting was applied after clicking the button.\"]}",
+          "input_tokens": 217,
+          "output_tokens": 118,
+          "seconds": 11.89,
+          "wall_seconds": 11.895
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/iframe",
+          "#mce_0_ifr",
+          "[aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify interaction within iframe #mce_0_ifr on https://the-internet.herokuapp.com/iframe using Iframe plugin by typing text and clicking the Bold button"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Wait for iframe #mce_0_ifr to load",
+          "Type Hello {cmd+a} into iframe #mce_0_ifr",
+          "Click element with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 343,
+          "output_tokens": 15,
+          "seconds": 1.913,
+          "wall_seconds": 1.919
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 241,
+          "output_tokens": 11,
+          "seconds": 1.489,
+          "wall_seconds": 1.495
+        }
+      ]
+    }
+  ]
+}

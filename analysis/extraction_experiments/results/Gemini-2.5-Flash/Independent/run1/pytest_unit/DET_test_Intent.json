@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_DET_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/DET_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:53:08.521216+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DET_test_",
+      "objects": [
+        "DET.DET",
+        "flojoy.Matrix"
+      ],
+      "goals": [
+        "Verify that DET.DET returns an object of type Scalar, OrderedPair, or Matrix when provided with a Matrix containing a 2D square array (e.g., `np.eye(5)`).",
+        "Verify that DET.DET returns an object of type Scalar, OrderedPair, or Matrix when provided with a Matrix containing a non-2D array (e.g., a 4D array reshaped from `np.eye(9)`), specifically if the call with a 2D square array raised `np.linalg.LinAlgError`."
+      ],
+      "activities": [
+        "Import the DET module.",
+        "Create a 5x5 identity NumPy array named array1.",
+        "Create a 9x9 identity NumPy array named array2.",
+        "Reshape array2 to a 3x3x3x3 array.",
+        "Attempt to compute the determinant by calling DET.DET with a Matrix created from array1.",
+        "If a np.linalg.LinAlgError is raised during the determinant computation with array1, create a Matrix from array2 and then compute the determinant by calling DET.DET with it.",
+        "Verify that the final computed result 'res' is an instance of Scalar, OrderedPair, or Matrix."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"DET.DET\", \"flojoy.Matrix\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that DET.DET returns an object of type Scalar, OrderedPair, or Matrix when provided with a Matrix containing a 2D square array (e.g., `np.eye(5)`).\", \"Verify that DET.DET returns an object of type Scalar, OrderedPair, or Matrix when provided with a Matrix containing a non-2D array (e.g., a 4D array reshaped from `np.eye(9)`), specifically if the call with a 2D square array raised `np.linalg.LinAlgError`.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Import the DET module.\", \"Create a 5x5 identity NumPy array named array1.\", \"Create a 9x9 identity NumPy array named array2.\", \"Reshape array2 to a 3x3x3x3 array.\", \"Attempt to compute the determinant by calling DET.DET with a Matrix created from array1.\", \"If a np.linalg.LinAlgError is raised during the determinant computation with array1, create a Matrix from array2 and then compute the determinant by calling DET.DET with it.\", \"Verify that the final computed result 'res' is an instance of Scalar, OrderedPair, or Matrix.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 454,
+          "output_tokens": 19,
+          "thinking_tokens": 5263,
+          "seconds": 25.825,
+          "attempts": 1,
+          "wall_seconds": 30.825
+        },
+        {
+          "input_tokens": 416,
+          "output_tokens": 120,
+          "thinking_tokens": 3133,
+          "seconds": 17.558,
+          "attempts": 1,
+          "wall_seconds": 22.558
+        },
+        {
+          "input_tokens": 408,
+          "output_tokens": 140,
+          "thinking_tokens": 1734,
+          "seconds": 8.773,
+          "attempts": 1,
+          "wall_seconds": 13.773
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

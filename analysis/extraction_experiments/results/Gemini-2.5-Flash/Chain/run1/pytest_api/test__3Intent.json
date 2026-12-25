@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__3.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:42:11.330815+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "objects": [
+        "WorkshopTest.insert()",
+        "Workshop",
+        "GetWorkshop",
+        "GetWorkshopRepBody"
+      ],
+      "goals": [
+        "Verify that the GetWorkshop API returns an HTTP status code of 200 when retrieving an existing Workshop by its ID.",
+        "Verify that the GetWorkshop API returns a 'Content-Type' header of 'application/json' for a successful request.",
+        "Verify that the GetWorkshop API's response body includes a 'status' of 200 and the expected success message.",
+        "Verify that the GetWorkshop API's response body 'data' field accurately contains the details of the requested Workshop object.",
+        "Verify that the GetWorkshop API's successful response body does not contain an error 'detail' field."
+      ],
+      "activities": [
+        "Clean up workshop data.",
+        "Create a workshop with name 'qaRHR_name1' and insert it.",
+        "Create a workshop with name 'qaRHR_name2' and insert it.",
+        "Retrieve the ID of the first created workshop.",
+        "Construct the API URL for retrieving a workshop by its ID.",
+        "Send an HTTP GET request to the constructed URL.",
+        "Parse the JSON response body into a GetWorkshopRepBody object.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the 'Content-Type' header is 'application/json'.",
+        "Assert that the 'status' field in the response body is 200.",
+        "Assert that the 'msg' field in the response body matches the expected success message.",
+        "Assert that the 'data' field in the response body matches the expected data for the first created workshop.",
+        "Assert that the 'detail' field is not present in the response body."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"WorkshopTest.insert()\", \"Workshop\", \"GetWorkshop\", \"GetWorkshopRepBody\"]}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the GetWorkshop API returns an HTTP status code of 200 when retrieving an existing Workshop by its ID.\", \"Verify that the GetWorkshop API returns a 'Content-Type' header of 'application/json' for a successful request.\", \"Verify that the GetWorkshop API's response body includes a 'status' of 200 and the expected success message.\", \"Verify that the GetWorkshop API's response body 'data' field accurately contains the details of the requested Workshop object.\", \"Verify that the GetWorkshop API's successful response body does not contain an error 'detail' field.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Clean up workshop data.\", \"Create a workshop with name 'qaRHR_name1' and insert it.\", \"Create a workshop with name 'qaRHR_name2' and insert it.\", \"Retrieve the ID of the first created workshop.\", \"Construct the API URL for retrieving a workshop by its ID.\", \"Send an HTTP GET request to the constructed URL.\", \"Parse the JSON response body into a GetWorkshopRepBody object.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the 'Content-Type' header is 'application/json'.\", \"Assert that the 'status' field in the response body is 200.\", \"Assert that the 'msg' field in the response body matches the expected success message.\", \"Assert that the 'data' field in the response body matches the expected data for the first created workshop.\", \"Assert that the 'detail' field is not present in the response body.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 635,
+          "output_tokens": 27,
+          "thinking_tokens": 3098,
+          "seconds": 15.48,
+          "attempts": 1,
+          "wall_seconds": 20.48
+        },
+        {
+          "input_tokens": 625,
+          "output_tokens": 130,
+          "thinking_tokens": 1363,
+          "seconds": 7.276,
+          "attempts": 1,
+          "wall_seconds": 12.276
+        },
+        {
+          "input_tokens": 751,
+          "output_tokens": 199,
+          "thinking_tokens": 677,
+          "seconds": 4.953,
+          "attempts": 1,
+          "wall_seconds": 9.953
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

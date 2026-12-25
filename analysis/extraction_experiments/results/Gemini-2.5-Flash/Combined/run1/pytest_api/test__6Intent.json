@@ -1,0 +1,59 @@
+{
+  "test_case_id": "tc_test__6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__6.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T20:48:17.069389+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__6",
+      "objects": [
+        "Workshop",
+        "DeleteWorkshop API endpoint"
+      ],
+      "goals": [
+        "Verify that the DeleteWorkshop API endpoint successfully deletes a Workshop and returns an HTTP 200 status code.",
+        "Verify that the DeleteWorkshop API endpoint returns a JSON response with a 200 status and a success message.",
+        "Verify that the DeleteWorkshop API endpoint returns the data of the deleted Workshop in the response body.",
+        "Verify that the deleted Workshop no longer exists in the system's database.",
+        "Verify that other Workshop entities not targeted for deletion remain unchanged in the system's database."
+      ],
+      "activities": [
+        "Clean up existing Workshop data.",
+        "Create a first Workshop with a specific name.",
+        "Create a second Workshop with a different name.",
+        "Construct the URL for the DeleteWorkshop API endpoint using the ID of the first Workshop.",
+        "Send a DELETE request to the constructed URL.",
+        "Parse the JSON response from the API.",
+        "Assert that the HTTP response status code is 200.",
+        "Assert that the HTTP response 'Content-Type' header is 'application/json'.",
+        "Assert that the 'status' field in the response body is 200.",
+        "Assert that the 'msg' field in the response body matches the expected success message.",
+        "Assert that the 'data' field in the response body matches the expected data of the deleted Workshop.",
+        "Assert that the response body does not contain a 'detail' field.",
+        "Verify that the first Workshop does not exist in the database.",
+        "Verify that the second Workshop still exists in the database and its data is correct."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"Workshop\", \"DeleteWorkshop API endpoint\"], \"goals\": [\"Verify that the DeleteWorkshop API endpoint successfully deletes a Workshop and returns an HTTP 200 status code.\", \"Verify that the DeleteWorkshop API endpoint returns a JSON response with a 200 status and a success message.\", \"Verify that the DeleteWorkshop API endpoint returns the data of the deleted Workshop in the response body.\", \"Verify that the deleted Workshop no longer exists in the system's database.\", \"Verify that other Workshop entities not targeted for deletion remain unchanged in the system's database.\"], \"activities\": [\"Clean up existing Workshop data.\", \"Create a first Workshop with a specific name.\", \"Create a second Workshop with a different name.\", \"Construct the URL for the DeleteWorkshop API endpoint using the ID of the first Workshop.\", \"Send a DELETE request to the constructed URL.\", \"Parse the JSON response from the API.\", \"Assert that the HTTP response status code is 200.\", \"Assert that the HTTP response 'Content-Type' header is 'application/json'.\", \"Assert that the 'status' field in the response body is 200.\", \"Assert that the 'msg' field in the response body matches the expected success message.\", \"Assert that the 'data' field in the response body matches the expected data of the deleted Workshop.\", \"Assert that the response body does not contain a 'detail' field.\", \"Verify that the first Workshop does not exist in the database.\", \"Verify that the second Workshop still exists in the database and its data is correct.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 986,
+          "output_tokens": 324,
+          "thinking_tokens": 2016,
+          "seconds": 10.231,
+          "attempts": 1,
+          "wall_seconds": 15.231
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

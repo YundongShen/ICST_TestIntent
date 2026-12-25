@@ -1,0 +1,90 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "intent": {
+        "objects": [
+          "Concurrency.newDaemonThread",
+          "Thread.isDaemon"
+        ],
+        "goals": [
+          "Verifies that the `Concurrency.newDaemonThread` method creates a `Thread` instance that is a daemon thread, as confirmed by `t.isDaemon()` returning `true`."
+        ],
+        "activities": [
+          "Initialize Mockito rule.",
+          "Create a mock Runnable object.",
+          "Call Concurrency.newDaemonThread with name \"t\" and a mock Runnable, and store the returned Thread object.",
+          "Assert that the created Thread object is a daemon thread by checking its isDaemon() method."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 455,
+          "output_tokens": 17,
+          "seconds": 2.255,
+          "wall_seconds": 2.262
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 232,
+          "output_tokens": 17,
+          "seconds": 2.184,
+          "wall_seconds": 2.189
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "intent": {
+        "objects": [
+          "org.sosy_lab.common.Concurrency.newThread"
+        ],
+        "goals": [
+          "Verify that the Concurrency.newThread method correctly formats the name of a new thread using a provided format string, specifically that the format \"test-%d\" results in the thread name \"test-0\"."
+        ],
+        "activities": [
+          "Create a new thread using Concurrency.newThread with the name format \"test-%d\" and a mock runnable.",
+          "Assert that the name of the created thread is \"test-0\"."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 453,
+          "output_tokens": 17,
+          "seconds": 2.261,
+          "wall_seconds": 2.267
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 224,
+          "output_tokens": 11,
+          "seconds": 1.58,
+          "wall_seconds": 1.585
+        }
+      ]
+    }
+  ]
+}

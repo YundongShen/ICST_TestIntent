@@ -1,0 +1,75 @@
+{
+  "test_case_id": "tc_test__3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__3.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:57:37.104315+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__3",
+      "objects": [
+        "GetWorkshop"
+      ],
+      "goals": [
+        "Verify that the Get Workshop API returns a 200 status code, application/json content type, and the correct workshop data matching the requested valid workshop ID."
+      ],
+      "activities": [
+        "Clean workshop test data",
+        "Insert a workshop with name 'qaRHR_name1'",
+        "Insert a workshop with name 'qaRHR_name2'",
+        "Construct a GET request URL using the ID of the first inserted workshop",
+        "Send a GET request to the constructed URL",
+        "Parse the response JSON into a response body object",
+        "Assert the response status code is 200",
+        "Assert the response 'Content-Type' header is 'application/json'",
+        "Assert the response body status is 200",
+        "Assert the response body message is the expected success message",
+        "Assert the response body data matches the expected data for the first inserted workshop",
+        "Assert 'detail' is not in the response body",
+        "Clean workshop test data during class teardown"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"GetWorkshop\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the Get Workshop API returns a 200 status code, application/json content type, and the correct workshop data matching the requested valid workshop ID.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Clean workshop test data\",\n    \"Insert a workshop with name 'qaRHR_name1'\",\n    \"Insert a workshop with name 'qaRHR_name2'\",\n    \"Construct a GET request URL using the ID of the first inserted workshop\",\n    \"Send a GET request to the constructed URL\",\n    \"Parse the response JSON into a response body object\",\n    \"Assert the response status code is 200\",\n    \"Assert the response 'Content-Type' header is 'application/json'\",\n    \"Assert the response body status is 200\",\n    \"Assert the response body message is the expected success message\",\n    \"Assert the response body data matches the expected data for the first inserted workshop\",\n    \"Assert 'detail' is not in the response body\",\n    \"Clean workshop test data during class teardown\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 635,
+          "output_tokens": 18,
+          "thinking_tokens": 1177,
+          "seconds": 14.748,
+          "attempts": 1,
+          "wall_seconds": 19.748
+        },
+        {
+          "input_tokens": 597,
+          "output_tokens": 48,
+          "thinking_tokens": 419,
+          "seconds": 6.788,
+          "attempts": 1,
+          "wall_seconds": 11.788
+        },
+        {
+          "input_tokens": 589,
+          "output_tokens": 198,
+          "thinking_tokens": 1505,
+          "seconds": 18.683,
+          "attempts": 1,
+          "wall_seconds": 23.683
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,158 @@
+{
+  "test_case_id": "tc_teste2e.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/teste2e.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:55:48.195262+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "objects": [
+        "user",
+        "password",
+        "#password",
+        "#user",
+        "flex",
+        "ml-auto",
+        ".flex",
+        ".ml-auto",
+        ".z-0"
+      ],
+      "goals": [
+        "Verificar la integridad del sitio web al visitar la página de inicio",
+        "Verificar la existencia y la visibilidad de los campos de usuario y contraseña",
+        "Verificar la integridad del diseño y la organización de elementos en la página"
+      ],
+      "activities": [
+        "Validar pagina de inicio",
+        "Cy.visit('http://localhost:3000')"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"user\",\n\"password\",\n\"#password\",\n\"#user\",\n\"flex\",\n\"ml-auto\",\n\".flex\",\n\".ml-auto\",\n\".z-0\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verificar la integridad del sitio web al visitar la página de inicio\", \"Verificar la existencia y la visibilidad de los campos de usuario y contraseña\", \"Verificar la integridad del diseño y la organización de elementos en la página\"]\n}"
+        },
+        {
+          "response": "Here is the output according to the given definition and procedure:\n```json\n{\n  \"activities\": [\n    \"Validar pagina de inicio\",\n    \"Cy.visit('http://localhost:3000')\"\n  ]\n}\n```\nExplanation:\n\n1. The first activity is the name of the test suite, which is \"Test suite - conjunto de pruebas\".\n2. The second activity is the description of the test case \"Validar pagina de inicio\", which means \"Validate the homepage\".\n3. The third activity is the command to visit the homepage using Cypress, which is \"Cy.visit('http://localhost:3000')\".\n\nI have extracted the main actions from the test artifact and provided them as an array of strings."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 413,
+          "output_tokens": 55,
+          "seconds": 1.394,
+          "wall_seconds": 1.398
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 70,
+          "seconds": 1.762,
+          "wall_seconds": 1.765
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 166,
+          "seconds": 4.174,
+          "wall_seconds": 4.178
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_2",
+      "objects": [
+        "cy.get",
+        "#user",
+        "#password"
+      ],
+      "goals": [
+        "Verifying the input validation for the provided username and password"
+      ],
+      "activities": [
+        "Visita la página",
+        "Selecciona el elemento flex",
+        "Introduce un n�mero de teléfono",
+        "Introduce una contraseña",
+        "Haz click en el botón"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n    \"objects\": [\"cy.get\", \"#user\", \"#password\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifying the input validation for the provided username and password\"]\n}"
+        },
+        {
+          "response": "{\n    \"activities\": [\"Visita la página\", \"Selecciona el elemento flex\", \"Introduce un n�mero de teléfono\", \"Introduce una contraseña\", \"Haz click en el botón\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 443,
+          "output_tokens": 20,
+          "seconds": 0.519,
+          "wall_seconds": 0.523
+        },
+        {
+          "input_tokens": 405,
+          "output_tokens": 21,
+          "seconds": 0.543,
+          "wall_seconds": 0.546
+        },
+        {
+          "input_tokens": 396,
+          "output_tokens": 51,
+          "seconds": 1.295,
+          "wall_seconds": 1.298
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_3",
+      "objects": [
+        "Administrador"
+      ],
+      "goals": [
+        "Verificar el recorrido completo del Golden Path en el sitio web"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Administrador\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verificar el recorrido completo del Golden Path en el sitio web\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the definitions and rules, here is the extracted Test Intent:\n```css\n{\"activities\": [\"cy.visit('http://localhost:3000')\",\n                \"cy.get('.ml-auto.items-center > .flex').click()\",\n                \"cy.get('#user').type('99999999')\",\n                \"cy.get('#password').type('99999999')\",\n                \"cy.get('.z-0').click()\",\n                \"cy.get('[href=\"/finos/v1/11/management\"] > .gap-2', { timeout: 10000 }).click()\",\n                \"cy.get(':nth-child(2) > .h-auto > .tap-highlight-transparent').click()\",\n                \"cy.get('.sm\\\\:flex-col > .z-0').click()\",\n                \"cy.get('form > :nth-child(1) > .group > .relative').type('Administrador')\",\n                \"cy.get(':nth-child(2) > .group > .relative').type('Se encarga de dar permisos')\",\n                \"cy.get('form > .flex-row > .z-0').click()\"]}\n```\nThis JSON object contains an array of strings, which represents the list of test activities defined in the test artifact. Each string represents a discrete action taken during the test, such as visiting a URL, clicking on an element, or typing into a form field."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 659,
+          "output_tokens": 12,
+          "seconds": 0.332,
+          "wall_seconds": 0.337
+        },
+        {
+          "input_tokens": 621,
+          "output_tokens": 23,
+          "seconds": 0.597,
+          "wall_seconds": 0.601
+        },
+        {
+          "input_tokens": 612,
+          "output_tokens": 345,
+          "seconds": 8.657,
+          "wall_seconds": 8.662
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

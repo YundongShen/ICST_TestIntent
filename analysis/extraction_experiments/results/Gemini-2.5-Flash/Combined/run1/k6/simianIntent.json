@@ -1,0 +1,46 @@
+{
+  "test_case_id": "tc_simian",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/simian.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T20:36:27.888317+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "objects": [
+        "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+      ],
+      "goals": [
+        "Verify that the http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian endpoint returns an HTTP 200 status code.",
+        "Verify that the total count of HTTP requests to the API endpoint is less than 1200 over the test duration."
+      ],
+      "activities": [
+        "Prepare a JSON payload containing DNA sequence data.",
+        "Prepare HTTP headers specifying 'Content-Type' as 'application/json'.",
+        "Send an HTTP POST request to http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian with the prepared payload and headers.",
+        "Pause test execution for 1 second.",
+        "Assert that the HTTP response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian\"], \"goals\": [\"Verify that the http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian endpoint returns an HTTP 200 status code.\", \"Verify that the total count of HTTP requests to the API endpoint is less than 1200 over the test duration.\"], \"activities\": [\"Prepare a JSON payload containing DNA sequence data.\", \"Prepare HTTP headers specifying 'Content-Type' as 'application/json'.\", \"Send an HTTP POST request to http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian with the prepared payload and headers.\", \"Pause test execution for 1 second.\", \"Assert that the HTTP response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 942,
+          "output_tokens": 185,
+          "thinking_tokens": 2682,
+          "seconds": 13.635,
+          "attempts": 1,
+          "wall_seconds": 18.636
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

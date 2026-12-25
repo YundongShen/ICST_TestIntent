@@ -1,0 +1,221 @@
+{
+  "test_case_id": "tc_csp.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/csp.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:03:58.168142+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "objects": [
+        "page",
+        "response",
+        "headers",
+        "csp"
+      ],
+      "goals": [
+        "Verify that the server returns a strict Content Security Policy header",
+        "Check that the server's Content Security Policy includes 'default-src 'none'",
+        "Confirm that the server's Content Security Policy includes 'script-src 'self'",
+        "Verify that the server's Content Security Policy includes 'style-src 'self'",
+        "Ensure that the server's Content Security Policy includes 'img-src 'self' data:'",
+        "Confirm that the server's Content Security Policy includes 'frame-src blob:'",
+        "Check that the server's Content Security Policy includes 'object-src blob:'",
+        "Verify that the server's Content Security Policy includes 'form-action 'none'"
+      ],
+      "activities": [
+        "server returns strict CSP header",
+        "contains 'default-src 'none'",
+        "contains 'script-src 'self'",
+        "contains 'style-src 'self'",
+        "contains 'img-src 'self' data:',",
+        "contains 'frame-src blob:',",
+        "contains 'object-src blob:',",
+        "contains 'form-action 'none'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"page\", \"response\", \"headers\", \"csp\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the server returns a strict Content Security Policy header\",\n\"Check that the server's Content Security Policy includes 'default-src 'none'\",\n\"Confirm that the server's Content Security Policy includes 'script-src 'self'\",\n\"Verify that the server's Content Security Policy includes 'style-src 'self'\",\n\"Ensure that the server's Content Security Policy includes 'img-src 'self' data:'\",\n\"Confirm that the server's Content Security Policy includes 'frame-src blob:'\",\n\"Check that the server's Content Security Policy includes 'object-src blob:'\",\n\"Verify that the server's Content Security Policy includes 'form-action 'none'\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\"server returns strict CSP header\", \"contains 'default-src 'none'\", \"contains 'script-src 'self'\", \"contains 'style-src 'self'\", \"contains 'img-src 'self' data:',\", \"contains 'frame-src blob:',\", \"contains 'object-src blob:',\", \"contains 'form-action 'none'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 520,
+          "output_tokens": 21,
+          "seconds": 0.547,
+          "wall_seconds": 0.551
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 161,
+          "seconds": 4.05,
+          "wall_seconds": 4.053
+        },
+        {
+          "input_tokens": 473,
+          "output_tokens": 83,
+          "seconds": 2.093,
+          "wall_seconds": 2.097
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "objects": [
+        "page",
+        "response",
+        "x-content-type-options",
+        "x-frame-options",
+        "x-xss-protection",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "goals": [
+        "verify that the server returns additional security headers"
+      ],
+      "activities": [
+        "Visits URL /",
+        "Checks if server returns non-null response",
+        "Checks if server returns 'nosniff' in x-content-type-options header",
+        "Checks if server returns 'DENY' in x-frame-options header",
+        "Checks if server returns 'strict-origin-when-cross-origin' in referrer-policy header",
+        "Checks if server returns 'camera=()' in permissions-policy header"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"page\", \"response\", \"x-content-type-options\", \"x-frame-options\", \"x-xss-protection\", \"referrer-policy\", \"permissions-policy\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extraction of the test goal is as follows:\n\n```json\n{\n  \"goals\": [\n    \"verify that the server returns additional security headers\"\n  ]\n}\n```\n\nHere, the test goal is to verify that the server returns additional security headers. The test artifact involves checking for specific security headers, such as 'x-content-type-options', 'x-frame-options', and 'referrer-policy', as well as 'permissions-policy'. The test goal is clearly stated in the test description, and the relevant conditions and expected behavior are also described."
+        },
+        {
+          "response": "[Output]\n{\n  \"activities\": [\"Visits URL /\", \"Checks if server returns non-null response\", \"Checks if server returns 'nosniff' in x-content-type-options header\", \"Checks if server returns 'DENY' in x-frame-options header\", \"Checks if server returns 'strict-origin-when-cross-origin' in referrer-policy header\", \"Checks if server returns 'camera=()' in permissions-policy header\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 466,
+          "output_tokens": 49,
+          "seconds": 1.243,
+          "wall_seconds": 1.247
+        },
+        {
+          "input_tokens": 428,
+          "output_tokens": 132,
+          "seconds": 3.317,
+          "wall_seconds": 3.32
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 105,
+          "seconds": 2.647,
+          "wall_seconds": 2.651
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "objects": [
+        "<system>, <system_method1>, <system_method2>, <external_driver1>, <external_driver2>"
+      ],
+      "goals": [
+        "verify page loads without CSP violations"
+      ],
+      "activities": [
+        "page loads without CSP violations"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\"<system>, <system_method1>, <system_method2>, <external_driver1>, <external_driver2>\"\n  ]\n}"
+        },
+        {
+          "response": "[Output]\n{\n  \"goals\": [\"verify page loads without CSP violations\"]\n}"
+        },
+        {
+          "response": "Based on the given test artifact, the extraction of test activities can be done as follows:\n\n[Output Constraints]\n{\"activities\": [\"page loads without CSP violations\"]}\n\n[Test Artifact]\n\nimport { test, expect } from '@playwright/test';\n\ntest('Content Security Policy', async ({ page }) => {\n  const violations: string[] = [];\n  page.on('console', msg => {\n    if (msg.text().includes('Content-Security-Policy') || msg.text().includes('CSP')) {\n      violations.push(msg.text());\n    }\n  });\n  page.on('pageerror', err => {\n    violations.push(err.message);\n  });\n\n  await page.goto('/');\n  await page.waitForSelector('[data-testid=\"items-container\"]');\n\n  // Give time for any async CSP violations\n  await page.waitForTimeout(500);\n  expect(violations).toHaveLength(0);\n});\n\n[Output]\n{\"activities\": [\"page loads without CSP violations\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 504,
+          "output_tokens": 40,
+          "seconds": 1.02,
+          "wall_seconds": 1.025
+        },
+        {
+          "input_tokens": 466,
+          "output_tokens": 21,
+          "seconds": 0.544,
+          "wall_seconds": 0.548
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 242,
+          "seconds": 6.078,
+          "wall_seconds": 6.081
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "objects": [
+        "system.under.test",
+        "bodyMatch",
+        "inlineStyles"
+      ],
+      "goals": [
+        "Verify no inline styles in served HTML"
+      ],
+      "activities": [
+        "Identify HTML document",
+        "Extract bodyMatch from HTML",
+        "Extract body content",
+        "Identify inlineStyles",
+        "Compare inlineStyles to null",
+        "Verify expected result"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"system.under.test\", \"bodyMatch\", \"inlineStyles\"]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify no inline styles in served HTML\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Identify HTML document\",\n    \"Extract bodyMatch from HTML\",\n    \"Extract body content\",\n    \"Identify inlineStyles\",\n    \"Compare inlineStyles to null\",\n    \"Verify expected result\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 462,
+          "output_tokens": 23,
+          "seconds": 0.595,
+          "wall_seconds": 0.598
+        },
+        {
+          "input_tokens": 424,
+          "output_tokens": 24,
+          "seconds": 0.618,
+          "wall_seconds": 0.621
+        },
+        {
+          "input_tokens": 415,
+          "output_tokens": 59,
+          "seconds": 1.493,
+          "wall_seconds": 1.496
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_StubHandlerTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/StubHandlerTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:14:51.521382+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "StubHandlerTest",
+      "objects": [
+        "{{ operation }}Handler",
+        "{{ pojo_name }}",
+        "ResourceHandlerRequest",
+        "ProgressEvent"
+      ],
+      "goals": [
+        "Verify that `{{ operation }}Handler.handleRequest` returns a non-null `ProgressEvent` with `OperationStatus.SUCCESS` when invoked with a default `desiredResourceState` and `null` `CallbackContext`.",
+        "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` contains the `desiredResourceState` from the request as its `resourceModel`.",
+        "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` indicates no pending callback by having a `null` `callbackContext` and `0` `callbackDelaySeconds`.",
+        "Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` has `null` `resourceModels`, `null` `message`, and `null` `errorCode`."
+      ],
+      "activities": [
+        "Mock AmazonWebServicesClientProxy",
+        "Mock Logger",
+        "Instantiate the {{ operation }}Handler",
+        "Create an empty {{ pojo_name }} resource model",
+        "Build a ResourceHandlerRequest with the desired resource state set to the created model",
+        "Invoke the handler's handleRequest method with the mocked proxy, the request, null callback context, and the mocked logger",
+        "Assert that the response is not null",
+        "Assert that the response status is SUCCESS",
+        "Assert that the response's callback context is null",
+        "Assert that the response's callback delay is 0",
+        "Assert that the response's resource model matches the desired resource state from the request",
+        "Assert that the response's resource models list is null",
+        "Assert that the response's message is null",
+        "Assert that the response's error code is null"
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"{{ operation }}Handler\",\n    \"{{ pojo_name }}\",\n    \"ResourceHandlerRequest\",\n    \"ProgressEvent\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `{{ operation }}Handler.handleRequest` returns a non-null `ProgressEvent` with `OperationStatus.SUCCESS` when invoked with a default `desiredResourceState` and `null` `CallbackContext`.\", \"Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` contains the `desiredResourceState` from the request as its `resourceModel`.\", \"Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` indicates no pending callback by having a `null` `callbackContext` and `0` `callbackDelaySeconds`.\", \"Verify that the `ProgressEvent` returned by `{{ operation }}Handler.handleRequest` has `null` `resourceModels`, `null` `message`, and `null` `errorCode`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Mock AmazonWebServicesClientProxy\", \"Mock Logger\", \"Instantiate the {{ operation }}Handler\", \"Create an empty {{ pojo_name }} resource model\", \"Build a ResourceHandlerRequest with the desired resource state set to the created model\", \"Invoke the handler's handleRequest method with the mocked proxy, the request, null callback context, and the mocked logger\", \"Assert that the response is not null\", \"Assert that the response status is SUCCESS\", \"Assert that the response's callback context is null\", \"Assert that the response's callback delay is 0\", \"Assert that the response's resource model matches the desired resource state from the request\", \"Assert that the response's resource models list is null\", \"Assert that the response's message is null\", \"Assert that the response's error code is null\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 763,
+          "output_tokens": 48,
+          "thinking_tokens": 2242,
+          "seconds": 12.673,
+          "attempts": 1,
+          "wall_seconds": 17.673
+        },
+        {
+          "input_tokens": 725,
+          "output_tokens": 170,
+          "thinking_tokens": 2268,
+          "seconds": 11.138,
+          "attempts": 1,
+          "wall_seconds": 16.138
+        },
+        {
+          "input_tokens": 717,
+          "output_tokens": 177,
+          "thinking_tokens": 963,
+          "seconds": 5.834,
+          "attempts": 1,
+          "wall_seconds": 10.834
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

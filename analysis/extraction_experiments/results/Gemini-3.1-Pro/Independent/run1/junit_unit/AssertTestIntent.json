@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_AssertTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/AssertTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T21:18:07.785849+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "AssertTest",
+      "objects": [
+        "List.size()"
+      ],
+      "goals": [
+        "Verify that the mocked list returns the configured value when its size method is called."
+      ],
+      "activities": [
+        "Mock mockList.size() to return 999",
+        "Assert that mockList.size() is equal to 999 using Hamcrest MatcherAssert",
+        "Assert that mockList.size() is equal to 999 using AssertJ Assertions",
+        "Assert that mockList.size() is equal to 999 using JUnit Jupiter Assertions"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"List.size()\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the mocked list returns the configured value when its size method is called.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock mockList.size() to return 999\",\n    \"Assert that mockList.size() is equal to 999 using Hamcrest MatcherAssert\",\n    \"Assert that mockList.size() is equal to 999 using AssertJ Assertions\",\n    \"Assert that mockList.size() is equal to 999 using JUnit Jupiter Assertions\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 581,
+          "output_tokens": 9,
+          "thinking_tokens": 612,
+          "seconds": 7.46,
+          "attempts": 1,
+          "wall_seconds": 12.46
+        },
+        {
+          "input_tokens": 543,
+          "output_tokens": 31,
+          "thinking_tokens": 384,
+          "seconds": 8.383,
+          "attempts": 1,
+          "wall_seconds": 13.383
+        },
+        {
+          "input_tokens": 535,
+          "output_tokens": 98,
+          "thinking_tokens": 751,
+          "seconds": 10.366,
+          "attempts": 1,
+          "wall_seconds": 15.366
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

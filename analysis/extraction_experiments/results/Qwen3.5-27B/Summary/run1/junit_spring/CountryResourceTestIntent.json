@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_CountryResourceTest",
+  "source_file": "Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-24T21:09:15.312197+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "summary": "This test case verifies the `/countries` endpoint of a Spring Boot application running on a random port. It sends a GET request to the `/countries` path and asserts that the resulting response string contains both \"Brasil\" and \"Brazil\".",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the `/countries` endpoint of a Spring Boot application running on a random port. It sends a GET request to the `/countries` path and asserts that the resulting response string contains both \"Brasil\" and \"Brazil\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 258,
+          "output_tokens": 868,
+          "seconds": 83.638,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Java test case (`CountryResourceTest.java`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Code:**\n    *   **Class:** `CountryResourceTest`\n    *   **Package:** `com.github.andrelugomes.countries.resources`\n    *   **Annotations:**\n        *   `@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)`: Indicates this is an integration test running a Spring Boot application on a random port.\n        *   `@LocalServerPort`: Injects the port number where the test server is running.\n        *   `@Autowired`: Injects a `TestRestTemplate` for making HTTP requests.\n    *   **Test Method:** `shouldReturnCountries`\n    *   **Action:**\n        *   Constructs a URL using `localhost`, the injected `port`, and the path `/countries`.\n        *   Makes a GET request using `restTemplate.getForObject(..., String.class)`.\n        *   Stores the response in a `String` variable named `response`.\n    *   **Assertions:**\n        *   `assertThat(response).contains(\"Brasil\");`: Checks if the response string contains \"Brasil\".\n        *   `assertThat(response).contains(\"Brazil\");`: Checks if the response string contains \"Brazil\".\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English based *only* on the code.\n    *   *Subject:* The test verifies the `/countries` endpoint.\n    *   *Setup:* It starts a Spring Boot application on a random port.\n    *   *Execution:* It sends a GET request to `/countries`.\n    *   *Verification:* It asserts that the response body contains the strings \"Brasil\" and \"Brazil\".\n\n4.  **Refining the Summary (adhering to constraints):**\n    *   *Constraint Check:* No emoji? Yes. English? Yes. No invented behavior? Yes (e.g., don't say it returns JSON unless the code implies it, though `String.class` suggests raw response, I should stick to \"response string\").\n    *   *Draft:* This test verifies the countries endpoint of a Spring Boot application. It starts the server on a random port and sends a GET request to the /countries path. The test asserts that the response string contains both \"Brasil\" and \"Brazil\".\n\n5.  **Final Polish:**\n    *   Make it concise and accurate.\n    *   \"This integration test verifies the behavior of the `/countries` endpoint.\"\n    *   \"It configures a Spring Boot application to run on a random port.\"\n    *   \"It performs a GET request to the `/countries` URL.\"\n    *   \"It asserts that the returned response string includes the text 'Brasil' and 'Brazil'.\"\n\n6.  **Final Output Generation:** (Combining into a coherent paragraph)\n    This test case verifies the `/countries` endpoint of a Spring Boot application running on a random port. It sends a GET request to the `/countries` path and asserts that the resulting response string contains both \"Brasil\" and \"Brazil\".\n\n7.  **Review against constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what test shows? Yes (doesn't assume JSON format, just String response).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n8.  **Final Decision:** The drafted summary looks good. I will present it clearly.cw",
+          "thinking_finished": true,
+          "wall_seconds": 83.645
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

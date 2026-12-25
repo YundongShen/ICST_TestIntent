@@ -1,0 +1,132 @@
+{
+  "test_case_id": "tc_Amazon.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Amazon.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:22:53.981824+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "objects": [
+        "https://www.amazon.in/",
+        "#nav-link-accountList",
+        "[type=email",
+        ".a-button-input",
+        "#ap_password",
+        "#signInSubmit"
+      ],
+      "goals": [
+        "Verify that a user can navigate to Amazon.in, initiate the sign-in process, input an email, proceed to the password input, enter a password, and submit the login form."
+      ],
+      "activities": [
+        "Navigate to the URL 'https://www.amazon.in/'",
+        "Hover over the element identified by '#nav-link-accountList'",
+        "Click the element identified by '#nav-link-accountList'",
+        "Type 'grewal.pukhraj@gmail.com' into the element identified by '[type=email'",
+        "Click the element identified by '.a-button-input'",
+        "Type 'Password@1' into the element identified by '#ap_password'",
+        "Click the element identified by '#signInSubmit'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://www.amazon.in/\", \"#nav-link-accountList\", \"[type=email\", \".a-button-input\", \"#ap_password\", \"#signInSubmit\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a user can navigate to Amazon.in, initiate the sign-in process, input an email, proceed to the password input, enter a password, and submit the login form.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL 'https://www.amazon.in/'\", \"Hover over the element identified by '#nav-link-accountList'\", \"Click the element identified by '#nav-link-accountList'\", \"Type 'grewal.pukhraj@gmail.com' into the element identified by '[type=email'\", \"Click the element identified by '.a-button-input'\", \"Type 'Password@1' into the element identified by '#ap_password'\", \"Click the element identified by '#signInSubmit'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 411,
+          "output_tokens": 41,
+          "thinking_tokens": 1014,
+          "seconds": 6.045,
+          "attempts": 1,
+          "wall_seconds": 11.045
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 43,
+          "thinking_tokens": 2586,
+          "seconds": 19.936,
+          "attempts": 1,
+          "wall_seconds": 24.937
+        },
+        {
+          "input_tokens": 458,
+          "output_tokens": 113,
+          "thinking_tokens": 834,
+          "seconds": 6.034,
+          "attempts": 1,
+          "wall_seconds": 11.035
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "objects": [
+        "#twotabsearchtextbox",
+        "#nav-search-submit-button",
+        "//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']",
+        "#add-to-cart-button",
+        "//span[@class='a-button-inner']//input[@value='Proceed to checkout']"
+      ],
+      "goals": [
+        "Verify that the Amazon website allows a user to search for 'T-shirt' using the search input field (#twotabsearchtextbox) and search button (#nav-search-submit-button), click the first search result link, add the product to the cart via the 'Add to Cart' button (#add-to-cart-button), and proceed to checkout via the 'Proceed to checkout' button."
+      ],
+      "activities": [
+        "Navigate to the URL \"https://www.amazon.in/\".",
+        "Type \"T-shirt\" into the search input field (#twotabsearchtextbox).",
+        "Click the search button (#nav-search-submit-button).",
+        "Find the first search result link (//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']), remove its 'target' attribute, and click it.",
+        "Click the \"Add to Cart\" button (#add-to-cart-button).",
+        "Click the \"Proceed to checkout\" button (//span[@class='a-button-inner']//input[@value='Proceed to checkout'])."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"#twotabsearchtextbox\", \"#nav-search-submit-button\", \"//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']\", \"#add-to-cart-button\", \"//span[@class='a-button-inner']//input[@value='Proceed to checkout']\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Amazon website allows a user to search for 'T-shirt' using the search input field (#twotabsearchtextbox) and search button (#nav-search-submit-button), click the first search result link, add the product to the cart via the 'Add to Cart' button (#add-to-cart-button), and proceed to checkout via the 'Proceed to checkout' button.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL \\\"https://www.amazon.in/\\\".\", \"Type \\\"T-shirt\\\" into the search input field (#twotabsearchtextbox).\", \"Click the search button (#nav-search-submit-button).\", \"Find the first search result link (//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']), remove its 'target' attribute, and click it.\", \"Click the \\\"Add to Cart\\\" button (#add-to-cart-button).\", \"Click the \\\"Proceed to checkout\\\" button (//span[@class='a-button-inner']//input[@value='Proceed to checkout']).\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 491,
+          "output_tokens": 127,
+          "thinking_tokens": 1239,
+          "seconds": 7.199,
+          "attempts": 1,
+          "wall_seconds": 12.199
+        },
+        {
+          "input_tokens": 585,
+          "output_tokens": 88,
+          "thinking_tokens": 1981,
+          "seconds": 10.556,
+          "attempts": 1,
+          "wall_seconds": 15.556
+        },
+        {
+          "input_tokens": 669,
+          "output_tokens": 199,
+          "thinking_tokens": 663,
+          "seconds": 5.081,
+          "attempts": 1,
+          "wall_seconds": 10.081
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

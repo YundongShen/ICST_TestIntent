@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/GraphTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "intent": {
+        "objects": [
+          "src.Graph.NumberOfIslands"
+        ],
+        "goals": [
+          "Verify that the NumberOfIslands.numIslands method returns 3 for the provided 4x5 character grid input"
+        ],
+        "activities": [
+          "Initialize a 2D char array grid with rows of '1' and '0' characters",
+          "Assign the integer value 3 to the expected answer variable",
+          "Create a new NumberOfIslands instance from the mocked Graph object",
+          "Execute the numIslands method on the instance passing the grid",
+          "Verify the method return value matches the expected answer using assertEquals"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 467,
+          "output_tokens": 17,
+          "seconds": 2.23,
+          "wall_seconds": 2.236
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 235,
+          "output_tokens": 15,
+          "seconds": 1.949,
+          "wall_seconds": 1.954
+        }
+      ]
+    }
+  ]
+}

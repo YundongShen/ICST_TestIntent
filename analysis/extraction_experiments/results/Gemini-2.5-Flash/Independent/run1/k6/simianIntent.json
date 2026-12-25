@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_simian",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/simian.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:18:55.123634+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "simian",
+      "objects": [
+        "http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian"
+      ],
+      "goals": [
+        "Verify that the HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the specified JSON payload results in an HTTP status code of 200.",
+        "Verify that the total number of HTTP requests made during the test execution is less than 1200."
+      ],
+      "activities": [
+        "Prepare a JSON payload with a DNA sequence array: [\"ATGCGA\", \"CAGTGC\", \"TTATGT\", \"AGAAGG\", \"CCCCTA\", \"TCACTG\"].",
+        "Prepare HTTP request headers including 'Content-Type: application/json'.",
+        "Send an HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the prepared JSON payload and headers.",
+        "Pause execution for 1 second.",
+        "Verify that the HTTP response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the specified JSON payload results in an HTTP status code of 200.\", \"Verify that the total number of HTTP requests made during the test execution is less than 1200.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Prepare a JSON payload with a DNA sequence array: [\\\"ATGCGA\\\", \\\"CAGTGC\\\", \\\"TTATGT\\\", \\\"AGAAGG\\\", \\\"CCCCTA\\\", \\\"TCACTG\\\"].\", \"Prepare HTTP request headers including 'Content-Type: application/json'.\", \"Send an HTTP POST request to 'http://simian-api.us-east-1.elasticbeanstalk.com/dna/simian' with the prepared JSON payload and headers.\", \"Pause execution for 1 second.\", \"Verify that the HTTP response status code is 200.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 636,
+          "output_tokens": 28,
+          "thinking_tokens": 910,
+          "seconds": 5.659,
+          "attempts": 1,
+          "wall_seconds": 10.66
+        },
+        {
+          "input_tokens": 598,
+          "output_tokens": 77,
+          "thinking_tokens": 1182,
+          "seconds": 8.27,
+          "attempts": 1,
+          "wall_seconds": 13.27
+        },
+        {
+          "input_tokens": 590,
+          "output_tokens": 129,
+          "thinking_tokens": 1396,
+          "seconds": 7.789,
+          "attempts": 1,
+          "wall_seconds": 12.789
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,142 @@
+{
+  "test_case_id": "tc_put.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/put.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:23:47.320882+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "put.test_1",
+      "objects": [
+        "webapp",
+        "webapp's POST /comment endpoint",
+        "webapp's PUT /comment/:id endpoint",
+        "db.collection('comments')",
+        "db.collection('users')"
+      ],
+      "goals": [
+        "Verify that the PUT `/comment/{commentId}` endpoint successfully updates the 'content' field of an existing comment in the database.",
+        "Verify that the PUT `/comment/{commentId}` endpoint responds with an HTTP status code 200 (OK) upon successful update.",
+        "Verify that the PUT `/comment/{commentId}` endpoint responds with a content type of 'application/json' upon successful update."
+      ],
+      "activities": [
+        "Connect to the MongoDB database.",
+        "Insert a test user with name 'testUser' and username 'testUser' into the 'users' collection.",
+        "Send a POST request to the '/comment' endpoint with authorization token and comment data: 'name=testuser', 'userId=123', 'postId=456', 'content=how are you'.",
+        "Extract the ID of the created comment from the response.",
+        "Send a PUT request to the '/comment/:id' endpoint using the extracted comment ID, with authorization token and updated content: 'commentId=<testCommentID>', 'content=music is my life'.",
+        "Assert that the response status code is 200.",
+        "Assert that the response content type is 'application/json'.",
+        "Query the 'comments' collection in the database to find the comment by its ID.",
+        "Assert that the 'content' field of the retrieved comment is 'music is my life'.",
+        "Delete the test user with username 'testUser' from the 'users' collection.",
+        "Delete the test comment with name 'testuser' from the 'comments' collection.",
+        "Close the MongoDB database connections."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"webapp\", \"webapp's POST /comment endpoint\", \"webapp's PUT /comment/:id endpoint\", \"db.collection('comments')\", \"db.collection('users')\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the PUT `/comment/{commentId}` endpoint successfully updates the 'content' field of an existing comment in the database.\", \"Verify that the PUT `/comment/{commentId}` endpoint responds with an HTTP status code 200 (OK) upon successful update.\", \"Verify that the PUT `/comment/{commentId}` endpoint responds with a content type of 'application/json' upon successful update.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Connect to the MongoDB database.\", \"Insert a test user with name 'testUser' and username 'testUser' into the 'users' collection.\", \"Send a POST request to the '/comment' endpoint with authorization token and comment data: 'name=testuser', 'userId=123', 'postId=456', 'content=how are you'.\", \"Extract the ID of the created comment from the response.\", \"Send a PUT request to the '/comment/:id' endpoint using the extracted comment ID, with authorization token and updated content: 'commentId=<testCommentID>', 'content=music is my life'.\", \"Assert that the response status code is 200.\", \"Assert that the response content type is 'application/json'.\", \"Query the 'comments' collection in the database to find the comment by its ID.\", \"Assert that the 'content' field of the retrieved comment is 'music is my life'.\", \"Delete the test user with username 'testUser' from the 'users' collection.\", \"Delete the test comment with name 'testuser' from the 'comments' collection.\", \"Close the MongoDB database connections.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1003,
+          "output_tokens": 41,
+          "thinking_tokens": 1751,
+          "seconds": 10.794,
+          "attempts": 1,
+          "wall_seconds": 15.794
+        },
+        {
+          "input_tokens": 965,
+          "output_tokens": 87,
+          "thinking_tokens": 1109,
+          "seconds": 7.555,
+          "attempts": 1,
+          "wall_seconds": 12.556
+        },
+        {
+          "input_tokens": 957,
+          "output_tokens": 244,
+          "thinking_tokens": 982,
+          "seconds": 5.908,
+          "attempts": 1,
+          "wall_seconds": 10.908
+        }
+      ]
+    },
+    {
+      "test_case": "put.test_2",
+      "objects": [
+        "webapp",
+        "db.collection('users')",
+        "db.collection('comments')",
+        "/comment (POST endpoint)",
+        "/comment/:id (PUT endpoint)"
+      ],
+      "goals": [
+        "Verify that the PUT /comment/{id} endpoint returns a 404 status code when the 'content' field is missing from the request body for updating a comment."
+      ],
+      "activities": [
+        "Connect to the MongoDB database.",
+        "Insert a user with username 'testUser' into the 'users' collection.",
+        "Send a POST request to '/comment' with authorization and comment data (name='testuser', userId='123', postId='456', content='how are you').",
+        "Extract the `_id` of the created comment from the POST response.",
+        "Send a PUT request to `/comment/:id` (using the extracted comment ID) with authorization and only `commentId`, omitting the 'content' field.",
+        "Assert that the response status code is 404.",
+        "Delete the user with username 'testUser' from the 'users' collection.",
+        "Delete the comment with name 'testuser' from the 'comments' collection.",
+        "Close the MongoDB client connection.",
+        "Close the MongoDB connection initiated by the server module."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"webapp\", \"db.collection('users')\", \"db.collection('comments')\", \"/comment (POST endpoint)\", \"/comment/:id (PUT endpoint)\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the PUT /comment/{id} endpoint returns a 404 status code when the 'content' field is missing from the request body for updating a comment.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Connect to the MongoDB database.\", \"Insert a user with username 'testUser' into the 'users' collection.\", \"Send a POST request to '/comment' with authorization and comment data (name='testuser', userId='123', postId='456', content='how are you').\", \"Extract the `_id` of the created comment from the POST response.\", \"Send a PUT request to `/comment/:id` (using the extracted comment ID) with authorization and only `commentId`, omitting the 'content' field.\", \"Assert that the response status code is 404.\", \"Delete the user with username 'testUser' from the 'users' collection.\", \"Delete the comment with name 'testuser' from the 'comments' collection.\", \"Close the MongoDB client connection.\", \"Close the MongoDB connection initiated by the server module.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 932,
+          "output_tokens": 35,
+          "thinking_tokens": 2903,
+          "seconds": 15.059,
+          "attempts": 1,
+          "wall_seconds": 20.059
+        },
+        {
+          "input_tokens": 894,
+          "output_tokens": 40,
+          "thinking_tokens": 816,
+          "seconds": 5.513,
+          "attempts": 1,
+          "wall_seconds": 10.513
+        },
+        {
+          "input_tokens": 886,
+          "output_tokens": 181,
+          "thinking_tokens": 1684,
+          "seconds": 8.109,
+          "attempts": 1,
+          "wall_seconds": 13.109
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

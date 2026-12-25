@@ -1,0 +1,191 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/csp.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "csp.spec_1",
+      "intent": {
+        "objects": [
+          "/",
+          "content-security-policy"
+        ],
+        "goals": [
+          "Verify that the server returns a 'content-security-policy' header containing specific strict directives (default-src 'none', script-src 'self', style-src 'self', img-src 'self' data:, frame-src blob:, object-src blob:, and form-action 'none') when navigating to the root URL."
+        ],
+        "activities": [
+          "Navigate to the root URL ('/')",
+          "Assert that the response is not null",
+          "Retrieve the headers from the response",
+          "Retrieve the 'content-security-policy' header",
+          "Assert that the 'content-security-policy' header is defined",
+          "Assert that the 'content-security-policy' header contains \"default-src 'none'\"",
+          "Assert that the 'content-security-policy' header contains \"script-src 'self'\"",
+          "Assert that the 'content-security-policy' header contains \"style-src 'self'\"",
+          "Assert that the 'content-security-policy' header contains \"img-src 'self' data:\"",
+          "Assert that the 'content-security-policy' header contains \"frame-src blob:\"",
+          "Assert that the 'content-security-policy' header contains \"object-src blob:\"",
+          "Assert that the 'content-security-policy' header contains \"form-action 'none'\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 575,
+          "output_tokens": 11,
+          "seconds": 1.596,
+          "wall_seconds": 1.602
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 373,
+          "output_tokens": 11,
+          "seconds": 1.548,
+          "wall_seconds": 1.554
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_2",
+      "intent": {
+        "objects": [
+          "page.goto",
+          "response.headers"
+        ],
+        "goals": [
+          "Verify that the server response for the root URL includes the expected security headers (x-content-type-options, x-frame-options, referrer-policy, and permissions-policy) with their appropriate secure values."
+        ],
+        "activities": [
+          "Navigate to the root URL ('/')",
+          "Verify that the response is not null",
+          "Retrieve the response headers",
+          "Verify that the 'x-content-type-options' header is 'nosniff'",
+          "Verify that the 'x-frame-options' header is 'DENY'",
+          "Verify that the 'referrer-policy' header is 'strict-origin-when-cross-origin'",
+          "Verify that the 'permissions-policy' header contains 'camera=()'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 409,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.532,
+          "wall_seconds": 1.537
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_3",
+      "intent": {
+        "objects": [
+          "/",
+          "[data-testid=\"items-container\"]"
+        ],
+        "goals": [
+          "Verify that navigating to the root page and loading the items container does not trigger any Content Security Policy (CSP) violations or page errors."
+        ],
+        "activities": [
+          "Initialize an empty violations array",
+          "Listen to console events and push messages containing 'Content-Security-Policy' or 'CSP' to the violations array",
+          "Listen to pageerror events and push error messages to the violations array",
+          "Navigate the page to the root URL ('/')",
+          "Wait for the selector '[data-testid=\"items-container\"]'",
+          "Wait for a timeout of 500 milliseconds",
+          "Assert that the violations array has a length of 0"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 452,
+          "output_tokens": 17,
+          "seconds": 2.172,
+          "wall_seconds": 2.178
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 265,
+          "output_tokens": 17,
+          "seconds": 2.121,
+          "wall_seconds": 2.126
+        }
+      ]
+    },
+    {
+      "test_case": "csp.spec_4",
+      "intent": {
+        "objects": [
+          "/"
+        ],
+        "goals": [
+          "Verify that the served HTML body content does not contain inline style attributes"
+        ],
+        "activities": [
+          "Send a GET request to the root path ('/').",
+          "Retrieve the text content of the response.",
+          "Extract the body content from the response text using a regular expression.",
+          "Search the extracted body content for inline style attributes (' style=\"').",
+          "Assert that the search result for inline styles is null."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 369,
+          "output_tokens": 17,
+          "seconds": 2.139,
+          "wall_seconds": 2.144
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 209,
+          "output_tokens": 11,
+          "seconds": 1.511,
+          "wall_seconds": 1.516
+        }
+      ]
+    }
+  ]
+}

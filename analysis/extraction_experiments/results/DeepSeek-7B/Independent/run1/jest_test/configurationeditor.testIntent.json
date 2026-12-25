@@ -1,0 +1,111 @@
+{
+  "test_case_id": "tc_configurationeditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:58:48.593055+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "objects": [
+        "Form",
+        "configuration-editor"
+      ],
+      "goals": [
+        "Test Goal: Verify that the configuration editor directive is correctly inserted and displays a form"
+      ],
+      "activities": [
+        "Load module 'polestar'",
+        "Create new scope and inject $compile",
+        "Compile and insert compiled element into scope",
+        "Inject mock 'Config' into module 'polestar'",
+        "Check if form is present in compiled element",
+        "Assert form length is 1"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Form\",\n\"configuration-editor\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test Goal: Verify that the configuration editor directive is correctly inserted and displays a form\"\n]\n}"
+        },
+        {
+          "response": "Here's the output based on the provided definition and procedure:\n\n```json\n{\n  \"activities\": [\n    \"Load module 'polestar'\",\n    \"Create new scope and inject $compile\",\n    \"Compile and insert compiled element into scope\",\n    \"Inject mock 'Config' into module 'polestar'\",\n    \"Check if form is present in compiled element\",\n    \"Assert form length is 1\"\n  ]\n}\n```\n\nThis output follows the provided definition and procedure by identifying each discrete action in the test, describing their semantic meaning, and preserving their execution order."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 492,
+          "output_tokens": 21,
+          "seconds": 0.546,
+          "wall_seconds": 0.55
+        },
+        {
+          "input_tokens": 454,
+          "output_tokens": 30,
+          "seconds": 0.762,
+          "wall_seconds": 0.766
+        },
+        {
+          "input_tokens": 445,
+          "output_tokens": 130,
+          "seconds": 3.266,
+          "wall_seconds": 3.269
+        }
+      ]
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "objects": [
+        "Directive: configurationEditor",
+        "configuration-editor",
+        "Config"
+      ],
+      "goals": [
+        "verify configuration editor functionality"
+      ],
+      "activities": [
+        "Identify directive: configurationEditor",
+        "load the directive's module",
+        "inject Config",
+        "attach Config to isolate scope"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Directive: configurationEditor\", \"configuration-editor\", \"Config\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify configuration editor functionality\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identify directive: configurationEditor\", \"load the directive's module\", \"inject Config\", \"attach Config to isolate scope\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 500,
+          "output_tokens": 22,
+          "seconds": 0.57,
+          "wall_seconds": 0.574
+        },
+        {
+          "input_tokens": 462,
+          "output_tokens": 14,
+          "seconds": 0.369,
+          "wall_seconds": 0.372
+        },
+        {
+          "input_tokens": 453,
+          "output_tokens": 34,
+          "seconds": 0.867,
+          "wall_seconds": 0.87
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

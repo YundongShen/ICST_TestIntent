@@ -1,0 +1,71 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/junit_unit/EstadistiquesTest_1.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "EstadistiquesTest_1",
+      "initial_intent": {
+        "objects": [
+          "Estadistiques",
+          "Estadistiques.afegirPartida",
+          "Estadistiques.getRanking"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking returns the added Partida instances in the expected order given their specific mocked configurations"
+        ],
+        "activities": [
+          "Assert mock p1 is not null",
+          "Configure mock p1 to return turn 2, four green codes, and finished status",
+          "Assert mock p2 is not null",
+          "Configure mock p2 to return turn 3, four green codes, and finished status",
+          "Assert mock p3 is not null",
+          "Configure mock p3 to return five green codes and finished status",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Add p1 to Estadistiques",
+          "Add p2 to Estadistiques",
+          "Add p3 to Estadistiques",
+          "Assert Estadistiques ranking equals expected list"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Estadistiques",
+          "Estadistiques.afegirPartida",
+          "Estadistiques.getRanking"
+        ],
+        "goals": [
+          "Verify that Estadistiques.getRanking returns the added Partida instances in the expected order given their specific mocked configurations"
+        ],
+        "activities": [
+          "Assert mock p1 is not null",
+          "Configure mock p1 to return turn 2, four green codes, and finished status",
+          "Assert mock p2 is not null",
+          "Configure mock p2 to return turn 3, four green codes, and finished status",
+          "Assert mock p3 is not null",
+          "Configure mock p3 to return five green codes and finished status",
+          "Create expected list solucio containing p3, p1, and p2",
+          "Instantiate Estadistiques object",
+          "Add p1 to Estadistiques",
+          "Add p2 to Estadistiques",
+          "Add p3 to Estadistiques",
+          "Assert Estadistiques ranking equals expected list"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

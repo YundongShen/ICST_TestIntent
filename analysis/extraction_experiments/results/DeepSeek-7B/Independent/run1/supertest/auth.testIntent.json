@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_auth.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/auth.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:10:43.039731+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "objects": [
+        "testuser",
+        "test@example.com",
+        "password123"
+      ],
+      "goals": [
+        "verify user registration and authentication"
+      ],
+      "activities": [
+        "Register a new user",
+        "Send a POST request to /api/auth/register",
+        "Send a JSON object with the following properties: username, email, and password",
+        "Expect a 201 status code and a token property in the response",
+        "Test MongoDB connection",
+        "Ensure useNewUrlParser and useUnifiedTopology are set to true",
+        "Close MongoDB connection after tests"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"testuser\", \"test@example.com\", \"password123\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify user registration and authentication\"]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Register a new user\",\n    \"Send a POST request to /api/auth/register\",\n    \"Send a JSON object with the following properties: username, email, and password\",\n    \"Expect a 201 status code and a token property in the response\",\n    \"Test MongoDB connection\",\n    \"Ensure useNewUrlParser and useUnifiedTopology are set to true\",\n    \"Close MongoDB connection after tests\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 526,
+          "output_tokens": 25,
+          "seconds": 0.645,
+          "wall_seconds": 0.65
+        },
+        {
+          "input_tokens": 488,
+          "output_tokens": 15,
+          "seconds": 0.393,
+          "wall_seconds": 0.396
+        },
+        {
+          "input_tokens": 479,
+          "output_tokens": 108,
+          "seconds": 2.711,
+          "wall_seconds": 2.715
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

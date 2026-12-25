@@ -1,0 +1,120 @@
+{
+  "test_case_id": "tc_send_message.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/send_message.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:09:52.583230+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "objects": [
+        "john"
+      ],
+      "goals": [
+        "Ensure that the server responds with JSON when a POST request is made to the '/send-message' endpoint with a valid request body and headers",
+        "Verify that the server responds with a 400 status code when a POST request is made to the '/send-message' endpoint with an invalid request body or headers"
+      ],
+      "activities": [
+        "Identifies the test artifact",
+        "Describes the test artifact",
+        "Extracts the test intent",
+        "Identifies the test artifact as a test for a POST request",
+        "Describes the test artifact as a test for a POST request",
+        "Identifies the endpoint as '/send-message'",
+        "Describes the endpoint as '/send-message'",
+        "Identifies the expected status code as 400",
+        "Describes the expected status code as 'bad request'",
+        "Identifies the expected content type as application/json",
+        "Describes the expected content type as 'application/json'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n    \"objects\": [\"john\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the server responds with JSON when a POST request is made to the '/send-message' endpoint with a valid request body and headers\",\n\"Verify that the server responds with a 400 status code when a POST request is made to the '/send-message' endpoint with an invalid request body or headers\"\n]\n}"
+        },
+        {
+          "response": "{\n    \"activities\": [\"Identifies the test artifact\", \"Describes the test artifact\", \"Extracts the test intent\", \"Identifies the test artifact as a test for a POST request\", \"Describes the test artifact as a test for a POST request\", \"Identifies the endpoint as '/send-message'\", \"Describes the endpoint as '/send-message'\", \"Identifies the expected status code as 400\", \"Describes the expected status code as 'bad request'\", \"Identifies the expected content type as application/json\", \"Describes the expected content type as 'application/json'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 424,
+          "output_tokens": 12,
+          "seconds": 0.317,
+          "wall_seconds": 0.321
+        },
+        {
+          "input_tokens": 386,
+          "output_tokens": 79,
+          "seconds": 1.984,
+          "wall_seconds": 1.987
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 131,
+          "seconds": 3.275,
+          "wall_seconds": 3.279
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "objects": [
+        "sender",
+        "registrationIds",
+        "data",
+        "topic",
+        "mydata",
+        "aps",
+        "alert"
+      ],
+      "goals": [
+        "Ensure that the POST /send-message endpoint responds with JSON content-type when the Accept header is set to application/json"
+      ],
+      "activities": [
+        "POST /send-message",
+        "responds with json",
+        "responds with content type json",
+        "checks 200 status code"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"sender\", \"registrationIds\", \"data\", \"topic\", \"mydata\", \"aps\", \"alert\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the following is the extraction of the test goal:\n\n```json\n{\n  \"goals\": [\n    \"Ensure that the POST /send-message endpoint responds with JSON content-type when the Accept header is set to application/json\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"POST /send-message\",\n    \"responds with json\",\n    \"responds with content type json\",\n    \"checks 200 status code\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 529,
+          "output_tokens": 31,
+          "seconds": 0.795,
+          "wall_seconds": 0.798
+        },
+        {
+          "input_tokens": 491,
+          "output_tokens": 66,
+          "seconds": 1.67,
+          "wall_seconds": 1.674
+        },
+        {
+          "input_tokens": 482,
+          "output_tokens": 51,
+          "seconds": 1.29,
+          "wall_seconds": 1.293
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

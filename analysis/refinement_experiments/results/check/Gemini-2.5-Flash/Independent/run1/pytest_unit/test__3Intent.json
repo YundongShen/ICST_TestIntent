@@ -1,0 +1,94 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/test__3.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__3_1",
+      "intent": {
+        "objects": [
+          "find_data"
+        ],
+        "goals": [
+          "To verify that the `find_data` function returns a non-None result when a record matching the `search_value` ('Иванов Иван Иванович') is found in the `mock_sheet`.",
+          "To verify that the 'name' field of the record returned by the `find_data` function matches the `search_value` ('Иванов Иван Иванович') when a matching record is found in the `mock_sheet`."
+        ],
+        "activities": [
+          "Create a mock Google Sheets client.",
+          "Configure the mock client to provide a mock sheet.",
+          "Set the mock sheet's 'get_all_records' method to return a list of records: [{'name': 'Иванов Иван Иванович', 'certificate': '12345'}, {'name': 'Мария Петрова', 'certificate': '67890'}].",
+          "Define the search value as 'Иванов Иван Иванович'.",
+          "Execute the 'find_data' function with the mock sheet and the search value.",
+          "Assert that the result returned by 'find_data' is not None.",
+          "Assert that the 'name' field of the result matches the search value 'Иванов Иван Иванович'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 584,
+          "output_tokens": 17,
+          "seconds": 2.272,
+          "wall_seconds": 2.279
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 368,
+          "output_tokens": 17,
+          "seconds": 2.198,
+          "wall_seconds": 2.204
+        }
+      ]
+    },
+    {
+      "test_case": "test__3_2",
+      "intent": {
+        "objects": [
+          "certificates_cmd.find_data"
+        ],
+        "goals": [
+          "Verify that `find_data` returns `None` when the `search_value` is not found in the sheet data."
+        ],
+        "activities": [
+          "Configure a mock Google Sheets client to return a predefined list of records: `[{'name': 'Иванов Иван Иванович', 'certificate': '12345'}, {'name': 'Мария Петрова', 'certificate': '67890'}]` when `get_all_records` is invoked.",
+          "Call the `find_data` function with the configured mock sheet and the search value 'Николай Николаев'.",
+          "Verify that the `find_data` function returns `None`."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 478,
+          "output_tokens": 11,
+          "seconds": 1.619,
+          "wall_seconds": 1.626
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.574
+        }
+      ]
+    }
+  ]
+}

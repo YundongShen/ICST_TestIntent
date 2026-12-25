@@ -1,0 +1,88 @@
+{
+  "test_case_id": "tc_Amazon.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Amazon.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:14:24.519684+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "objects": [
+        "Amazon.in website",
+        "UI element with ID 'nav-link-accountList'",
+        "UI element with type 'email' attribute",
+        "UI element with class 'a-button-input'",
+        "UI element with ID 'ap_password'",
+        "UI element with ID 'signInSubmit'"
+      ],
+      "goals": [
+        "Attempt to log in to Amazon.in using email and password"
+      ],
+      "activities": [
+        "Navigate to 'https://www.amazon.in/'",
+        "Trigger mouseover event on the UI element with ID 'nav-link-accountList'",
+        "Click the UI element with ID 'nav-link-accountList'",
+        "Type 'grewal.pukhraj@gmail.com' into the UI element with type 'email'",
+        "Click the UI element with class 'a-button-input'",
+        "Type 'Password@1' into the UI element with ID 'ap_password'",
+        "Click the UI element with ID 'signInSubmit'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Amazon.in website\", \"UI element with ID 'nav-link-accountList'\", \"UI element with type 'email' attribute\", \"UI element with class 'a-button-input'\", \"UI element with ID 'ap_password'\", \"UI element with ID 'signInSubmit'\"], \"goals\": [\"Attempt to log in to Amazon.in using email and password\"], \"activities\": [\"Navigate to 'https://www.amazon.in/'\", \"Trigger mouseover event on the UI element with ID 'nav-link-accountList'\", \"Click the UI element with ID 'nav-link-accountList'\", \"Type 'grewal.pukhraj@gmail.com' into the UI element with type 'email'\", \"Click the UI element with class 'a-button-input'\", \"Type 'Password@1' into the UI element with ID 'ap_password'\", \"Click the UI element with ID 'signInSubmit'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 717,
+          "output_tokens": 199,
+          "thinking_tokens": 1524,
+          "seconds": 7.657,
+          "attempts": 1,
+          "wall_seconds": 12.657
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "objects": [
+        "Amazon search textbox (`#twotabsearchtextbox`)",
+        "Amazon search submit button (`#nav-search-submit-button`)",
+        "Amazon product link in search results (xpath: `//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']`)",
+        "Amazon add to cart button (`#add-to-cart-button`)",
+        "Amazon 'Proceed to checkout' button (xpath: `//span[@class='a-button-inner']//input[@value='Proceed to checkout']`)"
+      ],
+      "goals": [
+        "Verify the successful execution of the product search, add to cart, and proceed to checkout user flow on Amazon."
+      ],
+      "activities": [
+        "Navigate to Amazon homepage at `https://www.amazon.in/`",
+        "Type 'T-shirt' into the search textbox (`#twotabsearchtextbox`)",
+        "Click the search submit button (`#nav-search-submit-button`)",
+        "Click the first product link in search results (xpath: `//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']`), after removing its `target` attribute",
+        "Click the add to cart button (`#add-to-cart-button`)",
+        "Click the 'Proceed to checkout' button (xpath: `//span[@class='a-button-inner']//input[@value='Proceed to checkout']`)"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Amazon search textbox (`#twotabsearchtextbox`)\", \"Amazon search submit button (`#nav-search-submit-button`)\", \"Amazon product link in search results (xpath: `//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']`)\", \"Amazon add to cart button (`#add-to-cart-button`)\", \"Amazon 'Proceed to checkout' button (xpath: `//span[@class='a-button-inner']//input[@value='Proceed to checkout']`)\"], \"goals\": [\"Verify the successful execution of the product search, add to cart, and proceed to checkout user flow on Amazon.\"], \"activities\": [\"Navigate to Amazon homepage at `https://www.amazon.in/`\", \"Type 'T-shirt' into the search textbox (`#twotabsearchtextbox`)\", \"Click the search submit button (`#nav-search-submit-button`)\", \"Click the first product link in search results (xpath: `//div[@class='s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1']//a[@class='a-link-normal s-underline-text s-underline-link-text s-link-style a-text-normal']`), after removing its `target` attribute\", \"Click the add to cart button (`#add-to-cart-button`)\", \"Click the 'Proceed to checkout' button (xpath: `//span[@class='a-button-inner']//input[@value='Proceed to checkout']`)\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 797,
+          "output_tokens": 406,
+          "thinking_tokens": 1862,
+          "seconds": 10.752,
+          "attempts": 1,
+          "wall_seconds": 15.752
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,129 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/kalkulator.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the calculator correctly performs the addition operation '2 + 3' and displays '5'."
+        ],
+        "activities": [
+          "Navigate to 'http://127.0.0.1:8080'",
+          "Click the button with data-key '2'",
+          "Click the button with data-key '+'",
+          "Click the button with data-key '3'",
+          "Click the button with data-key '='",
+          "Verify the element with class 'display output' displays the text '5'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "intent": {
+        "objects": [
+          "[data-key=\"6\"]",
+          "[data-key=\"*\"]",
+          "[data-key=\"7\"]",
+          "[data-key=\"=\"]",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that the calculator correctly performs the multiplication of 6 by 7 and displays '42'."
+        ],
+        "activities": [
+          "Navigate to the calculator application at 'http://127.0.0.1:8080'.",
+          "Click the button labeled \"6\".",
+          "Click the button labeled \"*\".",
+          "Click the button labeled \"7\".",
+          "Click the button labeled \"=\".",
+          "Verify that the display output shows the text \"42\"."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 406,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 260,
+          "output_tokens": 11,
+          "seconds": 1.53,
+          "wall_seconds": 1.535
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "intent": {
+        "objects": [
+          "[data-key=\"9\"]",
+          "[data-key=\"clear\"]",
+          ".display .input",
+          ".display .output"
+        ],
+        "goals": [
+          "Verify that clicking the 'clear' button on the calculator empties both the input and output displays."
+        ],
+        "activities": [
+          "Navigate to the calculator application at `http://127.0.0.1:8080`.",
+          "Click the button with data-key '9'.",
+          "Click the button with data-key 'clear'.",
+          "Verify that the input display is empty.",
+          "Verify that the output display is empty."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 369,
+          "output_tokens": 17,
+          "seconds": 2.176,
+          "wall_seconds": 2.181
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 241,
+          "output_tokens": 11,
+          "seconds": 1.534,
+          "wall_seconds": 1.539
+        }
+      ]
+    }
+  ]
+}

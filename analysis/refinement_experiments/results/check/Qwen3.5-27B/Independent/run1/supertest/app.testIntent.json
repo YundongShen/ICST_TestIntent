@@ -1,0 +1,132 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/app.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "app.test_1",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to '/' returns an HTTP status code of 200",
+          "Verify that a GET request to '/' returns a response body of 'Helllooooo'"
+        ],
+        "activities": [
+          "Send GET request to '/' path",
+          "Assert response body is 'Helllooooo'",
+          "Assert HTTP status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 284,
+          "output_tokens": 17,
+          "seconds": 2.167,
+          "wall_seconds": 2.173
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 197,
+          "output_tokens": 11,
+          "seconds": 1.553,
+          "wall_seconds": 1.558
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_2",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to the /watermelon endpoint returns an HTTP status code of 200",
+          "Verify that a GET request to the /watermelon endpoint returns the response body \"watermelon 🐓\""
+        ],
+        "activities": [
+          "Send GET request to /watermelon endpoint",
+          "Verify response body contains 'watermelon 🐓'",
+          "Verify HTTP status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 295,
+          "output_tokens": 11,
+          "seconds": 1.569,
+          "wall_seconds": 1.574
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 210,
+          "output_tokens": 11,
+          "seconds": 1.552,
+          "wall_seconds": 1.557
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_3",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to /watermelon returns HTTP status 200 and response body 'watermelon 🐓'"
+        ],
+        "activities": [
+          "Initialize request agent with app",
+          "Send GET request to /watermelon",
+          "Verify response status code is 200",
+          "Verify response body is watermelon 🐓"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 281,
+          "output_tokens": 11,
+          "seconds": 1.57,
+          "wall_seconds": 1.576
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.551
+        }
+      ]
+    }
+  ]
+}

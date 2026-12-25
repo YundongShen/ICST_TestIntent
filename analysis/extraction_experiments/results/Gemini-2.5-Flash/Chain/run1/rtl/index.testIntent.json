@@ -1,0 +1,62 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/index.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:04:41.857360+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "objects": [
+        "SimpleMdeReact",
+        "textbox"
+      ],
+      "goals": [
+        "Verify that the SimpleMdeReact component renders a textbox that accepts and displays user-typed input."
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"SimpleMdeReact\", \"textbox\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the SimpleMdeReact component renders a textbox that accepts and displays user-typed input.\"]}"
+        },
+        {
+          "response": "[\"Render the SimpleMdeReact component.\", \"Locate the textbox element.\", \"Simulate typing \\\"hello\\\" into the textbox.\", \"Verify that the text \\\"hello\\\" is displayed on the screen.\"]"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 585,
+          "output_tokens": 12,
+          "thinking_tokens": 1358,
+          "seconds": 8.127,
+          "attempts": 1,
+          "wall_seconds": 13.127
+        },
+        {
+          "input_tokens": 564,
+          "output_tokens": 25,
+          "thinking_tokens": 734,
+          "seconds": 5.323,
+          "attempts": 1,
+          "wall_seconds": 10.323
+        },
+        {
+          "input_tokens": 585,
+          "output_tokens": 41,
+          "thinking_tokens": 1628,
+          "seconds": 8.576,
+          "attempts": 1,
+          "wall_seconds": 13.576
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,49 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "intent": {
+        "objects": [
+          "/countries"
+        ],
+        "goals": [
+          "Verify that a GET request to the /countries endpoint returns a response containing the strings 'Brasil' and 'Brazil'"
+        ],
+        "activities": [
+          "Send a GET request to the '/countries' endpoint and retrieve the response as a String",
+          "Assert that the response contains the string 'Brasil'",
+          "Assert that the response contains the string 'Brazil'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 391,
+          "output_tokens": 11,
+          "seconds": 1.579,
+          "wall_seconds": 1.585
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 198,
+          "output_tokens": 11,
+          "seconds": 1.522,
+          "wall_seconds": 1.527
+        }
+      ]
+    }
+  ]
+}

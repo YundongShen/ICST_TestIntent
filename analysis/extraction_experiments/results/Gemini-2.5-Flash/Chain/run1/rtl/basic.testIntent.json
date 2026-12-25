@@ -1,0 +1,78 @@
+{
+  "test_case_id": "tc_basic.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/basic.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:04:04.813554+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "objects": [
+        "App",
+        "listitem",
+        "text(/no items yet/i)",
+        "button (name: /add item/i)",
+        "'Item 1'"
+      ],
+      "goals": [
+        "Verify that the `App` component, when initially rendered, displays no `listitem` elements and shows the `text(/no items yet/i)`.",
+        "Verify that clicking the `button (name: /add item/i)` in the `App` component results in one `listitem` being displayed with `textContent` `'Item 1'`, and the `text(/no items yet/i)` is no longer in the document."
+      ],
+      "activities": [
+        "Set up user event simulation.",
+        "Render the `App` component.",
+        "Query for all elements with role 'listitem'.",
+        "Query for an element containing the `text(/no items yet/i)`.",
+        "Assert that the number of `listitem` elements is 0.",
+        "Assert that the element containing the `text(/no items yet/i)` is visible.",
+        "Get the `button (name: /add item/i)`.",
+        "Simulate a user clicking the `button (name: /add item/i)`.",
+        "Assert that the number of `listitem` elements is 1.",
+        "Assert that the `textContent` of the first `listitem` is `'Item 1'`.",
+        "Assert that the element containing the `text(/no items yet/i)` is not in the document."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"App\", \"listitem\", \"text(/no items yet/i)\", \"button (name: /add item/i)\", \"'Item 1'\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `App` component, when initially rendered, displays no `listitem` elements and shows the `text(/no items yet/i)`.\", \"Verify that clicking the `button (name: /add item/i)` in the `App` component results in one `listitem` being displayed with `textContent` `'Item 1'`, and the `text(/no items yet/i)` is no longer in the document.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set up user event simulation.\", \"Render the `App` component.\", \"Query for all elements with role 'listitem'.\", \"Query for an element containing the `text(/no items yet/i)`.\", \"Assert that the number of `listitem` elements is 0.\", \"Assert that the element containing the `text(/no items yet/i)` is visible.\", \"Get the `button (name: /add item/i)`.\", \"Simulate a user clicking the `button (name: /add item/i)`.\", \"Assert that the number of `listitem` elements is 1.\", \"Assert that the `textContent` of the first `listitem` is `'Item 1'`.\", \"Assert that the element containing the `text(/no items yet/i)` is not in the document.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 556,
+          "output_tokens": 36,
+          "thinking_tokens": 1293,
+          "seconds": 7.425,
+          "attempts": 1,
+          "wall_seconds": 12.425
+        },
+        {
+          "input_tokens": 559,
+          "output_tokens": 95,
+          "thinking_tokens": 1149,
+          "seconds": 6.969,
+          "attempts": 1,
+          "wall_seconds": 11.969
+        },
+        {
+          "input_tokens": 650,
+          "output_tokens": 174,
+          "thinking_tokens": 753,
+          "seconds": 5.137,
+          "attempts": 1,
+          "wall_seconds": 10.137
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

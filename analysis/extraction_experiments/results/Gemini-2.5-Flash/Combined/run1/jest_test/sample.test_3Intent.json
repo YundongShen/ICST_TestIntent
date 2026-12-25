@@ -1,0 +1,130 @@
+{
+  "test_case_id": "tc_sample.test_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/sample.test_3.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:28:55.474730+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "objects": [
+        "config"
+      ],
+      "goals": [
+        "verify that the config object is defined"
+      ],
+      "activities": [
+        "load authConfig.js into global.config",
+        "assert that config is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config\"], \"goals\": [\"verify that the config object is defined\"], \"activities\": [\"load authConfig.js into global.config\", \"assert that config is defined\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 669,
+          "output_tokens": 39,
+          "thinking_tokens": 1573,
+          "seconds": 8.448,
+          "attempts": 1,
+          "wall_seconds": 13.448
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "objects": [
+        "config.credentials.clientID"
+      ],
+      "goals": [
+        "Verify that config.credentials.clientID does not contain a client ID (GUID)."
+      ],
+      "activities": [
+        "Load the `authConfig.js` module and assign its export to `global.config`.",
+        "Create a regular expression `regexGuid` to validate GUID format.",
+        "Test the value of `config.credentials.clientID` against the `regexGuid` pattern.",
+        "Assert that the test result is `false`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config.credentials.clientID\"], \"goals\": [\"Verify that config.credentials.clientID does not contain a client ID (GUID).\"], \"activities\": [\"Load the `authConfig.js` module and assign its export to `global.config`.\", \"Create a regular expression `regexGuid` to validate GUID format.\", \"Test the value of `config.credentials.clientID` against the `regexGuid` pattern.\", \"Assert that the test result is `false`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 744,
+          "output_tokens": 101,
+          "thinking_tokens": 3027,
+          "seconds": 14.536,
+          "attempts": 1,
+          "wall_seconds": 19.537
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "objects": [
+        "config.credentials.tenantId"
+      ],
+      "goals": [
+        "Verify that config.credentials.tenantId is not a GUID"
+      ],
+      "activities": [
+        "Load `authConfig.js` and assign it to `global.config`",
+        "Assert that `config.credentials.tenantId` does not match a GUID regular expression"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"config.credentials.tenantId\"], \"goals\": [\"Verify that config.credentials.tenantId is not a GUID\"], \"activities\": [\"Load `authConfig.js` and assign it to `global.config`\", \"Assert that `config.credentials.tenantId` does not match a GUID regular expression\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 745,
+          "output_tokens": 68,
+          "thinking_tokens": 2199,
+          "seconds": 12.943,
+          "attempts": 1,
+          "wall_seconds": 17.943
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "objects": [
+        "app",
+        "the '/api' route"
+      ],
+      "goals": [
+        "Verify that the app's '/api' route returns a 401 status code when accessed without authentication."
+      ],
+      "activities": [
+        "Set the process.env.NODE_ENV environment variable to 'test'.",
+        "Send an HTTP GET request to the app's '/api' route.",
+        "Assert that the response status code is 401."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\", \"the '/api' route\"], \"goals\": [\"Verify that the app's '/api' route returns a 401 status code when accessed without authentication.\"], \"activities\": [\"Set the process.env.NODE_ENV environment variable to 'test'.\", \"Send an HTTP GET request to the app's '/api' route.\", \"Assert that the response status code is 401.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 691,
+          "output_tokens": 90,
+          "thinking_tokens": 2293,
+          "seconds": 12.664,
+          "attempts": 1,
+          "wall_seconds": 17.664
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,85 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/US13.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "intent": {
+        "objects": [
+          "navegador de diferentes cultivos",
+          "lista de plantas",
+          "planta"
+        ],
+        "goals": [
+          "Verify that entering a plant name in the crop navigation displays a list of plants whose names match the input"
+        ],
+        "activities": [
+          "Navigate to the crop navigation section",
+          "Enter the name of the plant",
+          "Verify that a list of plants appears",
+          "Verify that the plant names in the list match the search query"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The artifact lacks executable code or assertions to verify that the displayed list actually matches the search query; the 'Examples' table contains static placeholder data (e.g., 'Nombre de planta 1') rather than dynamic test cases linking specific search inputs to expected matching outputs.",
+          "not supported by the artifact: The artifact does not contain a mechanism to validate the 'matching' logic (e.g., checking if the returned names contain the search string), only a high-level description of the expected behavior."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The artifact lacks executable code or assertions to verify that the displayed list actually matches the search query; the 'Examples' table contains static placeholder data (e.g., 'Nombre de planta 1') rather than dynamic test cases linking specific search inputs to expected matching outputs.\",\n    \"The artifact does not contain a mechanism to validate the 'matching' logic (e.g., checking if the returned names contain the search string), only a high-level description of the expected behavior.\"\n  ]\n}",
+          "input_tokens": 413,
+          "output_tokens": 117,
+          "seconds": 12.119,
+          "wall_seconds": 12.125
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 206,
+          "output_tokens": 11,
+          "seconds": 1.529,
+          "wall_seconds": 1.535
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "intent": {
+        "objects": [
+          "planta",
+          "página detallada",
+          "Nombre de la planta seleccionada",
+          "Foto de la planta seleccionada",
+          "Datos basicos",
+          "Necesidades de la planta",
+          "Datos especificos de la planta"
+        ],
+        "goals": [
+          "Verify that clicking on a searched plant opens a detailed page about its needs and properties",
+          "Verify that the detailed page displays the plant's name, photo, basic data, needs, and specific data"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

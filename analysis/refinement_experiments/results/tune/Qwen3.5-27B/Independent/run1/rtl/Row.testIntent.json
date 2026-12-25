@@ -1,0 +1,128 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Row.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Row.test_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component updates the displayed result from 116.0 g to 14.5 g upon changing the unit to Ounce"
+        ],
+        "activities": [
+          "Render Row component with scale prop 1",
+          "Locate spinbutton input element",
+          "Type '1' into the input element",
+          "Assert text '116.0 g' is present",
+          "Locate unit selection combobox element",
+          "Click the unit selection combobox",
+          "Click the 'Ounce' option",
+          "Assert text '14.5 g' is present"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "UI component"
+        ],
+        "goals": [
+          "Verify that the component updates the displayed result when the unit is changed"
+        ],
+        "activities": [
+          "Render the component",
+          "Interact with the input element",
+          "Verify the initial display",
+          "Interact with the unit selection element",
+          "Select a new unit option",
+          "Verify the updated display"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: The original intent verifies a precise conversion from '116.0 g' to '14.5 g', while the rewritten version only checks for a generic 'updated display' without confirming the correct value.; Missing specific input condition: The original intent requires typing '1' into the input, whereas the rewritten version uses a vague 'Interact with the input element' without specifying the value.; Missing specific target unit: The original intent explicitly targets the 'Ounce' unit, while the rewritten version refers to a generic 'new unit option'.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"UI component\"],\n  \"goals\": [\"Verify that the component updates the displayed result when the unit is changed\"],\n  \"activities\": [\"Render the component\", \"Interact with the input element\", \"Verify the initial display\", \"Interact with the unit selection element\", \"Select a new unit option\", \"Verify the updated display\"]\n}",
+          "input_tokens": 314,
+          "output_tokens": 79,
+          "seconds": 8.244,
+          "wall_seconds": 8.251
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification claim: The original intent verifies a precise conversion from '116.0 g' to '14.5 g', while the rewritten version only checks for a generic 'updated display' without confirming the correct value.\",\n\"Missing specific input condition: The original intent requires typing '1' into the input, whereas the rewritten version uses a vague 'Interact with the input element' without specifying the value.\",\n\"Missing specific target unit: The original intent explicitly targets the 'Ounce' unit, while the rewritten version refers to a generic 'new unit option'.\"\n]\n}",
+          "input_tokens": 401,
+          "output_tokens": 140,
+          "seconds": 14.336,
+          "wall_seconds": 14.347
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component displays '116.0 g' when rendered with scale={1} and input '1' for the default ingredient ('00' Pizza Flour)",
+          "Verify that the Row component updates the displayed weight to '336.0 g' when the ingredient is changed to 'Agave syrup'"
+        ],
+        "activities": [
+          "Render the Row component with scale 1",
+          "Locate the spinbutton input",
+          "Type '1' into the spinbutton input",
+          "Verify the text '116.0 g' is present",
+          "Locate the second combobox",
+          "Click the second combobox",
+          "Locate and click the 'Agave syrup' option",
+          "Verify the text '336.0 g' is present"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Component"
+        ],
+        "goals": [
+          "Verify that the component displays the correct weight for a given ingredient and input value",
+          "Verify that the component updates the displayed weight when the ingredient selection changes"
+        ],
+        "activities": [
+          "Render the component",
+          "Interact with the input and verify the initial weight display",
+          "Change the ingredient selection and verify the updated weight display"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification values: The rewritten goals and activities omit the required target values ('116.0 g' and '336.0 g'), making the verification criteria undefined.; Missing specific test conditions: The rewritten version removes the specific input value ('1') and the specific ingredient ('Agave syrup'), which are essential to the original test case's execution logic.; Unsupported generalization: The request level 'very general' was applied to the point of removing all concrete data points necessary to verify the specific behavior described in the original intent.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Component\"],\n  \"goals\": [\"Verify that the component displays the correct weight for a given ingredient and input value\", \"Verify that the component updates the displayed weight when the ingredient selection changes\"],\n  \"activities\": [\"Render the component\", \"Interact with the input and verify the initial weight display\", \"Change the ingredient selection and verify the updated weight display\"]\n}",
+          "input_tokens": 356,
+          "output_tokens": 84,
+          "seconds": 8.766,
+          "wall_seconds": 8.773
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification values: The rewritten goals and activities omit the required target values ('116.0 g' and '336.0 g'), making the verification criteria undefined.\",\n\"Missing specific test conditions: The rewritten version removes the specific input value ('1') and the specific ingredient ('Agave syrup'), which are essential to the original test case's execution logic.\",\n\"Unsupported generalization: The request level 'very general' was applied to the point of removing all concrete data points necessary to verify the specific behavior described in the original intent.\"\n]\n}",
+          "input_tokens": 448,
+          "output_tokens": 133,
+          "seconds": 13.644,
+          "wall_seconds": 13.651
+        }
+      ]
+    }
+  ]
+}

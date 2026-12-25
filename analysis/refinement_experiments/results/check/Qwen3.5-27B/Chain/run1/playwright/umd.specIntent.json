@@ -1,0 +1,121 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/playwright/umd.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "intent": {
+        "objects": [
+          "window.globus.logger",
+          "window.globus.authorization",
+          "window.globus",
+          "window.globus.auth",
+          "window.globus.transfer",
+          "window.globus.search",
+          "window.globus.flows",
+          "window.globus.gcs",
+          "window.globus.timers",
+          "window.globus.compute",
+          "window.globus.webapp"
+        ],
+        "goals": [
+          "Verify the page title is '@globus/sdk'",
+          "Verify that window.globus and its sub-properties (logger, authorization, auth, transfer, search, flows, gcs, timers, compute, webapp) are defined"
+        ],
+        "activities": [
+          "Navigate to 'umd'",
+          "Verify page title is '@globus/sdk'",
+          "Verify window.globus.logger is defined",
+          "Verify window.globus.authorization is defined",
+          "Verify window.globus is defined",
+          "Verify window.globus.auth is defined",
+          "Verify window.globus.transfer is defined",
+          "Verify window.globus.search is defined",
+          "Verify window.globus.flows is defined",
+          "Verify window.globus.gcs is defined",
+          "Verify window.globus.timers is defined",
+          "Verify window.globus.compute is defined",
+          "Verify window.globus.webapp is defined"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 621,
+          "output_tokens": 17,
+          "seconds": 2.728,
+          "wall_seconds": 28.429
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 361,
+          "output_tokens": 11,
+          "seconds": 1.594,
+          "wall_seconds": 1.601
+        }
+      ]
+    },
+    {
+      "test_case": "umd.spec_2",
+      "intent": {
+        "objects": [
+          "AuthorizationManager",
+          "Sign In button",
+          "OAuth flow"
+        ],
+        "goals": [
+          "Verify the page title is '@globus/sdk' upon navigation.",
+          "Verify the 'Sign In' button is present with the text 'Sign In'.",
+          "Verify clicking the 'Sign In' button navigates to the Globus authentication URL.",
+          "Verify the authentication URL contains the expected OAuth parameters: response_type, client_id, scope, and redirect_uri."
+        ],
+        "activities": [
+          "Navigate to the 'umd-authorization' page.",
+          "Verify the page title is '@globus/sdk'.",
+          "Verify the button text is 'Sign In'.",
+          "Click the 'Sign In' button.",
+          "Wait for the URL to match the Globus authentication login pattern.",
+          "Verify the URL contains 'response_type=code'.",
+          "Verify the URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'.",
+          "Verify the URL contains 'scope=openid+profile+email+offline_access'.",
+          "Verify the URL contains the 'redirect_uri' parameter."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 616,
+          "output_tokens": 17,
+          "seconds": 2.225,
+          "wall_seconds": 2.232
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 359,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        }
+      ]
+    }
+  ]
+}

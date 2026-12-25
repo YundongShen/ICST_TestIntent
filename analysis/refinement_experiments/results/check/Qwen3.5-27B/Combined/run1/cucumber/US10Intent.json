@@ -1,0 +1,108 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cucumber/US10.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "intent": {
+        "objects": [
+          "cultivo de papa",
+          "gasto de fertilizante",
+          "total invertido",
+          "base de datos"
+        ],
+        "goals": [
+          "verificar que el gasto se asocie al cultivo",
+          "verificar que el monto se sume al total invertido",
+          "verificar el registro de gastos en la base de datos"
+        ],
+        "activities": [
+          "establecer contexto de compra de fertilizante",
+          "registrar “Compra de fertilizante – S/ 150” en el cultivo de papa",
+          "verificar que el gasto se asocie al cultivo",
+          "verificar que el monto se sume al total invertido",
+          "verificar el registro de gastos en la base de datos"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verificar el registro de gastos en la base de datos: El artefacto es una especificación de alto nivel (Gherkin) que declara el resultado esperado en la columna 'Then' y en la tabla 'Examples', pero no contiene código de implementación, consultas SQL, o assertions que ejecuten y validen físicamente la persistencia en la base de datos.",
+          "not supported by the artifact: Verificar que el gasto se asocie al cultivo: Al igual que el punto anterior, el artefacto describe la intención de la asociación pero carece de la lógica de verificación (código o assertions) que compruebe la relación entre la entidad de gasto y la entidad de cultivo.",
+          "not supported by the artifact: Verificar que el monto se sume al total invertido: El artefacto afirma que el total se debe actualizar, pero no incluye las operaciones de cálculo o las validaciones numéricas necesarias para confirmar que la suma se realizó correctamente."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Verificar el registro de gastos en la base de datos: El artefacto es una especificación de alto nivel (Gherkin) que declara el resultado esperado en la columna 'Then' y en la tabla 'Examples', pero no contiene código de implementación, consultas SQL, o assertions que ejecuten y validen físicamente la persistencia en la base de datos.\",\n    \"Verificar que el gasto se asocie al cultivo: Al igual que el punto anterior, el artefacto describe la intención de la asociación pero carece de la lógica de verificación (código o assertions) que compruebe la relación entre la entidad de gasto y la entidad de cultivo.\",\n    \"Verificar que el monto se sume al total invertido: El artefacto afirma que el total se debe actualizar, pero no incluye las operaciones de cálculo o las validaciones numéricas necesarias para confirmar que la suma se realizó correctamente.\"\n  ]\n}",
+          "input_tokens": 443,
+          "output_tokens": 212,
+          "seconds": 21.725,
+          "wall_seconds": 21.732
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 264,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.557
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "intent": {
+        "objects": [
+          "cultivo",
+          "panel financiero",
+          "resumen de gastos",
+          "Tabla dada en el Reporte"
+        ],
+        "goals": [
+          "Verify that the user visualizes a summary of expenses with dates, concepts, and amounts",
+          "Verify that the report table contains Concepto de gasto, Monto del concepto, and Inversión total"
+        ],
+        "activities": [
+          "Select a crop",
+          "Access the financial panel",
+          "Verify visualization of expense summary",
+          "Validate report table structure"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Goal 'Verify that the user visualizes a summary of expenses with dates, concepts, and amounts' is unsupported because the 'Examples' table and the 'Then' step description do not define any mechanism to verify the presence of 'dates' in the output, only 'Concepto' and 'Monto'.",
+          "not supported by the artifact: Goal 'Verify that the report table contains Concepto de gasto, Monto del concepto, and Inversión total' is partially unsupported because the 'Examples' table lists 'Inversión total' as a row entry rather than explicitly defining it as a column header or structural element alongside 'Concepto de gasto' and 'Monto del concepto'."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Goal 'Verify that the user visualizes a summary of expenses with dates, concepts, and amounts' is unsupported because the 'Examples' table and the 'Then' step description do not define any mechanism to verify the presence of 'dates' in the output, only 'Concepto' and 'Monto'.\",\n\"Goal 'Verify that the report table contains Concepto de gasto, Monto del concepto, and Inversión total' is partially unsupported because the 'Examples' table lists 'Inversión total' as a row entry rather than explicitly defining it as a column header or structural element alongside 'Concepto de gasto' and 'Monto del concepto'.\"\n]\n}",
+          "input_tokens": 422,
+          "output_tokens": 153,
+          "seconds": 15.799,
+          "wall_seconds": 15.805
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 214,
+          "output_tokens": 11,
+          "seconds": 1.534,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

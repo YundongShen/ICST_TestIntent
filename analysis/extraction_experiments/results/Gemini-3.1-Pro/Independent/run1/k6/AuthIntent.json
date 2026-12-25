@@ -1,0 +1,66 @@
+{
+  "test_case_id": "tc_Auth",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/Auth.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:25:28.209171+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "objects": [
+        "https://dummyjson.com/auth/login"
+      ],
+      "goals": [
+        "Verify that the auth/login endpoint returns an HTTP 200 status code when a POST request is submitted with valid user credentials"
+      ],
+      "activities": [
+        "Send an HTTP POST request to 'https://dummyjson.com/auth/login' with a JSON payload containing a username and password and a 'Content-Type: application/json' header",
+        "Log the response body to the console",
+        "Check that the response status code is 200",
+        "Pause execution for 1 second"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"https://dummyjson.com/auth/login\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the auth/login endpoint returns an HTTP 200 status code when a POST request is submitted with valid user credentials\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send an HTTP POST request to 'https://dummyjson.com/auth/login' with a JSON payload containing a username and password and a 'Content-Type: application/json' header\",\n    \"Log the response body to the console\",\n    \"Check that the response status code is 200\",\n    \"Pause execution for 1 second\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 530,
+          "output_tokens": 26,
+          "thinking_tokens": 269,
+          "seconds": 4.541,
+          "attempts": 1,
+          "wall_seconds": 9.541
+        },
+        {
+          "input_tokens": 492,
+          "output_tokens": 42,
+          "thinking_tokens": 576,
+          "seconds": 8.101,
+          "attempts": 1,
+          "wall_seconds": 13.101
+        },
+        {
+          "input_tokens": 484,
+          "output_tokens": 91,
+          "thinking_tokens": 979,
+          "seconds": 12.126,
+          "attempts": 1,
+          "wall_seconds": 17.126
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

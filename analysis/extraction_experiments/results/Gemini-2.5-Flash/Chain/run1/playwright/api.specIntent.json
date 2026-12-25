@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_api.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/api.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:21:16.354790+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "api.spec_1",
+      "objects": [
+        "app"
+      ],
+      "goals": [
+        "Verify that the 'app's initial page has the title 'Heroic Games Launcher'."
+      ],
+      "activities": [
+        "Inspect the 'app's page to verify its title is 'Heroic Games Launcher'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"app\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'app's initial page has the title 'Heroic Games Launcher'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Inspect the 'app's page to verify its title is 'Heroic Games Launcher'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 373,
+          "output_tokens": 6,
+          "thinking_tokens": 1810,
+          "seconds": 10.474,
+          "attempts": 1,
+          "wall_seconds": 15.474
+        },
+        {
+          "input_tokens": 346,
+          "output_tokens": 23,
+          "thinking_tokens": 435,
+          "seconds": 4.162,
+          "attempts": 1,
+          "wall_seconds": 9.162
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 23,
+          "thinking_tokens": 1075,
+          "seconds": 6.443,
+          "attempts": 1,
+          "wall_seconds": 11.444
+        }
+      ]
+    },
+    {
+      "test_case": "api.spec_2",
+      "objects": [
+        "window.api.getHeroicVersion",
+        "window.api.getLegendaryVersion",
+        "window.api.getGogdlVersion"
+      ],
+      "goals": [
+        "Verify that `window.api.getHeroicVersion` returns a version string that is greater than or equal to '2.6.3'.",
+        "Verify that `window.api.getLegendaryVersion` returns a version string (after trimming and splitting by space) that is greater than or equal to '0.20.32'.",
+        "Verify that `window.api.getGogdlVersion` returns a version string that is greater than or equal to '0.7.1'."
+      ],
+      "activities": [
+        "Call `window.api.getHeroicVersion()` to retrieve the heroic version string.",
+        "Compare the retrieved heroic version string with '2.6.3' and assert it is greater than or equal to '2.6.3'.",
+        "Call `window.api.getLegendaryVersion()` to retrieve the legendary version string.",
+        "Process the retrieved legendary version string by trimming it and splitting it by space, then taking the first part.",
+        "Compare the processed legendary version string with '0.20.32' and assert it is greater than or equal to '0.20.32'.",
+        "Call `window.api.getGogdlVersion()` to retrieve the gogdl version string.",
+        "Compare the retrieved gogdl version string with '0.7.1' and assert it is greater than or equal to '0.7.1'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"window.api.getHeroicVersion\", \"window.api.getLegendaryVersion\", \"window.api.getGogdlVersion\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `window.api.getHeroicVersion` returns a version string that is greater than or equal to '2.6.3'.\", \"Verify that `window.api.getLegendaryVersion` returns a version string (after trimming and splitting by space) that is greater than or equal to '0.20.32'.\", \"Verify that `window.api.getGogdlVersion` returns a version string that is greater than or equal to '0.7.1'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Call `window.api.getHeroicVersion()` to retrieve the heroic version string.\", \"Compare the retrieved heroic version string with '2.6.3' and assert it is greater than or equal to '2.6.3'.\", \"Call `window.api.getLegendaryVersion()` to retrieve the legendary version string.\", \"Process the retrieved legendary version string by trimming it and splitting it by space, then taking the first part.\", \"Compare the processed legendary version string with '0.20.32' and assert it is greater than or equal to '0.20.32'.\", \"Call `window.api.getGogdlVersion()` to retrieve the gogdl version string.\", \"Compare the retrieved gogdl version string with '0.7.1' and assert it is greater than or equal to '0.7.1'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 622,
+          "output_tokens": 34,
+          "thinking_tokens": 566,
+          "seconds": 4.323,
+          "attempts": 1,
+          "wall_seconds": 9.323
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 110,
+          "thinking_tokens": 750,
+          "seconds": 4.646,
+          "attempts": 1,
+          "wall_seconds": 9.647
+        },
+        {
+          "input_tokens": 730,
+          "output_tokens": 187,
+          "thinking_tokens": 1410,
+          "seconds": 6.945,
+          "attempts": 1,
+          "wall_seconds": 11.945
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

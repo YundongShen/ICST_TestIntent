@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_basic.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/basic.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T16:09:02.663994+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "objects": [
+        "App",
+        "userEvent",
+        "screen",
+        "getItems",
+        "expect",
+        "toHaveLength",
+        "toBeVisible",
+        "screen.getByRole",
+        "user.click",
+        "noItemsMessage"
+      ],
+      "goals": [
+        "Test Goal: Verify that the 'Add Item' button adds an item to the list correctly",
+        "Test Goal: Verify that the 'Remove Item' button removes an item from the list correctly"
+      ],
+      "activities": [
+        "Identifies the test artifact",
+        "Identifies the test object",
+        "Sets up the test environment",
+        "Executes the test",
+        "Observes the test object",
+        "Records the test object's behavior",
+        "Inspects the test object's state"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"App\", \"userEvent\", \"screen\", \"getItems\", \"expect\", \"toHaveLength\", \"toBeVisible\", \"screen.getByRole\", \"user.click\", \"noItemsMessage\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Test Goal: Verify that the 'Add Item' button adds an item to the list correctly\",\n\"Test Goal: Verify that the 'Remove Item' button removes an item from the list correctly\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Identifies the test artifact\", \"Identifies the test object\", \"Sets up the test environment\", \"Executes the test\", \"Observes the test object\", \"Records the test object's behavior\", \"Inspects the test object's state\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 587,
+          "output_tokens": 50,
+          "seconds": 1.267,
+          "wall_seconds": 1.272
+        },
+        {
+          "input_tokens": 549,
+          "output_tokens": 53,
+          "seconds": 1.343,
+          "wall_seconds": 1.347
+        },
+        {
+          "input_tokens": 540,
+          "output_tokens": 62,
+          "seconds": 1.567,
+          "wall_seconds": 1.571
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

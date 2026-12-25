@@ -1,0 +1,34 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/CountryResourceTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "CountryResourceTest",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the GET request to the /countries endpoint returns a response containing 'Brasil' and 'Brazil'"
+        ],
+        "activities": [
+          "Retrieve response string from /countries endpoint via HTTP GET using TestRestTemplate",
+          "Assert response contains Brasil",
+          "Assert response contains Brazil"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

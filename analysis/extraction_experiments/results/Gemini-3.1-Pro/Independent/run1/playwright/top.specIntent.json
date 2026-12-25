@@ -1,0 +1,176 @@
+{
+  "test_case_id": "tc_top.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/top.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:51:30.386358+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "objects": [
+        "page.getByRole(\"navigation\")",
+        "page.getByRole(\"link\", { name: \"Login\" })"
+      ],
+      "goals": [
+        "Verify that navigating to the root page displays a navigation element containing the text 'SPARQList'",
+        "Verify that navigating to the root page displays a visible 'Login' link"
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Verify that the navigation element contains the text 'SPARQList'",
+        "Verify that the 'Login' link is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page.getByRole(\\\"navigation\\\")\", \"page.getByRole(\\\"link\\\", { name: \\\"Login\\\" })\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that navigating to the root page displays a navigation element containing the text 'SPARQList'\",\n    \"Verify that navigating to the root page displays a visible 'Login' link\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Verify that the navigation element contains the text 'SPARQList'\",\n    \"Verify that the 'Login' link is visible\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 372,
+          "output_tokens": 30,
+          "thinking_tokens": 509,
+          "seconds": 7.713,
+          "attempts": 1,
+          "wall_seconds": 12.713
+        },
+        {
+          "input_tokens": 334,
+          "output_tokens": 53,
+          "thinking_tokens": 261,
+          "seconds": 5.186,
+          "attempts": 1,
+          "wall_seconds": 10.186
+        },
+        {
+          "input_tokens": 326,
+          "output_tokens": 52,
+          "thinking_tokens": 653,
+          "seconds": 8.569,
+          "attempts": 1,
+          "wall_seconds": 13.569
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "objects": [
+        "page.goto",
+        "page.click"
+      ],
+      "goals": [
+        "Verify that clicking the 'Login' element on the root page navigates to the '/-login' URL."
+      ],
+      "activities": [
+        "Navigate to '/'",
+        "Click on the 'Login' text",
+        "Assert that the page URL is '/-login'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"page.goto\", \"page.click\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that clicking the 'Login' element on the root page navigates to the '/-login' URL.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to '/'\",\n    \"Click on the 'Login' text\",\n    \"Assert that the page URL is '/-login'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 355,
+          "output_tokens": 13,
+          "thinking_tokens": 878,
+          "seconds": 11.683,
+          "attempts": 1,
+          "wall_seconds": 16.683
+        },
+        {
+          "input_tokens": 317,
+          "output_tokens": 37,
+          "thinking_tokens": 319,
+          "seconds": 5.85,
+          "attempts": 1,
+          "wall_seconds": 10.85
+        },
+        {
+          "input_tokens": 309,
+          "output_tokens": 43,
+          "thinking_tokens": 331,
+          "seconds": 5.276,
+          "attempts": 1,
+          "wall_seconds": 10.276
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "objects": [
+        "/",
+        ".list-group a.list-group-item",
+        "input[type=search]"
+      ],
+      "goals": [
+        "Verify that searching for an item by its ID filters the list to display only the matching item"
+      ],
+      "activities": [
+        "Navigate to the root URL '/'",
+        "Verify that the initial count of list items is greater than 1",
+        "Verify that the first list item is visible",
+        "Extract the ID from the 'href' attribute of the first list item and verify it is not empty",
+        "Fill the search input with the extracted ID",
+        "Verify that the count of list items is exactly 1",
+        "Verify that the 'href' attribute of the first list item matches the searched ID"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"/\",\n    \".list-group a.list-group-item\",\n    \"input[type=search]\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that searching for an item by its ID filters the list to display only the matching item\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Navigate to the root URL '/'\",\n    \"Verify that the initial count of list items is greater than 1\",\n    \"Verify that the first list item is visible\",\n    \"Extract the ID from the 'href' attribute of the first list item and verify it is not empty\",\n    \"Fill the search input with the extracted ID\",\n    \"Verify that the count of list items is exactly 1\",\n    \"Verify that the 'href' attribute of the first list item matches the searched ID\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 486,
+          "output_tokens": 39,
+          "thinking_tokens": 589,
+          "seconds": 7.79,
+          "attempts": 1,
+          "wall_seconds": 12.79
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 34,
+          "thinking_tokens": 427,
+          "seconds": 7.261,
+          "attempts": 1,
+          "wall_seconds": 12.261
+        },
+        {
+          "input_tokens": 440,
+          "output_tokens": 122,
+          "thinking_tokens": 1046,
+          "seconds": 13.332,
+          "attempts": 1,
+          "wall_seconds": 18.332
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

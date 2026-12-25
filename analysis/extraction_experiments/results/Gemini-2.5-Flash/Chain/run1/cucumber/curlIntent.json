@@ -1,0 +1,181 @@
+{
+  "test_case_id": "tc_curl",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/curl.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:17:46.090055+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "curl_1",
+      "objects": [
+        "curl",
+        "simple.attack",
+        "cookies.attack",
+        "verbs.attack"
+      ],
+      "goals": [
+        "Verify that executing the `simple.attack` test artifact using `gauntlt` successfully completes all 4 defined steps."
+      ],
+      "activities": [
+        "Ensure the 'curl' attack tool is available.",
+        "Copy attack files from the 'examples/curl' folder.",
+        "Verify the presence of 'simple.attack', 'cookies.attack', and 'verbs.attack' files.",
+        "Execute the `gauntlt simple.attack` command.",
+        "Verify that the command execution passes and outputs '4 steps (4 passed)'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"curl\", \"simple.attack\", \"cookies.attack\", \"verbs.attack\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that executing the `simple.attack` test artifact using `gauntlt` successfully completes all 4 defined steps.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Ensure the 'curl' attack tool is available.\", \"Copy attack files from the 'examples/curl' folder.\", \"Verify the presence of 'simple.attack', 'cookies.attack', and 'verbs.attack' files.\", \"Execute the `gauntlt simple.attack` command.\", \"Verify that the command execution passes and outputs '4 steps (4 passed)'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 400,
+          "output_tokens": 21,
+          "thinking_tokens": 1292,
+          "seconds": 6.999,
+          "attempts": 1,
+          "wall_seconds": 11.999
+        },
+        {
+          "input_tokens": 388,
+          "output_tokens": 30,
+          "thinking_tokens": 784,
+          "seconds": 6.026,
+          "attempts": 1,
+          "wall_seconds": 11.026
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 81,
+          "thinking_tokens": 817,
+          "seconds": 5.43,
+          "attempts": 1,
+          "wall_seconds": 10.43
+        }
+      ]
+    },
+    {
+      "test_case": "curl_2",
+      "objects": [
+        "curl",
+        "cookies.attack"
+      ],
+      "goals": [
+        "Verify that the `gauntlt cookies.attack` command executes successfully and reports '4 steps (4 passed)'."
+      ],
+      "activities": [
+        "Ensure the 'curl' attack definition exists.",
+        "Copy attack files from the 'examples/curl' folder.",
+        "Ensure the 'simple.attack' file exists.",
+        "Ensure the 'cookies.attack' file exists.",
+        "Ensure the 'verbs.attack' file exists.",
+        "Execute the `gauntlt cookies.attack` command.",
+        "Verify that the command execution is successful.",
+        "Verify that the command output contains '4 steps (4 passed)'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"curl\", \"cookies.attack\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `gauntlt cookies.attack` command executes successfully and reports '4 steps (4 passed)'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Ensure the 'curl' attack definition exists.\", \"Copy attack files from the 'examples/curl' folder.\", \"Ensure the 'simple.attack' file exists.\", \"Ensure the 'cookies.attack' file exists.\", \"Ensure the 'verbs.attack' file exists.\", \"Execute the `gauntlt cookies.attack` command.\", \"Verify that the command execution is successful.\", \"Verify that the command output contains '4 steps (4 passed)'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 399,
+          "output_tokens": 11,
+          "thinking_tokens": 2040,
+          "seconds": 11.756,
+          "attempts": 1,
+          "wall_seconds": 16.756
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 29,
+          "thinking_tokens": 627,
+          "seconds": 4.841,
+          "attempts": 1,
+          "wall_seconds": 9.841
+        },
+        {
+          "input_tokens": 402,
+          "output_tokens": 97,
+          "thinking_tokens": 601,
+          "seconds": 4.576,
+          "attempts": 1,
+          "wall_seconds": 9.576
+        }
+      ]
+    },
+    {
+      "test_case": "curl_3",
+      "objects": [
+        "attack \"curl\"",
+        "verbs.attack"
+      ],
+      "goals": [
+        "Verify that the `verbs.attack` definition, which tests HTTP method verbs, successfully executes all 5 of its contained scenarios when run with `gauntlt`."
+      ],
+      "activities": [
+        "Ensure the 'curl' attack tool is available.",
+        "Copy attack files from the 'examples/curl' folder.",
+        "Ensure the attack files 'simple.attack', 'cookies.attack', and 'verbs.attack' exist.",
+        "Execute the 'verbs.attack' file using `gauntlt`.",
+        "Verify that the execution passes and reports '5 scenarios (5 passed)'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"attack \\\"curl\\\"\", \"verbs.attack\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `verbs.attack` definition, which tests HTTP method verbs, successfully executes all 5 of its contained scenarios when run with `gauntlt`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Ensure the 'curl' attack tool is available.\", \"Copy attack files from the 'examples/curl' folder.\", \"Ensure the attack files 'simple.attack', 'cookies.attack', and 'verbs.attack' exist.\", \"Execute the 'verbs.attack' file using `gauntlt`.\", \"Verify that the execution passes and reports '5 scenarios (5 passed)'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 404,
+          "output_tokens": 13,
+          "thinking_tokens": 1837,
+          "seconds": 11.193,
+          "attempts": 1,
+          "wall_seconds": 16.193
+        },
+        {
+          "input_tokens": 384,
+          "output_tokens": 39,
+          "thinking_tokens": 1392,
+          "seconds": 8.456,
+          "attempts": 1,
+          "wall_seconds": 13.457
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 83,
+          "thinking_tokens": 579,
+          "seconds": 4.1,
+          "attempts": 1,
+          "wall_seconds": 9.1
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

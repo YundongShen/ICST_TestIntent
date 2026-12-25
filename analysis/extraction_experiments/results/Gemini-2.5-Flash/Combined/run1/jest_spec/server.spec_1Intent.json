@@ -1,0 +1,101 @@
+{
+  "test_case_id": "tc_server.spec_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/server.spec_1.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:23:07.861391+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "server.spec_1_1",
+      "objects": [
+        "server",
+        "server's index route (`/`)"
+      ],
+      "goals": [
+        "Verify that the `server`'s index route (`/`) returns an HTTP status code of 200."
+      ],
+      "activities": [
+        "Send an HTTP GET request to the `server`'s index route (`/`).",
+        "Assert that the HTTP response status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\", \"server's index route (`/`)\"], \"goals\": [\"Verify that the `server`'s index route (`/`) returns an HTTP status code of 200.\"], \"activities\": [\"Send an HTTP GET request to the `server`'s index route (`/`).\", \"Assert that the HTTP response status code is 200.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 668,
+          "output_tokens": 81,
+          "thinking_tokens": 2088,
+          "seconds": 10.598,
+          "attempts": 1,
+          "wall_seconds": 15.598
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_2",
+      "objects": [
+        "server",
+        "response.type"
+      ],
+      "goals": [
+        "Verify that the server's index route returns a response with a content type of 'text/html'"
+      ],
+      "activities": [
+        "Make a GET request to the server's index route ('/')",
+        "Assert that the response.type is 'text/html'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server\", \"response.type\"], \"goals\": [\"Verify that the server's index route returns a response with a content type of 'text/html'\"], \"activities\": [\"Make a GET request to the server's index route ('/')\", \"Assert that the response.type is 'text/html'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 667,
+          "output_tokens": 69,
+          "thinking_tokens": 1261,
+          "seconds": 7.906,
+          "attempts": 1,
+          "wall_seconds": 12.906
+        }
+      ]
+    },
+    {
+      "test_case": "server.spec_1_3",
+      "objects": [
+        "server.js index route"
+      ],
+      "goals": [
+        "Verify that the server.js index route returns a response body containing 'Hello City'"
+      ],
+      "activities": [
+        "Define expected content 'Hello City'",
+        "Send a GET request to the server's '/' endpoint",
+        "Assert that the response text matches 'Hello City'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"server.js index route\"], \"goals\": [\"Verify that the server.js index route returns a response body containing 'Hello City'\"], \"activities\": [\"Define expected content 'Hello City'\", \"Send a GET request to the server's '/' endpoint\", \"Assert that the response text matches 'Hello City'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 674,
+          "output_tokens": 68,
+          "thinking_tokens": 1611,
+          "seconds": 9.567,
+          "attempts": 1,
+          "wall_seconds": 14.567
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

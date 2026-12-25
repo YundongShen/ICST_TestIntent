@@ -1,0 +1,118 @@
+{
+  "test_case_id": "tc_get_output.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/get_output.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:50:51.077927+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "objects": [
+        "getOutput",
+        "this.output",
+        "this.task"
+      ],
+      "goals": [
+        "Verify that `getOutput` adds a single item to `this.output` with its `name` property matching `this.task.name` when the groups argument is an empty object."
+      ],
+      "activities": [
+        "Initialize `this.output` as an empty array.",
+        "Initialize `this.task` as an object with a `name` property set to 'mocha'.",
+        "Call `getOutput` with `this.output`, an empty object `{}`, and `this.task`.",
+        "Assert that `this.output` has a length of 1.",
+        "Assert that the `name` property of the first item in `this.output` is 'mocha'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getOutput\", \"this.output\", \"this.task\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that `getOutput` adds a single item to `this.output` with its `name` property matching `this.task.name` when the groups argument is an empty object.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Initialize `this.output` as an empty array.\", \"Initialize `this.task` as an object with a `name` property set to 'mocha'.\", \"Call `getOutput` with `this.output`, an empty object `{}`, and `this.task`.\", \"Assert that `this.output` has a length of 1.\", \"Assert that the `name` property of the first item in `this.output` is 'mocha'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 435,
+          "output_tokens": 17,
+          "thinking_tokens": 958,
+          "seconds": 5.714,
+          "attempts": 1,
+          "wall_seconds": 10.714
+        },
+        {
+          "input_tokens": 419,
+          "output_tokens": 44,
+          "thinking_tokens": 1294,
+          "seconds": 7.253,
+          "attempts": 1,
+          "wall_seconds": 12.253
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 100,
+          "thinking_tokens": 755,
+          "seconds": 4.745,
+          "attempts": 1,
+          "wall_seconds": 9.746
+        }
+      ]
+    },
+    {
+      "test_case": "get_output.test_2",
+      "objects": [
+        "getOutput",
+        "this.output"
+      ],
+      "goals": [
+        "Verify that getOutput adds entries to the provided output array.",
+        "Verify that getOutput assigns the correct group name to an entry when the task belongs to a defined group."
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getOutput\", \"this.output\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that getOutput adds entries to the provided output array.\", \"Verify that getOutput assigns the correct group name to an entry when the task belongs to a defined group.\"]}"
+        },
+        {
+          "response": "[\n  \"Initialize `this.output` as an empty array.\",\n  \"Initialize `this.task` object with `name: 'mocha'`.\",\n  \"Define a `groups` object mapping 'Lint tools' to tasks 'jshint' and 'mocha'.\",\n  \"Call `getOutput` with `this.output`, the defined `groups`, and `this.task` (task name 'mocha').\",\n  \"Call `getOutput` with `this.output`, the defined `groups`, and a task object with `name: 'jshint'`.\",\n  \"Verify that `this.output` contains 2 entries.\",\n  \"Verify that the `group` property of the second entry (`this.output[1]`) is 'Lint tools'.\"\n]"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 12,
+          "thinking_tokens": 876,
+          "seconds": 6.265,
+          "attempts": 1,
+          "wall_seconds": 11.266
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 39,
+          "thinking_tokens": 1174,
+          "seconds": 6.783,
+          "attempts": 1,
+          "wall_seconds": 11.783
+        },
+        {
+          "input_tokens": 494,
+          "output_tokens": 164,
+          "thinking_tokens": 1203,
+          "seconds": 6.669,
+          "attempts": 1,
+          "wall_seconds": 11.669
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

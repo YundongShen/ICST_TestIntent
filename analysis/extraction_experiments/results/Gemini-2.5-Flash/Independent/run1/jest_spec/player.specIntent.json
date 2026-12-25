@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_player.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/player.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-23T20:45:21.213122+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "player.spec",
+      "objects": [
+        "player.bet_request"
+      ],
+      "goals": [
+        "Verify that player.bet_request sends '0' as a response message when invoked with the provided state and a response mock."
+      ],
+      "activities": [
+        "Load the 'player' module.",
+        "Load the 'chai' assertion library.",
+        "Load game 'state' data from 'state.json'.",
+        "Declare a variable 'responseMessage' to capture output.",
+        "Create a mock response object 'responseMock'.",
+        "Configure 'responseMock.send' method to store the received message in 'responseMessage'.",
+        "Invoke the 'player.bet_request' function, providing the 'state' and 'responseMock'.",
+        "Assert that the captured 'responseMessage' is equal to the string \"0\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"player.bet_request\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that player.bet_request sends '0' as a response message when invoked with the provided state and a response mock.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Load the 'player' module.\",\n    \"Load the 'chai' assertion library.\",\n    \"Load game 'state' data from 'state.json'.\",\n    \"Declare a variable 'responseMessage' to capture output.\",\n    \"Create a mock response object 'responseMock'.\",\n    \"Configure 'responseMock.send' method to store the received message in 'responseMessage'.\",\n    \"Invoke the 'player.bet_request' function, providing the 'state' and 'responseMock'.\",\n    \"Assert that the captured 'responseMessage' is equal to the string \\\"0\\\".\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 436,
+          "output_tokens": 10,
+          "thinking_tokens": 1781,
+          "seconds": 9.604,
+          "attempts": 1,
+          "wall_seconds": 14.604
+        },
+        {
+          "input_tokens": 398,
+          "output_tokens": 31,
+          "thinking_tokens": 686,
+          "seconds": 5.587,
+          "attempts": 1,
+          "wall_seconds": 10.587
+        },
+        {
+          "input_tokens": 390,
+          "output_tokens": 148,
+          "thinking_tokens": 1067,
+          "seconds": 7.397,
+          "attempts": 1,
+          "wall_seconds": 12.397
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

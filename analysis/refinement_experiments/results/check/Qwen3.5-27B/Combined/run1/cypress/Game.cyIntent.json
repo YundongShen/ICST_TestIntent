@@ -1,0 +1,61 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/Game.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Game.cy",
+      "intent": {
+        "objects": [
+          "Game",
+          "SudokuProvider",
+          "WinProvider"
+        ],
+        "goals": [
+          "Verify the Game component initializes with three unfilled cells",
+          "Verify the Game component displays the win overlay after filling cells with the solution",
+          "Verify the system triggers the times API request"
+        ],
+        "activities": [
+          "Mount the Game component with SudokuProvider and WinProvider using starting and solved arrays",
+          "Assert there are three unfilled cells",
+          "Intercept GET requests to /times/*",
+          "Click the first game cell",
+          "Click the status number 1",
+          "Click the second game cell",
+          "Click the status number 4",
+          "Click the third game cell",
+          "Click the status number 5",
+          "Assert the \"You solved it\" overlay is visible",
+          "Wait for the intercepted request"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 658,
+          "output_tokens": 17,
+          "seconds": 2.248,
+          "wall_seconds": 2.255
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 277,
+          "output_tokens": 15,
+          "seconds": 1.939,
+          "wall_seconds": 1.944
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_locustfile_2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_2.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:32:03.066639+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_2",
+      "objects": [
+        "/",
+        "choose_random_page()"
+      ],
+      "goals": [
+        "Verify that a GET request to the root endpoint ('/') returns the text 'Hello, World!'.",
+        "Verify that a GET request to the root endpoint ('/') completes within 0.5 seconds.",
+        "Verify that GET requests to randomly selected pages complete successfully when provided with a specific User-Agent header."
+      ],
+      "activities": [
+        "Send a GET request to the root path '/'",
+        "Print the response status code",
+        "Print the response text",
+        "Verify the response text is 'Hello, World!', marking the response as a failure if it is not",
+        "Verify the request elapsed time is 0.5 seconds or less, marking the response as a failure if it took too long",
+        "Send a GET request to a randomly chosen page using the default headers"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"choose_random_page()\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the root endpoint ('/') returns the text 'Hello, World!'.\",\n    \"Verify that a GET request to the root endpoint ('/') completes within 0.5 seconds.\",\n    \"Verify that GET requests to randomly selected pages complete successfully when provided with a specific User-Agent header.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a GET request to the root path '/'\",\n    \"Print the response status code\",\n    \"Print the response text\",\n    \"Verify the response text is 'Hello, World!', marking the response as a failure if it is not\",\n    \"Verify the request elapsed time is 0.5 seconds or less, marking the response as a failure if it took too long\",\n    \"Send a GET request to a randomly chosen page using the default headers\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 560,
+          "output_tokens": 13,
+          "thinking_tokens": 844,
+          "seconds": 11.543,
+          "attempts": 1,
+          "wall_seconds": 16.543
+        },
+        {
+          "input_tokens": 522,
+          "output_tokens": 81,
+          "thinking_tokens": 495,
+          "seconds": 22.831,
+          "attempts": 1,
+          "wall_seconds": 27.831
+        },
+        {
+          "input_tokens": 514,
+          "output_tokens": 112,
+          "thinking_tokens": 1048,
+          "seconds": 13.868,
+          "attempts": 1,
+          "wall_seconds": 18.868
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

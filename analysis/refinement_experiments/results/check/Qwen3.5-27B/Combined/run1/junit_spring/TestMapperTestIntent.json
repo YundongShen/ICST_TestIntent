@@ -1,0 +1,48 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "intent": {
+        "objects": [
+          "TestMapper"
+        ],
+        "goals": [
+          "Verify that TestMapper.version() returns the string \"5.7.21\""
+        ],
+        "activities": [
+          "Invoke the version method on the TestMapper instance",
+          "Assert that the returned version string equals \"5.7.21\""
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 352,
+          "output_tokens": 11,
+          "seconds": 1.571,
+          "wall_seconds": 1.576
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 178,
+          "output_tokens": 11,
+          "seconds": 1.522,
+          "wall_seconds": 1.527
+        }
+      ]
+    }
+  ]
+}

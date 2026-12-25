@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "intent": {
+        "objects": [
+          "BUTTER.BUTTER",
+          "OrderedPair"
+        ],
+        "goals": [
+          "Verify that the BUTTER function, when configured as a high-pass filter with order 1, critical frequency 12, and sample rate 25, processes an input sine wave with a DC offset such that the mean of the filtered output is close to zero."
+        ],
+        "activities": [
+          "Generate a 1D array 'x' from 0.0 to 10.0 with 1000 samples.",
+          "Generate a 1D array 'y' as a sine wave with an offset, using 'x'.",
+          "Verify that the mean of the generated 'y' array is between 0.9 and 1.1.",
+          "Create an 'OrderedPair' data object using the generated 'x' and 'y' arrays.",
+          "Execute the 'BUTTER' function with the 'OrderedPair' element, filter order 1, critical frequency 12, highpass type, and sample rate 25.",
+          "Verify that the mean of the 'y' component of the result is approximately 0 with an absolute tolerance of 0.01."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 566,
+          "output_tokens": 17,
+          "seconds": 2.217,
+          "wall_seconds": 2.224
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 361,
+          "output_tokens": 15,
+          "seconds": 1.973,
+          "wall_seconds": 1.979
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/top.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "/",
+          "navigation",
+          "link (name: Login)"
+        ],
+        "goals": [
+          "Verify that the navigation element contains the text \"SPARQList\" on the root path",
+          "Verify that the link named \"Login\" is visible on the root path"
+        ],
+        "activities": [
+          "Navigate to the path '/'",
+          "Assert the navigation element contains text 'SPARQList'",
+          "Assert the link named 'Login' is visible"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Navigation interface elements",
+          "Root page components"
+        ],
+        "goals": [
+          "Confirm the presence of expected branding text on the main page",
+          "Confirm the visibility of the primary access link on the main page"
+        ],
+        "activities": [
+          "Access the main page",
+          "Check for the expected branding text",
+          "Check for the visibility of the access link"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific branding text 'SPARQList' was generalized to 'expected branding text', losing the specific verification claim.; Specific link identifier 'Login' was generalized to 'primary access link', losing the specific verification claim.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Navigation interface elements\", \"Root page components\"],\n  \"goals\": [\"Confirm the presence of expected branding text on the main page\", \"Confirm the visibility of the primary access link on the main page\"],\n  \"activities\": [\"Access the main page\", \"Check for the expected branding text\", \"Check for the visibility of the access link\"]\n}",
+          "input_tokens": 278,
+          "output_tokens": 80,
+          "seconds": 8.13,
+          "wall_seconds": 8.136
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Specific branding text 'SPARQList' was generalized to 'expected branding text', losing the specific verification claim.\",\n    \"Specific link identifier 'Login' was generalized to 'primary access link', losing the specific verification claim.\"\n  ]\n}",
+          "input_tokens": 366,
+          "output_tokens": 70,
+          "seconds": 7.185,
+          "wall_seconds": 7.194
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "/",
+          ".list-group a.list-group-item",
+          "input[type=search]"
+        ],
+        "goals": [
+          "Verify the initial list on the root page contains more than one item and the first item is visible with a non-empty ID",
+          "Verify searching for an item ID filters the list to display exactly one item with the matching href"
+        ],
+        "activities": [
+          "Navigate to the root URL",
+          "Verify the initial count of list items is greater than 1",
+          "Verify the first list item is visible",
+          "Retrieve the href attribute of the first list item",
+          "Verify the extracted item ID is not empty",
+          "Fill the search input with the extracted item ID",
+          "Verify the count of list items is 1",
+          "Verify the first list item has the expected href attribute"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "the main page and its content elements",
+          "the search functionality"
+        ],
+        "goals": [
+          "Confirm the initial content list is populated and accessible",
+          "Confirm the search function correctly filters the list to a single result"
+        ],
+        "activities": [
+          "Access the main page",
+          "Check the initial list state and item visibility",
+          "Extract an identifier from the list",
+          "Perform a search using the identifier",
+          "Verify the filtered list displays the expected result"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: The original intent requires verifying the initial list count is strictly greater than 1, whereas the rewritten version only broadly checks if the list is populated.; Missing specific verification claim: The original intent explicitly verifies the extracted item ID is non-empty, which is omitted in the rewritten version.; Missing specific verification claim: The original intent verifies the filtered list count is exactly 1, while the rewritten version only confirms a single result without the explicit count check.; Missing specific verification claim: The original intent verifies the first list item is visible, which is generalized to 'item visibility' without preserving the specific target (first item).; Missing specific verification claim: The original intent verifies the filtered item has the expected href attribute, which is lost in the broad 'expected result' description.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\n    \"the main page and its content elements\",\n    \"the search functionality\"\n  ],\n  \"goals\": [\n    \"Confirm the initial content list is populated and accessible\",\n    \"Confirm the search function correctly filters the list to a single result\"\n  ],\n  \"activities\": [\n    \"Access the main page\",\n    \"Check the initial list state and item visibility\",\n    \"Extract an identifier from the list\",\n    \"Perform a search using the identifier\",\n    \"Verify the filtered list displays the expected result\"\n  ]\n}",
+          "input_tokens": 345,
+          "output_tokens": 130,
+          "seconds": 12.977,
+          "wall_seconds": 12.983
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification claim: The original intent requires verifying the initial list count is strictly greater than 1, whereas the rewritten version only broadly checks if the list is populated.\",\n\"Missing specific verification claim: The original intent explicitly verifies the extracted item ID is non-empty, which is omitted in the rewritten version.\",\n\"Missing specific verification claim: The original intent verifies the filtered list count is exactly 1, while the rewritten version only confirms a single result without the explicit count check.\",\n\"Missing specific verification claim: The original intent verifies the first list item is visible, which is generalized to 'item visibility' without preserving the specific target (first item).\",\n\"Missing specific verification claim: The original intent verifies the filtered item has the expected href attribute, which is lost in the broad 'expected result' description.\"\n]\n}",
+          "input_tokens": 453,
+          "output_tokens": 185,
+          "seconds": 18.274,
+          "wall_seconds": 18.284
+        }
+      ]
+    }
+  ]
+}

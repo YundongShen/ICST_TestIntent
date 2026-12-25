@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/index.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T21:03:13.023319+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "objects": [
+        "index module",
+        "app (Express application instance)"
+      ],
+      "goals": [
+        "Verify that the Express application's '/' route, handled by the 'index' module, responds with HTTP status 200, a JSON Content-Type, and a body `{ name: 'frodo' }`."
+      ],
+      "activities": [
+        "Import the 'index' module.",
+        "Create an Express application instance.",
+        "Configure the Express application to parse URL-encoded bodies.",
+        "Mount the 'index' module as a route handler for the root path ('/') on the Express application.",
+        "Send an HTTP GET request to the root path ('/') of the Express application.",
+        "Assert that the response Content-Type header matches `/json/`.",
+        "Assert that the response body is `{ name: 'frodo' }`.",
+        "Assert that the response HTTP status code is 200."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"index module\",\n    \"app (Express application instance)\"\n  ],\n  \"goals\": [\n    \"Verify that the Express application's '/' route, handled by the 'index' module, responds with HTTP status 200, a JSON Content-Type, and a body `{ name: 'frodo' }`.\"\n  ],\n  \"activities\": [\n    \"Import the 'index' module.\",\n    \"Create an Express application instance.\",\n    \"Configure the Express application to parse URL-encoded bodies.\",\n    \"Mount the 'index' module as a route handler for the root path ('/') on the Express application.\",\n    \"Send an HTTP GET request to the root path ('/') of the Express application.\",\n    \"Assert that the response Content-Type header matches `/json/`.\",\n    \"Assert that the response body is `{ name: 'frodo' }`.\",\n    \"Assert that the response HTTP status code is 200.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 700,
+          "output_tokens": 227,
+          "thinking_tokens": 3133,
+          "seconds": 18.394,
+          "attempts": 1,
+          "wall_seconds": 23.394
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "objects": [
+        "index module",
+        "POST /test endpoint",
+        "GET /test endpoint"
+      ],
+      "goals": [
+        "Verify that the GET /test endpoint returns a response containing `['hey']` after a POST /test request adds `{ item: 'hey' }`."
+      ],
+      "activities": [
+        "Configure the Express application with `urlencoded` middleware.",
+        "Mount the `index` module's routes onto the Express application.",
+        "Send a POST request to the `/test` endpoint with form data `item: 'hey'`.",
+        "Send a GET request to the `/test` endpoint.",
+        "Assert that the GET request's response body is `{ array: ['hey'] }`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"index module\", \"POST /test endpoint\", \"GET /test endpoint\"], \"goals\": [\"Verify that the GET /test endpoint returns a response containing `['hey']` after a POST /test request adds `{ item: 'hey' }`.\"], \"activities\": [\"Configure the Express application with `urlencoded` middleware.\", \"Mount the `index` module's routes onto the Express application.\", \"Send a POST request to the `/test` endpoint with form data `item: 'hey'`.\", \"Send a GET request to the `/test` endpoint.\", \"Assert that the GET request's response body is `{ array: ['hey'] }`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 721,
+          "output_tokens": 138,
+          "thinking_tokens": 3053,
+          "seconds": 16.156,
+          "attempts": 1,
+          "wall_seconds": 21.156
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

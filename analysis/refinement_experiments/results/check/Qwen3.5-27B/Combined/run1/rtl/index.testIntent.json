@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/rtl/index.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "intent": {
+        "objects": [
+          "SimpleMdeReact"
+        ],
+        "goals": [
+          "Verify that SimpleMdeReact renders a textbox element",
+          "Verify that typed input is displayed in the DOM"
+        ],
+        "activities": [
+          "Mock Document.prototype.createRange to return a specific range object",
+          "Render the Editor component containing SimpleMdeReact",
+          "Find the textbox element by role in the rendered output",
+          "Type the string 'hello' into the textbox element",
+          "Assert that the text 'hello' is defined in the DOM"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 519,
+          "output_tokens": 17,
+          "seconds": 2.215,
+          "wall_seconds": 2.221
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 218,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "test_case_id": "tc_Row.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/Row.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-24T16:08:58.460081+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "objects": [
+        "Row"
+      ],
+      "goals": [
+        "Verify the correct calculation of the conversion based on the input value",
+        "Ensure the result is displayed correctly after input change"
+      ],
+      "activities": [
+        "Calculates the conversion correctly on input change"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Row\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the correct calculation of the conversion based on the input value\",\n    \"Ensure the result is displayed correctly after input change\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Calculates the conversion correctly on input change\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 472,
+          "output_tokens": 8,
+          "seconds": 0.219,
+          "wall_seconds": 0.223
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 42,
+          "seconds": 1.064,
+          "wall_seconds": 1.068
+        },
+        {
+          "input_tokens": 425,
+          "output_tokens": 18,
+          "seconds": 0.467,
+          "wall_seconds": 0.47
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "objects": [
+        "Row",
+        "scale"
+      ],
+      "goals": [
+        "verify the calculation of mass when the unit is changed"
+      ],
+      "activities": [
+        "Change the unit to Ounce",
+        "Type 1 into the input field",
+        "Verify the result"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Row\", \"scale\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify the calculation of mass when the unit is changed\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and definitions, the extracted test intent is:\n```json\n{\n  \"activities\": [\n    \"Change the unit to Ounce\",\n    \"Type 1 into the input field\",\n    \"Verify the result\"\n  ]\n}\n```\nThis output meets the requirements as it only contains the three discrete actions identified in the test, along with their semantic meanings. The operations are kept separate by default and only adjacent operations are aggregated when a more general description is explicitly requested."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 602,
+          "output_tokens": 14,
+          "seconds": 0.372,
+          "wall_seconds": 0.376
+        },
+        {
+          "input_tokens": 564,
+          "output_tokens": 20,
+          "seconds": 0.521,
+          "wall_seconds": 0.525
+        },
+        {
+          "input_tokens": 555,
+          "output_tokens": 109,
+          "seconds": 2.74,
+          "wall_seconds": 2.744
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "objects": [
+        "Row",
+        "scale",
+        "ingredientSelect",
+        "Agave syrup"
+      ],
+      "goals": [
+        "Verify the calculation of ingredient weights when the scale value is changed",
+        "Verify the recalculation of ingredient weights when the ingredient is changed"
+      ],
+      "activities": [
+        "Render <Row scale=1>",
+        "Execute userEvent.type on input",
+        "Check initial result",
+        "Change ingredient to Agave syrup",
+        "Execute userEvent.click on ingredientSelect",
+        "Execute userEvent.click on Agave syrup",
+        "Check new result"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Row\", \"scale\", \"ingredientSelect\", \"Agave syrup\"]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the calculation of ingredient weights when the scale value is changed\",\n    \"Verify the recalculation of ingredient weights when the ingredient is changed\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render <Row scale=1>\",\n    \"Execute userEvent.type on input\",\n    \"Check initial result\",\n    \"Change ingredient to Agave syrup\",\n    \"Execute userEvent.click on ingredientSelect\",\n    \"Execute userEvent.click on Agave syrup\",\n    \"Check new result\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 598,
+          "output_tokens": 24,
+          "seconds": 0.619,
+          "wall_seconds": 0.623
+        },
+        {
+          "input_tokens": 560,
+          "output_tokens": 46,
+          "seconds": 1.171,
+          "wall_seconds": 1.175
+        },
+        {
+          "input_tokens": 551,
+          "output_tokens": 83,
+          "seconds": 2.092,
+          "wall_seconds": 2.096
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "objects": [
+        "Row",
+        "scale",
+        "input",
+        "1",
+        "116.0",
+        "2"
+      ],
+      "goals": [
+        "apply scale prop correctly"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Row\", \"scale\", \"input\", \"1\", \"116.0\", \"2\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the provided definition and extraction procedure:\n\n```json\n{\n  \"goals\": [\"apply scale prop correctly\"]\n}\n```\n\nI have followed the extraction procedure by identifying the primary Test Objects (Row component) and used assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified. In this case, the test verifies that the 'scale' prop is applied correctly, which results in a supported verification purpose: \"apply scale prop correctly\"."
+        },
+        {
+          "response": "Based on the given test artifact, the extracted test activities are as follows:\n```css\n[\n  \"Render <Row> component with scale prop set to 2\",\n  \"Find and interact with the input element with role 'spinbutton'\",\n  \"Type the value '1' into the input element\",\n  \"Verify that the text '232.0 g' is displayed on the screen\",\n]\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 489,
+          "output_tokens": 30,
+          "seconds": 0.766,
+          "wall_seconds": 0.769
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 107,
+          "seconds": 2.685,
+          "wall_seconds": 2.688
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 92,
+          "seconds": 2.315,
+          "wall_seconds": 2.319
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

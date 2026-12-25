@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T22:05:11.074196+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "objects": [
+        "BUTTER.BUTTER"
+      ],
+      "goals": [
+        "Verify that the BUTTER function, when configured as a highpass filter, successfully removes the DC offset from an input signal, resulting in an output signal with a mean close to zero."
+      ],
+      "activities": [
+        "Generate an array x of 1000 evenly spaced values from 0.0 to 10.0",
+        "Generate an array y as the sine of 2.0 * pi * x plus 1",
+        "Assert that the mean of y is greater than 0.9 and less than 1.1",
+        "Create an OrderedPair element using x and y",
+        "Execute BUTTER.BUTTER with the OrderedPair element, filter_order=1, critical_frequency=12, btype='highpass', and sample_rate=25",
+        "Assert that the mean of the resulting y is close to 0 with an absolute tolerance of 0.01"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"BUTTER.BUTTER\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the BUTTER function, when configured as a highpass filter, successfully removes the DC offset from an input signal, resulting in an output signal with a mean close to zero.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Generate an array x of 1000 evenly spaced values from 0.0 to 10.0\",\n    \"Generate an array y as the sine of 2.0 * pi * x plus 1\",\n    \"Assert that the mean of y is greater than 0.9 and less than 1.1\",\n    \"Create an OrderedPair element using x and y\",\n    \"Execute BUTTER.BUTTER with the OrderedPair element, filter_order=1, critical_frequency=12, btype='highpass', and sample_rate=25\",\n    \"Assert that the mean of the resulting y is close to 0 with an absolute tolerance of 0.01\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 497,
+          "output_tokens": 10,
+          "thinking_tokens": 519,
+          "seconds": 6.526,
+          "attempts": 1,
+          "wall_seconds": 11.526
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 52,
+          "thinking_tokens": 430,
+          "seconds": 6.236,
+          "attempts": 1,
+          "wall_seconds": 11.236
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 169,
+          "thinking_tokens": 807,
+          "seconds": 11.684,
+          "attempts": 1,
+          "wall_seconds": 16.684
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

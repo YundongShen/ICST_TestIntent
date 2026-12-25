@@ -1,0 +1,199 @@
+{
+  "test_case_id": "tc_sample.test_3",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/sample.test_3.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T15:59:59.660439+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "sample.test_3_1",
+      "objects": [
+        "app",
+        "config",
+        "global.config",
+        "request",
+        "global",
+        "describe",
+        "it",
+        "beforeAll",
+        "afterAll"
+      ],
+      "goals": [
+        "verify the existence and properties of the config object"
+      ],
+      "activities": [
+        "Sanitize configuration object",
+        "should define the config object"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n    \"objects\": [\"app\", \"config\", \"global.config\", \"request\", \"global\", \"describe\", \"it\", \"beforeAll\", \"afterAll\"]\n}"
+        },
+        {
+          "response": "{\"goals\": [\"verify the existence and properties of the config object\"]}"
+        },
+        {
+          "response": "Here is the output based on the provided definitions and rules:\n\n{\"activities\": [\"Sanitize configuration object\", \"should define the config object\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 389,
+          "output_tokens": 40,
+          "seconds": 1.016,
+          "wall_seconds": 1.02
+        },
+        {
+          "input_tokens": 351,
+          "output_tokens": 16,
+          "seconds": 0.409,
+          "wall_seconds": 0.412
+        },
+        {
+          "input_tokens": 342,
+          "output_tokens": 32,
+          "seconds": 0.805,
+          "wall_seconds": 0.808
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_2",
+      "objects": [
+        "global.config",
+        "config.credentials.clientID",
+        "config"
+      ],
+      "goals": [
+        "verify that the configuration object does not contain the client ID"
+      ],
+      "activities": [
+        "Sanitize configuration object",
+        "should not contain client Id"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"global.config\", \"config.credentials.clientID\", \"config\"]\n}"
+        },
+        {
+          "response": "Here's the output based on the provided test artifact and definitions:\n\n```json\n{\n  \"goals\": [\n    \"verify that the configuration object does not contain the client ID\"\n  ]\n}\n```"
+        },
+        {
+          "response": "{\n\"activities\": [\"Sanitize configuration object\", \"should not contain client Id\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 469,
+          "output_tokens": 24,
+          "seconds": 0.615,
+          "wall_seconds": 0.619
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 49,
+          "seconds": 1.24,
+          "wall_seconds": 1.244
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 21,
+          "seconds": 0.541,
+          "wall_seconds": 0.545
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_3",
+      "objects": [
+        "global.config",
+        "config.credentials",
+        "config.credentials.tenantId"
+      ],
+      "goals": [
+        "Sanitize configuration object"
+      ],
+      "activities": [
+        "Sanitize configuration object",
+        "should not contain tenant Id"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here's the output based on the provided definitions and rules:\n\n{\"objects\": [\"global.config\", \"config.credentials\", \"config.credentials.tenantId\"]}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n{\"goals\": [\"Sanitize configuration object\"]}"
+        },
+        {
+          "response": "Here is the output based on the given definitions and rules:\n\n{\"activities\": [\"Sanitize configuration object\", \"should not contain tenant Id\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 468,
+          "output_tokens": 38,
+          "seconds": 0.96,
+          "wall_seconds": 0.964
+        },
+        {
+          "input_tokens": 430,
+          "output_tokens": 26,
+          "seconds": 0.662,
+          "wall_seconds": 0.665
+        },
+        {
+          "input_tokens": 421,
+          "output_tokens": 32,
+          "seconds": 0.811,
+          "wall_seconds": 0.814
+        }
+      ]
+    },
+    {
+      "test_case": "sample.test_3_4",
+      "objects": [
+        "/api"
+      ],
+      "goals": [
+        "Ensure that the todolist endpoint is protected"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n    \"objects\": [\"/api\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the todolist endpoint is protected\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and definitions, I can extract the following test activities:\n```css\n{\n  \"activities\": [\n    \"beforeAll(()-> {})\",\n    \"it('should protect todolist endpoint', async (-> {\n      const res = await request(app).get('/api');\n      expect(res.statusCode).toEqual(401);\n    }))\"\n  ]\n}\n```\nHere, the test activities are identified as discrete actions defined in the test, including relevant setup, execution, state changes, intermediate observations, and assertions. The semantic meaning of each action is described in concise natural language and preserved in the execution order.\n\nThe supported test activities are returned as an array of strings, with each string representing a single action or operation. In this case, the only supported activity is the \"it\" test case, which contains a single assertion about the status code of a GET request to the \"/api\" endpoint."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 413,
+          "output_tokens": 13,
+          "seconds": 0.342,
+          "wall_seconds": 0.346
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 23,
+          "seconds": 0.585,
+          "wall_seconds": 0.589
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 203,
+          "seconds": 5.101,
+          "wall_seconds": 5.105
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

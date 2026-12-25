@@ -1,0 +1,167 @@
+{
+  "test_case_id": "tc_rss.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/rss.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-24T16:05:07.028427+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "rss.spec_1",
+      "objects": [
+        "page",
+        "page.goto",
+        "page.getByRole",
+        "page.getByRole(locator, options)",
+        "page.getByPlaceholder",
+        "page.getByLabel",
+        "page.getByTitle",
+        "page.getByText",
+        "page.getByCssSelector",
+        "page.getByXPath",
+        "page.getByRole(name='RSS')",
+        "page.getByRole(name='Link', modifiers=[someModifiers])",
+        "page.getByRole(name='Link', modifiers=[someModifiers], attributes={someAttributes})"
+      ],
+      "goals": [
+        "verify the presence of a link to the RSS feed"
+      ],
+      "activities": [
+        "should have a link to the RSS feed"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"page\",\n\"page.goto\",\n\"page.getByRole\",\n\"page.getByRole(locator, options)\",\n\"page.getByPlaceholder\",\n\"page.getByLabel\",\n\"page.getByTitle\",\n\"page.getByText\",\n\"page.getByCssSelector\",\n\"page.getByXPath\",\n\"page.getByRole(name='RSS')\",\n\"page.getByRole(name='Link', modifiers=[someModifiers])\",\n\"page.getByRole(name='Link', modifiers=[someModifiers], attributes={someAttributes})\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n```json\n{\n  \"goals\": [\"verify the presence of a link to the RSS feed\"]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: In this case, the primary Test Objects are the `<link>` element with the role \"link\" and the attribute `name` set to \"RSS\".\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: In this test, the expected behavior is that there should be a link to the RSS feed on the webpage.\n3. Describe the verification purpose clearly: The verification purpose is to check if there is a link to the RSS feed on the webpage.\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no specific boundary or invalid-input conditions in this test.\n5. Output the supported verification purposes as an array of strings: The supported verification purpose is the description provided in step 3."
+        },
+        {
+          "response": "{\n\"activities\": [\"should have a link to the RSS feed\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 145,
+          "seconds": 3.652,
+          "wall_seconds": 3.656
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 217,
+          "seconds": 5.448,
+          "wall_seconds": 5.452
+        },
+        {
+          "input_tokens": 347,
+          "output_tokens": 18,
+          "seconds": 0.461,
+          "wall_seconds": 0.464
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_2",
+      "objects": [
+        "RSS",
+        "page",
+        "context",
+        "page.getByRole",
+        "page.click",
+        "page.goto",
+        "context.pages",
+        "page.waitForEvent",
+        "expect"
+      ],
+      "goals": [
+        "open rss feed in new tab"
+      ],
+      "activities": [
+        "should open rss feed in new tab"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"RSS\",\n\"page\",\n\"context\",\n\"page.getByRole\",\n\"page.click\",\n\"page.goto\",\n\"context.pages\",\n\"page.waitForEvent\",\n\"expect\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the extraction procedure, the extracted test goal is:\n\n```json\n{\n  \"goals\": [\"open rss feed in new tab\"]\n}\n```\n\nExplanation:\nThe test artifact is a Playwright test that verifies whether a link to an RSS feed opens in a new tab when clicked. The goal of the test is to ensure that the link opens in a new tab as expected."
+        },
+        {
+          "response": "[Output]\n{\"activities\": [\"should open rss feed in new tab\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 444,
+          "output_tokens": 60,
+          "seconds": 1.519,
+          "wall_seconds": 1.522
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 91,
+          "seconds": 2.296,
+          "wall_seconds": 2.299
+        },
+        {
+          "input_tokens": 397,
+          "output_tokens": 19,
+          "seconds": 0.493,
+          "wall_seconds": 0.496
+        }
+      ]
+    },
+    {
+      "test_case": "rss.spec_3",
+      "objects": [
+        "system.under.test",
+        "system.method",
+        "assertion.api"
+      ],
+      "goals": [
+        "validate the feed XML"
+      ],
+      "activities": [
+        "Navigate to /rss.xml",
+        "Fetch the RSS XML content",
+        "Validate the XML content using XMLValidator"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"system.under.test\",\n\"system.method\",\n\"assertion.api\"\n]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n```json\n{\n  \"goals\": [\"validate the feed XML\"]\n}\n```\n\nExplanation:\n\n1. Identify the primary Test Objects: The primary Test Objects in this test artifact are the `feed` and the `XMLValidator`.\n2. Use assertions, descriptions, and execution context to identify the expected behavior, state, or condition being verified: The test artifact verifies if the feed XML is valid by using the `XMLValidator.validate` method and checking if the result is `true`.\n3. Describe the verification purpose clearly: The verification purpose is to validate the feed XML.\n4. Preserve distinct relevant conditions, including boundary or invalid-input conditions: There are no specific boundary or invalid-input conditions mentioned in the test artifact.\n\nBased on the provided definition and extraction procedure, the supported verification purpose is \"validate the feed XML\"."
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Navigate to /rss.xml\",\n\"Fetch the RSS XML content\",\n\"Validate the XML content using XMLValidator\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 395,
+          "output_tokens": 31,
+          "seconds": 0.793,
+          "wall_seconds": 0.797
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 194,
+          "seconds": 4.865,
+          "wall_seconds": 4.868
+        },
+        {
+          "input_tokens": 348,
+          "output_tokens": 38,
+          "seconds": 0.963,
+          "wall_seconds": 0.966
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

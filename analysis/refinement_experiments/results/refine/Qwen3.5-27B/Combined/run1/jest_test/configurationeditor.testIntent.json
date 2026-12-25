@@ -1,0 +1,109 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_test/configurationeditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "configurationeditor.test_1",
+      "initial_intent": {
+        "objects": [
+          "configurationEditor directive",
+          "form element"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts a form element"
+        ],
+        "activities": [
+          "Load the polestar module",
+          "Mock the Config service",
+          "Create a new scope",
+          "Create a configuration-editor HTML element",
+          "Compile the element with the scope",
+          "Digest the scope",
+          "Find form elements within the compiled element",
+          "Assert the number of form elements equals 1"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "configurationEditor directive",
+          "form element"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive inserts a form element"
+        ],
+        "activities": [
+          "Load the polestar module",
+          "Mock the Config service",
+          "Create a new scope",
+          "Create a configuration-editor HTML element",
+          "Compile the element with the scope",
+          "Digest the scope",
+          "Find form elements within the compiled element",
+          "Assert the number of form elements equals 1"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "configurationeditor.test_2",
+      "initial_intent": {
+        "objects": [
+          "configurationEditor directive"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches the Config service to its isolate scope"
+        ],
+        "activities": [
+          "Configure the polestar module with a mocked Config service",
+          "Create a new root scope",
+          "Create the configuration-editor DOM element",
+          "Compile the element with the scope",
+          "Execute the digest cycle on the scope",
+          "Retrieve the isolate scope from the compiled element",
+          "Assert that the Config property is defined on the isolate scope"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "configurationEditor directive"
+        ],
+        "goals": [
+          "Verify that the configurationEditor directive attaches the Config service to its isolate scope"
+        ],
+        "activities": [
+          "Configure the polestar module with a mocked Config service",
+          "Create a new root scope",
+          "Create the configuration-editor DOM element",
+          "Compile the element with the scope",
+          "Execute the digest cycle on the scope",
+          "Retrieve the isolate scope from the compiled element",
+          "Assert that the Config property is defined on the isolate scope"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

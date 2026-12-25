@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/index.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:22:07.051225+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test",
+      "objects": [
+        "Editor",
+        "SimpleMdeReact"
+      ],
+      "goals": [
+        "Verify that the SimpleMdeReact component renders successfully and displays text typed into its textbox by the user."
+      ],
+      "activities": [
+        "Render the Editor component",
+        "Find the editor element by role 'textbox'",
+        "Type 'hello' into the editor",
+        "Verify that the text 'hello' is defined"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Editor\", \"SimpleMdeReact\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the SimpleMdeReact component renders successfully and displays text typed into its textbox by the user.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render the Editor component\",\n    \"Find the editor element by role 'textbox'\",\n    \"Type 'hello' into the editor\",\n    \"Verify that the text 'hello' is defined\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 585,
+          "output_tokens": 12,
+          "thinking_tokens": 238,
+          "seconds": 4.509,
+          "attempts": 1,
+          "wall_seconds": 9.509
+        },
+        {
+          "input_tokens": 547,
+          "output_tokens": 36,
+          "thinking_tokens": 337,
+          "seconds": 5.518,
+          "attempts": 1,
+          "wall_seconds": 10.518
+        },
+        {
+          "input_tokens": 539,
+          "output_tokens": 56,
+          "thinking_tokens": 454,
+          "seconds": 7.053,
+          "attempts": 1,
+          "wall_seconds": 12.053
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

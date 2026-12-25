@@ -1,0 +1,126 @@
+{
+  "test_case_id": "tc_US13",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US13.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:19:48.215740+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "objects": [
+        "Navegador de cultivos",
+        "Planta",
+        "Lista de plantas",
+        "Filtro: plantas",
+        "Buscar"
+      ],
+      "goals": [
+        "Verify that the crop browser displays a list of plants whose names match the user's input when a plant name is entered."
+      ],
+      "activities": [
+        "Enter the crop browser.",
+        "Type the plant's name.",
+        "Observe a list of plants whose names match."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Navegador de cultivos\", \"Planta\", \"Lista de plantas\", \"Filtro: plantas\", \"Buscar\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the crop browser displays a list of plants whose names match the user's input when a plant name is entered.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Enter the crop browser.\", \"Type the plant's name.\", \"Observe a list of plants whose names match.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 480,
+          "output_tokens": 29,
+          "thinking_tokens": 2336,
+          "seconds": 11.841,
+          "attempts": 1,
+          "wall_seconds": 16.841
+        },
+        {
+          "input_tokens": 442,
+          "output_tokens": 29,
+          "thinking_tokens": 871,
+          "seconds": 5.639,
+          "attempts": 1,
+          "wall_seconds": 10.639
+        },
+        {
+          "input_tokens": 434,
+          "output_tokens": 28,
+          "thinking_tokens": 1191,
+          "seconds": 8.134,
+          "attempts": 1,
+          "wall_seconds": 13.134
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "objects": [
+        "planta deseada",
+        "página detallada",
+        "Nombre de la planta seleccionada",
+        "Foto de la plaanta seleccionada",
+        "Datos basicos",
+        "Necesidades de la planta",
+        "Datos especificos de la planta"
+      ],
+      "goals": [
+        "Verify that clicking on a desired plant opens a detailed page displaying its needs and properties, including its name, photo, basic data, plant needs, and specific data."
+      ],
+      "activities": [
+        "User finds the desired plant in the browser.",
+        "User clicks on the desired plant.",
+        "A detailed page about the plant's needs and properties opens."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"planta deseada\", \"página detallada\", \"Nombre de la planta seleccionada\", \"Foto de la plaanta seleccionada\", \"Datos basicos\", \"Necesidades de la planta\", \"Datos especificos de la planta\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that clicking on a desired plant opens a detailed page displaying its needs and properties, including its name, photo, basic data, plant needs, and specific data.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"User finds the desired plant in the browser.\", \"User clicks on the desired plant.\", \"A detailed page about the plant's needs and properties opens.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 401,
+          "output_tokens": 52,
+          "thinking_tokens": 1164,
+          "seconds": 9.011,
+          "attempts": 1,
+          "wall_seconds": 14.011
+        },
+        {
+          "input_tokens": 363,
+          "output_tokens": 38,
+          "thinking_tokens": 1041,
+          "seconds": 7.93,
+          "attempts": 1,
+          "wall_seconds": 12.93
+        },
+        {
+          "input_tokens": 355,
+          "output_tokens": 36,
+          "thinking_tokens": 538,
+          "seconds": 5.012,
+          "attempts": 1,
+          "wall_seconds": 10.013
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,86 @@
+{
+  "test_case_id": "tc_US06",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US06.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:10:06.006503+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US06_1",
+      "objects": [
+        "sistema",
+        "alerta",
+        "celular del usuario"
+      ],
+      "goals": [
+        "Verificar que el sistema envía una alerta al celular del usuario cuando se detecta una enfermedad potencial y el nivel de riesgo asociado supera un umbral predefinido."
+      ],
+      "activities": [
+        "Proveer datos de sensores e imágenes del cultivo al sistema.",
+        "Simular la detección de un estado anormal en el cultivo por el sistema.",
+        "Asegurar que el sistema realiza la búsqueda e identificación de una enfermedad o plaga específica.",
+        "Asegurar que el nivel de riesgo asociado a la enfermedad o plaga detectada supera el umbral.",
+        "Verificar que el sistema envía una alerta de notificación al celular del usuario.",
+        "Verificar que la alerta de notificación contiene información sobre la plaga/enfermedad detectada y una recomendación para revisar los datos."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"sistema\", \"alerta\", \"celular del usuario\"], \"goals\": [\"Verificar que el sistema envía una alerta al celular del usuario cuando se detecta una enfermedad potencial y el nivel de riesgo asociado supera un umbral predefinido.\"], \"activities\": [\"Proveer datos de sensores e imágenes del cultivo al sistema.\", \"Simular la detección de un estado anormal en el cultivo por el sistema.\", \"Asegurar que el sistema realiza la búsqueda e identificación de una enfermedad o plaga específica.\", \"Asegurar que el nivel de riesgo asociado a la enfermedad o plaga detectada supera el umbral.\", \"Verificar que el sistema envía una alerta de notificación al celular del usuario.\", \"Verificar que la alerta de notificación contiene información sobre la plaga/enfermedad detectada y una recomendación para revisar los datos.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 758,
+          "output_tokens": 175,
+          "thinking_tokens": 3554,
+          "seconds": 18.65,
+          "attempts": 1,
+          "wall_seconds": 23.65
+        }
+      ]
+    },
+    {
+      "test_case": "US06_2",
+      "objects": [
+        "Alertas Automatizadas",
+        "Pronóstico Climático",
+        "Evento Climático (helada)",
+        "Notificación",
+        "Usuario"
+      ],
+      "goals": [
+        "Verify that a notification is sent when a predicted frost event approaches.",
+        "Verify that the notification aims to prevent damages.",
+        "Verify that the notification informs the user about an extreme climatic forecast.",
+        "Verify the specific content of the notification: 'Pronostico climatico extremo en la zona de cultivo, revise las medidas preventivas para perdias minimas en tus cultivos'."
+      ],
+      "activities": [
+        "Se recibe un pronóstico de helada.",
+        "Se detecta que el evento climático (helada) se acerca.",
+        "Se envía una notificación para prevenir daños.",
+        "Se notifica al usuario sobre el pronóstico climático con un evento extremo.",
+        "Se genera una notificación con el contenido: 'Pronostico climatico extremo en la zona de cultivo, revise las medidas preventivas para perdias minimas en tus cultivos'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"Alertas Automatizadas\",\n    \"Pronóstico Climático\",\n    \"Evento Climático (helada)\",\n    \"Notificación\",\n    \"Usuario\"\n  ],\n  \"goals\": [\n    \"Verify that a notification is sent when a predicted frost event approaches.\",\n    \"Verify that the notification aims to prevent damages.\",\n    \"Verify that the notification informs the user about an extreme climatic forecast.\",\n    \"Verify the specific content of the notification: 'Pronostico climatico extremo en la zona de cultivo, revise las medidas preventivas para perdias minimas en tus cultivos'.\"\n  ],\n  \"activities\": [\n    \"Se recibe un pronóstico de helada.\",\n    \"Se detecta que el evento climático (helada) se acerca.\",\n    \"Se envía una notificación para prevenir daños.\",\n    \"Se notifica al usuario sobre el pronóstico climático con un evento extremo.\",\n    \"Se genera una notificación con el contenido: 'Pronostico climatico extremo en la zona de cultivo, revise las medidas preventivas para perdias minimas en tus cultivos'.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 727,
+          "output_tokens": 250,
+          "thinking_tokens": 3191,
+          "seconds": 17.39,
+          "attempts": 1,
+          "wall_seconds": 22.39
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,67 @@
+{
+  "test_case_id": "tc_posts.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/posts.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:35:38.438773+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "posts.test",
+      "objects": [
+        "GET /posts"
+      ],
+      "goals": [
+        "Verify that the GET /posts endpoint returns a 200 status code and an empty array when no posts exist"
+      ],
+      "activities": [
+        "Mock the Prisma module to resolve post.findMany with an empty array",
+        "Initialize an Express application and mount the index router",
+        "Send a GET request to the '/posts' endpoint",
+        "Verify the response status code equals 200",
+        "Verify the response body equals an empty array"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"GET /posts\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the GET /posts endpoint returns a 200 status code and an empty array when no posts exist\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock the Prisma module to resolve post.findMany with an empty array\",\n    \"Initialize an Express application and mount the index router\",\n    \"Send a GET request to the '/posts' endpoint\",\n    \"Verify the response status code equals 200\",\n    \"Verify the response body equals an empty array\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 557,
+          "output_tokens": 8,
+          "thinking_tokens": 542,
+          "seconds": 8.382,
+          "attempts": 1,
+          "wall_seconds": 13.382
+        },
+        {
+          "input_tokens": 519,
+          "output_tokens": 39,
+          "thinking_tokens": 195,
+          "seconds": 4.114,
+          "attempts": 1,
+          "wall_seconds": 9.114
+        },
+        {
+          "input_tokens": 511,
+          "output_tokens": 83,
+          "thinking_tokens": 807,
+          "seconds": 13.226,
+          "attempts": 1,
+          "wall_seconds": 18.227
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

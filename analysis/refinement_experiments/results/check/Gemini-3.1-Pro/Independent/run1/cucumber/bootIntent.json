@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/boot.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "boot",
+      "intent": {
+        "objects": [
+          "VM",
+          "bootloader prompt",
+          "kernel",
+          "systemd",
+          "login prompt"
+        ],
+        "goals": [
+          "Verify that a downloaded Fedora virtual machine successfully boots when turned on, specifically ensuring that the bootloader prompt appears within 30 seconds, the kernel loads within 60 seconds, systemd is running, and a login prompt appears within 480 seconds."
+        ],
+        "activities": [
+          "Download a VM from a specified URL",
+          "Turn on the VM",
+          "Verify that the bootloader prompt appears in 30 seconds at most",
+          "Verify that the kernel is loaded in 60 seconds at most",
+          "Verify that systemd is running",
+          "Verify that a login prompt appears in 480 seconds at most"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 515,
+          "output_tokens": 11,
+          "seconds": 1.609,
+          "wall_seconds": 1.616
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 267,
+          "output_tokens": 11,
+          "seconds": 1.54,
+          "wall_seconds": 1.546
+        }
+      ]
+    }
+  ]
+}

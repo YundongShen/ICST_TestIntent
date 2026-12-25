@@ -1,0 +1,77 @@
+{
+  "test_case_id": "tc_FirstTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/FirstTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:34:13.864620+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "FirstTest_1",
+      "objects": [
+        "TaskDaoImpl",
+        "Task"
+      ],
+      "goals": [
+        "Verify that TaskDaoImpl.create returns the expected key"
+      ],
+      "activities": [
+        "Configure mock TaskDaoImpl to return 'a_key' when its create method is called with any string and any integer",
+        "Configure mock TaskDaoImpl to return a Task object when its get method is called with 'a_key'",
+        "Invoke TaskDaoImpl.create with 'hi' and 12",
+        "Assert that the result of TaskDaoImpl.create is 'a_key'"
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"TaskDaoImpl\", \"Task\"], \"goals\": [\"Verify that TaskDaoImpl.create returns the expected key\"], \"activities\": [\"Configure mock TaskDaoImpl to return 'a_key' when its create method is called with any string and any integer\", \"Configure mock TaskDaoImpl to return a Task object when its get method is called with 'a_key'\", \"Invoke TaskDaoImpl.create with 'hi' and 12\", \"Assert that the result of TaskDaoImpl.create is 'a_key'\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 820,
+          "output_tokens": 118,
+          "thinking_tokens": 2743,
+          "seconds": 12.411,
+          "attempts": 1,
+          "wall_seconds": 17.411
+        }
+      ]
+    },
+    {
+      "test_case": "FirstTest_2",
+      "objects": [
+        "TaskDaoImpl.create",
+        "TaskDaoImpl.get",
+        "Task"
+      ],
+      "goals": [
+        "Verify that `TaskDaoImpl.get` returns the expected `Task` object when invoked with a specific key."
+      ],
+      "activities": [
+        "Configure `TaskDaoImpl.create` to return 'a_key' for any string and any integer input.",
+        "Configure `TaskDaoImpl.get` to return a mocked `Task` object when invoked with 'a_key'.",
+        "Invoke `TaskDaoImpl.get` with the key 'a_key'.",
+        "Assert that the `Task` object returned by `TaskDaoImpl.get` is the configured mocked `Task` object."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TaskDaoImpl.create\", \"TaskDaoImpl.get\", \"Task\"], \"goals\": [\"Verify that `TaskDaoImpl.get` returns the expected `Task` object when invoked with a specific key.\"], \"activities\": [\"Configure `TaskDaoImpl.create` to return 'a_key' for any string and any integer input.\", \"Configure `TaskDaoImpl.get` to return a mocked `Task` object when invoked with 'a_key'.\", \"Invoke `TaskDaoImpl.get` with the key 'a_key'.\", \"Assert that the `Task` object returned by `TaskDaoImpl.get` is the configured mocked `Task` object.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 813,
+          "output_tokens": 145,
+          "thinking_tokens": 2115,
+          "seconds": 11.773,
+          "attempts": 1,
+          "wall_seconds": 16.773
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

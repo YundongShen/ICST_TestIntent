@@ -1,0 +1,105 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/cucumber/curl.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "curl_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that running gauntlt with the simple.attack file results in a pass status and 4 passed steps"
+        ],
+        "activities": [
+          "Ensure an attack named \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify that attack files \"simple.attack\", \"cookies.attack\", and \"verbs.attack\" exist",
+          "Run the gauntlt command with the simple.attack file",
+          "Verify the result passes with 4 steps passed"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "curl_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that running gauntlt with cookies.attack passes with 4 steps (4 passed)"
+        ],
+        "activities": [
+          "Ensure an attack \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify attack files \"simple.attack\", \"cookies.attack\", and \"verbs.attack\" exist",
+          "Run \"gauntlt cookies.attack\"",
+          "Verify it passes with \"4 steps (4 passed)\""
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "curl_3",
+      "intent": {
+        "objects": [
+          "gauntlt"
+        ],
+        "goals": [
+          "Verify that running gauntlt verbs.attack passes with 5 scenarios"
+        ],
+        "activities": [
+          "Ensure an attack named 'curl' exists",
+          "Copy attack files from the 'examples/curl' folder",
+          "Verify attack files 'simple.attack', 'cookies.attack', and 'verbs.attack' exist",
+          "Run 'gauntlt verbs.attack'",
+          "Verify output contains '5 scenarios (5 passed)'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 339,
+          "output_tokens": 11,
+          "seconds": 1.538,
+          "wall_seconds": 1.544
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 210,
+          "output_tokens": 11,
+          "seconds": 1.499,
+          "wall_seconds": 1.504
+        }
+      ]
+    }
+  ]
+}

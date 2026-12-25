@@ -1,0 +1,122 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/curl.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "curl_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "gauntlt"
+        ],
+        "goals": [
+          "Verify that running gauntlt simple.attack passes with 4 steps (4 passed)"
+        ],
+        "activities": [
+          "Verify an attack named \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify attack files simple.attack, cookies.attack, and verbs.attack exist",
+          "Run the command gauntlt simple.attack",
+          "Verify the execution passes with 4 steps (4 passed)"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "security testing tool"
+        ],
+        "goals": [
+          "Verify successful execution of a test scenario"
+        ],
+        "activities": [
+          "Confirm test scenario availability",
+          "Prepare test resources",
+          "Validate test file presence",
+          "Execute the test scenario",
+          "Confirm successful completion of all steps"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific object 'gauntlt' replaced with generic 'security testing tool', losing tool-specific verification context.; Specific goal of verifying '4 steps (4 passed)' replaced with generic 'successful execution', losing quantitative coverage criteria.; Specific activity 'Verify an attack named curl exists' generalized to 'Confirm test scenario availability', losing the specific scenario identifier.; Specific file names 'simple.attack, cookies.attack, and verbs.attack' removed in 'Validate test file presence', losing specific resource verification.; Specific command 'gauntlt simple.attack' replaced with generic 'Execute the test scenario', losing the exact operation being verified.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"security testing tool\"],\n  \"goals\": [\"Verify successful execution of a test scenario\"],\n  \"activities\": [\"Confirm test scenario availability\", \"Prepare test resources\", \"Validate test file presence\", \"Execute the test scenario\", \"Confirm successful completion of all steps\"]\n}",
+          "input_tokens": 283,
+          "output_tokens": 64,
+          "seconds": 6.905,
+          "wall_seconds": 6.911
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Specific object 'gauntlt' replaced with generic 'security testing tool', losing tool-specific verification context.\",\n    \"Specific goal of verifying '4 steps (4 passed)' replaced with generic 'successful execution', losing quantitative coverage criteria.\",\n    \"Specific activity 'Verify an attack named curl exists' generalized to 'Confirm test scenario availability', losing the specific scenario identifier.\",\n    \"Specific file names 'simple.attack, cookies.attack, and verbs.attack' removed in 'Validate test file presence', losing specific resource verification.\",\n    \"Specific command 'gauntlt simple.attack' replaced with generic 'Execute the test scenario', losing the exact operation being verified.\"\n  ]\n}",
+          "input_tokens": 355,
+          "output_tokens": 156,
+          "seconds": 16.148,
+          "wall_seconds": 16.159
+        }
+      ]
+    },
+    {
+      "test_case": "curl_3",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "gauntlt",
+          "verbs.attack"
+        ],
+        "goals": [
+          "Verify that running the gauntlt tool with the verbs.attack file completes successfully with 5 passed scenarios"
+        ],
+        "activities": [
+          "Verify an attack \"curl\" exists",
+          "Copy attack files from the \"examples/curl\" folder",
+          "Verify attack files simple.attack, cookies.attack, and verbs.attack exist",
+          "Run command `gauntlt verbs.attack`",
+          "Verify execution passes with output \"5 scenarios (5 passed)\""
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "testing tool",
+          "test file"
+        ],
+        "goals": [
+          "Verify the tool executes the test file successfully"
+        ],
+        "activities": [
+          "Confirm test prerequisites",
+          "Prepare test data",
+          "Execute the test",
+          "Verify successful completion"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific tool name 'gauntlt' and file 'verbs.attack' were generalized to 'testing tool' and 'test file', losing identifier specificity required for verification.; Specific success criteria '5 scenarios (5 passed)' was removed, making the verification goal too vague to confirm the original intent.; Specific prerequisite checks for 'curl' and the existence of 'simple.attack', 'cookies.attack', and 'verbs.attack' were omitted, removing critical verification conditions.; Specific source location 'examples/curl' for data preparation was lost.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"testing tool\", \"test file\"],\n  \"goals\": [\"Verify the tool executes the test file successfully\"],\n  \"activities\": [\"Confirm test prerequisites\", \"Prepare test data\", \"Execute the test\", \"Verify successful completion\"]\n}",
+          "input_tokens": 291,
+          "output_tokens": 57,
+          "seconds": 6.204,
+          "wall_seconds": 6.21
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Specific tool name 'gauntlt' and file 'verbs.attack' were generalized to 'testing tool' and 'test file', losing identifier specificity required for verification.\",\n\"Specific success criteria '5 scenarios (5 passed)' was removed, making the verification goal too vague to confirm the original intent.\",\n\"Specific prerequisite checks for 'curl' and the existence of 'simple.attack', 'cookies.attack', and 'verbs.attack' were omitted, removing critical verification conditions.\",\n\"Specific source location 'examples/curl' for data preparation was lost.\"\n]\n}",
+          "input_tokens": 356,
+          "output_tokens": 130,
+          "seconds": 13.533,
+          "wall_seconds": 13.539
+        }
+      ]
+    }
+  ]
+}

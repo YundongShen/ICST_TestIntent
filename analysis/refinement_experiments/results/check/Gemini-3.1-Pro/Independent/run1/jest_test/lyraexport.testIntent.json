@@ -1,0 +1,52 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "intent": {
+        "objects": [
+          "lyraExport"
+        ],
+        "goals": [
+          "Verify that compiling the `lyraExport` directive produces an element with the text 'Export to lyra'."
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Provide a mock 'Spec' service with an empty 'vgSpec' object",
+          "Create a new root scope",
+          "Create an angular element from '<lyra-export></lyra-export>'",
+          "Compile the element with the scope",
+          "Assert that the element text equals 'Export to lyra'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 406,
+          "output_tokens": 11,
+          "seconds": 1.584,
+          "wall_seconds": 1.59
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 228,
+          "output_tokens": 11,
+          "seconds": 1.535,
+          "wall_seconds": 1.54
+        }
+      ]
+    }
+  ]
+}

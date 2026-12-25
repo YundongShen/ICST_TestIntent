@@ -1,0 +1,80 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/index.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "intent": {
+        "objects": [
+          "index"
+        ],
+        "goals": [
+          "Verify the GET request to '/' returns HTTP status 200",
+          "Verify the GET request to '/' returns Content-Type header containing 'json'",
+          "Verify the GET request to '/' returns response body { name: 'frodo' }"
+        ],
+        "activities": [
+          "Initialize Express application instance",
+          "Configure URL encoded middleware with extended false",
+          "Mount index route handler on root path",
+          "Send GET request to root path",
+          "Assert Content-Type header matches JSON regex",
+          "Assert response body matches object { name: 'frodo' }",
+          "Assert HTTP status code is 200"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 363,
+          "output_tokens": 11,
+          "seconds": 1.586,
+          "wall_seconds": 1.592
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 246,
+          "output_tokens": 11,
+          "seconds": 1.549,
+          "wall_seconds": 1.554
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that a GET request to /test returns { array: ['hey'] } after a POST request to /test sends { item: 'hey' }."
+        ],
+        "activities": [
+          "Send a POST request to the /test endpoint with form data containing item 'hey'",
+          "Send a GET request to the /test endpoint",
+          "Assert the response body matches { array: ['hey'] }"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

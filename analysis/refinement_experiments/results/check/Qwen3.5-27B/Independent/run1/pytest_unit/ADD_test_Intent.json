@@ -1,0 +1,99 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/ADD_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ADD_test__1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that the ADD function correctly computes the element-wise sum of two Vector objects."
+        ],
+        "activities": [
+          "Create Vector x with values from np.arange(-10, 10, 1)",
+          "Create Vector y with values from np.arange(-20, 20, 2)",
+          "Call ADD.ADD with arguments a=x and b=[y]",
+          "Assert res.v matches x.v + y.v using np.testing.assert_allclose"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "ADD_test__2",
+      "intent": {
+        "objects": [
+          "ADD.ADD"
+        ],
+        "goals": [
+          "Verify that ADD.ADD returns a Vector where the values equal the input Vector values plus the sum of the provided Scalar values when given a Vector and a list of Scalars"
+        ],
+        "activities": [
+          "Create Vector x with v=np.arange(-10, 10, 1)",
+          "Execute ADD.ADD with Vector x and Scalars 2 and 3",
+          "Verify res.v is close to x.v plus 2 plus 3"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 318,
+          "output_tokens": 17,
+          "seconds": 2.672,
+          "wall_seconds": 29.038
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 215,
+          "output_tokens": 11,
+          "seconds": 1.571,
+          "wall_seconds": 1.578
+        }
+      ]
+    },
+    {
+      "test_case": "ADD_test__3",
+      "intent": {
+        "objects": [
+          "ADD.ADD"
+        ],
+        "goals": [
+          "Verify that the ADD function returns a result where the x attribute matches the x attribute of the input OrderedPair",
+          "Verify that the ADD function returns a result where the y attribute matches the sum of the y attribute of the input OrderedPair and the v attribute of the input Vector"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

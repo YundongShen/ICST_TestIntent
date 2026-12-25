@@ -1,0 +1,189 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/rtl/Row.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Row.test_1",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component displays the converted value '232.0 g' after typing '2' into the input field with scale set to 1."
+        ],
+        "activities": [
+          "Render the Row component with scale prop set to 1",
+          "Locate the input element by role spinbutton",
+          "Type the value 2 into the input element",
+          "Wait for and find text matching 232.0 g",
+          "Assert that the result is not null"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 382,
+          "output_tokens": 11,
+          "seconds": 1.566,
+          "wall_seconds": 1.572
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 224,
+          "output_tokens": 11,
+          "seconds": 1.546,
+          "wall_seconds": 1.556
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_2",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component updates the displayed result from 116.0 g to 14.5 g upon changing the unit to Ounce"
+        ],
+        "activities": [
+          "Render Row component with scale prop 1",
+          "Locate spinbutton input element",
+          "Type '1' into the input element",
+          "Assert text '116.0 g' is present",
+          "Locate unit selection combobox element",
+          "Click the unit selection combobox",
+          "Click the 'Ounce' option",
+          "Assert text '14.5 g' is present"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: The final activity asserts text '14.5 g' is present, but the goal specifies the unit should change to 'Ounce', so the expected text should be '14.5 oz'.",
+          "inconsistent: The goal states the result updates from '116.0 g' to '14.5 g', which contradicts the unit change to Ounce; the second value should reflect the new unit."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 518,
+          "output_tokens": 11,
+          "seconds": 1.621,
+          "wall_seconds": 1.628
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"The final activity asserts text '14.5 g' is present, but the goal specifies the unit should change to 'Ounce', so the expected text should be '14.5 oz'.\", \"The goal states the result updates from '116.0 g' to '14.5 g', which contradicts the unit change to Ounce; the second value should reflect the new unit.\"]}",
+          "input_tokens": 244,
+          "output_tokens": 96,
+          "seconds": 10.01,
+          "wall_seconds": 10.019
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_3",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component displays '116.0 g' when rendered with scale={1} and input '1' for the default ingredient ('00' Pizza Flour)",
+          "Verify that the Row component updates the displayed weight to '336.0 g' when the ingredient is changed to 'Agave syrup'"
+        ],
+        "activities": [
+          "Render the Row component with scale 1",
+          "Locate the spinbutton input",
+          "Type '1' into the spinbutton input",
+          "Verify the text '116.0 g' is present",
+          "Locate the second combobox",
+          "Click the second combobox",
+          "Locate and click the 'Agave syrup' option",
+          "Verify the text '336.0 g' is present"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The intent claims to verify the default ingredient is '00' Pizza Flour, but the code only asserts the resulting weight (116.0 g) and does not explicitly verify the ingredient name or selection in the DOM.",
+          "not supported by the artifact: The intent states the input '1' is typed for the 'default ingredient', but the code does not verify the initial state of the ingredient selector before typing, so the link between the input '1' and the specific default ingredient is an inference not established by the assertions."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The intent claims to verify the default ingredient is '00' Pizza Flour, but the code only asserts the resulting weight (116.0 g) and does not explicitly verify the ingredient name or selection in the DOM.\",\n    \"The intent states the input '1' is typed for the 'default ingredient', but the code does not verify the initial state of the ingredient selector before typing, so the link between the input '1' and the specific default ingredient is an inference not established by the assertions.\"\n  ]\n}",
+          "input_tokens": 556,
+          "output_tokens": 127,
+          "seconds": 13.157,
+          "wall_seconds": 13.164
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 286,
+          "output_tokens": 11,
+          "seconds": 1.562,
+          "wall_seconds": 1.574
+        }
+      ]
+    },
+    {
+      "test_case": "Row.test_4",
+      "intent": {
+        "objects": [
+          "Row"
+        ],
+        "goals": [
+          "Verify that the Row component applies the scale prop correctly to the displayed result."
+        ],
+        "activities": [
+          "Render the Row component with the scale prop set to 2",
+          "Locate the spinbutton input element",
+          "Type the value 1 into the input element",
+          "Verify that the text 232.0 g is present in the rendered output"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 376,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.571
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 200,
+          "output_tokens": 11,
+          "seconds": 1.58,
+          "wall_seconds": 1.592
+        }
+      ]
+    }
+  ]
+}

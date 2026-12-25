@@ -1,0 +1,146 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/playwright/top.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "top.spec_1",
+      "intent": {
+        "objects": [
+          "Web page at path '/'",
+          "Navigation element with role 'navigation'",
+          "Link element with role 'link' and name 'Login'"
+        ],
+        "goals": [
+          "Verify the navigation element contains the text 'SPARQList'",
+          "Verify the link element with name 'Login' is visible"
+        ],
+        "activities": [
+          "Navigate to the root path '/'",
+          "Assert the navigation element contains the text 'SPARQList'",
+          "Assert the link element with name 'Login' is visible"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 310,
+          "output_tokens": 11,
+          "seconds": 1.564,
+          "wall_seconds": 1.57
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 218,
+          "output_tokens": 11,
+          "seconds": 1.554,
+          "wall_seconds": 1.565
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_2",
+      "intent": {
+        "objects": [
+          "Root page ('/')",
+          "Login link ('text=Login')",
+          "Page URL"
+        ],
+        "goals": [
+          "Verify that clicking the Login link on the root page navigates to the URL '/-login'"
+        ],
+        "activities": [
+          "Navigate to the root URL '/'",
+          "Click the element with text 'Login'",
+          "Assert that the page URL is '/-login'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 274,
+          "output_tokens": 11,
+          "seconds": 1.565,
+          "wall_seconds": 1.575
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 196,
+          "output_tokens": 11,
+          "seconds": 1.547,
+          "wall_seconds": 1.555
+        }
+      ]
+    },
+    {
+      "test_case": "top.spec_3",
+      "intent": {
+        "objects": [
+          "Web page at '/'",
+          "List items (`.list-group a.list-group-item`)",
+          "Search input (`input[type=search]`)"
+        ],
+        "goals": [
+          "Verify the initial list contains more than one item",
+          "Verify the first list item is visible",
+          "Verify the first list item has a non-empty ID",
+          "Verify searching for an item ID filters the list to exactly one item",
+          "Verify the filtered item's href matches the searched ID"
+        ],
+        "activities": [
+          "Navigate to the root path '/'",
+          "Locate list items using the selector '.list-group a.list-group-item'",
+          "Assert the initial count of list items is greater than 1",
+          "Assert the first list item is visible",
+          "Retrieve the href attribute of the first list item",
+          "Extract the ID from the href and assert it is not empty",
+          "Fill the search input field with the extracted ID",
+          "Assert the count of list items becomes 1",
+          "Assert the first list item's href matches the searched ID"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 516,
+          "output_tokens": 17,
+          "seconds": 2.247,
+          "wall_seconds": 2.254
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 322,
+          "output_tokens": 15,
+          "seconds": 1.975,
+          "wall_seconds": 1.981
+        }
+      ]
+    }
+  ]
+}

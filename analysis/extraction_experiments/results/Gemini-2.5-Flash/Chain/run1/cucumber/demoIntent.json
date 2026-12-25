@@ -1,0 +1,124 @@
+{
+  "test_case_id": "tc_demo",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/demo.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:19:27.084866+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "demo_1",
+      "objects": [
+        "Calculator",
+        "service",
+        "add operation"
+      ],
+      "goals": [
+        "Verify that the 'add operation' of the 'Calculator' correctly calculates the sum of 2 and 3 as 5."
+      ],
+      "activities": [
+        "set the 'Calculator' to calc mode",
+        "ensure the 'service' is healthy",
+        "provide 2 and 3 as input for the 'add operation'",
+        "execute the 'add operation' with the provided inputs",
+        "verify the result of the 'add operation' is 5"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Calculator\", \"service\", \"add operation\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the 'add operation' of the 'Calculator' correctly calculates the sum of 2 and 3 as 5.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"set the 'Calculator' to calc mode\", \"ensure the 'service' is healthy\", \"provide 2 and 3 as input for the 'add operation'\", \"execute the 'add operation' with the provided inputs\", \"verify the result of the 'add operation' is 5\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 359,
+          "output_tokens": 13,
+          "thinking_tokens": 5377,
+          "seconds": 24.708,
+          "attempts": 1,
+          "wall_seconds": 29.709
+        },
+        {
+          "input_tokens": 339,
+          "output_tokens": 31,
+          "thinking_tokens": 849,
+          "seconds": 5.509,
+          "attempts": 1,
+          "wall_seconds": 10.509
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 63,
+          "thinking_tokens": 1225,
+          "seconds": 8.05,
+          "attempts": 1,
+          "wall_seconds": 13.05
+        }
+      ]
+    },
+    {
+      "test_case": "demo_2",
+      "objects": [
+        "calculator",
+        "service",
+        "subtraction operation"
+      ],
+      "goals": [
+        "Verify that the calculator's subtraction operation correctly computes the difference between two positive integer inputs under happy path conditions."
+      ],
+      "activities": [
+        "Set up the calculator to be in calc mode.",
+        "Verify that the service is healthy.",
+        "Provide two numbers, <a> and <b>, as inputs.",
+        "Perform the subtraction operation using the provided numbers.",
+        "Verify that the result of the subtraction matches the <expected> value."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"calculator\", \"service\", \"subtraction operation\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the calculator's subtraction operation correctly computes the difference between two positive integer inputs under happy path conditions.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set up the calculator to be in calc mode.\", \"Verify that the service is healthy.\", \"Provide two numbers, <a> and <b>, as inputs.\", \"Perform the subtraction operation using the provided numbers.\", \"Verify that the result of the subtraction matches the <expected> value.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 405,
+          "output_tokens": 14,
+          "thinking_tokens": 4746,
+          "seconds": 22.084,
+          "attempts": 1,
+          "wall_seconds": 27.085
+        },
+        {
+          "input_tokens": 386,
+          "output_tokens": 27,
+          "thinking_tokens": 1083,
+          "seconds": 6.969,
+          "attempts": 1,
+          "wall_seconds": 11.97
+        },
+        {
+          "input_tokens": 409,
+          "output_tokens": 62,
+          "thinking_tokens": 452,
+          "seconds": 3.662,
+          "attempts": 1,
+          "wall_seconds": 8.662
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

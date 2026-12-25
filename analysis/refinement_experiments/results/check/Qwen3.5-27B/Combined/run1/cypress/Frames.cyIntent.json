@@ -1,0 +1,153 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/Frames.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "intent": {
+        "objects": [
+          "webpage https://the-internet.herokuapp.com/iframe",
+          "iframe element #mce_0_ifr",
+          "iframe body contentDocument.body",
+          "button [aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify iframe body is visible",
+          "Verify text input and selection in iframe",
+          "Verify Bold button interaction"
+        ],
+        "activities": [
+          "Visit webpage https://the-internet.herokuapp.com/iframe",
+          "Locate iframe element #mce_0_ifr",
+          "Access iframe body contentDocument.body",
+          "Assert iframe body is visible",
+          "Wrap iframe body for further actions",
+          "Type 'Hello' and select all text in iframe body",
+          "Click button with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 423,
+          "output_tokens": 15,
+          "seconds": 1.987,
+          "wall_seconds": 1.993
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 261,
+          "output_tokens": 17,
+          "seconds": 2.134,
+          "wall_seconds": 2.139
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "intent": {
+        "objects": [
+          "webpage at https://the-internet.herokuapp.com/iframe",
+          "iframe element #mce_0_ifr",
+          "element with aria-label 'Bold'"
+        ],
+        "goals": [
+          "Verify successful navigation to the iframe page",
+          "Verify text input functionality within the iframe using custom command",
+          "Verify click functionality on the Bold element"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Type 'Hello {cmd+a}' into iframe #mce_0_ifr",
+          "Click element with aria-label 'Bold'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify successful navigation to the iframe page: The code visits the URL but contains no assertions to confirm the navigation was successful or the page loaded correctly.",
+          "not supported by the artifact: Verify text input functionality within the iframe using custom command: The code executes a type action but lacks assertions to verify the text was actually entered or the command worked.",
+          "not supported by the artifact: Verify click functionality on the Bold element: The code clicks the element but provides no assertions to confirm the click occurred or the expected state change (e.g., bold formatting) happened."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify successful navigation to the iframe page: The code visits the URL but contains no assertions to confirm the navigation was successful or the page loaded correctly.\",\n\"Verify text input functionality within the iframe using custom command: The code executes a type action but lacks assertions to verify the text was actually entered or the command worked.\",\n\"Verify click functionality on the Bold element: The code clicks the element but provides no assertions to confirm the click occurred or the expected state change (e.g., bold formatting) happened.\"\n]\n}",
+          "input_tokens": 316,
+          "output_tokens": 120,
+          "seconds": 12.392,
+          "wall_seconds": 12.398
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 231,
+          "output_tokens": 17,
+          "seconds": 2.124,
+          "wall_seconds": 2.129
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "intent": {
+        "objects": [
+          "iframe #mce_0_ifr",
+          "button [aria-label='Bold']"
+        ],
+        "goals": [
+          "Verify iframe #mce_0_ifr loads",
+          "Verify typing and selection within iframe #mce_0_ifr",
+          "Verify Bold button [aria-label='Bold'] interaction"
+        ],
+        "activities": [
+          "Visit https://the-internet.herokuapp.com/iframe",
+          "Wait for frame #mce_0_ifr to load",
+          "Type 'Hello' and select all text in iframe #mce_0_ifr",
+          "Click button [aria-label='Bold']"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify typing and selection within iframe #mce_0_ifr: The test types 'Hello' and uses a keyboard shortcut {cmd+a}, but contains no assertion to verify the text was actually typed or that the selection occurred.",
+          "not supported by the artifact: Verify Bold button [aria-label='Bold'] interaction: The test clicks the button, but contains no assertion to verify that the text formatting changed or that the click was successful."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"Verify typing and selection within iframe #mce_0_ifr: The test types 'Hello' and uses a keyboard shortcut {cmd+a}, but contains no assertion to verify the text was actually typed or that the selection occurred.\",\n    \"Verify Bold button [aria-label='Bold'] interaction: The test clicks the button, but contains no assertion to verify that the text formatting changed or that the click was successful.\"\n  ]\n}",
+          "input_tokens": 342,
+          "output_tokens": 107,
+          "seconds": 11.113,
+          "wall_seconds": 11.121
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 240,
+          "output_tokens": 11,
+          "seconds": 1.526,
+          "wall_seconds": 1.531
+        }
+      ]
+    }
+  ]
+}

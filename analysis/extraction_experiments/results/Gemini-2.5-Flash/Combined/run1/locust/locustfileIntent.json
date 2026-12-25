@@ -1,0 +1,59 @@
+{
+  "test_case_id": "tc_locustfile",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T20:37:06.230963+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile",
+      "objects": [
+        "/api/register endpoint",
+        "/api/group endpoint",
+        "/api/profile endpoint",
+        "/api/groups endpoint",
+        "/api/group/{id} endpoint",
+        "/api/split endpoint"
+      ],
+      "goals": [
+        "Verify that the /api/register endpoint processes user registration requests and returns a response containing an authentication token and user ID.",
+        "Verify that the /api/group endpoint processes group creation requests and returns a response containing a group ID.",
+        "Verify that the /api/profile endpoint can be accessed by an authenticated user.",
+        "Verify that the /api/groups endpoint can be accessed by an authenticated user.",
+        "Verify that the /api/group/{id} endpoint can be accessed by an authenticated user for a specific group.",
+        "Verify that the /api/split endpoint processes split payment requests from an authenticated user."
+      ],
+      "activities": [
+        "Register a user by sending a POST request to /api/register with a random username and password.",
+        "Register a second user by sending a POST request to /api/register with a random username and password.",
+        "Register a third user by sending a POST request to /api/register with a random username and password, then extract the authentication token and user ID from the response.",
+        "Create a group by sending a POST request to /api/group with a name and member IDs (including the registered user and two others), authenticated by the extracted token, then extract the group ID from the response.",
+        "Randomly perform one of the following actions:",
+        "  Retrieve the authenticated user's profile by sending a GET request to /api/profile with the authentication token.",
+        "  Retrieve the list of groups for the authenticated user by sending a GET request to /api/groups with the authentication token.",
+        "  Retrieve details for a specific group by sending a GET request to /api/group/{group_id} with the authentication token.",
+        "  Submit a split payment request by sending a POST request to /api/split with group ID, amount, lander ID, and payer IDs, authenticated by the user's token."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/api/register endpoint\", \"/api/group endpoint\", \"/api/profile endpoint\", \"/api/groups endpoint\", \"/api/group/{id} endpoint\", \"/api/split endpoint\"], \"goals\": [\"Verify that the /api/register endpoint processes user registration requests and returns a response containing an authentication token and user ID.\", \"Verify that the /api/group endpoint processes group creation requests and returns a response containing a group ID.\", \"Verify that the /api/profile endpoint can be accessed by an authenticated user.\", \"Verify that the /api/groups endpoint can be accessed by an authenticated user.\", \"Verify that the /api/group/{id} endpoint can be accessed by an authenticated user for a specific group.\", \"Verify that the /api/split endpoint processes split payment requests from an authenticated user.\"], \"activities\": [\"Register a user by sending a POST request to /api/register with a random username and password.\", \"Register a second user by sending a POST request to /api/register with a random username and password.\", \"Register a third user by sending a POST request to /api/register with a random username and password, then extract the authentication token and user ID from the response.\", \"Create a group by sending a POST request to /api/group with a name and member IDs (including the registered user and two others), authenticated by the extracted token, then extract the group ID from the response.\", \"Randomly perform one of the following actions:\", \"  Retrieve the authenticated user's profile by sending a GET request to /api/profile with the authentication token.\", \"  Retrieve the list of groups for the authenticated user by sending a GET request to /api/groups with the authentication token.\", \"  Retrieve details for a specific group by sending a GET request to /api/group/{group_id} with the authentication token.\", \"  Submit a split payment request by sending a POST request to /api/split with group ID, amount, lander ID, and payer IDs, authenticated by the user's token.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1044,
+          "output_tokens": 421,
+          "thinking_tokens": 3055,
+          "seconds": 16.756,
+          "attempts": 1,
+          "wall_seconds": 21.756
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

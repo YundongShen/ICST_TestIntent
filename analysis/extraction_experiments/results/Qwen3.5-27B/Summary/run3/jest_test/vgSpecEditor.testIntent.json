@@ -1,0 +1,33 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T21:20:57.084981+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "summary": "This test case verifies the behavior of the `vgSpecEditor` directive within the `polestar` module. The setup mocks the `vl` constant, the `uiZeroclipDirective` factory, and the `Spec` service, configuring `Spec` to return a chart object with an empty `vgSpec`. The test compiles a `<vg-spec-editor>` element using a new scope and triggers a digest cycle. It asserts that the element with the class `.vgspec` inside the compiled directive contains a value equal to the string `'{}'`.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the `vgSpecEditor` directive within the `polestar` module. The setup mocks the `vl` constant, the `uiZeroclipDirective` factory, and the `Spec` service, configuring `Spec` to return a chart object with an empty `vgSpec`. The test compiles a `<vg-spec-editor>` element using a new scope and triggers a digest cycle. It asserts that the element with the class `.vgspec` inside the compiled directive contains a value equal to the string `'{}'`."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 349,
+          "output_tokens": 1028,
+          "seconds": 100.394,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A JavaScript test case file (`vgSpecEditor.test.js`) using Jasmine/AngularJS testing conventions.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   No emoji.\n        *   Focus on the specific test case provided.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `vgSpecEditor.test.js`\n    *   **Framework:** AngularJS (indicated by `module`, `inject`, `$compile`, `$rootScope`, `angular.element`).\n    *   **Test Suite:** `describe('Directive: vgSpecEditor', ...)`\n    *   **Setup (`beforeEach`):**\n        *   Loads the `polestar` module.\n        *   Mocks a constant `vl` (loaded by karma).\n        *   Mocks a factory `uiZeroclipDirective` with an empty `link` function.\n        *   Mocks a value `Spec` with a `chart` property containing an empty object `vgSpec: {}`.\n        *   Creates a new isolated scope (`$rootScope.$new()`).\n    *   **Test Case (`it`):**\n        *   **Description:** `'should show source code'`\n        *   **Action:**\n            *   Creates an Angular element with the tag `<vg-spec-editor>`.\n            *   Compiles the element with the scope.\n            *   Runs a digest cycle (`scope.$digest()`).\n        *   **Assertion:**\n            *   Finds an element with class `.vgspec` within the compiled element.\n            *   Expects the value (`.val()`) of that element to equal `'{}'`.\n\n3.  **Synthesize the Summary:**\n    *   *What is being tested?* The `vgSpecEditor` directive.\n    *   *What is the specific scenario?* When the directive is compiled with a mocked `Spec` service that has an empty `vgSpec` object.\n    *   *What is the expected outcome?* The element with class `.vgspec` should have a value of `'{}'`.\n    *   *Context:* The test mocks `vl`, `uiZeroclipDirective`, and `Spec`.\n\n4.  **Drafting the Summary (Internal Monologue/Trial):**\n    *   *Draft 1:* This test checks the vgSpecEditor directive. It mocks some stuff like vl and Spec. It compiles the element and checks if the .vgspec class has value {}.\n    *   *Refinement:* Need to be more precise. The test verifies that the `vgSpecEditor` directive displays source code correctly. Specifically, when the `Spec` service is mocked with an empty `vgSpec` object, the compiled element should contain an input or textarea (implied by `.val()`) with the class `vgspec` that holds the string `'{}'`.\n    *   *Constraint Check:* No emoji. English only. Don't invent behavior (e.g., don't say it's a textarea, just say the element with class `.vgspec`).\n\n5.  **Final Polish:**\n    This test case verifies the behavior of the `vgSpecEditor` directive. It sets up the Angular environment by loading the `polestar` module and mocking the `vl` constant, `uiZeroclipDirective` factory, and `Spec` service (with an empty `vgSpec` object). The test compiles a `<vg-spec-editor>` element within a new scope and runs a digest cycle. It asserts that the element with the class `.vgspec` within the compiled directive has a value equal to the string `'{}'`.\n\n6.  **Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   No invented behavior? Yes (didn't claim it's an input, just used `.val()`).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 100.408
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

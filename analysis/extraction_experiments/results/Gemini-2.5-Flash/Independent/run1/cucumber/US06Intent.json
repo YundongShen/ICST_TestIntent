@@ -1,0 +1,134 @@
+{
+  "test_case_id": "tc_US06",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US06.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:17:16.700688+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US06_1",
+      "objects": [
+        "sistema",
+        "enfermedad potencial",
+        "nivel de riesgo",
+        "umbral",
+        "alerta",
+        "usuario",
+        "cultivo",
+        "plaga",
+        "datos de la plaga/enfermedad"
+      ],
+      "goals": [
+        "Verify that the system sends an alert to the user's mobile phone when a potential disease is detected and its risk level exceeds the threshold.",
+        "Verify that the alert notification sent to the user's mobile phone specifies the detected pest/disease and advises reviewing related data."
+      ],
+      "activities": [
+        "Detectar una enfermedad potencial.",
+        "Detectar un estado anormal en el cultivo.",
+        "Buscar una enfermedad o plaga en el cultivo.",
+        "Identificar una enfermedad o plaga especifica detectada.",
+        "Verificar que el nivel de riesgo supera el umbral.",
+        "Enviar una alerta al celular del usuario.",
+        "Notificar al usuario sobre la plaga o enfermedad.",
+        "Generar una alerta de notificación al Usuario con el contenido: 'Plaga/Enfermedad detectada en sus cultivos, revisar datos de la plaga/enfermedad'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"sistema\", \"enfermedad potencial\", \"nivel de riesgo\", \"umbral\", \"alerta\", \"usuario\", \"cultivo\", \"plaga\", \"datos de la plaga/enfermedad\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the system sends an alert to the user's mobile phone when a potential disease is detected and its risk level exceeds the threshold.\", \"Verify that the alert notification sent to the user's mobile phone specifies the detected pest/disease and advises reviewing related data.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Detectar una enfermedad potencial.\", \"Detectar un estado anormal en el cultivo.\", \"Buscar una enfermedad o plaga en el cultivo.\", \"Identificar una enfermedad o plaga especifica detectada.\", \"Verificar que el nivel de riesgo supera el umbral.\", \"Enviar una alerta al celular del usuario.\", \"Notificar al usuario sobre la plaga o enfermedad.\", \"Generar una alerta de notificación al Usuario con el contenido: 'Plaga/Enfermedad detectada en sus cultivos, revisar datos de la plaga/enfermedad'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 452,
+          "output_tokens": 49,
+          "thinking_tokens": 2128,
+          "seconds": 10.303,
+          "attempts": 1,
+          "wall_seconds": 15.303
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 59,
+          "thinking_tokens": 1394,
+          "seconds": 7.77,
+          "attempts": 1,
+          "wall_seconds": 12.77
+        },
+        {
+          "input_tokens": 406,
+          "output_tokens": 118,
+          "thinking_tokens": 3946,
+          "seconds": 17.069,
+          "attempts": 1,
+          "wall_seconds": 22.069
+        }
+      ]
+    },
+    {
+      "test_case": "US06_2",
+      "objects": [
+        "Módulo de Pronósticos",
+        "Módulo de Monitoreo de Eventos",
+        "Módulo de Notificaciones"
+      ],
+      "goals": [
+        "Verify that a notification is sent when an extreme weather event, such as a frost, is predicted and approaches.",
+        "Verify that the notification sent to the user contains information about the extreme weather forecast in the cultivation area and advises reviewing preventive measures for minimal losses."
+      ],
+      "activities": [
+        "Set up the system with a received weather forecast indicating a frost.",
+        "Simulate the approach of the forecasted frost event.",
+        "Verify that a notification is sent to the user.",
+        "Verify the notification content warns about an extreme weather forecast in the cultivation area and advises reviewing preventive measures for minimal crop losses."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Módulo de Pronósticos\", \"Módulo de Monitoreo de Eventos\", \"Módulo de Notificaciones\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that a notification is sent when an extreme weather event, such as a frost, is predicted and approaches.\", \"Verify that the notification sent to the user contains information about the extreme weather forecast in the cultivation area and advises reviewing preventive measures for minimal losses.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Set up the system with a received weather forecast indicating a frost.\", \"Simulate the approach of the forecasted frost event.\", \"Verify that a notification is sent to the user.\", \"Verify the notification content warns about an extreme weather forecast in the cultivation area and advises reviewing preventive measures for minimal crop losses.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 421,
+          "output_tokens": 28,
+          "thinking_tokens": 2248,
+          "seconds": 13.064,
+          "attempts": 1,
+          "wall_seconds": 18.064
+        },
+        {
+          "input_tokens": 383,
+          "output_tokens": 56,
+          "thinking_tokens": 1231,
+          "seconds": 7.129,
+          "attempts": 1,
+          "wall_seconds": 12.129
+        },
+        {
+          "input_tokens": 375,
+          "output_tokens": 65,
+          "thinking_tokens": 2800,
+          "seconds": 11.578,
+          "attempts": 1,
+          "wall_seconds": 16.579
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

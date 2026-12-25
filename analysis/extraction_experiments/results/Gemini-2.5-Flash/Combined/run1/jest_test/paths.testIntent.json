@@ -1,0 +1,126 @@
+{
+  "test_case_id": "tc_paths.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/paths.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:27:46.860518+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "paths.test_1",
+      "objects": [
+        "treeviewString"
+      ],
+      "goals": [
+        "verify that treeviewString generates the correct path string 'foo/bar/tree' when invoked with owner 'foo' and repo 'bar'"
+      ],
+      "activities": [
+        "invoke treeviewString with { owner: 'foo', repo: 'bar' }",
+        "assert the return value is 'foo/bar/tree'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"treeviewString\"], \"goals\": [\"verify that treeviewString generates the correct path string 'foo/bar/tree' when invoked with owner 'foo' and repo 'bar'\"], \"activities\": [\"invoke treeviewString with { owner: 'foo', repo: 'bar' }\", \"assert the return value is 'foo/bar/tree'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 678,
+          "output_tokens": 78,
+          "thinking_tokens": 968,
+          "seconds": 5.292,
+          "attempts": 1,
+          "wall_seconds": 10.292
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_2",
+      "objects": [
+        "fileviewString"
+      ],
+      "goals": [
+        "verify that fileviewString returns 'foo/bar/blob' when invoked with { owner: 'foo', repo: 'bar' }"
+      ],
+      "activities": [
+        "invoke fileviewString with arguments { owner: 'foo', repo: 'bar' }",
+        "assert that the return value is 'foo/bar/blob'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"fileviewString\"], \"goals\": [\"verify that fileviewString returns 'foo/bar/blob' when invoked with { owner: 'foo', repo: 'bar' }\"], \"activities\": [\"invoke fileviewString with arguments { owner: 'foo', repo: 'bar' }\", \"assert that the return value is 'foo/bar/blob'\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 678,
+          "output_tokens": 79,
+          "thinking_tokens": 1398,
+          "seconds": 7.593,
+          "attempts": 1,
+          "wall_seconds": 12.593
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_3",
+      "objects": [
+        "pullTreeviewString"
+      ],
+      "goals": [
+        "pullTreeviewString returns the string \"foo/bar/pull/123/tree\" when given owner 'foo', repo 'bar', and pullId '123'"
+      ],
+      "activities": [
+        "Call pullTreeviewString with { owner: 'foo', repo: 'bar', pullId: '123' }",
+        "Assert that the returned value is \"foo/bar/pull/123/tree\""
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"pullTreeviewString\"], \"goals\": [\"pullTreeviewString returns the string \\\"foo/bar/pull/123/tree\\\" when given owner 'foo', repo 'bar', and pullId '123'\"], \"activities\": [\"Call pullTreeviewString with { owner: 'foo', repo: 'bar', pullId: '123' }\", \"Assert that the returned value is \\\"foo/bar/pull/123/tree\\\"\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 698,
+          "output_tokens": 104,
+          "thinking_tokens": 812,
+          "seconds": 5.591,
+          "attempts": 1,
+          "wall_seconds": 10.591
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_4",
+      "objects": [
+        "pullFileviewString"
+      ],
+      "goals": [
+        "Verify that pullFileviewString returns \"foo/bar/pull/123/blob\" when invoked with { owner: 'foo', repo: 'bar', pullId: '123' }."
+      ],
+      "activities": [
+        "Invoke pullFileviewString with arguments { owner: 'foo', repo: 'bar', pullId: '123' }.",
+        "Assert that the returned value equals \"foo/bar/pull/123/blob\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"pullFileviewString\"\n  ],\n  \"goals\": [\n    \"Verify that pullFileviewString returns \\\"foo/bar/pull/123/blob\\\" when invoked with { owner: 'foo', repo: 'bar', pullId: '123' }.\"\n  ],\n  \"activities\": [\n    \"Invoke pullFileviewString with arguments { owner: 'foo', repo: 'bar', pullId: '123' }.\",\n    \"Assert that the returned value equals \\\"foo/bar/pull/123/blob\\\".\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 698,
+          "output_tokens": 144,
+          "thinking_tokens": 1279,
+          "seconds": 7.233,
+          "attempts": 1,
+          "wall_seconds": 12.233
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

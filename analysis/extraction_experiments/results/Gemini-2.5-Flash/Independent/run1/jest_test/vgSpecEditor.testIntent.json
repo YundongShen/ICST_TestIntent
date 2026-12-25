@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:00:59.992121+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "objects": [
+        "vgSpecEditor"
+      ],
+      "goals": [
+        "Verify that the `vgSpecEditor` directive displays an empty JSON object string in the element with class `vgspec` when initialized with an empty `vgSpec`."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide the 'vl' constant to the 'polestar' module.",
+        "Provide a mock 'uiZeroclipDirective' with an empty link function to the 'polestar' module.",
+        "Provide a mock 'Spec' service with a 'chart' property containing an empty 'vgSpec' object to the 'polestar' module.",
+        "Create a new isolated Angular scope.",
+        "Create an Angular element for the 'vg-spec-editor' directive.",
+        "Compile the 'vg-spec-editor' element using the created scope.",
+        "Trigger an Angular digest cycle on the scope.",
+        "Assert that the value of the element with class 'vgspec' inside the compiled directive is an empty JSON object string '{}'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vgSpecEditor\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `vgSpecEditor` directive displays an empty JSON object string in the element with class `vgspec` when initialized with an empty `vgSpec`.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Load the 'polestar' module.\", \"Provide the 'vl' constant to the 'polestar' module.\", \"Provide a mock 'uiZeroclipDirective' with an empty link function to the 'polestar' module.\", \"Provide a mock 'Spec' service with a 'chart' property containing an empty 'vgSpec' object to the 'polestar' module.\", \"Create a new isolated Angular scope.\", \"Create an Angular element for the 'vg-spec-editor' directive.\", \"Compile the 'vg-spec-editor' element using the created scope.\", \"Trigger an Angular digest cycle on the scope.\", \"Assert that the value of the element with class 'vgspec' inside the compiled directive is an empty JSON object string '{}'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 577,
+          "output_tokens": 8,
+          "thinking_tokens": 2079,
+          "seconds": 11.255,
+          "attempts": 1,
+          "wall_seconds": 16.255
+        },
+        {
+          "input_tokens": 539,
+          "output_tokens": 39,
+          "thinking_tokens": 509,
+          "seconds": 4.282,
+          "attempts": 1,
+          "wall_seconds": 9.282
+        },
+        {
+          "input_tokens": 531,
+          "output_tokens": 157,
+          "thinking_tokens": 851,
+          "seconds": 5.433,
+          "attempts": 1,
+          "wall_seconds": 10.433
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

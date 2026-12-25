@@ -1,0 +1,61 @@
+{
+  "test_case_id": "tc_Auth",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/Auth.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:01:45.510385+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "objects": [
+        "url",
+        "payload",
+        "headers",
+        "http.post",
+        "res.body",
+        "check",
+        "sleep"
+      ],
+      "goals": [
+        "Verifying successful login with valid credentials"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "Based on the provided test artifact and definitions, I will extract the Test Objects and output them as a JSON object with the specified fields.\n\nTest Objects:\n\n1. url\n2. payload\n3. headers\n4. http.post\n5. res.body\n6. check\n7. sleep\n\nOutput:\n\n```\n{\n  \"objects\": [\n    \"url\",\n    \"payload\",\n    \"headers\",\n    \"http.post\",\n    \"res.body\",\n    \"check\",\n    \"sleep\"\n  ]\n}\n```"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n```\n{\"goals\": [\"Verifying successful login with valid credentials\"]}\n```\n\nExplanation:\n\n1. The primary Test Objects are the \"username\" and \"password\" fields in the test function.\n2. The expected behavior being verified is that the status code returned is 200 (OK) and the login is successful.\n3. The verification purpose is clearly described as \"Verifying successful login with valid credentials\"."
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test intent is as follows:\n\n{\n  \"activities\": [\n    \"Send a POST request to 'https://dummyjson.com/auth/login' with JSON payload containing username and password\"\n    \"Verify the status code of the response is 200\"\n    \"Sleep for 1 second\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 559,
+          "output_tokens": 127,
+          "seconds": 3.209,
+          "wall_seconds": 3.213
+        },
+        {
+          "input_tokens": 521,
+          "output_tokens": 107,
+          "seconds": 2.709,
+          "wall_seconds": 2.713
+        },
+        {
+          "input_tokens": 512,
+          "output_tokens": 83,
+          "seconds": 2.104,
+          "wall_seconds": 2.108
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,53 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/auth.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "auth.test",
+      "intent": {
+        "objects": [
+          "app",
+          "POST /api/auth/register",
+          "mongoose"
+        ],
+        "goals": [
+          "Verify that the `/api/auth/register` endpoint successfully registers a new user, returning a 201 status code and an authentication token in the response body."
+        ],
+        "activities": [
+          "Connect to the MongoDB database using the URI from environment variables.",
+          "Send a POST request to the '/api/auth/register' endpoint with 'username', 'email', and 'password' in the request body.",
+          "Assert that the response status code is 201.",
+          "Assert that the response body contains a 'token' property.",
+          "Close the MongoDB database connection."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 456,
+          "output_tokens": 17,
+          "seconds": 2.175,
+          "wall_seconds": 2.182
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 250,
+          "output_tokens": 11,
+          "seconds": 1.515,
+          "wall_seconds": 1.521
+        }
+      ]
+    }
+  ]
+}

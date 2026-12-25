@@ -1,0 +1,66 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/US13.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "navegador de diferentes cultivos",
+          "lista de plantas",
+          "planta"
+        ],
+        "goals": [
+          "Verify that entering a plant name in the crop navigation displays a list of plants whose names match the input"
+        ],
+        "activities": [
+          "Navigate to the crop navigation section",
+          "Enter the name of the plant",
+          "Verify that a list of plants appears",
+          "Verify that the plant names in the list match the search query"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "crop navigation interface",
+          "plant search results",
+          "searched plant"
+        ],
+        "goals": [
+          "Verify that searching for a plant displays matching results"
+        ],
+        "activities": [
+          "Access the crop navigation feature",
+          "Perform a plant name search",
+          "Confirm that matching plant results are displayed"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"crop navigation interface\", \"plant search results\", \"searched plant\"],\n  \"goals\": [\"Verify that searching for a plant displays matching results\"],\n  \"activities\": [\"Access the crop navigation feature\", \"Perform a plant name search\", \"Confirm that matching plant results are displayed\"]\n}",
+          "input_tokens": 276,
+          "output_tokens": 68,
+          "seconds": 6.96,
+          "wall_seconds": 6.966
+        },
+        {
+          "response": "{\n\"preserved\": true,\n\"issues\": []\n}",
+          "input_tokens": 352,
+          "output_tokens": 16,
+          "seconds": 1.982,
+          "wall_seconds": 1.988
+        }
+      ]
+    }
+  ]
+}

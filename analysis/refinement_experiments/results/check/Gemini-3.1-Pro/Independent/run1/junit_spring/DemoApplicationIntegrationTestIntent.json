@@ -1,0 +1,51 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "intent": {
+        "objects": [
+          "DemoApplication"
+        ],
+        "goals": [
+          "Verify that a GET request to the root endpoint returns the string 'Hello world'"
+        ],
+        "activities": [
+          "Send an HTTP GET request to 'http://localhost:{port}/' using RestTemplate to retrieve a String result",
+          "Assert that the result is equal to 'Hello world'"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: The test artifact attempts to use 'restTemplate' in the 'contextLoads' method, but the 'RestTemplate' instance is never initialized (e.g., via @Autowired or new RestTemplate()), causing the code to fail at runtime or compile time before the HTTP request can be sent.",
+          "not supported by the artifact: The test artifact imports 'SpringBootTest.WebEnvironment' incorrectly (missing 'static' or correct package path for the nested class), which prevents the test class from loading properly."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": false,\n  \"unsupported\": [\n    \"The test artifact attempts to use 'restTemplate' in the 'contextLoads' method, but the 'RestTemplate' instance is never initialized (e.g., via @Autowired or new RestTemplate()), causing the code to fail at runtime or compile time before the HTTP request can be sent.\",\n    \"The test artifact imports 'SpringBootTest.WebEnvironment' incorrectly (missing 'static' or correct package path for the nested class), which prevents the test class from loading properly.\"\n  ]\n}",
+          "input_tokens": 374,
+          "output_tokens": 118,
+          "seconds": 11.95,
+          "wall_seconds": 11.956
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 186,
+          "output_tokens": 11,
+          "seconds": 1.679,
+          "wall_seconds": 1.685
+        }
+      ]
+    }
+  ]
+}

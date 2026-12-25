@@ -1,0 +1,150 @@
+{
+  "test_case_id": "tc_spec.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/spec.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:55:28.875215+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "objects": [],
+      "goals": [
+        "Verify successful login"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"cy.visit\",\n\"cy.get\",\n\"cy.get('#username').type\",\n\"cy.get('#password').type\",\n\"cy.get('button[type=\"submit\"]').click\",\n\"cy.get('.flash.success').should\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\"Verify successful login\"]\n}"
+        },
+        {
+          "response": "// Test Artifact\n\n{\n  \"activities\": [\"Visits the login page\", \"Fills out the username field with 'tomsmith'\", \"Fills out the password field with 'SuperSecretPassword!'\"\", \"Clicks the submit button\", \"Verifies the success message contains 'You logged into a secure area!'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 485,
+          "output_tokens": 69,
+          "seconds": 1.75,
+          "wall_seconds": 1.754
+        },
+        {
+          "input_tokens": 447,
+          "output_tokens": 14,
+          "seconds": 0.369,
+          "wall_seconds": 0.372
+        },
+        {
+          "input_tokens": 438,
+          "output_tokens": 70,
+          "seconds": 1.773,
+          "wall_seconds": 1.776
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_2",
+      "objects": [
+        "username",
+        "invalidUser",
+        "password",
+        "invalidPassword",
+        "button",
+        "submit",
+        "Your username is invalid!",
+        "flash",
+        "error"
+      ],
+      "goals": [
+        "Verify that the user can't log in with incorrect credentials"
+      ],
+      "activities": [
+        "Visits URL",
+        "Fills username field with invalid value",
+        "Fills password field with invalid value",
+        "Submits login form",
+        "Checks for error message"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"username\", \"invalidUser\", \"password\", \"invalidPassword\", \"button\", \"submit\", \"Your username is invalid!\", \"flash\", \"error\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verify that the user can't log in with incorrect credentials\"]\n}"
+        },
+        {
+          "response": "[Output]\n{\n  \"activities\": [\"Visits URL\", \"Fills username field with invalid value\", \"Fills password field with invalid value\", \"Submits login form\", \"Checks for error message\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 486,
+          "output_tokens": 40,
+          "seconds": 1.018,
+          "wall_seconds": 1.022
+        },
+        {
+          "input_tokens": 448,
+          "output_tokens": 22,
+          "seconds": 0.57,
+          "wall_seconds": 0.573
+        },
+        {
+          "input_tokens": 439,
+          "output_tokens": 48,
+          "seconds": 1.221,
+          "wall_seconds": 1.224
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "objects": [
+        "button[type=\"submit\"]",
+        "cy.get('.flash.error']"
+      ],
+      "goals": [
+        "Validação de Campos Obrigatórios"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"button[type=\\\"submit\\\"]\", \"cy.get('.flash.error']\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact, the extracted test goal is:\n\n{\"goals\": [\"Validação de Campos Obrigatórios\"]}"
+        },
+        {
+          "response": "// This solution assumes that you are using Cypress for testing.\n\n// Step 1: Identify each discrete action defined in the test\nconst testArtifact = {\n  \"describe\": {\n    \"Login Tests\": {\n      \"beforeEach\": [\"Cypress: Navigate to URL https://the-internet.herokuapp.com/login\"],\n      \"it\": [\"Cypress: Click on button type submit\",\n             \"Cypress: Check for flash error message containing 'Your username is invalid!']]\n    }\n  }\n};\n\n// Step 2: Describe the semantic meaning of the actions in concise natural language\nconst supportedActivities = [\n  \"Navigate to URL\",\n  \"Click on button type submit\",\n  \"Check for flash error message containing\"\n];\n\n// Step 3: Keep the specific operations separate by default, aggregate adjacent operations only when a more general description is explicitly requested\n\n// Step 4: Output the supported Test Activities as an array of strings\nconst activities = supportedActivities.map(activity => activity);\n\n// Step 5: Output the result\n{\n  \"activities\": activities\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 461,
+          "output_tokens": 27,
+          "seconds": 0.696,
+          "wall_seconds": 0.699
+        },
+        {
+          "input_tokens": 423,
+          "output_tokens": 33,
+          "seconds": 0.845,
+          "wall_seconds": 0.849
+        },
+        {
+          "input_tokens": 414,
+          "output_tokens": 248,
+          "seconds": 6.233,
+          "wall_seconds": 6.236
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

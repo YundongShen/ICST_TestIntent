@@ -1,0 +1,93 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/get_output.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "get_output.test_1",
+      "intent": {
+        "objects": [
+          "getOutput"
+        ],
+        "goals": [
+          "Verify that getOutput adds the task to the output array when no groups are provided."
+        ],
+        "activities": [
+          "Initialize the output array to empty and the task object with name 'mocha'",
+          "Execute getOutput with the output array, an empty object, and the task object",
+          "Assert that the output array has a length of 1",
+          "Assert that the name of the first element in the output array equals 'mocha'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 364,
+          "output_tokens": 17,
+          "seconds": 2.174,
+          "wall_seconds": 2.179
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.536,
+          "wall_seconds": 1.541
+        }
+      ]
+    },
+    {
+      "test_case": "get_output.test_2",
+      "intent": {
+        "objects": [
+          "getOutput"
+        ],
+        "goals": [
+          "Verify that getOutput correctly populates the output array and assigns the appropriate group property to items when a groups mapping is provided"
+        ],
+        "activities": [
+          "Initialize an empty output array and a task object with name 'mocha'",
+          "Define a groups object mapping 'Lint tools' to an array containing 'jshint' and 'mocha'",
+          "Call getOutput with the output array, the groups object, and the 'mocha' task",
+          "Call getOutput with the output array, the groups object, and a task object with name 'jshint'",
+          "Assert that the output array has a length of 2",
+          "Assert that the group property of the second element in the output array equals 'Lint tools'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 465,
+          "output_tokens": 17,
+          "seconds": 2.222,
+          "wall_seconds": 2.23
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 273,
+          "output_tokens": 11,
+          "seconds": 1.56,
+          "wall_seconds": 1.565
+        }
+      ]
+    }
+  ]
+}

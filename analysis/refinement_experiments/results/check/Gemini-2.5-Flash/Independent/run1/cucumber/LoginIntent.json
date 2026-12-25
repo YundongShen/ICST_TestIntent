@@ -1,0 +1,145 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/Login.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "/profile",
+          "Welcome, admin"
+        ],
+        "goals": [
+          "Verify that the application redirects to \"/profile\" after a user fills in \"Username\" with \"admin\" and \"Password\" with \"admin123\" and presses \"Login\".",
+          "Verify that the application displays \"Welcome, admin\" after a user fills in \"Username\" with \"admin\" and \"Password\" with \"admin123\" and presses \"Login\"."
+        ],
+        "activities": [
+          "Navigate to the \"/login\" page.",
+          "Fill in the \"Username\" field with \"admin\".",
+          "Fill in the \"Password\" field with \"admin123\".",
+          "Press the \"Login\" button.",
+          "Verify redirection to the \"/profile\" page.",
+          "Verify that \"Welcome, admin\" is visible on the page."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 394,
+          "output_tokens": 11,
+          "seconds": 1.594,
+          "wall_seconds": 1.601
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 302,
+          "output_tokens": 11,
+          "seconds": 1.557,
+          "wall_seconds": 1.562
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that an 'Invalid credentials' message is displayed when attempting to log in with incorrect username and password."
+        ],
+        "activities": [
+          "Navigate to the '/login' page",
+          "Fill the 'Username' field with 'admin'",
+          "Fill the 'Password' field with 'wrongpassword'",
+          "Click the 'Login' button",
+          "Verify that 'Invalid credentials' text is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 295,
+          "output_tokens": 11,
+          "seconds": 1.563,
+          "wall_seconds": 1.569
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 218,
+          "output_tokens": 11,
+          "seconds": 1.541,
+          "wall_seconds": 1.546
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "intent": {
+        "objects": [
+          "/profile",
+          "login"
+        ],
+        "goals": [
+          "Verify that an unauthenticated user attempting to access the profile page is presented with the message 'Please log in to access your profile.'"
+        ],
+        "activities": [
+          "ensure user is not logged in",
+          "navigate to /profile",
+          "verify 'Please log in to access your profile.' is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 249,
+          "output_tokens": 11,
+          "seconds": 1.539,
+          "wall_seconds": 1.544
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 190,
+          "output_tokens": 11,
+          "seconds": 1.518,
+          "wall_seconds": 1.523
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_unit/ABS_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ABS_test__1",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "ABS.ABS"
+        ],
+        "goals": [
+          "Verify that ABS.ABS returns a result with x equal to -1.0 and y equal to 1.0 when called with default=Scalar(c=-1.0)"
+        ],
+        "activities": [
+          "Import the ABS module",
+          "Invoke the ABS function with the default argument set to a Scalar with c=-1.0",
+          "Assert the result's x attribute equals -1.0",
+          "Assert the result's y attribute equals 1.0"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "ABS module"
+        ],
+        "goals": [
+          "Verify the ABS function returns the expected result when called with a default argument"
+        ],
+        "activities": [
+          "Import the ABS module",
+          "Invoke the ABS function with a default argument",
+          "Assert the result matches the expected values"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification values: The original intent requires verifying x=-1.0 and y=1.0, which are omitted in the rewritten version.; Missing specific input configuration: The original intent specifies the default argument as Scalar(c=-1.0), which is generalized to just 'a default argument' in the rewritten version.; Loss of verification granularity: The rewritten goals and activities are too broad to ensure the specific behavior defined in the original intent is actually tested.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"ABS module\"],\n  \"goals\": [\"Verify the ABS function returns the expected result when called with a default argument\"],\n  \"activities\": [\"Import the ABS module\", \"Invoke the ABS function with a default argument\", \"Assert the result matches the expected values\"]\n}",
+          "input_tokens": 292,
+          "output_tokens": 64,
+          "seconds": 6.861,
+          "wall_seconds": 6.868
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Missing specific verification values: The original intent requires verifying x=-1.0 and y=1.0, which are omitted in the rewritten version.\",\n\"Missing specific input configuration: The original intent specifies the default argument as Scalar(c=-1.0), which is generalized to just 'a default argument' in the rewritten version.\",\n\"Loss of verification granularity: The rewritten goals and activities are too broad to ensure the specific behavior defined in the original intent is actually tested.\"\n]\n}",
+          "input_tokens": 364,
+          "output_tokens": 116,
+          "seconds": 12.086,
+          "wall_seconds": 12.093
+        }
+      ]
+    },
+    {
+      "test_case": "ABS_test__2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "Vector",
+          "ABS.ABS"
+        ],
+        "goals": [
+          "Verify that the x attribute of the ABS.ABS result matches the values of the input Vector",
+          "Verify that the y attribute of the ABS.ABS result matches the absolute values of the input Vector"
+        ],
+        "activities": [
+          "Initialize Vector object x with values from -10 to 9",
+          "Invoke ABS.ABS function with x as the default argument",
+          "Assert res.x is close to x.v",
+          "Assert res.y is close to np.abs(x.v)"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Input data structure",
+          "Absolute value operation"
+        ],
+        "goals": [
+          "Verify the operation preserves the original input values in the first output component",
+          "Verify the operation computes the absolute values in the second output component"
+        ],
+        "activities": [
+          "Prepare input data with a range of values",
+          "Execute the absolute value operation on the input",
+          "Confirm the first output component matches the input values",
+          "Confirm the second output component matches the absolute values of the input"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Input data structure\", \"Absolute value operation\"],\n  \"goals\": [\"Verify the operation preserves the original input values in the first output component\", \"Verify the operation computes the absolute values in the second output component\"],\n  \"activities\": [\"Prepare input data with a range of values\", \"Execute the absolute value operation on the input\", \"Confirm the first output component matches the input values\", \"Confirm the second output component matches the absolute values of the input\"]\n}",
+          "input_tokens": 297,
+          "output_tokens": 103,
+          "seconds": 10.763,
+          "wall_seconds": 10.77
+        },
+        {
+          "response": "{\n\"preserved\": true,\n\"issues\": []\n}",
+          "input_tokens": 408,
+          "output_tokens": 16,
+          "seconds": 2.091,
+          "wall_seconds": 2.099
+        }
+      ]
+    }
+  ]
+}

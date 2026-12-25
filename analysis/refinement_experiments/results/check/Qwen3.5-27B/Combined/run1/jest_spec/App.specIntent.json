@@ -1,0 +1,94 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/jest_spec/App.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "App.spec_1",
+      "intent": {
+        "objects": [
+          "App"
+        ],
+        "goals": [
+          "Verify that the App component renders the text 'Click on the Vite and Vue logos to learn more'"
+        ],
+        "activities": [
+          "Render the App component",
+          "Query the rendered output for the text 'Click on the Vite and Vue logos to learn more'",
+          "Assert that the queried element is defined"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 295,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 189,
+          "output_tokens": 11,
+          "seconds": 1.503,
+          "wall_seconds": 1.508
+        }
+      ]
+    },
+    {
+      "test_case": "App.spec_2",
+      "intent": {
+        "objects": [
+          "App",
+          "button"
+        ],
+        "goals": [
+          "Verify the initial count displayed is 0",
+          "Verify the count increments to 1 after clicking the button"
+        ],
+        "activities": [
+          "Render the App component",
+          "Select the first button element by role",
+          "Assert the button element is defined",
+          "Assert the button inner HTML is 'count is 0'",
+          "Click the button element",
+          "Assert the button inner HTML is 'count is 1'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 360,
+          "output_tokens": 11,
+          "seconds": 1.564,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 212,
+          "output_tokens": 11,
+          "seconds": 1.599,
+          "wall_seconds": 1.608
+        }
+      ]
+    }
+  ]
+}

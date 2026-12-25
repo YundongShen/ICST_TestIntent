@@ -1,0 +1,90 @@
+{
+  "test_case_id": "tc_paths.test",
+  "source_file": "Data/Test_Suite/jest_test/paths.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-24T21:39:13.836434+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "paths.test_1",
+      "summary": "This test case verifies the behavior of the `treeviewString` function. It asserts that when the function is called with an object containing an `owner` property set to 'foo' and a `repo` property set to 'bar', it returns the string 'foo/bar/tree'.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the `treeviewString` function. It asserts that when the function is called with an object containing an `owner` property set to 'foo' and a `repo` property set to 'bar', it returns the string 'foo/bar/tree'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 159,
+          "output_tokens": 724,
+          "seconds": 70.589,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case from a project's test suite (`paths.test.js`) along with its imports.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no inventing behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Input Code:**\n    *   **File:** `paths.test.js`\n    *   **Imports:** `fileviewString`, `pullFileviewString`, `pullTreeviewString`, `treeviewString` from `./paths`.\n    *   **Test Suite:** `describe('treeviewString', () => { ... })`\n    *   **Test Case:** `it('returns a string', () => { ... })`\n    *   **Assertion:** `expect(treeviewString({ owner: 'foo', repo: 'bar' })).toBe('foo/bar/tree')`\n\n3.  **Determine the Functionality Being Tested:**\n    *   The function under test is `treeviewString`.\n    *   It takes an object argument with properties `owner` and `repo`.\n    *   In this specific test, `owner` is 'foo' and `repo` is 'bar'.\n    *   The expected return value is the string 'foo/bar/tree'.\n\n4.  **Draft the Summary:**\n    *   *Draft 1:* The test checks the treeviewString function. It passes an object with owner 'foo' and repo 'bar'. It expects the result to be 'foo/bar/tree'.\n    *   *Draft 2:* This test case verifies that the `treeviewString` function returns the correct string format. When called with an object containing `owner` set to 'foo' and `repo` set to 'bar', it should return 'foo/bar/tree'.\n    *   *Refining for constraints:* Ensure no invented behavior (e.g., don't say it constructs URLs generally, just what this specific test shows). Ensure no emoji.\n\n5.  **Final Polish:**\n    *   The test suite is named `treeviewString`.\n    *   The specific test is named `returns a string`.\n    *   It asserts that calling `treeviewString` with an object `{ owner: 'foo', repo: 'bar' }` results in the string `'foo/bar/tree'`.\n\n6.  **Final Output Construction:**\n    This test case verifies the behavior of the `treeviewString` function. It asserts that when the function is called with an object containing an `owner` property set to 'foo' and a `repo` property set to 'bar', it returns the string 'foo/bar/tree'.\n\n7.  **Review against constraints:**\n    *   Natural language summary? Yes.\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n8.  **Final Output Generation** (matching the thought process).",
+          "thinking_finished": true,
+          "wall_seconds": 70.596
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_2",
+      "summary": "The test case verifies that the `fileviewString` function returns the string 'foo/bar/blob' when invoked with an object containing the properties `owner` set to 'foo' and `repo` set to 'bar'.",
+      "raw_responses": [
+        {
+          "response": "The test case verifies that the `fileviewString` function returns the string 'foo/bar/blob' when invoked with an object containing the properties `owner` set to 'foo' and `repo` set to 'bar'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 160,
+          "output_tokens": 674,
+          "seconds": 65.737,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`paths.test.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows.\n        *   Do not invent behavior not in the code.\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   File: `paths.test.js`\n    *   Imports: `fileviewString`, `pullFileviewString`, `pullTreeviewString`, `treeviewString` from `./paths`.\n    *   Describe block: `'fileviewString'`\n    *   Test case (`it`): `'returns a string'`\n    *   Assertion: `expect(fileviewString({ owner: 'foo', repo: 'bar' })).toBe('foo/bar/blob')`\n\n3.  **Determine the Behavior Being Tested:**\n    *   The test focuses on the `fileviewString` function.\n    *   It calls `fileviewString` with an object argument containing `owner: 'foo'` and `repo: 'bar'`.\n    *   It expects the return value to be the string `'foo/bar/blob'`.\n\n4.  **Draft the Summary:**\n    *   *Draft 1:* This test checks the fileviewString function. It passes an object with owner foo and repo bar. It expects the result to be foo/bar/blob.\n    *   *Draft 2:* The test case verifies that the `fileviewString` function returns the string 'foo/bar/blob' when called with an object containing 'owner' set to 'foo' and 'repo' set to 'bar'.\n    *   *Draft 3 (Refining for natural language and constraints):* This test case verifies the behavior of the `fileviewString` function. It asserts that when the function is called with an object argument specifying an owner of 'foo' and a repo of 'bar', it returns the string 'foo/bar/blob'.\n\n5.  **Review against Constraints:**\n    *   Use only what the test shows? Yes.\n    *   Do not invent behavior? Yes (didn't say what it does for other inputs, didn't say it's for GitHub specifically, though implied by 'owner/repo', I should stick to the literal values).\n    *   Write in English? Yes.\n    *   Use no emoji? Yes.\n\n6.  **Final Polish:**\n    *   Make it concise and clear.\n    *   \"The test case verifies that the `fileviewString` function returns the string 'foo/bar/blob' when invoked with an object containing the properties `owner` set to 'foo' and `repo` set to 'bar'.\"\n\n7.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 65.75
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_3",
+      "summary": "This test case verifies the behavior of the `pullTreeviewString` function. It asserts that when the function is called with an object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', it returns the string 'foo/bar/pull/123/tree'.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the `pullTreeviewString` function. It asserts that when the function is called with an object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', it returns the string 'foo/bar/pull/123/tree'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 182,
+          "output_tokens": 1103,
+          "seconds": 107.058,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case snippet (`paths.test.js`) including imports and a specific test.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n        *   Focus on the provided test case.\n\n2.  **Analyze the Code:**\n    *   **File:** `paths.test.js`\n    *   **Imports:** `fileviewString`, `pullFileviewString`, `pullTreeviewString`, `treeviewString` from `./paths`.\n    *   **Test Suite:** `describe('pullTreeviewString', () => { ... })`\n    *   **Test Case:** `it('returns a string', () => { ... })`\n    *   **Assertion:** `expect(pullTreeviewString({ owner: 'foo', repo: 'bar', pullId: '123' })).toBe('foo/bar/pull/123/tree')`\n\n3.  **Determine the Purpose of the Test:**\n    *   The test verifies the behavior of the `pullTreeviewString` function.\n    *   It passes an object with `owner`, `repo`, and `pullId` properties.\n    *   It expects the function to return a specific string format based on those inputs.\n\n4.  **Draft the Summary:**\n    *   *Draft 1:* The test checks if `pullTreeviewString` returns a string. It calls the function with owner 'foo', repo 'bar', and pullId '123'. It expects the result to be 'foo/bar/pull/123/tree'.\n    *   *Refinement:* Make it more natural and concise. Ensure no extra info is added (like what the function *actually* does beyond the test assertion).\n    *   *Draft 2:* This test case verifies that the `pullTreeviewString` function returns the correct string format. When called with an object containing owner 'foo', repo 'bar', and pullId '123', the function should return the string 'foo/bar/pull/123/tree'.\n\n5.  **Check Constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n6.  **Final Polish:**\n    The test case verifies that the `pullTreeviewString` function returns the expected path string when provided with specific input parameters. Specifically, it asserts that passing an object with `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123' results in the return value 'foo/bar/pull/123/tree'.\n\n    *Simpler version:*\n    The test verifies that the `pullTreeviewString` function returns the correct string format. It asserts that when called with an object containing `owner` 'foo', `repo` 'bar', and `pullId` '123', the function returns the string 'foo/bar/pull/123/tree'.\n\n    *Even more concise:*\n    This test checks that the `pullTreeviewString` function returns the string 'foo/bar/pull/123/tree' when invoked with an object specifying the owner as 'foo', the repo as 'bar', and the pullId as '123'.\n\n7.  **Final Selection:** The concise version is clear and accurate.\n\n    \"This test verifies that the `pullTreeviewString` function returns the string 'foo/bar/pull/123/tree' when called with an object containing the owner 'foo', repo 'bar', and pullId '123'.\"\n\n    Wait, looking closer at the test description `it('returns a string', ...)` vs the actual assertion `.toBe(...)`. The description is generic, but the assertion is specific. I should summarize the actual behavior tested.\n\n    Revised:\n    The test case verifies the behavior of the `pullTreeviewString` function. It asserts that when the function is called with an argument object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', it returns the specific string 'foo/bar/pull/123/tree'.\n\n    Let's make sure I don't imply it's the *only* thing it does, just what the test shows.\n\n    Final check against constraints:\n    - Natural language summary: Yes.\n    - Only what test shows: Yes.\n    - English: Yes.\n    - No emoji: Yes.\n\n    Final Output Generation.cw",
+          "thinking_finished": true,
+          "wall_seconds": 107.072
+        }
+      ]
+    },
+    {
+      "test_case": "paths.test_4",
+      "summary": "This test case verifies the behavior of the `pullFileviewString` function. It asserts that when the function is called with an object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', it returns the specific string 'foo/bar/pull/123/blob'.",
+      "raw_responses": [
+        {
+          "response": "This test case verifies the behavior of the `pullFileviewString` function. It asserts that when the function is called with an object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', it returns the specific string 'foo/bar/pull/123/blob'."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 182,
+          "output_tokens": 835,
+          "seconds": 81.341,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A test case (`paths.test.js`) with imports and shared setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   Use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `paths.test.js`\n    *   **Imports:** `fileviewString`, `pullFileviewString`, `pullTreeviewString`, `treeviewString` from `./paths`.\n    *   **Test Suite:** `describe('pullFileviewString', () => { ... })`\n    *   **Test Case:** `it('returns a string', () => { ... })`\n    *   **Assertion:** `expect(pullFileviewString({ owner: 'foo', repo: 'bar', pullId: '123' })).toBe('foo/bar/pull/123/blob')`\n\n3.  **Determine the Behavior Being Tested:**\n    *   The function under test is `pullFileviewString`.\n    *   It takes an object argument with properties `owner`, `repo`, and `pullId`.\n    *   In this specific test, the input is `{ owner: 'foo', repo: 'bar', pullId: '123' }`.\n    *   The expected output is the string `'foo/bar/pull/123/blob'`.\n    *   The test description says \"returns a string\", but the assertion checks for a specific string format.\n\n4.  **Draft the Summary:**\n    *   *Draft 1:* This test checks the pullFileviewString function. It passes an object with owner foo, repo bar, and pullId 123. It expects the result to be foo/bar/pull/123/blob.\n    *   *Draft 2 (More formal):* The test case verifies the `pullFileviewString` function. When called with an object containing `owner` set to 'foo', `repo` set to 'bar', and `pullId` set to '123', the function should return the string 'foo/bar/pull/123/blob'.\n    *   *Draft 3 (Refining for constraints):* Ensure no emoji, English only, stick strictly to the code.\n\n5.  **Final Polish:**\n    *   Identify the function: `pullFileviewString`.\n    *   Identify the input: An object with `owner: 'foo'`, `repo: 'bar'`, and `pullId: '123'`.\n    *   Identify the expected output: The string `'foo/bar/pull/123/blob'`.\n    *   Combine into a coherent sentence or two.\n\n    *Selected Summary:* This test verifies that the `pullFileviewString` function returns the correct path string. Specifically, when invoked with an object containing `owner` as 'foo', `repo` as 'bar', and `pullId` as '123', it expects the output to be exactly 'foo/bar/pull/123/blob'.\n\n6.  **Review against Constraints:**\n    *   Use only what the test shows? Yes.\n    *   No invented behavior? Yes.\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the selected summary).",
+          "thinking_finished": true,
+          "wall_seconds": 81.349
+        }
+      ]
+    }
+  ],
+  "run": 3,
+  "seed": 3,
+  "task": "summary"
+}

@@ -1,0 +1,153 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/playwright/umd.spec.ts",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "umd.spec_1",
+      "initial_intent": {
+        "objects": [
+          "window.globus.logger",
+          "window.globus.authorization",
+          "window.globus",
+          "window.globus.auth",
+          "window.globus.transfer",
+          "window.globus.search",
+          "window.globus.flows",
+          "window.globus.gcs",
+          "window.globus.timers",
+          "window.globus.compute",
+          "window.globus.webapp"
+        ],
+        "goals": [
+          "Verify the page title is '@globus/sdk' after navigating to 'umd'",
+          "Verify that the global window.globus object and its properties (logger, authorization, auth, transfer, search, flows, gcs, timers, compute, webapp) are defined"
+        ],
+        "activities": [
+          "Navigate to 'umd'",
+          "Verify page title is '@globus/sdk'",
+          "Verify window.globus.logger is defined",
+          "Verify window.globus.authorization is defined",
+          "Verify window.globus is defined",
+          "Verify window.globus.auth is defined",
+          "Verify window.globus.transfer is defined",
+          "Verify window.globus.search is defined",
+          "Verify window.globus.flows is defined",
+          "Verify window.globus.gcs is defined",
+          "Verify window.globus.timers is defined",
+          "Verify window.globus.compute is defined",
+          "Verify window.globus.webapp is defined"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "window.globus.logger",
+          "window.globus.authorization",
+          "window.globus",
+          "window.globus.auth",
+          "window.globus.transfer",
+          "window.globus.search",
+          "window.globus.flows",
+          "window.globus.gcs",
+          "window.globus.timers",
+          "window.globus.compute",
+          "window.globus.webapp"
+        ],
+        "goals": [
+          "Verify the page title is '@globus/sdk' after navigating to 'umd'",
+          "Verify that the global window.globus object and its properties (logger, authorization, auth, transfer, search, flows, gcs, timers, compute, webapp) are defined"
+        ],
+        "activities": [
+          "Navigate to 'umd'",
+          "Verify page title is '@globus/sdk'",
+          "Verify window.globus.logger is defined",
+          "Verify window.globus.authorization is defined",
+          "Verify window.globus is defined",
+          "Verify window.globus.auth is defined",
+          "Verify window.globus.transfer is defined",
+          "Verify window.globus.search is defined",
+          "Verify window.globus.flows is defined",
+          "Verify window.globus.gcs is defined",
+          "Verify window.globus.timers is defined",
+          "Verify window.globus.compute is defined",
+          "Verify window.globus.webapp is defined"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "umd.spec_2",
+      "initial_intent": {
+        "objects": [
+          "AuthorizationManager",
+          "umd-authorization",
+          "Sign In",
+          "OAuth flow"
+        ],
+        "goals": [
+          "Verify the authorization page loads with the title '@globus/sdk' and displays a 'Sign In' button",
+          "Verify clicking the 'Sign In' button redirects to the Globus authentication login URL",
+          "Verify the OAuth redirect URL contains the parameters response_type, client_id, scope, and redirect_uri"
+        ],
+        "activities": [
+          "Navigate to the 'umd-authorization' page",
+          "Assert page title is '@globus/sdk'",
+          "Assert button text is 'Sign In'",
+          "Click the button",
+          "Wait for URL to match 'https://auth.globus.org/p/login?'",
+          "Assert URL contains 'response_type=code'",
+          "Assert URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'",
+          "Assert URL contains 'scope=openid+profile+email+offline_access'",
+          "Assert URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "AuthorizationManager",
+          "umd-authorization",
+          "Sign In",
+          "OAuth flow"
+        ],
+        "goals": [
+          "Verify the authorization page loads with the title '@globus/sdk' and displays a 'Sign In' button",
+          "Verify clicking the 'Sign In' button redirects to the Globus authentication login URL",
+          "Verify the OAuth redirect URL contains the parameters response_type, client_id, scope, and redirect_uri"
+        ],
+        "activities": [
+          "Navigate to the 'umd-authorization' page",
+          "Assert page title is '@globus/sdk'",
+          "Assert button text is 'Sign In'",
+          "Click the button",
+          "Wait for URL to match 'https://auth.globus.org/p/login?'",
+          "Assert URL contains 'response_type=code'",
+          "Assert URL contains 'client_id=938f3dce-6782-40e7-872d-2ef94c7b24e7'",
+          "Assert URL contains 'scope=openid+profile+email+offline_access'",
+          "Assert URL contains '%26redirect_uri%3Dexample%253A%252F%252Fredirect%26'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

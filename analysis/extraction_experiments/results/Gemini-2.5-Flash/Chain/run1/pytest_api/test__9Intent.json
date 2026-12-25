@@ -1,0 +1,85 @@
+{
+  "test_case_id": "tc_test__9",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__9.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:43:56.566661+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__9",
+      "objects": [
+        "PostWorkshopFiles",
+        "Workshop",
+        "File"
+      ],
+      "goals": [
+        "Verify that the PostWorkshopFiles API successfully processes the addition of multiple File objects to an existing Workshop with valid inputs.",
+        "Verify that a successful PostWorkshopFiles operation returns an HTTP 201 status code and a JSON response body indicating success, including the updated Workshop data and details of the added File objects.",
+        "Verify that the Workshop's associated data is correctly updated in the system after File objects are added via the PostWorkshopFiles API.",
+        "Verify that the File objects added to a Workshop via the PostWorkshopFiles API are physically persisted in storage."
+      ],
+      "activities": [
+        "Clean up existing workshop data.",
+        "Insert a new workshop into the system.",
+        "Create a File object representing a text file linked to the workshop.",
+        "Create a File object representing an image file linked to the workshop.",
+        "Prepare text and image files for upload.",
+        "Send an HTTP POST request to add files to the workshop, including the workshop ID and the prepared files.",
+        "Parse the JSON response body.",
+        "Update the local workshop object with the added files.",
+        "Assert the HTTP response status code is 201.",
+        "Assert the response Content-Type header is 'application/json'.",
+        "Assert the response body's 'status' field is 201.",
+        "Assert the response body's 'msg' field matches the expected success message.",
+        "Assert the response body's 'data' field matches the expected updated workshop data.",
+        "Assert the response body's 'detail' field matches the expected success details, including workshop ID and file information.",
+        "Verify the workshop's data is updated in the database by its ID.",
+        "Verify the first file physically exists in storage.",
+        "Verify the second file physically exists in storage.",
+        "Clean up test files on the server."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"PostWorkshopFiles\", \"Workshop\", \"File\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the PostWorkshopFiles API successfully processes the addition of multiple File objects to an existing Workshop with valid inputs.\", \"Verify that a successful PostWorkshopFiles operation returns an HTTP 201 status code and a JSON response body indicating success, including the updated Workshop data and details of the added File objects.\", \"Verify that the Workshop's associated data is correctly updated in the system after File objects are added via the PostWorkshopFiles API.\", \"Verify that the File objects added to a Workshop via the PostWorkshopFiles API are physically persisted in storage.\"]}"
+        },
+        {
+          "response": "```json\n{\n  \"activities\": [\n    \"Clean up existing workshop data.\",\n    \"Insert a new workshop into the system.\",\n    \"Create a File object representing a text file linked to the workshop.\",\n    \"Create a File object representing an image file linked to the workshop.\",\n    \"Prepare text and image files for upload.\",\n    \"Send an HTTP POST request to add files to the workshop, including the workshop ID and the prepared files.\",\n    \"Parse the JSON response body.\",\n    \"Update the local workshop object with the added files.\",\n    \"Assert the HTTP response status code is 201.\",\n    \"Assert the response Content-Type header is 'application/json'.\",\n    \"Assert the response body's 'status' field is 201.\",\n    \"Assert the response body's 'msg' field matches the expected success message.\",\n    \"Assert the response body's 'data' field matches the expected updated workshop data.\",\n    \"Assert the response body's 'detail' field matches the expected success details, including workshop ID and file information.\",\n    \"Verify the workshop's data is updated in the database by its ID.\",\n    \"Verify the first file physically exists in storage.\",\n    \"Verify the second file physically exists in storage.\",\n    \"Clean up test files on the server.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 859,
+          "output_tokens": 14,
+          "thinking_tokens": 4208,
+          "seconds": 18.595,
+          "attempts": 1,
+          "wall_seconds": 23.595
+        },
+        {
+          "input_tokens": 840,
+          "output_tokens": 116,
+          "thinking_tokens": 1778,
+          "seconds": 9.146,
+          "attempts": 1,
+          "wall_seconds": 14.146
+        },
+        {
+          "input_tokens": 952,
+          "output_tokens": 295,
+          "thinking_tokens": 2899,
+          "seconds": 11.531,
+          "attempts": 1,
+          "wall_seconds": 16.531
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

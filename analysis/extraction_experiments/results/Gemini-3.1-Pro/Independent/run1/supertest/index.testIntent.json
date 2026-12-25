@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_index.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/index.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-23T22:34:57.696460+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "index.test_1",
+      "objects": [
+        "index",
+        "GET /"
+      ],
+      "goals": [
+        "Verify that a GET request to the '/' route returns a 200 status code, a JSON content type, and a response body containing { name: 'frodo' }"
+      ],
+      "activities": [
+        "Initialize an express application",
+        "Configure the application to use urlencoded middleware",
+        "Mount the index router at the '/' route",
+        "Send a GET request to the '/' route",
+        "Verify the response 'Content-Type' header matches /json/",
+        "Verify the response body matches { name: 'frodo' }",
+        "Verify the response status code is 200"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"index\",\n    \"GET /\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the '/' route returns a 200 status code, a JSON content type, and a response body containing { name: 'frodo' }\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize an express application\",\n    \"Configure the application to use urlencoded middleware\",\n    \"Mount the index router at the '/' route\",\n    \"Send a GET request to the '/' route\",\n    \"Verify the response 'Content-Type' header matches /json/\",\n    \"Verify the response body matches { name: 'frodo' }\",\n    \"Verify the response status code is 200\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 394,
+          "output_tokens": 23,
+          "thinking_tokens": 495,
+          "seconds": 6.9,
+          "attempts": 1,
+          "wall_seconds": 11.9
+        },
+        {
+          "input_tokens": 356,
+          "output_tokens": 51,
+          "thinking_tokens": 351,
+          "seconds": 5.627,
+          "attempts": 1,
+          "wall_seconds": 10.627
+        },
+        {
+          "input_tokens": 348,
+          "output_tokens": 103,
+          "thinking_tokens": 820,
+          "seconds": 10.927,
+          "attempts": 1,
+          "wall_seconds": 15.927
+        }
+      ]
+    },
+    {
+      "test_case": "index.test_2",
+      "objects": [
+        "POST /test",
+        "GET /test"
+      ],
+      "goals": [
+        "Verify that a GET request to the '/test' route returns an array containing an item that was previously submitted via a POST request to the same route."
+      ],
+      "activities": [
+        "Send a POST request to '/test' with form data { item: 'hey' }",
+        "Send a GET request to '/test'",
+        "Verify the response matches { array: ['hey'] }"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"POST /test\", \"GET /test\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a GET request to the '/test' route returns an array containing an item that was previously submitted via a POST request to the same route.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Send a POST request to '/test' with form data { item: 'hey' }\",\n    \"Send a GET request to '/test'\",\n    \"Verify the response matches { array: ['hey'] }\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 415,
+          "output_tokens": 13,
+          "thinking_tokens": 642,
+          "seconds": 8.3,
+          "attempts": 1,
+          "wall_seconds": 13.3
+        },
+        {
+          "input_tokens": 377,
+          "output_tokens": 45,
+          "thinking_tokens": 453,
+          "seconds": 6.002,
+          "attempts": 1,
+          "wall_seconds": 11.002
+        },
+        {
+          "input_tokens": 369,
+          "output_tokens": 59,
+          "thinking_tokens": 421,
+          "seconds": 6.021,
+          "attempts": 1,
+          "wall_seconds": 11.022
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

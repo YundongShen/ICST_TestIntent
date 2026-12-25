@@ -1,0 +1,122 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "intent": {
+        "objects": [
+          "Amazon homepage",
+          "Account list navigation link",
+          "Email input field",
+          "Continue button",
+          "Password input field",
+          "Sign-in submit button"
+        ],
+        "goals": [
+          "Verify the email login workflow interaction flow",
+          "Verify the account navigation link responds to hover and click",
+          "Verify email and password input fields accept data",
+          "Verify the sign-in submission button is clickable"
+        ],
+        "activities": [
+          "Navigate to the Amazon homepage",
+          "Trigger mouseover on the account list navigation link",
+          "Click the account list navigation link",
+          "Type the email address into the email input field",
+          "Click the continue button",
+          "Type the password into the password input field",
+          "Click the sign-in submit button"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify the email login workflow interaction flow: The test performs the login steps but contains no assertions to verify the outcome or success of the workflow.",
+          "not supported by the artifact: Verify the account navigation link responds to hover and click: The test triggers the events but lacks assertions to confirm the link's response or state change.",
+          "not supported by the artifact: Verify email and password input fields accept data: The test types data into fields but includes no checks to confirm the data was accepted or stored.",
+          "not supported by the artifact: Verify the sign-in submission button is clickable: The test clicks the button but provides no verification that the click was successful or triggered the expected action."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify the email login workflow interaction flow: The test performs the login steps but contains no assertions to verify the outcome or success of the workflow.\",\n\"Verify the account navigation link responds to hover and click: The test triggers the events but lacks assertions to confirm the link's response or state change.\",\n\"Verify email and password input fields accept data: The test types data into fields but includes no checks to confirm the data was accepted or stored.\",\n\"Verify the sign-in submission button is clickable: The test clicks the button but provides no verification that the click was successful or triggered the expected action.\"\n]\n}",
+          "input_tokens": 382,
+          "output_tokens": 139,
+          "seconds": 14.258,
+          "wall_seconds": 14.264
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 259,
+          "output_tokens": 15,
+          "seconds": 1.936,
+          "wall_seconds": 1.941
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "intent": {
+        "objects": [
+          "Amazon website homepage (https://www.amazon.in/)",
+          "Search textbox (#twotabsearchtextbox)",
+          "Search submit button (#nav-search-submit-button)",
+          "Product search result link",
+          "Add to Cart button (#add-to-cart-button)",
+          "Proceed to checkout button"
+        ],
+        "goals": [
+          "Verify product search functionality for 'T-shirt'",
+          "Verify selection of a product from search results",
+          "Verify adding a product to the cart",
+          "Verify proceeding to checkout"
+        ],
+        "activities": [
+          "Visit https://www.amazon.in/",
+          "Type 'T-shirt' into search textbox",
+          "Click search submit button",
+          "Click product link in search results",
+          "Click Add to Cart button",
+          "Click Proceed to checkout button"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": false,
+        "consistent": true,
+        "issues": [
+          "not supported by the artifact: Verify product search functionality for 'T-shirt': The test performs the search action but contains no assertions to verify the search results are displayed or correct.",
+          "not supported by the artifact: Verify selection of a product from search results: The test clicks a product link but lacks assertions to confirm the correct product detail page is loaded.",
+          "not supported by the artifact: Verify adding a product to the cart: The test clicks the 'Add to Cart' button but includes no assertions to confirm the item was successfully added (e.g., checking cart count or success message).",
+          "not supported by the artifact: Verify proceeding to checkout: The test clicks the 'Proceed to checkout' button but has no assertions to verify the navigation to the checkout page or the state of the cart."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": false,\n\"unsupported\": [\n\"Verify product search functionality for 'T-shirt': The test performs the search action but contains no assertions to verify the search results are displayed or correct.\",\n\"Verify selection of a product from search results: The test clicks a product link but lacks assertions to confirm the correct product detail page is loaded.\",\n\"Verify adding a product to the cart: The test clicks the 'Add to Cart' button but includes no assertions to confirm the item was successfully added (e.g., checking cart count or success message).\",\n\"Verify proceeding to checkout: The test clicks the 'Proceed to checkout' button but has no assertions to verify the navigation to the checkout page or the state of the cart.\"\n]\n}",
+          "input_tokens": 446,
+          "output_tokens": 157,
+          "seconds": 16.035,
+          "wall_seconds": 16.042
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 263,
+          "output_tokens": 15,
+          "seconds": 1.943,
+          "wall_seconds": 1.948
+        }
+      ]
+    }
+  ]
+}

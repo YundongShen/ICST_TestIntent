@@ -1,0 +1,143 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/spec.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/login",
+          "#username",
+          "#password",
+          "button[type=\"submit\"]",
+          ".flash.success"
+        ],
+        "goals": [
+          "Verifies that a user can successfully log in using valid credentials ('tomsmith' and 'SuperSecretPassword!') and that a success flash message containing 'You logged into a secure area!' is displayed."
+        ],
+        "activities": [
+          "Navigate to the URL 'https://the-internet.herokuapp.com/login'.",
+          "Locate the element with ID 'username' and type 'tomsmith'.",
+          "Locate the element with ID 'password' and type 'SuperSecretPassword!'.",
+          "Locate the submit button and click it.",
+          "Locate the element with class 'flash success' and assert that it contains the text 'You logged into a secure area!'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 455,
+          "output_tokens": 11,
+          "seconds": 1.583,
+          "wall_seconds": 1.589
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 287,
+          "output_tokens": 11,
+          "seconds": 1.531,
+          "wall_seconds": 1.536
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_2",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/login",
+          "#username",
+          "#password",
+          "button[type=\"submit\"]",
+          ".flash.error"
+        ],
+        "goals": [
+          "Verify that submitting the login form with 'invalidUser' as username and 'invalidPassword' as password results in the display of the error message 'Your username is invalid!'."
+        ],
+        "activities": [
+          "Navigate to the base URL 'https://the-internet.herokuapp.com/login'.",
+          "Type 'invalidUser' into the username field identified by '#username'.",
+          "Type 'invalidPassword' into the password field identified by '#password'.",
+          "Click the submit button identified by 'button[type=\"submit\"]'.",
+          "Assert that the error flash message element identified by '.flash.error' contains the text 'Your username is invalid!'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 449,
+          "output_tokens": 11,
+          "seconds": 1.581,
+          "wall_seconds": 1.587
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 280,
+          "output_tokens": 11,
+          "seconds": 1.534,
+          "wall_seconds": 1.539
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "intent": {
+        "objects": [
+          "https://the-internet.herokuapp.com/login",
+          "button[type=\"submit\"]",
+          ".flash.error"
+        ],
+        "goals": [
+          "Verify that submitting the login form without a username displays the error message 'Your username is invalid!'."
+        ],
+        "activities": [
+          "Navigate to the URL 'https://the-internet.herokuapp.com/login'.",
+          "Locate the submit button and click it.",
+          "Locate the error flash message element and assert that it contains the text 'Your username is invalid!'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 361,
+          "output_tokens": 11,
+          "seconds": 1.551,
+          "wall_seconds": 1.556
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 219,
+          "output_tokens": 11,
+          "seconds": 1.544,
+          "wall_seconds": 1.549
+        }
+      ]
+    }
+  ]
+}

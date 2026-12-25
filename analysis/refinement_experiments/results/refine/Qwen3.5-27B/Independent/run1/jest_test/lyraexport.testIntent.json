@@ -1,0 +1,55 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/lyraexport.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "lyraexport.test",
+      "initial_intent": {
+        "objects": [
+          "lyraExport"
+        ],
+        "goals": [
+          "Verify that the lyraExport directive compiles to an element with text 'Export to lyra'"
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Spec' service with an empty 'vgSpec' object",
+          "Create a new scope from the root scope",
+          "Create an angular element with the 'lyra-export' tag",
+          "Compile the element with the scope",
+          "Assert the element text equals 'Export to lyra'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "lyraExport"
+        ],
+        "goals": [
+          "Verify that the lyraExport directive compiles to an element with text 'Export to lyra'"
+        ],
+        "activities": [
+          "Load the 'polestar' module",
+          "Mock the 'Spec' service with an empty 'vgSpec' object",
+          "Create a new scope from the root scope",
+          "Create an angular element with the 'lyra-export' tag",
+          "Compile the element with the scope",
+          "Assert the element text equals 'Export to lyra'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

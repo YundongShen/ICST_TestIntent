@@ -1,0 +1,57 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/junit_spring/ContinentRepositoryTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ContinentRepositoryTest",
+      "intent": {
+        "objects": [
+          "ContinentRepository.findPopulationInContinentFiltered",
+          "Continent"
+        ],
+        "goals": [
+          "Verify findPopulationInContinentFiltered returns a non-null list containing exactly 3 Continent objects",
+          "Verify the first Continent object in the list has name 'Asia' and matches expected population statistics (Total: 5400000000, City: 93000000, City%: 66.67%, Rural: 900000000, Rural%: 33.33%)",
+          "Verify the second Continent object in the list has name 'Europe' and matches expected population statistics (Total: 800000000, City: 500000000, City%: 62.50%, Rural: 300000000, Rural%: 37.50%)"
+        ],
+        "activities": [
+          "Load test data via @Sql script /test-data.sql",
+          "Invoke continentRepository.findPopulationInContinentFiltered() to retrieve List<Continent>",
+          "Assert the returned result list is not null",
+          "Assert the returned result list size equals 3",
+          "Retrieve the first Continent object from the result list",
+          "Assert the first Continent's attributes (name, total population, city population, city percentage, rural population, rural percentage) match expected values",
+          "Retrieve the second Continent object from the result list",
+          "Assert the second Continent's attributes (name, total population, city population, city percentage, rural population, rural percentage) match expected values"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 1043,
+          "output_tokens": 15,
+          "seconds": 2.199,
+          "wall_seconds": 2.207
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 454,
+          "output_tokens": 17,
+          "seconds": 2.184,
+          "wall_seconds": 2.19
+        }
+      ]
+    }
+  ]
+}

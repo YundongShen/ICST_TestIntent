@@ -1,0 +1,69 @@
+{
+  "test_case_id": "tc_BUTTER_test_",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_unit/BUTTER_test_.py",
+  "framework": "pytest_unit",
+  "extraction_timestamp": "2026-12-23T21:52:01.352531+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "BUTTER_test_",
+      "objects": [
+        "BUTTER.BUTTER",
+        "OrderedPair"
+      ],
+      "goals": [
+        "Verify that the BUTTER function, when configured as a high-pass filter with order 1, critical frequency 12, and sample rate 25, processes an input sine wave with a DC offset such that the mean of the filtered output is close to zero."
+      ],
+      "activities": [
+        "Generate a 1D array 'x' from 0.0 to 10.0 with 1000 samples.",
+        "Generate a 1D array 'y' as a sine wave with an offset, using 'x'.",
+        "Verify that the mean of the generated 'y' array is between 0.9 and 1.1.",
+        "Create an 'OrderedPair' data object using the generated 'x' and 'y' arrays.",
+        "Execute the 'BUTTER' function with the 'OrderedPair' element, filter order 1, critical frequency 12, highpass type, and sample rate 25.",
+        "Verify that the mean of the 'y' component of the result is approximately 0 with an absolute tolerance of 0.01."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"BUTTER.BUTTER\", \"OrderedPair\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the BUTTER function, when configured as a high-pass filter with order 1, critical frequency 12, and sample rate 25, processes an input sine wave with a DC offset such that the mean of the filtered output is close to zero.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Generate a 1D array 'x' from 0.0 to 10.0 with 1000 samples.\", \"Generate a 1D array 'y' as a sine wave with an offset, using 'x'.\", \"Verify that the mean of the generated 'y' array is between 0.9 and 1.1.\", \"Create an 'OrderedPair' data object using the generated 'x' and 'y' arrays.\", \"Execute the 'BUTTER' function with the 'OrderedPair' element, filter order 1, critical frequency 12, highpass type, and sample rate 25.\", \"Verify that the mean of the 'y' component of the result is approximately 0 with an absolute tolerance of 0.01.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 497,
+          "output_tokens": 14,
+          "thinking_tokens": 1150,
+          "seconds": 7.2,
+          "attempts": 1,
+          "wall_seconds": 12.2
+        },
+        {
+          "input_tokens": 459,
+          "output_tokens": 60,
+          "thinking_tokens": 2410,
+          "seconds": 12.705,
+          "attempts": 1,
+          "wall_seconds": 17.706
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 168,
+          "thinking_tokens": 1147,
+          "seconds": 6.59,
+          "attempts": 1,
+          "wall_seconds": 11.59
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

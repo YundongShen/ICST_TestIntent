@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_Amazon.cy",
+  "source_file": "Data/Test_Suite/cypress/Amazon.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T23:55:14.534120+00:00",
+  "extract_mode": "summary",
+  "model": null,
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Amazon.cy_1",
+      "summary": "This test case, titled \"Email Login\" within the \"Amazon\" suite, navigates to the Amazon India homepage. It interacts with the account navigation link by triggering a mouseover event followed by a click. The test then enters the email address 'grewal.pukhraj@gmail.com' into an email input field and clicks a button with the class 'a-button-input'. Subsequently, it types the password 'Password@1' into the password field and clicks the sign-in submit button.",
+      "raw_responses": [
+        {
+          "response": "This test case, titled \"Email Login\" within the \"Amazon\" suite, navigates to the Amazon India homepage. It interacts with the account navigation link by triggering a mouseover event followed by a click. The test then enters the email address 'grewal.pukhraj@gmail.com' into an email input field and clicks a button with the class 'a-button-input'. Subsequently, it types the password 'Password@1' into the password field and clicks the sign-in submit button."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 187,
+          "output_tokens": 987,
+          "seconds": 93.799,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Cypress test case (`Amazon.cy.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints:\n        *   Use only what the test shows (no invented behavior).\n        *   Write in English.\n        *   No emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `Amazon.cy.js`\n    *   **Import:** `import \"cypress-xpath\"` (indicates XPath support is available, though not explicitly used in the commands shown).\n    *   **Suite:** `describe(\"Amazon\", ...)`\n    *   **Test Case:** `it(\"Email Login\", ...)`\n    *   **Steps:**\n        1.  `cy.visit(\"https://www.amazon.in/\")`: Navigates to the Amazon India homepage.\n        2.  `cy.get(\"#nav-link-accountList\").trigger('mouseover')`: Hovers over the account list link.\n        3.  `cy.get(\"#nav-link-accountList\").click()`: Clicks the account list link (likely to open the login modal or navigate to the login page).\n        4.  `cy.get(\"[type=email\").type('grewal.pukhraj@gmail.com')`: Types an email address into an input field with `type=email`.\n        5.  `cy.get(\".a-button-input\").click()`: Clicks a button with class `.a-button-input` (likely \"Continue\" or \"Sign In\" on the email step).\n        6.  `cy.get(\"#ap_password\").type(\"Password@1\")`: Types a password into the password field.\n        7.  `cy.get(\"#signInSubmit\").click()`: Clicks the sign-in submit button.\n\n3.  **Drafting the Summary:**\n    *   *Goal:* Describe what the test does in plain English.\n    *   *Subject:* A test named \"Email Login\" within the \"Amazon\" suite.\n    *   *Action:* It visits the Amazon India website.\n    *   *Interaction:* It hovers over and clicks the account link.\n    *   *Input:* It enters a specific email address and clicks a button.\n    *   *Input:* It enters a specific password and clicks the sign-in button.\n    *   *Constraint Check:* Do not assume success/failure (the code doesn't assert anything). Do not assume what the button does beyond clicking it.\n\n4.  **Refining the Summary:**\n    *   \"This test case, titled 'Email Login', verifies the login process on the Amazon India website.\"\n    *   \"It starts by visiting the homepage.\"\n    *   \"It triggers a mouseover event on the account list navigation link and then clicks it.\"\n    *   \"It enters the email 'grewal.pukhraj@gmail.com' into an email input field.\"\n    *   \"It clicks a button with the class 'a-button-input'.\"\n    *   \"It enters the password 'Password@1' into the password field.\"\n    *   \"Finally, it clicks the sign-in submit button.\"\n\n5.  **Final Polish (combining for flow):**\n    This test case, named \"Email Login\" within the \"Amazon\" suite, navigates to the Amazon India homepage. It interacts with the account navigation link by triggering a mouseover event followed by a click. The test then enters the email address 'grewal.pukhraj@gmail.com' into an email input field and clicks a button with the class 'a-button-input'. Subsequently, it types the password 'Password@1' into the password field and clicks the sign-in submit button.\n\n6.  **Review against constraints:**\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (no assertions mentioned, no success criteria assumed).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n7.  **Final Output Generation** (matching the polished draft).",
+          "thinking_finished": true,
+          "wall_seconds": 93.807
+        }
+      ]
+    },
+    {
+      "test_case": "Amazon.cy_2",
+      "summary": "This test navigates to the Amazon India homepage and types \"T-shirt\" into the search box before clicking the search submit button. It then locates a product link within the search results using an XPath selector, removes the target attribute to prevent opening in a new tab, and clicks the link. Finally, the test clicks the add to cart button and proceeds by clicking the checkout button.",
+      "raw_responses": [
+        {
+          "response": "This test navigates to the Amazon India homepage and types \"T-shirt\" into the search box before clicking the search submit button. It then locates a product link within the search results using an XPath selector, removes the target attribute to prevent opening in a new tab, and clicks the link. Finally, the test clicks the add to cart button and proceeds by clicking the checkout button."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 247,
+          "output_tokens": 991,
+          "seconds": 93.146,
+          "thinking": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: A Cypress test case (`Amazon.cy.js`) with imports and setup.\n    *   Task: Generate a natural language summary of the test case.\n    *   Constraints: Use only what the test shows (no invented behavior), write in English, use no emoji.\n\n2.  **Analyze the Test Code:**\n    *   **File:** `Amazon.cy.js`\n    *   **Import:** `cypress-xpath` (enables XPath selectors).\n    *   **Describe Block:** `\"Amazon\"`\n    *   **It Block:** `\"Product Search, Add to Cart for Checkout\"`\n    *   **Steps:**\n        1.  `cy.visit(\"https://www.amazon.in/\")`: Visits the Amazon India homepage.\n        2.  `cy.get(\"#twotabsearchtextbox\").type(\"T-shirt\")`: Types \"T-shirt\" into the search textbox.\n        3.  `cy.get(\"#nav-search-submit-button\").click()`: Clicks the search submit button.\n        4.  `cy.xpath(...).invoke(\"removeAttr\" , \"target\").click()`: Uses an XPath to find a product link in the search results, removes the `target` attribute (likely to prevent opening in a new tab), and clicks it.\n        5.  `cy.get(\"#add-to-cart-button\").click()`: Clicks the \"Add to Cart\" button.\n        6.  `cy.xpath(...).click()`: Uses an XPath to find the \"Proceed to checkout\" input/button and clicks it.\n\n3.  **Draft the Summary:**\n    *   *Goal:* Describe the flow in natural language based strictly on the code.\n    *   *Draft 1:* This test visits amazon.in. It searches for T-shirt. It clicks a product link. It adds to cart. It proceeds to checkout.\n    *   *Refinement:* Make it more descriptive but stick to the code. Mention the specific actions like typing, clicking search, selecting a product, adding to cart, and proceeding to checkout.\n    *   *Constraint Check:* No emoji. English only. No invented behavior (e.g., don't say \"verifies the item is in cart\" because there's no assertion code).\n\n4.  **Final Polish:**\n    *   The test navigates to the Amazon India homepage.\n    *   It enters \"T-shirt\" into the search box and submits the search.\n    *   It selects the first product link from the search results (using XPath) after removing the target attribute.\n    *   It clicks the add to cart button.\n    *   It clicks the proceed to checkout button.\n\n5.  **Final Output Construction:** Combine into a coherent paragraph.\n\n    \"This test case navigates to the Amazon India homepage and performs a product search for 'T-shirt'. After submitting the search, it selects a product from the search results by clicking a specific link, ensuring it does not open in a new tab. The test then clicks the add to cart button and finally clicks the proceed to checkout button.\"\n\n    *Review against constraints:*\n    *   Natural language? Yes.\n    *   Only what test shows? Yes (no assertions mentioned).\n    *   English? Yes.\n    *   No emoji? Yes.\n\n    *Self-Correction on \"first product\":* The XPath targets a specific class structure within search results. It doesn't explicitly say \"first\", but it targets a link within the search results container. I should be careful not to imply it picks the *first* one specifically, just *a* product link matching that XPath. However, usually, that XPath targets the first result in that container. I will phrase it as \"selects a product from the search results\".\n\n    *Refined Draft:*\n    This test navigates to the Amazon India website and types \"T-shirt\" into the search bar before clicking the search button. It then locates a product link within the search results using an XPath selector, removes the target attribute, and clicks the link. Finally, the test clicks the add to cart button followed by the proceed to checkout button.\n\n6.  **Final Check:** Looks good. Adheres to all instructions.cw",
+          "thinking_finished": true,
+          "wall_seconds": 93.154
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "summary"
+}

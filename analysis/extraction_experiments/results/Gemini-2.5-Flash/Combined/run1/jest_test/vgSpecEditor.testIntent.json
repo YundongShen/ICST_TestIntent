@@ -1,0 +1,52 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:29:11.108325+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "objects": [
+        "vgSpecEditor directive",
+        "Spec service",
+        ".vgspec element"
+      ],
+      "goals": [
+        "Verify that the vgSpecEditor directive displays the content of Spec.chart.vgSpec.",
+        "Verify that the .vgspec element within the vgSpecEditor directive shows an empty JSON object `{}`."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide a mock 'vl' constant.",
+        "Mock the 'uiZeroclipDirective' factory.",
+        "Mock the 'Spec' service with its 'chart.vgSpec' property set to an empty object.",
+        "Create a new isolated AngularJS scope.",
+        "Instantiate the 'vgSpecEditor' directive element.",
+        "Compile the 'vgSpecEditor' directive with the created scope.",
+        "Trigger an AngularJS digest cycle.",
+        "Assert that the value of the '.vgspec' element within the 'vgSpecEditor' directive is '{}'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vgSpecEditor directive\", \"Spec service\", \".vgspec element\"], \"goals\": [\"Verify that the vgSpecEditor directive displays the content of Spec.chart.vgSpec.\", \"Verify that the .vgspec element within the vgSpecEditor directive shows an empty JSON object `{}`.\"], \"activities\": [\"Load the 'polestar' module.\", \"Provide a mock 'vl' constant.\", \"Mock the 'uiZeroclipDirective' factory.\", \"Mock the 'Spec' service with its 'chart.vgSpec' property set to an empty object.\", \"Create a new isolated AngularJS scope.\", \"Instantiate the 'vgSpecEditor' directive element.\", \"Compile the 'vgSpecEditor' directive with the created scope.\", \"Trigger an AngularJS digest cycle.\", \"Assert that the value of the '.vgspec' element within the 'vgSpecEditor' directive is '{}'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 883,
+          "output_tokens": 181,
+          "thinking_tokens": 1947,
+          "seconds": 10.619,
+          "attempts": 1,
+          "wall_seconds": 15.619
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

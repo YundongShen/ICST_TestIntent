@@ -1,0 +1,54 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T20:35:52.290519+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "objects": [
+        "https://lol.com/",
+        "https://lol.com/api/hello"
+      ],
+      "goals": [
+        "Verify that https://lol.com/ returns an HTTP status of 200.",
+        "Verify that the response time for https://lol.com/ is less than 500ms.",
+        "Verify that https://lol.com/api/hello returns an HTTP status of 200.",
+        "Verify that the response time for https://lol.com/api/hello is less than 500ms."
+      ],
+      "activities": [
+        "Execute an HTTP GET request to https://lol.com/.",
+        "Assert that the HTTP status of the response from https://lol.com/ is 200.",
+        "Assert that the response duration from https://lol.com/ is less than 500ms.",
+        "Execute an HTTP GET request to https://lol.com/api/hello.",
+        "Assert that the HTTP status of the response from https://lol.com/api/hello is 200.",
+        "Assert that the response duration from https://lol.com/api/hello is less than 500ms.",
+        "Pause execution for 1 second.",
+        "Configure the test to ramp up to 10 virtual users over 30 seconds.",
+        "Configure the test to maintain 10 virtual users for 1 minute.",
+        "Configure the test to ramp down to 0 virtual users over 10 seconds."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://lol.com/\", \"https://lol.com/api/hello\"], \"goals\": [\"Verify that https://lol.com/ returns an HTTP status of 200.\", \"Verify that the response time for https://lol.com/ is less than 500ms.\", \"Verify that https://lol.com/api/hello returns an HTTP status of 200.\", \"Verify that the response time for https://lol.com/api/hello is less than 500ms.\"], \"activities\": [\"Execute an HTTP GET request to https://lol.com/.\", \"Assert that the HTTP status of the response from https://lol.com/ is 200.\", \"Assert that the response duration from https://lol.com/ is less than 500ms.\", \"Execute an HTTP GET request to https://lol.com/api/hello.\", \"Assert that the HTTP status of the response from https://lol.com/api/hello is 200.\", \"Assert that the response duration from https://lol.com/api/hello is less than 500ms.\", \"Pause execution for 1 second.\", \"Configure the test to ramp up to 10 virtual users over 30 seconds.\", \"Configure the test to maintain 10 virtual users for 1 minute.\", \"Configure the test to ramp down to 0 virtual users over 10 seconds.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 1095,
+          "output_tokens": 302,
+          "thinking_tokens": 1918,
+          "seconds": 9.641,
+          "attempts": 1,
+          "wall_seconds": 14.641
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

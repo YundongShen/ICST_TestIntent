@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/pytest_unit/DET_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "DET_test_",
+      "intent": {
+        "objects": [
+          "DET.DET"
+        ],
+        "goals": [
+          "Verify that DET.DET returns a result that is an instance of Scalar, OrderedPair, or Matrix when called with a Matrix object."
+        ],
+        "activities": [
+          "Create a 5x5 identity matrix assigned to array1.",
+          "Create a 9x9 identity matrix assigned to array2.",
+          "Reshape array2 to (3, 3, 3, 3).",
+          "Create a Matrix object from array1.",
+          "Invoke DET.DET with the Matrix object as the default argument.",
+          "Handle np.linalg.LinAlgError exception.",
+          "Create a Matrix object from array2.",
+          "Invoke DET.DET with the Matrix object as the default argument.",
+          "Assert the result is an instance of Scalar, OrderedPair, or Matrix."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 445,
+          "output_tokens": 17,
+          "seconds": 2.165,
+          "wall_seconds": 2.171
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 281,
+          "output_tokens": 15,
+          "seconds": 1.911,
+          "wall_seconds": 1.916
+        }
+      ]
+    }
+  ]
+}

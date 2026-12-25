@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_TestMapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/TestMapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:17:26.562782+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "TestMapperTest",
+      "objects": [
+        "TestMapper.version()"
+      ],
+      "goals": [
+        "Verify that the version method of TestMapper returns the specific version string '5.7.21'"
+      ],
+      "activities": [
+        "Call testMapper.version() to retrieve the version string",
+        "Print the retrieved version string to standard output",
+        "Assert that the version string is equal to '5.7.21'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestMapper.version()\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the version method of TestMapper returns the specific version string '5.7.21'\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Call testMapper.version() to retrieve the version string\",\n    \"Print the retrieved version string to standard output\",\n    \"Assert that the version string is equal to '5.7.21'\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 489,
+          "output_tokens": 10,
+          "thinking_tokens": 350,
+          "seconds": 5.331,
+          "attempts": 1,
+          "wall_seconds": 10.331
+        },
+        {
+          "input_tokens": 451,
+          "output_tokens": 36,
+          "thinking_tokens": 159,
+          "seconds": 3.857,
+          "attempts": 1,
+          "wall_seconds": 8.857
+        },
+        {
+          "input_tokens": 443,
+          "output_tokens": 57,
+          "thinking_tokens": 403,
+          "seconds": 6.287,
+          "attempts": 1,
+          "wall_seconds": 11.287
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

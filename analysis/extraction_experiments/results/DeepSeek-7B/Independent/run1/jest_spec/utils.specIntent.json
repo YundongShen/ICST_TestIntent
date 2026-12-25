@@ -1,0 +1,231 @@
+{
+  "test_case_id": "tc_utils.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_spec/utils.spec.js",
+  "framework": "jest_spec",
+  "extraction_timestamp": "2026-12-24T15:58:02.846749+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "utils.spec_1",
+      "objects": [
+        "SystemUnderTest",
+        "chai",
+        "expect",
+        "levenstein",
+        "Utils"
+      ],
+      "goals": [
+        "calculate the distance between two identical strings"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"SystemUnderTest\",\n    \"chai\",\n    \"expect\",\n    \"levenstein\",\n    \"Utils\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"calculate the distance between two identical strings\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Levenstein test case starts\"\n\"Comparing strings 'aaa' and 'aaa'\"\n\"Levenstein test case ends\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 43,
+          "seconds": 1.093,
+          "wall_seconds": 1.097
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 17,
+          "seconds": 0.435,
+          "wall_seconds": 0.438
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 40,
+          "seconds": 1.011,
+          "wall_seconds": 1.014
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_2",
+      "objects": [
+        "Test Objects"
+      ],
+      "goals": [
+        "Calculate the Levenshtein distance between two different strings"
+      ],
+      "activities": [
+        "Test 'levenstein' function on different strings"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here's the output based on the given definitions and rules:\n\n{\"objects\": [\"Test Objects\"]}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Calculate the Levenshtein distance between two different strings\"\n]\n}"
+        },
+        {
+          "response": "Here's the output JSON object with the required fields:\n\n```json\n{\n  \"activities\": [\"Test 'levenstein' function on different strings\"]\n}\n```\n\nExplanation:\n\n1. Identify each discrete action defined in the test, including relevant setup, execution, state changes, intermediate observations, and assertions.\n\n- The test is about the 'levenstein' function, which calculates the distance between two different strings.\n- The setup is not present in this case.\n- The execution involves calling the 'levenstein' function with two different strings ('abc' and 'def').\n- The state changes are not present in this case.\n- Intermediate observations are not present in this case.\n- Assertions are not present in this case.\n\n2. Describe the semantic meaning of the actions in concise natural language and preserve their execution order. Preserve relevant inputs and checks.\n\n- The semantic meaning of the test is to test the 'levenstein' function on different strings.\n- The inputs are two different strings ('abc' and 'def').\n\n3. Keep the specific operations separate by default. Aggregate adjacent operations only when a more general description is explicitly requested, preserving their verification meaning.\n\n- No adjacent operations were found in this case.\n\nSince there are no adjacent operations, I kept the supported Test Activities as an array of strings with the description of the test: \"Test 'levenstein' function on different strings\"."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 392,
+          "output_tokens": 24,
+          "seconds": 0.618,
+          "wall_seconds": 0.621
+        },
+        {
+          "input_tokens": 354,
+          "output_tokens": 25,
+          "seconds": 0.636,
+          "wall_seconds": 0.639
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 311,
+          "seconds": 7.802,
+          "wall_seconds": 7.805
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_3",
+      "objects": [
+        "Test Objects"
+      ],
+      "goals": [
+        "Calculating the Levenshtein distance between two similar strings"
+      ],
+      "activities": [
+        "Calculate the distance between two similar strings"
+      ],
+      "raw_responses": [
+        {
+          "response": "Here's the output according to the given definitions and rules:\n\n```json\n{\n  \"objects\": [\"Test Objects\"]\n}\n```\n\nExplanation:\n\n1. The test artifact contains a single test case within the `describe` block of the `Utils` module. The test case is named `Levenstein`, and it contains a single `it` block.\n2. The `it` block uses the `expect` function from the `chai` library to compare the levenstein distance between two strings, `'gmail.com'` and `'gnail.com'`.\n3. Since the test case is not directly assessing the behavior, attributes, or states of any test objects within the system under test, we cannot identify any test objects in this case.\n4. Therefore, the output only contains the string \"Test Objects\" as a single string in the \"objects\" field of the JSON object."
+        },
+        {
+          "response": "Based on the provided test artifact, the test goal is to calculate the distance between two similar strings. The supported description for this goal is \"Calculating the Levenshtein distance between two similar strings\". The output should be:\n\n{\"goals\": [\"Calculating the Levenshtein distance between two similar strings\"]}"
+        },
+        {
+          "response": "Based on the provided definition and extraction procedure, I can extract the test activities from the given test artifact. The extracted activities are as follows:\n\n1. Calculate the distance between two similar strings.\n\nOutput:\n\n{\"activities\": [\"Calculate the distance between two similar strings\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 397,
+          "output_tokens": 198,
+          "seconds": 4.966,
+          "wall_seconds": 4.969
+        },
+        {
+          "input_tokens": 359,
+          "output_tokens": 67,
+          "seconds": 1.687,
+          "wall_seconds": 1.69
+        },
+        {
+          "input_tokens": 350,
+          "output_tokens": 60,
+          "seconds": 1.513,
+          "wall_seconds": 1.516
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_4",
+      "objects": [
+        "Gmail.com"
+      ],
+      "goals": [
+        "compare domain names"
+      ],
+      "activities": [
+        "Test the Levenstein algorithm by comparing 'gmail.com' and 'gnaul.com'"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Gmail.com\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"compare domain names\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Test the Levenstein algorithm by comparing 'gmail.com' and 'gnaul.com'\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 404,
+          "output_tokens": 14,
+          "seconds": 0.369,
+          "wall_seconds": 0.372
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 13,
+          "seconds": 0.337,
+          "wall_seconds": 0.34
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 31,
+          "seconds": 0.787,
+          "wall_seconds": 0.79
+        }
+      ]
+    },
+    {
+      "test_case": "utils.spec_5",
+      "objects": [
+        "System under test"
+      ],
+      "goals": [
+        "calculate the distance between two strings"
+      ],
+      "activities": [
+        "should calculate the distance between mail.com & gnaul.com"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"System under test\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and rules, here's the output JSON object:\n\n```json\n{\n  \"goals\": [\n    \"calculate the distance between two strings\"\n  ]\n}\n```\n\nExplanation:\n\n1. The test artifact is a Chai test suite for a `levenstein` utility. The primary Test Objects are the `levenstein` function and the two strings it compares.\n2. The expected behavior of the `levenstein` function is to calculate the distance between two strings.\n3. The verification purpose is clear and concise, and relevant conditions (the two input strings) are preserved.\n\nTherefore, the supported verification purpose is \"calculate the distance between two strings.\""
+        },
+        {
+          "response": "Here is the output according to the given definitions and rules:\n\n{\"activities\": [\"should calculate the distance between mail.com & gnaul.com\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 404,
+          "output_tokens": 13,
+          "seconds": 0.344,
+          "wall_seconds": 0.347
+        },
+        {
+          "input_tokens": 366,
+          "output_tokens": 159,
+          "seconds": 3.988,
+          "wall_seconds": 3.992
+        },
+        {
+          "input_tokens": 357,
+          "output_tokens": 35,
+          "seconds": 0.885,
+          "wall_seconds": 0.888
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

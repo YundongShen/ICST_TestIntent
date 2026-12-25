@@ -1,0 +1,234 @@
+{
+  "test_case_id": "tc_dog.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/supertest/dog.test.js",
+  "framework": "supertest",
+  "extraction_timestamp": "2026-12-24T16:10:54.904599+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "dog.test_1",
+      "objects": [
+        "User",
+        "userName",
+        "userEmail",
+        "userPassword",
+        "userToken"
+      ],
+      "goals": [
+        "Verify user login is successful",
+        "Verify user token and username are returned"
+      ],
+      "activities": [
+        "BeforeAll",
+        "mongoServer",
+        "User",
+        "userName",
+        "userEmail",
+        "userPassword",
+        "userToken",
+        "beforeEach",
+        "it",
+        "should",
+        "return"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"userName\", \"userEmail\", \"userPassword\", \"userToken\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify user login is successful\",\n\"Verify user token and username are returned\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"BeforeAll\", \"mongoServer\", \"User\", \"userName\", \"userEmail\", \"userPassword\", \"userToken\", \"beforeEach\", \"it\", \"should\", \"return\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 760,
+          "output_tokens": 26,
+          "seconds": 0.682,
+          "wall_seconds": 0.687
+        },
+        {
+          "input_tokens": 722,
+          "output_tokens": 29,
+          "seconds": 0.755,
+          "wall_seconds": 0.759
+        },
+        {
+          "input_tokens": 713,
+          "output_tokens": 47,
+          "seconds": 1.202,
+          "wall_seconds": 1.206
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_2",
+      "objects": [
+        "User",
+        "userName",
+        "userEmail",
+        "userPassword",
+        "userToken"
+      ],
+      "goals": [
+        "Verify that the POST /users/connection endpoint returns an error if the email is missing"
+      ],
+      "activities": [
+        "BeforeAll",
+        "MongoDB setup",
+        "Create a user",
+        "Test POST /users/connection"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"userName\", \"userEmail\", \"userPassword\", \"userToken\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the POST /users/connection endpoint returns an error if the email is missing\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"BeforeAll\", \"MongoDB setup\", \"Create a user\", \"Test POST /users/connection\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 740,
+          "output_tokens": 26,
+          "seconds": 0.68,
+          "wall_seconds": 0.684
+        },
+        {
+          "input_tokens": 702,
+          "output_tokens": 31,
+          "seconds": 0.803,
+          "wall_seconds": 0.807
+        },
+        {
+          "input_tokens": 693,
+          "output_tokens": 30,
+          "seconds": 0.778,
+          "wall_seconds": 0.783
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_3",
+      "objects": [
+        "User",
+        "userName",
+        "userEmail",
+        "userPassword",
+        "userToken"
+      ],
+      "goals": [
+        "Verify the POST /users/connection endpoint's functionality for user authentication"
+      ],
+      "activities": [
+        "Identify the test artifact",
+        "Import the required modules",
+        "Create a MongoMemoryServer instance",
+        "Connect to the MongoDB database in memory",
+        "Define the test suite",
+        "Create a user with valid credentials",
+        "Test the connection with an incorrect password",
+        "Verify the response status and error message"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"userName\", \"userEmail\", \"userPassword\", \"userToken\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify the POST /users/connection endpoint's functionality for user authentication\"\n]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Identify the test artifact\",\n    \"Import the required modules\",\n    \"Create a MongoMemoryServer instance\",\n    \"Connect to the MongoDB database in memory\",\n    \"Define the test suite\",\n    \"Create a user with valid credentials\",\n    \"Test the connection with an incorrect password\",\n    \"Verify the response status and error message\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 750,
+          "output_tokens": 26,
+          "seconds": 0.679,
+          "wall_seconds": 0.684
+        },
+        {
+          "input_tokens": 712,
+          "output_tokens": 28,
+          "seconds": 0.729,
+          "wall_seconds": 0.733
+        },
+        {
+          "input_tokens": 703,
+          "output_tokens": 90,
+          "seconds": 2.277,
+          "wall_seconds": 2.281
+        }
+      ]
+    },
+    {
+      "test_case": "dog.test_4",
+      "objects": [
+        "User",
+        "userName",
+        "userEmail",
+        "userPassword",
+        "userToken"
+      ],
+      "goals": [
+        "Verify that a user is not found when providing an incorrect email and password",
+        "Verify that a user is found when providing the correct email and password"
+      ],
+      "activities": [
+        "beforeAll",
+        "mongoServer",
+        "mongoUri",
+        "beforeEach",
+        "userEmail",
+        "userPassword",
+        "userToken",
+        "userName",
+        "it",
+        "userNotFoundTest",
+        "afterAll"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"User\", \"userName\", \"userEmail\", \"userPassword\", \"userToken\"]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that a user is not found when providing an incorrect email and password\",\n    \"Verify that a user is found when providing the correct email and password\"\n  ]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"beforeAll\", \"mongoServer\", \"mongoUri\", \"beforeEach\", \"userEmail\", \"userPassword\", \"userToken\", \"userName\", \"it\", \"userNotFoundTest\", \"afterAll\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 755,
+          "output_tokens": 26,
+          "seconds": 0.682,
+          "wall_seconds": 0.686
+        },
+        {
+          "input_tokens": 717,
+          "output_tokens": 48,
+          "seconds": 1.228,
+          "wall_seconds": 1.233
+        },
+        {
+          "input_tokens": 708,
+          "output_tokens": 51,
+          "seconds": 1.303,
+          "wall_seconds": 1.308
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

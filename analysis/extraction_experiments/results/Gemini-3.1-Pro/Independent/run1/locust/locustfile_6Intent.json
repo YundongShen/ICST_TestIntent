@@ -1,0 +1,79 @@
+{
+  "test_case_id": "tc_locustfile_6",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_6.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:33:47.374422+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_6",
+      "objects": [
+        "GET /",
+        "GET /{wallet_address}",
+        "SigmaWalletReader.get_miner_ls",
+        "SigmaWalletReader.update_data",
+        "SigmaWalletReader.get_miner_payment_stats",
+        "SigmaWalletReader.get_latest_worker_samples",
+        "SigmaWalletReader.get_total_hash_data"
+      ],
+      "goals": [
+        "Verify the homepage endpoint can be accessed under simulated load.",
+        "Verify the specific wallet dashboard endpoint returns a 200 HTTP status code for randomly selected miner wallet addresses under simulated load."
+      ],
+      "activities": [
+        "Initialize the SigmaWalletReader with the configuration path",
+        "Retrieve a list of wallet addresses",
+        "Send a GET request to the homepage ('/')",
+        "Randomly select a wallet address from the retrieved list",
+        "Send a GET request to the selected wallet dashboard ('/{wallet_address}')",
+        "Update data in the SigmaWalletReader",
+        "Retrieve miner payment stats for the selected wallet address",
+        "Retrieve the latest worker samples",
+        "Retrieve total hash data",
+        "Check if the response status code for the wallet dashboard is not 200 and log an error if so"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"GET /\", \"GET /{wallet_address}\", \"SigmaWalletReader.get_miner_ls\", \"SigmaWalletReader.update_data\", \"SigmaWalletReader.get_miner_payment_stats\", \"SigmaWalletReader.get_latest_worker_samples\", \"SigmaWalletReader.get_total_hash_data\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify the homepage endpoint can be accessed under simulated load.\",\n    \"Verify the specific wallet dashboard endpoint returns a 200 HTTP status code for randomly selected miner wallet addresses under simulated load.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize the SigmaWalletReader with the configuration path\",\n    \"Retrieve a list of wallet addresses\",\n    \"Send a GET request to the homepage ('/')\",\n    \"Randomly select a wallet address from the retrieved list\",\n    \"Send a GET request to the selected wallet dashboard ('/{wallet_address}')\",\n    \"Update data in the SigmaWalletReader\",\n    \"Retrieve miner payment stats for the selected wallet address\",\n    \"Retrieve the latest worker samples\",\n    \"Retrieve total hash data\",\n    \"Check if the response status code for the wallet dashboard is not 200 and log an error if so\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 683,
+          "output_tokens": 73,
+          "thinking_tokens": 1206,
+          "seconds": 16.244,
+          "attempts": 1,
+          "wall_seconds": 21.244
+        },
+        {
+          "input_tokens": 645,
+          "output_tokens": 54,
+          "thinking_tokens": 904,
+          "seconds": 14.036,
+          "attempts": 1,
+          "wall_seconds": 19.036
+        },
+        {
+          "input_tokens": 637,
+          "output_tokens": 148,
+          "thinking_tokens": 839,
+          "seconds": 12.165,
+          "attempts": 1,
+          "wall_seconds": 17.165
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

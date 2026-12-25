@@ -1,0 +1,71 @@
+{
+  "test_case_id": "tc_nextload",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/nextload.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-23T21:17:42.419314+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "nextload",
+      "objects": [
+        "https://lol.com/",
+        "https://lol.com/api/hello"
+      ],
+      "goals": [
+        "Verify that the `https://lol.com/` endpoint returns an HTTP 200 status code under varying load.",
+        "Verify that the `https://lol.com/` endpoint's response time is less than 500ms under varying load.",
+        "Verify that the `https://lol.com/api/hello` endpoint returns an HTTP 200 status code under varying load.",
+        "Verify that the `https://lol.com/api/hello` endpoint's response time is less than 500ms under varying load."
+      ],
+      "activities": [
+        "Send a GET request to the 'https://lol.com/' endpoint.",
+        "Verify the response from 'https://lol.com/' has a status code of 200 and a response time under 500ms.",
+        "Send a GET request to the 'https://lol.com/api/hello' endpoint.",
+        "Verify the response from 'https://lol.com/api/hello' has a status code of 200 and a response time under 500ms.",
+        "Pause the execution for 1 second."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"https://lol.com/\", \"https://lol.com/api/hello\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `https://lol.com/` endpoint returns an HTTP 200 status code under varying load.\", \"Verify that the `https://lol.com/` endpoint's response time is less than 500ms under varying load.\", \"Verify that the `https://lol.com/api/hello` endpoint returns an HTTP 200 status code under varying load.\", \"Verify that the `https://lol.com/api/hello` endpoint's response time is less than 500ms under varying load.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Send a GET request to the 'https://lol.com/' endpoint.\", \"Verify the response from 'https://lol.com/' has a status code of 200 and a response time under 500ms.\", \"Send a GET request to the 'https://lol.com/api/hello' endpoint.\", \"Verify the response from 'https://lol.com/api/hello' has a status code of 200 and a response time under 500ms.\", \"Pause the execution for 1 second.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 789,
+          "output_tokens": 21,
+          "thinking_tokens": 534,
+          "seconds": 4.105,
+          "attempts": 1,
+          "wall_seconds": 9.105
+        },
+        {
+          "input_tokens": 751,
+          "output_tokens": 120,
+          "thinking_tokens": 1250,
+          "seconds": 6.925,
+          "attempts": 1,
+          "wall_seconds": 11.925
+        },
+        {
+          "input_tokens": 743,
+          "output_tokens": 117,
+          "thinking_tokens": 1138,
+          "seconds": 5.952,
+          "attempts": 1,
+          "wall_seconds": 10.952
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

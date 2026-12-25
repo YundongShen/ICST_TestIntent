@@ -1,0 +1,55 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/k6/delete.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "delete",
+      "intent": {
+        "objects": [
+          "GET /books/title endpoint",
+          "DELETE /books/{isbn} endpoint"
+        ],
+        "goals": [
+          "Verify GET /books/title returns status 200 and contains an ISBN",
+          "Verify DELETE /books/{isbn} returns status 200 or 404"
+        ],
+        "activities": [
+          "Select a random title from the titles list",
+          "Send GET request to /books/title endpoint with title parameter",
+          "Verify GET response status is 200",
+          "Parse GET response body to extract ISBN",
+          "Verify ISBN exists in response",
+          "Send DELETE request to /books/{isbn} endpoint",
+          "Assert DELETE response status is 200 or 404"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 562,
+          "output_tokens": 17,
+          "seconds": 2.783,
+          "wall_seconds": 30.303
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 258,
+          "output_tokens": 17,
+          "seconds": 2.251,
+          "wall_seconds": 2.257
+        }
+      ]
+    }
+  ]
+}

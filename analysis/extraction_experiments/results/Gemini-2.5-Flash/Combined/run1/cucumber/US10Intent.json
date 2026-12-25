@@ -1,0 +1,82 @@
+{
+  "test_case_id": "tc_US10",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US10.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:10:44.264418+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US10_1",
+      "objects": [
+        "gasto",
+        "cultivo",
+        "total invertido"
+      ],
+      "goals": [
+        "Verify that a registered expense is associated with the specified crop.",
+        "Verify that the expense amount is added to the crop's total invested amount."
+      ],
+      "activities": [
+        "Establish context: user has purchased fertilizer.",
+        "Register expense 'Compra de fertilizante – S/ 150' for 'cultivo de papa'.",
+        "Verify expense is associated with 'cultivo de papa'.",
+        "Verify expense amount is added to 'total invertido' of 'cultivo de papa'."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"gasto\", \"cultivo\", \"total invertido\"], \"goals\": [\"Verify that a registered expense is associated with the specified crop.\", \"Verify that the expense amount is added to the crop's total invested amount.\"], \"activities\": [\"Establish context: user has purchased fertilizer.\", \"Register expense 'Compra de fertilizante – S/ 150' for 'cultivo de papa'.\", \"Verify expense is associated with 'cultivo de papa'.\", \"Verify expense amount is added to 'total invertido' of 'cultivo de papa'.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 755,
+          "output_tokens": 123,
+          "thinking_tokens": 2610,
+          "seconds": 13.607,
+          "attempts": 1,
+          "wall_seconds": 18.607
+        }
+      ]
+    },
+    {
+      "test_case": "US10_2",
+      "objects": [
+        "cultivo seleccionado",
+        "panel financiero",
+        "resumen de gastos acumulados",
+        "gastos individuales (con fechas, conceptos y montos)",
+        "monto total invertido"
+      ],
+      "goals": [
+        "Verificar la visualización de un resumen de todos los gastos realizados con fechas, conceptos y montos en el panel financiero para un cultivo seleccionado.",
+        "Verificar que el resumen de gastos presenta los conceptos y montos de gastos individuales.",
+        "Verificar que el resumen de gastos incluye el monto total invertido."
+      ],
+      "activities": [
+        "El usuario selecciona un cultivo.",
+        "El usuario accede al panel financiero.",
+        "El usuario visualiza un resumen de todos los gastos realizados con fechas, conceptos y montos."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\n  \"objects\": [\n    \"cultivo seleccionado\",\n    \"panel financiero\",\n    \"resumen de gastos acumulados\",\n    \"gastos individuales (con fechas, conceptos y montos)\",\n    \"monto total invertido\"\n  ],\n  \"goals\": [\n    \"Verificar la visualización de un resumen de todos los gastos realizados con fechas, conceptos y montos en el panel financiero para un cultivo seleccionado.\",\n    \"Verificar que el resumen de gastos presenta los conceptos y montos de gastos individuales.\",\n    \"Verificar que el resumen de gastos incluye el monto total invertido.\"\n  ],\n  \"activities\": [\n    \"El usuario selecciona un cultivo.\",\n    \"El usuario accede al panel financiero.\",\n    \"El usuario visualiza un resumen de todos los gastos realizados con fechas, conceptos y montos.\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 787,
+          "output_tokens": 192,
+          "thinking_tokens": 2973,
+          "seconds": 14.63,
+          "attempts": 1,
+          "wall_seconds": 19.63
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

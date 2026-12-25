@@ -1,0 +1,72 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify that Concurrency.newDaemonThread returns a Thread where isDaemon() is true"
+        ],
+        "activities": [
+          "Call Concurrency.newDaemonThread with name 't' and mockRunnable",
+          "Assert that the created Thread is a daemon thread"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "intent": {
+        "objects": [
+          "Concurrency.newThread"
+        ],
+        "goals": [
+          "Verify that Concurrency.newThread creates a thread with the name 'test-0' when provided the format string 'test-%d'."
+        ],
+        "activities": [
+          "Create a thread using Concurrency.newThread with format string 'test-%d' and a mock runnable",
+          "Assert that the thread name equals 'test-0'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 426,
+          "output_tokens": 15,
+          "seconds": 1.996,
+          "wall_seconds": 2.003
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 197,
+          "output_tokens": 11,
+          "seconds": 1.54,
+          "wall_seconds": 1.545
+        }
+      ]
+    }
+  ]
+}

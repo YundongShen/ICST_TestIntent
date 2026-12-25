@@ -1,0 +1,62 @@
+{
+  "task": "check",
+  "source": "Gemini-3.1-Pro/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/test__9.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "test__9",
+      "intent": {
+        "objects": [
+          "PostWorkshopFiles"
+        ],
+        "goals": [
+          "Verify that the POST workshop files API successfully uploads multiple files to an existing workshop, returns a 201 status code with the expected JSON response, updates the workshop data in the database, and persists the files in the storage system."
+        ],
+        "activities": [
+          "Clean the workshop environment during setup",
+          "Insert a test workshop and retrieve its ID",
+          "Create two test files (a text file and an image file) associated with the workshop ID and open them for upload",
+          "Send a POST request containing the test files to the workshop files API endpoint",
+          "Parse the response JSON into a response body object",
+          "Add the test files to the test workshop object",
+          "Assert that the response status code is 201",
+          "Assert that the response Content-Type header is 'application/json'",
+          "Assert that the response body status is 201",
+          "Assert that the response body message matches the expected success message",
+          "Assert that the response body data matches the expected data for the workshop",
+          "Assert that the response body detail matches the expected success details for the workshop ID and uploaded files",
+          "Verify the workshop data by its ID",
+          "Verify that the first test file exists in storage",
+          "Verify that the second test file exists in storage",
+          "Clean the workshop environment and test files during teardown"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 888,
+          "output_tokens": 17,
+          "seconds": 2.294,
+          "wall_seconds": 2.302
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 392,
+          "output_tokens": 17,
+          "seconds": 2.144,
+          "wall_seconds": 2.15
+        }
+      ]
+    }
+  ]
+}

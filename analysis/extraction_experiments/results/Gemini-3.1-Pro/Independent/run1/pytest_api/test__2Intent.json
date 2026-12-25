@@ -1,0 +1,73 @@
+{
+  "test_case_id": "tc_test__2",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/pytest_api/test__2.py",
+  "framework": "pytest_api",
+  "extraction_timestamp": "2026-12-23T21:56:41.838766+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "test__2",
+      "objects": [
+        "project_from_options",
+        "TopLevelCommand",
+        "TopLevelCommand.up"
+      ],
+      "goals": [
+        "Verify that the web service deployed via docker-compose is accessible and correctly increments its visit counter across multiple requests."
+      ],
+      "activities": [
+        "Initialize a docker-compose project from options and create a TopLevelCommand.",
+        "Start the docker-compose services and wait 1 second for the server to be ready.",
+        "Send a GET request to http://0.0.0.0:5000/.",
+        "Print the docker-compose project attributes.",
+        "Assert that the response text is 'Hello World! I have been seen 1 times.\\n'.",
+        "Wait for 1 second.",
+        "Send a second GET request to http://0.0.0.0:5000/.",
+        "Assert that the response text is 'Hello World! I have been seen 2 times.\\n'.",
+        "Stop the docker-compose services using the down command."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"project_from_options\",\n    \"TopLevelCommand\",\n    \"TopLevelCommand.up\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the web service deployed via docker-compose is accessible and correctly increments its visit counter across multiple requests.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Initialize a docker-compose project from options and create a TopLevelCommand.\",\n    \"Start the docker-compose services and wait 1 second for the server to be ready.\",\n    \"Send a GET request to http://0.0.0.0:5000/.\",\n    \"Print the docker-compose project attributes.\",\n    \"Assert that the response text is 'Hello World! I have been seen 1 times.\\\\n'.\",\n    \"Wait for 1 second.\",\n    \"Send a second GET request to http://0.0.0.0:5000/.\",\n    \"Assert that the response text is 'Hello World! I have been seen 2 times.\\\\n'.\",\n    \"Stop the docker-compose services using the down command.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 704,
+          "output_tokens": 37,
+          "thinking_tokens": 1068,
+          "seconds": 12.831,
+          "attempts": 1,
+          "wall_seconds": 17.831
+        },
+        {
+          "input_tokens": 666,
+          "output_tokens": 37,
+          "thinking_tokens": 501,
+          "seconds": 7.382,
+          "attempts": 1,
+          "wall_seconds": 12.382
+        },
+        {
+          "input_tokens": 658,
+          "output_tokens": 182,
+          "thinking_tokens": 1488,
+          "seconds": 18.736,
+          "attempts": 1,
+          "wall_seconds": 23.736
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

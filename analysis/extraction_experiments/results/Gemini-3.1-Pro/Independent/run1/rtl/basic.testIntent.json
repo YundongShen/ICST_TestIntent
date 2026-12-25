@@ -1,0 +1,70 @@
+{
+  "test_case_id": "tc_basic.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/rtl/basic.test.tsx",
+  "framework": "rtl",
+  "extraction_timestamp": "2026-12-23T22:21:34.950558+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "objects": [
+        "App"
+      ],
+      "goals": [
+        "Verify that the App component initially displays no list items and shows a 'no items yet' message.",
+        "Verify that clicking the 'Add Item' button adds a new item to the list and removes the 'no items yet' message."
+      ],
+      "activities": [
+        "Render the App component",
+        "Verify that there are 0 list items",
+        "Verify that the 'no items yet' message is visible",
+        "Click the 'Add Item' button",
+        "Verify that there is 1 list item",
+        "Verify that the text content of the first list item is 'Item 1'",
+        "Verify that the 'no items yet' message is not in the document"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"App\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the App component initially displays no list items and shows a 'no items yet' message.\",\n    \"Verify that clicking the 'Add Item' button adds a new item to the list and removes the 'no items yet' message.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Render the App component\",\n    \"Verify that there are 0 list items\",\n    \"Verify that the 'no items yet' message is visible\",\n    \"Click the 'Add Item' button\",\n    \"Verify that there is 1 list item\",\n    \"Verify that the text content of the first list item is 'Item 1'\",\n    \"Verify that the 'no items yet' message is not in the document\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 556,
+          "output_tokens": 17,
+          "thinking_tokens": 304,
+          "seconds": 5.819,
+          "attempts": 1,
+          "wall_seconds": 10.819
+        },
+        {
+          "input_tokens": 518,
+          "output_tokens": 64,
+          "thinking_tokens": 677,
+          "seconds": 9.593,
+          "attempts": 1,
+          "wall_seconds": 14.593
+        },
+        {
+          "input_tokens": 510,
+          "output_tokens": 107,
+          "thinking_tokens": 1080,
+          "seconds": 13.737,
+          "attempts": 1,
+          "wall_seconds": 18.737
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

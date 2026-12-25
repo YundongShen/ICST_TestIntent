@@ -1,0 +1,72 @@
+{
+  "test_case_id": "tc_vgSpecEditor.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T21:09:13.081570+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "objects": [
+        "vgSpecEditor",
+        "vg-spec-editor"
+      ],
+      "goals": [
+        "Verify that the vgSpecEditor directive displays the source code in the .vgspec element."
+      ],
+      "activities": [
+        "Load the 'polestar' module.",
+        "Provide the 'vl' constant.",
+        "Mock the 'uiZeroclipDirective' directive.",
+        "Mock the 'Spec' value with an object containing a chart with an empty 'vgSpec'.",
+        "Create a new scope from the injected root scope.",
+        "Create a '<vg-spec-editor></vg-spec-editor>' element.",
+        "Compile the element with the scope.",
+        "Trigger a digest cycle on the scope.",
+        "Assert that the value of the element with class '.vgspec' equals '{}'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"vgSpecEditor\", \"vg-spec-editor\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the vgSpecEditor directive displays the source code in the .vgspec element.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Load the 'polestar' module.\",\n    \"Provide the 'vl' constant.\",\n    \"Mock the 'uiZeroclipDirective' directive.\",\n    \"Mock the 'Spec' value with an object containing a chart with an empty 'vgSpec'.\",\n    \"Create a new scope from the injected root scope.\",\n    \"Create a '<vg-spec-editor></vg-spec-editor>' element.\",\n    \"Compile the element with the scope.\",\n    \"Trigger a digest cycle on the scope.\",\n    \"Assert that the value of the element with class '.vgspec' equals '{}'.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 577,
+          "output_tokens": 14,
+          "thinking_tokens": 473,
+          "seconds": 8.001,
+          "attempts": 1,
+          "wall_seconds": 13.001
+        },
+        {
+          "input_tokens": 539,
+          "output_tokens": 33,
+          "thinking_tokens": 407,
+          "seconds": 6.056,
+          "attempts": 1,
+          "wall_seconds": 11.056
+        },
+        {
+          "input_tokens": 531,
+          "output_tokens": 142,
+          "thinking_tokens": 956,
+          "seconds": 12.847,
+          "attempts": 1,
+          "wall_seconds": 17.847
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

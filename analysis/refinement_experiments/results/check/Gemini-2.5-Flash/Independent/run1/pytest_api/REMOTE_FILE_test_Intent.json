@@ -1,0 +1,137 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/pytest_api/REMOTE_FILE_test_.py",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "REMOTE_FILE_test__1",
+      "intent": {
+        "objects": [
+          "REMOTE_FILE.REMOTE_FILE"
+        ],
+        "goals": [
+          "Verify that the REMOTE_FILE function returns an Image object when loading a remote image file specified as 'Image' type.",
+          "Verify that the REMOTE_FILE function returns a Grayscale object when loading a remote image file specified as 'Grayscale' type.",
+          "Verify that the REMOTE_FILE function returns a DataFrame object when loading a remote CSV file specified as 'CSV' type.",
+          "Verify that the REMOTE_FILE function returns a DataFrame object when loading a remote JSON file specified as 'JSON' type.",
+          "Verify that the REMOTE_FILE function returns a DataFrame object when loading a remote XML file specified as 'XML' type."
+        ],
+        "activities": [
+          "Call REMOTE_FILE.REMOTE_FILE with file_url 'https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets/astronaut.png' and file_type 'Image', then assert the output is an instance of Image.",
+          "Call REMOTE_FILE.REMOTE_FILE with file_url 'https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets/camera.png' and file_type 'Grayscale', then assert the output is an instance of Grayscale.",
+          "Call REMOTE_FILE.REMOTE_FILE with file_url 'https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets/iris_test.csv' and file_type 'CSV', then assert the output is an instance of DataFrame.",
+          "Call REMOTE_FILE.REMOTE_FILE with file_url 'https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets/employees.json' and file_type 'JSON', then assert the output is an instance of DataFrame.",
+          "Call REMOTE_FILE.REMOTE_FILE with file_url 'https://raw.githubusercontent.com/flojoy-ai/nodes/22908c9fbee6b923b10d36091be31c05c9b74e03/LOADERS/LOCAL_FILE_SYSTEM/LOCAL_FILE/assets/menu.xml' and file_type 'XML', then assert the output is an instance of DataFrame."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 1048,
+          "output_tokens": 17,
+          "seconds": 2.41,
+          "wall_seconds": 2.418
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 731,
+          "output_tokens": 15,
+          "seconds": 2.075,
+          "wall_seconds": 2.082
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__2",
+      "intent": {
+        "objects": [
+          "REMOTE_FILE.REMOTE_FILE"
+        ],
+        "goals": [
+          "Verify that the `REMOTE_FILE` function raises a `ValueError` when `file_url` is an invalid or malformed URL, specifically when given inputs like 'not_valid', '/not/a/valid/url', 'ftp://not_existing.url', or 'htp://misstyped.url'."
+        ],
+        "activities": [
+          "Import the REMOTE_FILE module.",
+          "Call the REMOTE_FILE function with a parameterized invalid 'file_url' and 'file_type' set to 'Image'.",
+          "Assert that a ValueError is raised during the function call."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 451,
+          "output_tokens": 15,
+          "seconds": 2.005,
+          "wall_seconds": 2.011
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 244,
+          "output_tokens": 11,
+          "seconds": 1.532,
+          "wall_seconds": 1.537
+        }
+      ]
+    },
+    {
+      "test_case": "REMOTE_FILE_test__3",
+      "intent": {
+        "objects": [
+          "REMOTE_FILE.REMOTE_FILE"
+        ],
+        "goals": [
+          "Verify that the `REMOTE_FILE` function raises a `requests.exceptions.InvalidSchema` exception with the message 'No connection adapters were found for' the provided unsupported URL scheme (e.g., 'gcp://', 's3://')."
+        ],
+        "activities": [
+          "Define test parameters for `file_url` with values \"gcp://not_yet_supported\" and \"s3://not_yet_supported\".",
+          "Import the `REMOTE_FILE` module.",
+          "Call `REMOTE_FILE.REMOTE_FILE` with the `file_url` and `file_type=\"Image\"`.",
+          "Assert that `requests.exceptions.InvalidSchema` is raised.",
+          "Assert that the exception message matches \"No connection adapters were found for '{file_url}'\"."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 492,
+          "output_tokens": 15,
+          "seconds": 1.998,
+          "wall_seconds": 2.003
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 280,
+          "output_tokens": 11,
+          "seconds": 1.55,
+          "wall_seconds": 1.556
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "test_case_id": "tc_SilderMenu.test",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/jest_test/SilderMenu.test.js",
+  "framework": "jest_test",
+  "extraction_timestamp": "2026-12-23T20:25:09.012499+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "SilderMenu.test_1",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` returns the exact simple path from a list of menu paths when the target path is a simple, exact match."
+      ],
+      "activities": [
+        "Define a menu path list `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.",
+        "Invoke `getMeunMatcheys` with the menu path list and the target path `'/dashboard'`.",
+        "Assert that the returned value is `['/dashboard']`."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"], \"goals\": [\"Verify that `getMeunMatcheys` returns the exact simple path from a list of menu paths when the target path is a simple, exact match.\"], \"activities\": [\"Define a menu path list `['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info']`.\", \"Invoke `getMeunMatcheys` with the menu path list and the target path `'/dashboard'`.\", \"Assert that the returned value is `['/dashboard']`.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 685,
+          "output_tokens": 125,
+          "thinking_tokens": 1725,
+          "seconds": 8.807,
+          "attempts": 1,
+          "wall_seconds": 13.807
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_2",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that getMeunMatcheys returns an empty array when the provided path '/dashboardname' does not match any items in the menu list."
+      ],
+      "activities": [
+        "Define a list of menu paths: ['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info'].",
+        "Invoke getMeunMatcheys with the defined menu paths and the input path '/dashboardname'.",
+        "Assert that the result of getMeunMatcheys is an empty array."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"], \"goals\": [\"Verify that getMeunMatcheys returns an empty array when the provided path '/dashboardname' does not match any items in the menu list.\"], \"activities\": [\"Define a list of menu paths: ['/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info'].\", \"Invoke getMeunMatcheys with the defined menu paths and the input path '/dashboardname'.\", \"Assert that the result of getMeunMatcheys is an empty array.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 683,
+          "output_tokens": 123,
+          "thinking_tokens": 1571,
+          "seconds": 8.261,
+          "attempts": 1,
+          "wall_seconds": 13.261
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_3",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that getMeunMatcheys returns the exact matching secondary path when provided with a list of menu paths and a specific secondary path."
+      ],
+      "activities": [
+        "Define a menu path array 'meun' containing paths like '/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info'.",
+        "Call the 'getMeunMatcheys' function with the defined 'meun' array and the path '/dashboard/name'.",
+        "Assert that the result of 'getMeunMatcheys' is equal to ['/dashboard/name']."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"], \"goals\": [\"Verify that getMeunMatcheys returns the exact matching secondary path when provided with a list of menu paths and a specific secondary path.\"], \"activities\": [\"Define a menu path array 'meun' containing paths like '/dashboard', '/userinfo', '/dashboard/name', '/userinfo/:id', '/userinfo/:id/info'.\", \"Call the 'getMeunMatcheys' function with the defined 'meun' array and the path '/dashboard/name'.\", \"Assert that the result of 'getMeunMatcheys' is equal to ['/dashboard/name'].\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 689,
+          "output_tokens": 139,
+          "thinking_tokens": 1639,
+          "seconds": 8.368,
+          "attempts": 1,
+          "wall_seconds": 13.368
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_4",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that `getMeunMatcheys` correctly identifies a parameterized menu path from a list of menu paths when given an actual path with a parameter value."
+      ],
+      "activities": [
+        "Define a list of menu paths including parameterized paths.",
+        "Call `getMeunMatcheys` with the defined menu paths and a specific path containing a parameter value.",
+        "Assert that the returned matching menu path is the correct parameterized path."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"], \"goals\": [\"Verify that `getMeunMatcheys` correctly identifies a parameterized menu path from a list of menu paths when given an actual path with a parameter value.\"], \"activities\": [\"Define a list of menu paths including parameterized paths.\", \"Call `getMeunMatcheys` with the defined menu paths and a specific path containing a parameter value.\", \"Assert that the returned matching menu path is the correct parameterized path.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 694,
+          "output_tokens": 100,
+          "thinking_tokens": 1130,
+          "seconds": 6.428,
+          "attempts": 1,
+          "wall_seconds": 11.428
+        }
+      ]
+    },
+    {
+      "test_case": "SilderMenu.test_5",
+      "objects": [
+        "getMeunMatcheys"
+      ],
+      "goals": [
+        "Verify that getMeunMatcheys correctly matches a three-segment input path against a menu item containing a parameter placeholder."
+      ],
+      "activities": [
+        "Define a menu array 'meun' with various path patterns.",
+        "Invoke 'getMeunMatcheys' with the 'meun' array and the input path '/userinfo/2144/info'.",
+        "Assert that the returned value is an array containing only '/userinfo/:id/info'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"getMeunMatcheys\"], \"goals\": [\"Verify that getMeunMatcheys correctly matches a three-segment input path against a menu item containing a parameter placeholder.\"], \"activities\": [\"Define a menu array 'meun' with various path patterns.\", \"Invoke 'getMeunMatcheys' with the 'meun' array and the input path '/userinfo/2144/info'.\", \"Assert that the returned value is an array containing only '/userinfo/:id/info'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 699,
+          "output_tokens": 110,
+          "thinking_tokens": 1830,
+          "seconds": 8.513,
+          "attempts": 1,
+          "wall_seconds": 13.514
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,75 @@
+{
+  "test_case_id": "tc_ConcurrencyTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/ConcurrencyTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-23T20:33:08.990898+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "ConcurrencyTest_1",
+      "objects": [
+        "Concurrency.newDaemonThread(String, Runnable)",
+        "Thread",
+        "Thread.isDaemon()"
+      ],
+      "goals": [
+        "verify that Concurrency.newDaemonThread creates a Thread that is a daemon"
+      ],
+      "activities": [
+        "invoke Concurrency.newDaemonThread with thread name \"t\" and a mock Runnable",
+        "assert that the Thread object returned by Concurrency.newDaemonThread is a daemon"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Concurrency.newDaemonThread(String, Runnable)\", \"Thread\", \"Thread.isDaemon()\"], \"goals\": [\"verify that Concurrency.newDaemonThread creates a Thread that is a daemon\"], \"activities\": [\"invoke Concurrency.newDaemonThread with thread name \\\"t\\\" and a mock Runnable\", \"assert that the Thread object returned by Concurrency.newDaemonThread is a daemon\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 831,
+          "output_tokens": 84,
+          "thinking_tokens": 3646,
+          "seconds": 16.314,
+          "attempts": 1,
+          "wall_seconds": 21.315
+        }
+      ]
+    },
+    {
+      "test_case": "ConcurrencyTest_2",
+      "objects": [
+        "Concurrency.newThread",
+        "Thread.getName"
+      ],
+      "goals": [
+        "Verify that `Concurrency.newThread` creates a thread named 'test-0' when given the name format 'test-%d'."
+      ],
+      "activities": [
+        "Create a mock `Runnable` object.",
+        "Call `Concurrency.newThread` with the name format 'test-%d' and the mock `Runnable` to create a `Thread` object.",
+        "Retrieve the name of the created `Thread`.",
+        "Assert that the retrieved `Thread` name is 'test-0'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Concurrency.newThread\", \"Thread.getName\"], \"goals\": [\"Verify that `Concurrency.newThread` creates a thread named 'test-0' when given the name format 'test-%d'.\"], \"activities\": [\"Create a mock `Runnable` object.\", \"Call `Concurrency.newThread` with the name format 'test-%d' and the mock `Runnable` to create a `Thread` object.\", \"Retrieve the name of the created `Thread`.\", \"Assert that the retrieved `Thread` name is 'test-0'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 836,
+          "output_tokens": 116,
+          "thinking_tokens": 1994,
+          "seconds": 10.128,
+          "attempts": 1,
+          "wall_seconds": 15.128
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

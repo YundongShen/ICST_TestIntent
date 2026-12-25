@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vgSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vgSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vgSpecEditor directive"
+        ],
+        "goals": [
+          "Verify that the vgSpecEditor directive sets the .vgspec input element value to '{}'"
+        ],
+        "activities": [
+          "Create angular element with vg-spec-editor tag",
+          "Compile element with scope",
+          "Trigger scope digest cycle",
+          "Assert value of element with class vgspec equals '{}'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 471,
+          "output_tokens": 11,
+          "seconds": 1.619,
+          "wall_seconds": 1.626
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 188,
+          "output_tokens": 11,
+          "seconds": 1.567,
+          "wall_seconds": 1.572
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "task": "refine",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": 2,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "initial_intent": {
+        "objects": [
+          "Drawer"
+        ],
+        "goals": [
+          "Verify that the Drawer has the class '-translate-x-full' when the open prop is false.",
+          "Verify that the Drawer has the class 'transform-none' when the open prop is true.",
+          "Verify that the Drawer responds to external toggle clicks by updating its visibility classes."
+        ],
+        "activities": [
+          "Render the DrawerTest component",
+          "Locate the toggle button",
+          "Locate the Drawer dialog",
+          "Verify the Drawer has the class '-translate-x-full'",
+          "Click the toggle button",
+          "Verify the Drawer has the class 'transform-none'",
+          "Click the toggle button",
+          "Verify the Drawer has the class '-translate-x-full'"
+        ]
+      },
+      "initial_check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "reextractions": [],
+      "final_intent": {
+        "objects": [
+          "Drawer"
+        ],
+        "goals": [
+          "Verify that the Drawer has the class '-translate-x-full' when the open prop is false.",
+          "Verify that the Drawer has the class 'transform-none' when the open prop is true.",
+          "Verify that the Drawer responds to external toggle clicks by updating its visibility classes."
+        ],
+        "activities": [
+          "Render the DrawerTest component",
+          "Locate the toggle button",
+          "Locate the Drawer dialog",
+          "Verify the Drawer has the class '-translate-x-full'",
+          "Click the toggle button",
+          "Verify the Drawer has the class 'transform-none'",
+          "Click the toggle button",
+          "Verify the Drawer has the class '-translate-x-full'"
+        ]
+      },
+      "final_passed": true,
+      "error": null,
+      "calls": []
+    }
+  ]
+}

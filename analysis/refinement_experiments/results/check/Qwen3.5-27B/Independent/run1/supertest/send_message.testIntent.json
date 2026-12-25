@@ -1,0 +1,82 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/send_message.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "send_message.test_1",
+      "intent": {
+        "objects": [
+          "app",
+          "/send-message"
+        ],
+        "goals": [
+          "Verify that POST /send-message returns HTTP status 400 when sent a request body of {name: 'john'}",
+          "Verify that POST /send-message returns a Content-Type header matching /json/ when sent a request body of {name: 'john'}"
+        ],
+        "activities": [
+          "Initialize request agent with app instance",
+          "Send POST request to /send-message",
+          "Send request body with name john",
+          "Set Accept header to application/json",
+          "Assert Content-Type header matches json",
+          "Assert response status code is 400"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 365,
+          "output_tokens": 11,
+          "seconds": 1.587,
+          "wall_seconds": 1.594
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 242,
+          "output_tokens": 15,
+          "seconds": 1.957,
+          "wall_seconds": 1.966
+        }
+      ]
+    },
+    {
+      "test_case": "send_message.test_2",
+      "intent": {
+        "objects": [],
+        "goals": [
+          "Verify POST /send-message returns HTTP status 200",
+          "Verify POST /send-message returns Content-Type header matching json"
+        ],
+        "activities": [
+          "Send POST request to /send-message endpoint",
+          "Send request body containing sender, registrationIds, and data",
+          "Set Accept header to application/json",
+          "Assert response Content-Type matches /json/",
+          "Assert response status code is 200"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "objects must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

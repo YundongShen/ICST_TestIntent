@@ -1,0 +1,65 @@
+{
+  "test_case_id": "tc_DemoApplicationIntegrationTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/DemoApplicationIntegrationTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:03:32.768707+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "DemoApplicationIntegrationTest",
+      "objects": [
+        "DemoApplication"
+      ],
+      "goals": [
+        "Verify that the Spring Boot application `DemoApplication` loads its context and starts successfully.",
+        "Verify that the `DemoApplication`'s root HTTP endpoint (`/`) returns the response body 'Hello world'."
+      ],
+      "activities": [
+        "Make an HTTP GET request to the application's root URL 'http://localhost:[port]/' and store the String response.",
+        "Verify that the stored response is 'Hello world'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"DemoApplication\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the Spring Boot application `DemoApplication` loads its context and starts successfully.\", \"Verify that the `DemoApplication`'s root HTTP endpoint (`/`) returns the response body 'Hello world'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Make an HTTP GET request to the application's root URL 'http://localhost:[port]/' and store the String response.\", \"Verify that the stored response is 'Hello world'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 501,
+          "output_tokens": 7,
+          "thinking_tokens": 1130,
+          "seconds": 8.85,
+          "attempts": 1,
+          "wall_seconds": 13.85
+        },
+        {
+          "input_tokens": 463,
+          "output_tokens": 46,
+          "thinking_tokens": 1288,
+          "seconds": 8.489,
+          "attempts": 1,
+          "wall_seconds": 13.489
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 42,
+          "thinking_tokens": 438,
+          "seconds": 4.39,
+          "attempts": 1,
+          "wall_seconds": 9.39
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,116 @@
+{
+  "test_case_id": "tc_FirstTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/FirstTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:27.169819+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "FirstTest_1",
+      "objects": [
+        "mockDao",
+        "mockDao.create",
+        "mockDao.get",
+        "task"
+      ],
+      "goals": [
+        "verify that the task is created with the given name and priority"
+      ],
+      "activities": [
+        "Test Artifact imports",
+        "Test Artifact sets up MockitoAnnotations",
+        "Test Artifact creates a method to mock the TaskDaoImpl",
+        "Test Artifact uses when() to define the behavior of the mock",
+        "Test Artifact tests the create() method of TaskDaoImpl",
+        "Test Artifact tests the get() method of TaskDaoImpl"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mockDao\", \"mockDao.create\", \"mockDao.get\", \"task\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"verify that the task is created with the given name and priority\"]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Test Artifact imports\",\n\"Test Artifact sets up MockitoAnnotations\",\n\"Test Artifact creates a method to mock the TaskDaoImpl\",\n\"Test Artifact uses when() to define the behavior of the mock\",\n\"Test Artifact tests the create() method of TaskDaoImpl\",\n\"Test Artifact tests the get() method of TaskDaoImpl\"\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 543,
+          "output_tokens": 27,
+          "seconds": 0.694,
+          "wall_seconds": 0.698
+        },
+        {
+          "input_tokens": 505,
+          "output_tokens": 22,
+          "seconds": 0.566,
+          "wall_seconds": 0.57
+        },
+        {
+          "input_tokens": 496,
+          "output_tokens": 84,
+          "seconds": 2.112,
+          "wall_seconds": 2.116
+        }
+      ]
+    },
+    {
+      "test_case": "FirstTest_2",
+      "objects": [
+        "mockDao",
+        "mockDao.create",
+        "mockDao.get",
+        "task"
+      ],
+      "goals": [
+        "Verify that TaskDaoImpl returns the correct Task object when getting by key"
+      ],
+      "activities": [
+        "Setup Mockito",
+        "Mocking TaskDaoImpl",
+        "Mocking Task",
+        "Setup TaskDaoImpl",
+        "Create Task",
+        "Get Task"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"mockDao\", \"mockDao.create\", \"mockDao.get\", \"task\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that TaskDaoImpl returns the correct Task object when getting by key\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"Setup Mockito\", \"Mocking TaskDaoImpl\", \"Mocking Task\", \"Setup TaskDaoImpl\", \"Create Task\", \"Get Task\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 536,
+          "output_tokens": 27,
+          "seconds": 0.694,
+          "wall_seconds": 0.698
+        },
+        {
+          "input_tokens": 498,
+          "output_tokens": 28,
+          "seconds": 0.718,
+          "wall_seconds": 0.722
+        },
+        {
+          "input_tokens": 489,
+          "output_tokens": 39,
+          "seconds": 0.988,
+          "wall_seconds": 0.992
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

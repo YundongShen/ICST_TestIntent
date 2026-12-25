@@ -1,0 +1,64 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/k6/Auth.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Auth",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "https://dummyjson.com/auth/login"
+        ],
+        "goals": [
+          "Verify that the HTTP POST request to the login endpoint returns a status code of 200"
+        ],
+        "activities": [
+          "Configure HTTP request URL, JSON payload with username and password, and headers",
+          "Send HTTP POST request to authentication endpoint",
+          "Log response body to console",
+          "Verify response status code equals 200",
+          "Pause execution for 1 second"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "Login endpoint"
+        ],
+        "goals": [
+          "Verify successful authentication response"
+        ],
+        "activities": [
+          "Prepare and send authentication request",
+          "Capture and log response",
+          "Confirm response status",
+          "Pause execution"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Missing specific verification claim: Original requires status code 200; rewritten only says 'Confirm response status' without specifying the expected value.; Missing specific verification claim: Original explicitly checks for a 200 status code as the definition of success; rewritten generalizes this to 'successful authentication response' which is ambiguous and not strictly equivalent to checking a specific HTTP status code.; Missing detail: Original specifies a 1-second pause; rewritten only says 'Pause execution' without duration, which may affect timing-dependent verification if any.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"Login endpoint\"],\n  \"goals\": [\"Verify successful authentication response\"],\n  \"activities\": [\"Prepare and send authentication request\", \"Capture and log response\", \"Confirm response status\", \"Pause execution\"]\n}",
+          "input_tokens": 278,
+          "output_tokens": 51,
+          "seconds": 5.887,
+          "wall_seconds": 32.112
+        },
+        {
+          "response": "{\n  \"preserved\": false,\n  \"issues\": [\n    \"Missing specific verification claim: Original requires status code 200; rewritten only says 'Confirm response status' without specifying the expected value.\",\n    \"Missing specific verification claim: Original explicitly checks for a 200 status code as the definition of success; rewritten generalizes this to 'successful authentication response' which is ambiguous and not strictly equivalent to checking a specific HTTP status code.\",\n    \"Missing detail: Original specifies a 1-second pause; rewritten only says 'Pause execution' without duration, which may affect timing-dependent verification if any.\"\n  ]\n}",
+          "input_tokens": 337,
+          "output_tokens": 135,
+          "seconds": 13.462,
+          "wall_seconds": 13.47
+        }
+      ]
+    }
+  ]
+}

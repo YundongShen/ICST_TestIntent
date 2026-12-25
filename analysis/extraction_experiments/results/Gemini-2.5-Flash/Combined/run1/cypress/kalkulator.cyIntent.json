@@ -1,0 +1,122 @@
+{
+  "test_case_id": "tc_kalkulator.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/kalkulator.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:16:09.406375+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "kalkulator.cy_1",
+      "objects": [
+        "calculator button identified by data-key \"2\"",
+        "calculator button identified by data-key \"+\"",
+        "calculator button identified by data-key \"3\"",
+        "calculator button identified by data-key \"=\"",
+        "calculator display output element identified by class \".display .output\""
+      ],
+      "goals": [
+        "Verify that the calculator correctly performs the addition of 2 and 3, displaying 5 as the result."
+      ],
+      "activities": [
+        "Navigate to the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the calculator button identified by data-key \"2\".",
+        "Click the calculator button identified by data-key \"+\".",
+        "Click the calculator button identified by data-key \"3\".",
+        "Click the calculator button identified by data-key \"=\".",
+        "Assert that the text content of the calculator's display output element is \"5\"."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"calculator button identified by data-key \\\"2\\\"\", \"calculator button identified by data-key \\\"+\\\"\", \"calculator button identified by data-key \\\"3\\\"\", \"calculator button identified by data-key \\\"=\\\"\", \"calculator display output element identified by class \\\".display .output\\\"\"], \"goals\": [\"Verify that the calculator correctly performs the addition of 2 and 3, displaying 5 as the result.\"], \"activities\": [\"Navigate to the calculator application at 'http://127.0.0.1:8080'.\", \"Click the calculator button identified by data-key \\\"2\\\".\", \"Click the calculator button identified by data-key \\\"+\\\".\", \"Click the calculator button identified by data-key \\\"3\\\".\", \"Click the calculator button identified by data-key \\\"=\\\".\", \"Assert that the text content of the calculator's display output element is \\\"5\\\".\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 732,
+          "output_tokens": 193,
+          "thinking_tokens": 1452,
+          "seconds": 7.638,
+          "attempts": 1,
+          "wall_seconds": 12.638
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_2",
+      "objects": [
+        "calculator application at http://127.0.0.1:8080",
+        "calculator button with data-key '6'",
+        "calculator button with data-key '*'",
+        "calculator button with data-key '7'",
+        "calculator button with data-key '='",
+        "calculator display output element with class '.display .output'"
+      ],
+      "goals": [
+        "Verify that the calculator application correctly displays '42' as the result of multiplying 6 by 7."
+      ],
+      "activities": [
+        "Navigate to the calculator application at 'http://127.0.0.1:8080'.",
+        "Click the calculator button with data-key '6'.",
+        "Click the calculator button with data-key '*'.",
+        "Click the calculator button with data-key '7'.",
+        "Click the calculator button with data-key '='.",
+        "Assert that the calculator display output element with class '.display .output' has the text '42'."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"calculator application at http://127.0.0.1:8080\", \"calculator button with data-key '6'\", \"calculator button with data-key '*'\", \"calculator button with data-key '7'\", \"calculator button with data-key '='\", \"calculator display output element with class '.display .output'\"], \"goals\": [\"Verify that the calculator application correctly displays '42' as the result of multiplying 6 by 7.\"], \"activities\": [\"Navigate to the calculator application at 'http://127.0.0.1:8080'.\", \"Click the calculator button with data-key '6'.\", \"Click the calculator button with data-key '*'.\", \"Click the calculator button with data-key '7'.\", \"Click the calculator button with data-key '='.\", \"Assert that the calculator display output element with class '.display .output' has the text '42'.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 735,
+          "output_tokens": 202,
+          "thinking_tokens": 2300,
+          "seconds": 11.168,
+          "attempts": 1,
+          "wall_seconds": 16.169
+        }
+      ]
+    },
+    {
+      "test_case": "kalkulator.cy_3",
+      "objects": [
+        "[data-key=\"9\"] button",
+        "[data-key=\"clear\"] button",
+        ".display .input element",
+        ".display .output element"
+      ],
+      "goals": [
+        "Verify that the calculator's input display is empty after clicking the 'clear' button.",
+        "Verify that the calculator's output display is empty after clicking the 'clear' button."
+      ],
+      "activities": [
+        "Visit the calculator application at http://127.0.0.1:8080.",
+        "Click the button identified by [data-key=\"9\"].",
+        "Click the button identified by [data-key=\"clear\"].",
+        "Assert that the element with selector .display .input has empty text content.",
+        "Assert that the element with selector .display .output has empty text content."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[data-key=\\\"9\\\"] button\", \"[data-key=\\\"clear\\\"] button\", \".display .input element\", \".display .output element\"], \"goals\": [\"Verify that the calculator's input display is empty after clicking the 'clear' button.\", \"Verify that the calculator's output display is empty after clicking the 'clear' button.\"], \"activities\": [\"Visit the calculator application at http://127.0.0.1:8080.\", \"Click the button identified by [data-key=\\\"9\\\"].\", \"Click the button identified by [data-key=\\\"clear\\\"].\", \"Assert that the element with selector .display .input has empty text content.\", \"Assert that the element with selector .display .output has empty text content.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 714,
+          "output_tokens": 163,
+          "thinking_tokens": 1786,
+          "seconds": 8.213,
+          "attempts": 1,
+          "wall_seconds": 13.213
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

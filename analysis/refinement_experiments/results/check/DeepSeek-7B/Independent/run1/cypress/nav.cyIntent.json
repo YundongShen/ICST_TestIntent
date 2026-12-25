@@ -1,0 +1,50 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/nav.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "nav.cy",
+      "intent": {
+        "objects": [
+          "Nav",
+          "Reading List",
+          "Finished Books",
+          "Discover"
+        ],
+        "goals": [
+          "Verify functionality of navigation links"
+        ],
+        "activities": [
+          "Test click through navigation links"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 307,
+          "output_tokens": 11,
+          "seconds": 1.58,
+          "wall_seconds": 1.586
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 155,
+          "output_tokens": 11,
+          "seconds": 1.519,
+          "wall_seconds": 1.524
+        }
+      ]
+    }
+  ]
+}

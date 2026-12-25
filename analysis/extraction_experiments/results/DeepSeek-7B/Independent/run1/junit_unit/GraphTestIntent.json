@@ -1,0 +1,59 @@
+{
+  "test_case_id": "tc_GraphTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_unit/GraphTest.java",
+  "framework": "junit_unit",
+  "extraction_timestamp": "2026-12-24T16:01:29.048405+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "GraphTest",
+      "objects": [
+        "Graph",
+        "NumberOfIslands"
+      ],
+      "goals": [
+        "Verify that the `NumberOfIslands` class can correctly calculate the number of islands in a grid"
+      ],
+      "activities": [
+        "TestNumberOfIslands",
+        "assert that the result is 3"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"Graph\", \"NumberOfIslands\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Verify that the `NumberOfIslands` class can correctly calculate the number of islands in a grid\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\"TestNumberOfIslands\", \"assert that the result is 3\"]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 563,
+          "output_tokens": 16,
+          "seconds": 0.421,
+          "wall_seconds": 0.425
+        },
+        {
+          "input_tokens": 525,
+          "output_tokens": 33,
+          "seconds": 0.842,
+          "wall_seconds": 0.846
+        },
+        {
+          "input_tokens": 516,
+          "output_tokens": 23,
+          "seconds": 0.595,
+          "wall_seconds": 0.598
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

@@ -1,0 +1,90 @@
+{
+  "test_case_id": "tc_US13",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cucumber/US13.feature",
+  "framework": "cucumber",
+  "extraction_timestamp": "2026-12-23T20:11:25.330402+00:00",
+  "extract_mode": "combined",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "US13_1",
+      "objects": [
+        "navegador de cultivos",
+        "lista de plantas"
+      ],
+      "goals": [
+        "Verify that the crop browser displays a list of plants matching the entered name."
+      ],
+      "activities": [
+        "Navigate to the crop browser.",
+        "Enter a plant name into the search field.",
+        "Observe the displayed list of plants.",
+        "Verify that the names of plants in the displayed list match the entered plant name."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"navegador de cultivos\", \"lista de plantas\"], \"goals\": [\"Verify that the crop browser displays a list of plants matching the entered name.\"], \"activities\": [\"Navigate to the crop browser.\", \"Enter a plant name into the search field.\", \"Observe the displayed list of plants.\", \"Verify that the names of plants in the displayed list match the entered plant name.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 786,
+          "output_tokens": 79,
+          "thinking_tokens": 3443,
+          "seconds": 17.293,
+          "attempts": 1,
+          "wall_seconds": 22.293
+        }
+      ]
+    },
+    {
+      "test_case": "US13_2",
+      "objects": [
+        "planta",
+        "página detallada de la planta",
+        "nombre de la planta",
+        "foto de la planta",
+        "datos basicos de la planta",
+        "necesidades de la planta",
+        "datos especificos de la planta"
+      ],
+      "goals": [
+        "Verify that clicking on a plant opens a detailed page about its needs and properties.",
+        "Verify that the detailed plant page displays the selected plant's name.",
+        "Verify that the detailed plant page displays the selected plant's photo.",
+        "Verify that the detailed plant page displays the selected plant's basic data.",
+        "Verify that the detailed plant page displays the selected plant's needs.",
+        "Verify that the detailed plant page displays the selected plant's specific data."
+      ],
+      "activities": [
+        "Locate a plant in the browser.",
+        "Click on the desired plant.",
+        "Verify that a detailed page about the plant's needs and properties opens.",
+        "Verify that the detailed page displays the selected plant's name.",
+        "Verify that the detailed page displays the selected plant's photo.",
+        "Verify that the detailed page displays the selected plant's basic data.",
+        "Verify that the detailed page displays the selected plant's needs.",
+        "Verify that the detailed page displays the selected plant's specific data."
+      ],
+      "raw_responses": [
+        {
+          "response": "```json\n{\"objects\": [\"planta\", \"página detallada de la planta\", \"nombre de la planta\", \"foto de la planta\", \"datos basicos de la planta\", \"necesidades de la planta\", \"datos especificos de la planta\"], \"goals\": [\"Verify that clicking on a plant opens a detailed page about its needs and properties.\", \"Verify that the detailed plant page displays the selected plant's name.\", \"Verify that the detailed plant page displays the selected plant's photo.\", \"Verify that the detailed plant page displays the selected plant's basic data.\", \"Verify that the detailed plant page displays the selected plant's needs.\", \"Verify that the detailed plant page displays the selected plant's specific data.\"], \"activities\": [\"Locate a plant in the browser.\", \"Click on the desired plant.\", \"Verify that a detailed page about the plant's needs and properties opens.\", \"Verify that the detailed page displays the selected plant's name.\", \"Verify that the detailed page displays the selected plant's photo.\", \"Verify that the detailed page displays the selected plant's basic data.\", \"Verify that the detailed page displays the selected plant's needs.\", \"Verify that the detailed page displays the selected plant's specific data.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 707,
+          "output_tokens": 262,
+          "thinking_tokens": 3009,
+          "seconds": 13.743,
+          "attempts": 1,
+          "wall_seconds": 18.743
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

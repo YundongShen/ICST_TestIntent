@@ -1,0 +1,58 @@
+{
+  "test_case_id": "tc_soak",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/k6/soak.js",
+  "framework": "k6",
+  "extraction_timestamp": "2026-12-24T16:02:22.609640+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "soak",
+      "objects": [
+        "http",
+        "url",
+        "check",
+        "sleep"
+      ],
+      "goals": [
+        "Verifies that the server responds with a redirect status code of 301"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"http\", \"url\", \"check\", \"sleep\"]\n}"
+        },
+        {
+          "response": "Based on the provided test artifact and the given definitions and rules, the following is the output as a JSON object:\n\n```json\n{\n  \"goals\": [\n    \"Verifies that the server responds with a redirect status code of 301\"\n  ]\n}\n```"
+        },
+        {
+          "response": "Based on the provided test artifact, here is the output of the extraction procedure:\n```css\n{\"activities\":[\"import http from 'k6/http';\",\n\"import { check, sleep } from 'k6';\",\n\"export let options = {\",\n\"    stages: [\",\n\"        { duration: '5s', target: 5000 },\",\n\"        { duration: '1m', target: 5000 },\",\n\"        { duration: '5s', target: 0 },\",\n\"    ],\",\n\"};\",\n\"export default function () {\",\n\"    const url = 'http://localhost:5249/urls/test';\",\n\"    let response = http.get(url);\",\n\"    check(response, {\",\n\"        'status is redirect': (r) => r.status === 301,\",\n\"    }),\",\n\"    sleep(1)\",\n\"]\"}],\n```\nNote: The output is a string representation of the extracted test activities, which can be used as input for further processing or analysis."
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 469,
+          "output_tokens": 20,
+          "seconds": 0.521,
+          "wall_seconds": 0.524
+        },
+        {
+          "input_tokens": 431,
+          "output_tokens": 63,
+          "seconds": 1.593,
+          "wall_seconds": 1.597
+        },
+        {
+          "input_tokens": 422,
+          "output_tokens": 245,
+          "seconds": 6.165,
+          "wall_seconds": 6.169
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

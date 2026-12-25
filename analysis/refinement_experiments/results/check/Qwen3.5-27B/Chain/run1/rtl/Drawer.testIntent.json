@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Chain/run1",
+  "suite": "Data/Test_Suite/rtl/Drawer.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Drawer.test",
+      "intent": {
+        "objects": [
+          "Drawer"
+        ],
+        "goals": [
+          "Verify that the Drawer has the class '-translate-x-full' when the open prop is false.",
+          "Verify that the Drawer has the class 'transform-none' when the open prop is true.",
+          "Verify that the Drawer responds to external toggle clicks by updating its visibility classes."
+        ],
+        "activities": [
+          "Render the DrawerTest component",
+          "Locate the toggle button",
+          "Locate the Drawer dialog",
+          "Verify the Drawer has the class '-translate-x-full'",
+          "Click the toggle button",
+          "Verify the Drawer has the class 'transform-none'",
+          "Click the toggle button",
+          "Verify the Drawer has the class '-translate-x-full'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n\"supported\": true,\n\"unsupported\": []\n}",
+          "input_tokens": 686,
+          "output_tokens": 15,
+          "seconds": 2.028,
+          "wall_seconds": 2.036
+        },
+        {
+          "response": "{\n  \"consistent\": true,\n  \"issues\": []\n}",
+          "input_tokens": 255,
+          "output_tokens": 17,
+          "seconds": 2.098,
+          "wall_seconds": 2.103
+        }
+      ]
+    }
+  ]
+}

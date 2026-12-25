@@ -1,0 +1,130 @@
+{
+  "test_case_id": "tc_MapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/MapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:04:37.830001+00:00",
+  "extract_mode": "chain",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "objects": [
+        "TestModel",
+        "TestModelMapper",
+        "TestModelMapper.insert"
+      ],
+      "goals": [
+        "Verify that the `TestModelMapper.insert` method can be invoked successfully with a populated `TestModel` instance."
+      ],
+      "activities": [
+        "Instantiate a new TestModel object.",
+        "Set the 'age' attribute of the TestModel object to 1.",
+        "Set the 'createdAt' attribute of the TestModel object to the current date.",
+        "Set the 'updatedAt' attribute of the TestModel object to the current date.",
+        "Set the 'userName' attribute of the TestModel object to \"lalal\".",
+        "Invoke the 'insert' method of the TestModelMapper with the populated TestModel object."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModel\", \"TestModelMapper\", \"TestModelMapper.insert\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the `TestModelMapper.insert` method can be invoked successfully with a populated `TestModel` instance.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Instantiate a new TestModel object.\", \"Set the 'age' attribute of the TestModel object to 1.\", \"Set the 'createdAt' attribute of the TestModel object to the current date.\", \"Set the 'updatedAt' attribute of the TestModel object to the current date.\", \"Set the 'userName' attribute of the TestModel object to \\\"lalal\\\".\", \"Invoke the 'insert' method of the TestModelMapper with the populated TestModel object.\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 612,
+          "output_tokens": 19,
+          "thinking_tokens": 1738,
+          "seconds": 10.342,
+          "attempts": 1,
+          "wall_seconds": 15.343
+        },
+        {
+          "input_tokens": 598,
+          "output_tokens": 29,
+          "thinking_tokens": 830,
+          "seconds": 5.879,
+          "attempts": 1,
+          "wall_seconds": 10.879
+        },
+        {
+          "input_tokens": 623,
+          "output_tokens": 101,
+          "thinking_tokens": 658,
+          "seconds": 4.614,
+          "attempts": 1,
+          "wall_seconds": 9.614
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "objects": [
+        "TestModelMapper",
+        "TestModelService"
+      ],
+      "goals": [
+        "Verify that TestModelService.findByIdGreaterThanWithPage retrieves a page containing 20 TestModel objects when a page size of 20 is requested.",
+        "Verify that the pageSize property of the Page object returned by TestModelService.findByIdGreaterThanWithPage is greater than or equal to 5."
+      ],
+      "activities": [
+        "Initialize a loop to iterate 100 times.",
+        "Create a new TestModel object.",
+        "Set the 'age' property of the TestModel to 1.",
+        "Set the 'createdAt' property of the TestModel to the current date.",
+        "Set the 'updatedAt' property of the TestModel to the current date.",
+        "Set the 'userName' property of the TestModel to 'lalal'.",
+        "Insert the configured TestModel object into the database using testModelMapper.",
+        "Call testModelService.findByIdGreaterThanWithPage with id=0, pageNum=1, and pageSize=20 to retrieve a page of TestModel objects.",
+        "Assert that the 'pageSize' property of the retrieved Page object is greater than or equal to 5.",
+        "Assert that the number of elements (size) in the retrieved Page object is equal to 20."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModelMapper\", \"TestModelService\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that TestModelService.findByIdGreaterThanWithPage retrieves a page containing 20 TestModel objects when a page size of 20 is requested.\", \"Verify that the pageSize property of the Page object returned by TestModelService.findByIdGreaterThanWithPage is greater than or equal to 5.\"]}"
+        },
+        {
+          "response": "```json\n{\"activities\": [\"Initialize a loop to iterate 100 times.\", \"Create a new TestModel object.\", \"Set the 'age' property of the TestModel to 1.\", \"Set the 'createdAt' property of the TestModel to the current date.\", \"Set the 'updatedAt' property of the TestModel to the current date.\", \"Set the 'userName' property of the TestModel to 'lalal'.\", \"Insert the configured TestModel object into the database using testModelMapper.\", \"Call testModelService.findByIdGreaterThanWithPage with id=0, pageNum=1, and pageSize=20 to retrieve a page of TestModel objects.\", \"Assert that the 'pageSize' property of the retrieved Page object is greater than or equal to 5.\", \"Assert that the number of elements (size) in the retrieved Page object is equal to 20.\"]}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 13,
+          "thinking_tokens": 1676,
+          "seconds": 9.579,
+          "attempts": 1,
+          "wall_seconds": 14.579
+        },
+        {
+          "input_tokens": 686,
+          "output_tokens": 65,
+          "thinking_tokens": 1529,
+          "seconds": 8.722,
+          "attempts": 1,
+          "wall_seconds": 13.722
+        },
+        {
+          "input_tokens": 747,
+          "output_tokens": 187,
+          "thinking_tokens": 1350,
+          "seconds": 7.01,
+          "attempts": 1,
+          "wall_seconds": 12.01
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

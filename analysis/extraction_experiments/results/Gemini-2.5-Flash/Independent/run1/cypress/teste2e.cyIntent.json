@@ -1,0 +1,207 @@
+{
+  "test_case_id": "tc_teste2e.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/teste2e.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-23T20:34:54.923522+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "teste2e.cy_1",
+      "objects": [
+        "http://localhost:3000",
+        ".ml-auto.items-center > .flex",
+        "#user",
+        "#password",
+        ".z-0"
+      ],
+      "goals": [
+        "Verify that the '#user' element exists after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'.",
+        "Verify that the '#password' element exists after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'.",
+        "Verify that the '.z-0' element is visible after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'."
+      ],
+      "activities": [
+        "Navigate to the URL \"http://localhost:3000\"",
+        "Locate the element with CSS selector '.ml-auto.items-center > .flex' and click it",
+        "Locate the element with ID 'user' and assert that it exists",
+        "Locate the element with ID 'password' and assert that it exists",
+        "Locate the element with CSS selector '.z-0' and assert that it is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://localhost:3000\", \".ml-auto.items-center > .flex\", \"#user\", \"#password\", \".z-0\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the '#user' element exists after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'.\", \"Verify that the '#password' element exists after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'.\", \"Verify that the '.z-0' element is visible after navigating to 'http://localhost:3000' and clicking the element '.ml-auto.items-center > .flex'.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to the URL \\\"http://localhost:3000\\\"\", \"Locate the element with CSS selector '.ml-auto.items-center > .flex' and click it\", \"Locate the element with ID 'user' and assert that it exists\", \"Locate the element with ID 'password' and assert that it exists\", \"Locate the element with CSS selector '.z-0' and assert that it is visible\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 391,
+          "output_tokens": 36,
+          "thinking_tokens": 1423,
+          "seconds": 7.711,
+          "attempts": 1,
+          "wall_seconds": 12.711
+        },
+        {
+          "input_tokens": 353,
+          "output_tokens": 123,
+          "thinking_tokens": 1826,
+          "seconds": 9.955,
+          "attempts": 1,
+          "wall_seconds": 14.955
+        },
+        {
+          "input_tokens": 345,
+          "output_tokens": 94,
+          "thinking_tokens": 438,
+          "seconds": 3.697,
+          "attempts": 1,
+          "wall_seconds": 8.697
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_2",
+      "objects": [
+        "http://localhost:3000",
+        ".ml-auto.items-center > .flex",
+        "#user",
+        "#password",
+        ".z-0",
+        "[data-content=\"\"] > div"
+      ],
+      "goals": [
+        "The test verifies that a UI element indicating an error or notification is visible after attempting to log in with invalid credentials (username '9999999', password '9999')."
+      ],
+      "activities": [
+        "Navigate to \"http://localhost:3000\"",
+        "Click the element with selector '.ml-auto.items-center > .flex'",
+        "Type '9999999' into the element with ID 'user'",
+        "Type '9999' into the element with ID 'password'",
+        "Click the element with selector '.z-0'",
+        "Assert that the element with selector '[data-content=\"\"] > div' is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"http://localhost:3000\", \".ml-auto.items-center > .flex\", \"#user\", \"#password\", \".z-0\", \"[data-content=\\\"\\\"] > div\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"The test verifies that a UI element indicating an error or notification is visible after attempting to log in with invalid credentials (username '9999999', password '9999').\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Navigate to \\\"http://localhost:3000\\\"\", \"Click the element with selector '.ml-auto.items-center > .flex'\", \"Type '9999999' into the element with ID 'user'\", \"Type '9999' into the element with ID 'password'\", \"Click the element with selector '.z-0'\", \"Assert that the element with selector '[data-content=\\\"\\\"] > div' is visible\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 422,
+          "output_tokens": 45,
+          "thinking_tokens": 853,
+          "seconds": 5.187,
+          "attempts": 1,
+          "wall_seconds": 10.187
+        },
+        {
+          "input_tokens": 384,
+          "output_tokens": 45,
+          "thinking_tokens": 732,
+          "seconds": 5.478,
+          "attempts": 1,
+          "wall_seconds": 10.478
+        },
+        {
+          "input_tokens": 376,
+          "output_tokens": 99,
+          "thinking_tokens": 434,
+          "seconds": 3.852,
+          "attempts": 1,
+          "wall_seconds": 8.852
+        }
+      ]
+    },
+    {
+      "test_case": "teste2e.cy_3",
+      "objects": [
+        "Web application at http://localhost:3000",
+        "UI element with selector '.ml-auto.items-center > .flex'",
+        "UI element with selector '#user'",
+        "UI element with selector '#password'",
+        "UI element with selector '.z-0'",
+        "UI element with selector '[href=\"/finos/v1/11/management\"] > .gap-2'",
+        "UI element with selector ':nth-child(2) > .h-auto > .tap-highlight-transparent'",
+        "UI element with selector '.sm\\:flex-col > .z-0'",
+        "UI element with selector 'form > :nth-child(1) > .group > .relative'",
+        "UI element with selector ':nth-child(2) > .group > .relative'",
+        "UI element with selector 'form > .flex-row > .z-0'"
+      ],
+      "goals": [
+        "Verify the successful execution of the end-to-end 'Golden Path' user journey for creating a new role, encompassing login, navigation to the management section, and submission of the new role creation form with valid data."
+      ],
+      "activities": [
+        "Visit URL 'http://localhost:3000'",
+        "Click element with selector '.ml-auto.items-center > .flex'",
+        "Type '99999999' into element with ID 'user'",
+        "Type '99999999' into element with ID 'password'",
+        "Click element with selector '.z-0'",
+        "Wait for 3000 milliseconds",
+        "Click element with selector '[href=\"/finos/v1/11/management\"] > .gap-2' (with a 10000ms timeout)",
+        "Wait for 3000 milliseconds",
+        "Click element with selector ':nth-child(2) > .h-auto > .tap-highlight-transparent'",
+        "Wait for 3000 milliseconds",
+        "Click element with selector '.sm\\:flex-col > .z-0'",
+        "Wait for 3000 milliseconds",
+        "Type 'Administrador' into element with selector 'form > :nth-child(1) > .group > .relative'",
+        "Type 'Se encarga de dar permisos' into element with selector ':nth-child(2) > .group > .relative'",
+        "Wait for 3000 milliseconds",
+        "Click element with selector 'form > .flex-row > .z-0'",
+        "Wait for 3000 milliseconds"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"Web application at http://localhost:3000\", \"UI element with selector '.ml-auto.items-center > .flex'\", \"UI element with selector '#user'\", \"UI element with selector '#password'\", \"UI element with selector '.z-0'\", \"UI element with selector '[href=\\\"/finos/v1/11/management\\\"] > .gap-2'\", \"UI element with selector ':nth-child(2) > .h-auto > .tap-highlight-transparent'\", \"UI element with selector '.sm\\\\:flex-col > .z-0'\", \"UI element with selector 'form > :nth-child(1) > .group > .relative'\", \"UI element with selector ':nth-child(2) > .group > .relative'\", \"UI element with selector 'form > .flex-row > .z-0'\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the successful execution of the end-to-end 'Golden Path' user journey for creating a new role, encompassing login, navigation to the management section, and submission of the new role creation form with valid data.\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Visit URL 'http://localhost:3000'\", \"Click element with selector '.ml-auto.items-center > .flex'\", \"Type '99999999' into element with ID 'user'\", \"Type '99999999' into element with ID 'password'\", \"Click element with selector '.z-0'\", \"Wait for 3000 milliseconds\", \"Click element with selector '[href=\\\"/finos/v1/11/management\\\"] > .gap-2' (with a 10000ms timeout)\", \"Wait for 3000 milliseconds\", \"Click element with selector ':nth-child(2) > .h-auto > .tap-highlight-transparent'\", \"Wait for 3000 milliseconds\", \"Click element with selector '.sm\\\\:flex-col > .z-0'\", \"Wait for 3000 milliseconds\", \"Type 'Administrador' into element with selector 'form > :nth-child(1) > .group > .relative'\", \"Type 'Se encarga de dar permisos' into element with selector ':nth-child(2) > .group > .relative'\", \"Wait for 3000 milliseconds\", \"Click element with selector 'form > .flex-row > .z-0'\", \"Wait for 3000 milliseconds\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 638,
+          "output_tokens": 188,
+          "thinking_tokens": 2977,
+          "seconds": 14.327,
+          "attempts": 1,
+          "wall_seconds": 19.327
+        },
+        {
+          "input_tokens": 600,
+          "output_tokens": 49,
+          "thinking_tokens": 1779,
+          "seconds": 9.559,
+          "attempts": 1,
+          "wall_seconds": 14.559
+        },
+        {
+          "input_tokens": 592,
+          "output_tokens": 295,
+          "thinking_tokens": 629,
+          "seconds": 5.114,
+          "attempts": 1,
+          "wall_seconds": 10.114
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

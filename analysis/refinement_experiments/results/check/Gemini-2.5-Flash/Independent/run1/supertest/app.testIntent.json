@@ -1,0 +1,135 @@
+{
+  "task": "check",
+  "source": "Gemini-2.5-Flash/Independent/run1",
+  "suite": "Data/Test_Suite/supertest/app.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "app.test_1",
+      "intent": {
+        "objects": [
+          "app"
+        ],
+        "goals": [
+          "Verify that a GET request to the root path ('/') of the application returns an HTTP status code of 200 and a response body of 'Helllooooo'."
+        ],
+        "activities": [
+          "Initialize a request to the application.",
+          "Perform an HTTP GET request to the \"/\" endpoint.",
+          "Assert that the response body is \"Helllooooo\".",
+          "Assert that the HTTP status code is 200."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 302,
+          "output_tokens": 17,
+          "seconds": 2.125,
+          "wall_seconds": 2.131
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 215,
+          "output_tokens": 11,
+          "seconds": 1.513,
+          "wall_seconds": 1.519
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_2",
+      "intent": {
+        "objects": [
+          "app",
+          "/watermelon"
+        ],
+        "goals": [
+          "Verify that a GET request to the `/watermelon` endpoint of the application returns a response with status code 200 and body 'watermelon 🐓'."
+        ],
+        "activities": [
+          "Initialize a request to the application.",
+          "Send an HTTP GET request to the \"/watermelon\" endpoint.",
+          "Assert that the response body is \"watermelon 🐓\".",
+          "Assert that the HTTP status code is 200."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 308,
+          "output_tokens": 11,
+          "seconds": 1.532,
+          "wall_seconds": 1.537
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 223,
+          "output_tokens": 11,
+          "seconds": 1.515,
+          "wall_seconds": 1.52
+        }
+      ]
+    },
+    {
+      "test_case": "app.test_3",
+      "intent": {
+        "objects": [
+          "app",
+          "/watermelon"
+        ],
+        "goals": [
+          "Verify that a GET request to the '/watermelon' endpoint of the application returns an HTTP status code of 200.",
+          "Verify that a GET request to the '/watermelon' endpoint of the application returns the response body 'watermelon 🐓'."
+        ],
+        "activities": [
+          "Initialize a request agent for the application.",
+          "Send an HTTP GET request to the '/watermelon' endpoint.",
+          "Verify that the response status code is 200.",
+          "Verify that the response body is 'watermelon 🐓'."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 327,
+          "output_tokens": 11,
+          "seconds": 1.548,
+          "wall_seconds": 1.554
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 242,
+          "output_tokens": 11,
+          "seconds": 1.515,
+          "wall_seconds": 1.52
+        }
+      ]
+    }
+  ]
+}

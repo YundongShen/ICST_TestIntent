@@ -1,0 +1,149 @@
+{
+  "test_case_id": "tc_Frames.cy",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/cypress/Frames.cy.js",
+  "framework": "cypress",
+  "extraction_timestamp": "2026-12-24T15:54:53.506435+00:00",
+  "extract_mode": "independent",
+  "model": "deepseek-ai/deepseek-llm-7b-chat",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "Frames.cy_1",
+      "objects": [
+        "iframe"
+      ],
+      "goals": [
+        "Ensure that the iframe is visible and can be interacted with",
+        "Verify that text can be typed into the iframe and then bolded"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\"iframe\"]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\n\"Ensure that the iframe is visible and can be interacted with\",\n\"Verify that text can be typed into the iframe and then bolded\"\n]\n}"
+        },
+        {
+          "response": "{\n\"activities\": [\n\"Locate and select the iframe element\",\n\"Get the body of the iframe\",\n\"Verify that the iframe is visible\",\n\"Type 'Hello {cmd+a}' into the iframe body\",\n\"Select the 'Bold' text\",\n]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 482,
+          "output_tokens": 11,
+          "seconds": 0.295,
+          "wall_seconds": 0.299
+        },
+        {
+          "input_tokens": 444,
+          "output_tokens": 42,
+          "seconds": 1.074,
+          "wall_seconds": 1.077
+        },
+        {
+          "input_tokens": 435,
+          "output_tokens": 63,
+          "seconds": 1.592,
+          "wall_seconds": 1.596
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_2",
+      "objects": [
+        "Cypress",
+        "cy.getIframe",
+        "cy.get",
+        "cy.visit",
+        "https://the-internet.herokuapp.com/iframe",
+        "#mce_0_ifr",
+        "Bold"
+      ],
+      "goals": [
+        "Verifying the ability to type and bold text in an iFrame"
+      ],
+      "activities": [
+        "cy.visit('https://the-internet.herokuapp.com/iframe')",
+        "cy.getIframe('#mce_0_ifr').type('Hello {cmd+a}')",
+        "cy.get('[aria-label=\"Bold\"]').click()"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"Cypress\",\n\"cy.getIframe\",\n\"cy.get\",\n\"cy.visit\",\n\"https://the-internet.herokuapp.com/iframe\",\n\"#mce_0_ifr\",\n\"Bold\"\n]\n}"
+        },
+        {
+          "response": "[Output]\n{\"goals\": [\"Verifying the ability to type and bold text in an iFrame\"]}"
+        },
+        {
+          "response": "Based on the provided test artifact and definitions, I will extract the test activities and return them as a JSON object with the \"activities\" field containing an array of strings.\n\nHere's the output:\n\n```json\n{\n  \"activities\": [\n    \"cy.visit('https://the-internet.herokuapp.com/iframe')\",\n    \"cy.getIframe('#mce_0_ifr').type('Hello {cmd+a}')\",\n    \"cy.get('[aria-label=\\\"Bold\\\"]').click()\"\n  ]\n}\n```"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 396,
+          "output_tokens": 66,
+          "seconds": 1.67,
+          "wall_seconds": 1.673
+        },
+        {
+          "input_tokens": 358,
+          "output_tokens": 24,
+          "seconds": 0.611,
+          "wall_seconds": 0.614
+        },
+        {
+          "input_tokens": 349,
+          "output_tokens": 125,
+          "seconds": 3.138,
+          "wall_seconds": 3.141
+        }
+      ]
+    },
+    {
+      "test_case": "Frames.cy_3",
+      "objects": [
+        "cy.frameLoaded",
+        "cy.iframe"
+      ],
+      "goals": [
+        "Verifying the functionality of an iframe and its ability to receive and display data"
+      ],
+      "activities": [],
+      "raw_responses": [
+        {
+          "response": "{\n\"objects\": [\n\"cy.frameLoaded\",\n\"cy.iframe\"\n]\n}"
+        },
+        {
+          "response": "{\n\"goals\": [\"Verifying the functionality of an iframe and its ability to receive and display data\"]\n}"
+        },
+        {
+          "response": "Based on the given definition and procedure, here is the output for the test artifact:\n\n{\n  \"activities\": [\n    \"Cypress visit https://the-internet.herokuapp.com/iframe\",\n    \"Cypress frameLoaded on '#mce_0_ifr'\",\n    \"Cypress iframe '#mce_0_ifr' type 'Hello {cmd+a}'\",\n    \"Cypress get '[aria-label=\"Bold\"]' click()\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 412,
+          "output_tokens": 24,
+          "seconds": 0.619,
+          "wall_seconds": 0.622
+        },
+        {
+          "input_tokens": 374,
+          "output_tokens": 25,
+          "seconds": 0.638,
+          "wall_seconds": 0.641
+        },
+        {
+          "input_tokens": 365,
+          "output_tokens": 109,
+          "seconds": 2.739,
+          "wall_seconds": 2.743
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": 1,
+  "task": "intent"
+}

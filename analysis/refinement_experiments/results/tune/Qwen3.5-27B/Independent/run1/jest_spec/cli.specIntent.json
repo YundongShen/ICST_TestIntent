@@ -1,0 +1,113 @@
+{
+  "task": "tune",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_spec/cli.spec.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "cli.spec_2",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that parseCozyURL removes trailing slashes from the input URL"
+        ],
+        "activities": [
+          "Assign 'https://toto.mycozy.cloud/' to urlIn",
+          "Execute cli.parseCozyURL(urlIn)",
+          "Assert result is 'https://toto.mycozy.cloud'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "URL parsing functionality"
+        ],
+        "goals": [
+          "Verify that trailing slashes are removed from input URLs"
+        ],
+        "activities": [
+          "Provide a URL with a trailing slash",
+          "Process the URL",
+          "Confirm the result lacks the trailing slash"
+        ]
+      },
+      "tuner_preserved": true,
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"URL parsing functionality\"],\n  \"goals\": [\"Verify that trailing slashes are removed from input URLs\"],\n  \"activities\": [\"Provide a URL with a trailing slash\", \"Process the URL\", \"Confirm the result lacks the trailing slash\"]\n}",
+          "input_tokens": 260,
+          "output_tokens": 58,
+          "seconds": 6.113,
+          "wall_seconds": 6.12
+        },
+        {
+          "response": "{\n  \"preserved\": true,\n  \"issues\": []\n}",
+          "input_tokens": 326,
+          "output_tokens": 18,
+          "seconds": 2.216,
+          "wall_seconds": 2.222
+        }
+      ]
+    },
+    {
+      "test_case": "cli.spec_4",
+      "levels": {
+        "objects": 1.0,
+        "goals": 1.0,
+        "activities": 1.0
+      },
+      "original": {
+        "objects": [
+          "cli.parseCozyURL"
+        ],
+        "goals": [
+          "Verify that cli.parseCozyURL throws an error with a message matching 'Cozy url must start with `http`' when the input URL does not start with 'http'"
+        ],
+        "activities": [
+          "Set cozyUrl to 'toto.mycozy.cloud'",
+          "Invoke cli.parseCozyURL with cozyUrl",
+          "Assert caught error message matches 'Cozy url must start with `http`'"
+        ]
+      },
+      "rewritten": {
+        "objects": [
+          "URL parsing functionality"
+        ],
+        "goals": [
+          "Verify that the system handles invalid input by raising an appropriate error"
+        ],
+        "activities": [
+          "Provide an invalid URL input",
+          "Execute the parsing operation",
+          "Confirm that an error is raised"
+        ]
+      },
+      "tuner_preserved": false,
+      "error": "GranularityAdjustmentError: Adjustment did not preserve verification meaning: Specific error message verification ('Cozy url must start with `http`') was removed, changing the verification meaning from checking a specific validation rule to a generic error check.; Specific input condition (URL not starting with 'http') was generalized to 'invalid URL', losing the precise boundary condition being tested.; Target object specificity was reduced from 'cli.parseCozyURL' to 'URL parsing functionality', obscuring the exact component under test.",
+      "calls": [
+        {
+          "response": "{\n  \"objects\": [\"URL parsing functionality\"],\n  \"goals\": [\"Verify that the system handles invalid input by raising an appropriate error\"],\n  \"activities\": [\"Provide an invalid URL input\", \"Execute the parsing operation\", \"Confirm that an error is raised\"]\n}",
+          "input_tokens": 284,
+          "output_tokens": 59,
+          "seconds": 6.21,
+          "wall_seconds": 6.216
+        },
+        {
+          "response": "{\n\"preserved\": false,\n\"issues\": [\n\"Specific error message verification ('Cozy url must start with `http`') was removed, changing the verification meaning from checking a specific validation rule to a generic error check.\",\n\"Specific input condition (URL not starting with 'http') was generalized to 'invalid URL', losing the precise boundary condition being tested.\",\n\"Target object specificity was reduced from 'cli.parseCozyURL' to 'URL parsing functionality', obscuring the exact component under test.\"\n]\n}",
+          "input_tokens": 351,
+          "output_tokens": 111,
+          "seconds": 11.316,
+          "wall_seconds": 11.323
+        }
+      ]
+    }
+  ]
+}

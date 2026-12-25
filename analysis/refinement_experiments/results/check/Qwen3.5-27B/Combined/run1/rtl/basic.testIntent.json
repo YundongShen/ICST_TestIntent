@@ -1,0 +1,59 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/rtl/basic.test.tsx",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "basic.test",
+      "intent": {
+        "objects": [
+          "App component",
+          "list items",
+          "no items message",
+          "Add Item button"
+        ],
+        "goals": [
+          "Verify initial state shows zero list items and the 'no items yet' message is visible",
+          "Verify clicking the 'Add Item' button adds one list item with text 'Item 1'",
+          "Verify the 'no items yet' message is removed from the document after adding an item"
+        ],
+        "activities": [
+          "Render the App component",
+          "Assert initial list items count is 0",
+          "Assert 'no items yet' message is visible",
+          "Locate the 'Add Item' button",
+          "Click the 'Add Item' button",
+          "Assert list items count is 1",
+          "Assert first list item text content equals 'Item 1'",
+          "Assert 'no items yet' message is not in document"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 547,
+          "output_tokens": 17,
+          "seconds": 2.21,
+          "wall_seconds": 2.217
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 284,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.55
+        }
+      ]
+    }
+  ]
+}

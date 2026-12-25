@@ -1,0 +1,129 @@
+{
+  "test_case_id": "tc_MapperTest",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/junit_spring/MapperTest.java",
+  "framework": "junit_spring",
+  "extraction_timestamp": "2026-12-23T21:16:04.531274+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "MapperTest_1",
+      "objects": [
+        "TestModelMapper.insert",
+        "TestModel.setAge",
+        "TestModel.setCreatedAt",
+        "TestModel.setUpdatedAt",
+        "TestModel.setUserName"
+      ],
+      "goals": [
+        "Verify that the TestModelMapper's insert operation executes without throwing an exception when provided with a populated TestModel."
+      ],
+      "activities": [
+        "Instantiate a new TestModel.",
+        "Set the TestModel's age to 1.",
+        "Set the TestModel's createdAt to a new Date.",
+        "Set the TestModel's updatedAt to a new Date.",
+        "Set the TestModel's userName to 'lalal'.",
+        "Insert the populated TestModel using the testModelMapper."
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModelMapper.insert\", \"TestModel.setAge\", \"TestModel.setCreatedAt\", \"TestModel.setUpdatedAt\", \"TestModel.setUserName\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify that the TestModelMapper's insert operation executes without throwing an exception when provided with a populated TestModel.\"]}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Instantiate a new TestModel.\",\n    \"Set the TestModel's age to 1.\",\n    \"Set the TestModel's createdAt to a new Date.\",\n    \"Set the TestModel's updatedAt to a new Date.\",\n    \"Set the TestModel's userName to 'lalal'.\",\n    \"Insert the populated TestModel using the testModelMapper.\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 612,
+          "output_tokens": 38,
+          "thinking_tokens": 904,
+          "seconds": 11.35,
+          "attempts": 1,
+          "wall_seconds": 16.35
+        },
+        {
+          "input_tokens": 574,
+          "output_tokens": 28,
+          "thinking_tokens": 372,
+          "seconds": 5.894,
+          "attempts": 1,
+          "wall_seconds": 10.894
+        },
+        {
+          "input_tokens": 566,
+          "output_tokens": 96,
+          "thinking_tokens": 1126,
+          "seconds": 14.379,
+          "attempts": 1,
+          "wall_seconds": 19.379
+        }
+      ]
+    },
+    {
+      "test_case": "MapperTest_2",
+      "objects": [
+        "TestModel.setAge",
+        "TestModel.setCreatedAt",
+        "TestModel.setUpdatedAt",
+        "TestModel.setUserName",
+        "testModelMapper.insert",
+        "testModelService.findByIdGreaterThanWithPage"
+      ],
+      "goals": [
+        "Verify that findByIdGreaterThanWithPage correctly paginates results, returning the expected page size and number of elements."
+      ],
+      "activities": [
+        "Insert 100 TestModel instances with predefined attributes (age set to 1, userName set to 'lalal', createdAt and updatedAt set to current date) using testModelMapper",
+        "Retrieve a paginated list of TestModel records by calling testModelService.findByIdGreaterThanWithPage with arguments 0, 1, and 20",
+        "Verify that the page size of the retrieved result is greater than or equal to 5",
+        "Verify that the size of the retrieved result is equal to 20"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"TestModel.setAge\", \"TestModel.setCreatedAt\", \"TestModel.setUpdatedAt\", \"TestModel.setUserName\", \"testModelMapper.insert\", \"testModelService.findByIdGreaterThanWithPage\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that findByIdGreaterThanWithPage correctly paginates results, returning the expected page size and number of elements.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Insert 100 TestModel instances with predefined attributes (age set to 1, userName set to 'lalal', createdAt and updatedAt set to current date) using testModelMapper\",\n    \"Retrieve a paginated list of TestModel records by calling testModelService.findByIdGreaterThanWithPage with arguments 0, 1, and 20\",\n    \"Verify that the page size of the retrieved result is greater than or equal to 5\",\n    \"Verify that the size of the retrieved result is equal to 20\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 706,
+          "output_tokens": 48,
+          "thinking_tokens": 762,
+          "seconds": 9.501,
+          "attempts": 1,
+          "wall_seconds": 14.501
+        },
+        {
+          "input_tokens": 668,
+          "output_tokens": 38,
+          "thinking_tokens": 490,
+          "seconds": 6.952,
+          "attempts": 1,
+          "wall_seconds": 11.952
+        },
+        {
+          "input_tokens": 660,
+          "output_tokens": 127,
+          "thinking_tokens": 1001,
+          "seconds": 12.808,
+          "attempts": 1,
+          "wall_seconds": 17.808
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

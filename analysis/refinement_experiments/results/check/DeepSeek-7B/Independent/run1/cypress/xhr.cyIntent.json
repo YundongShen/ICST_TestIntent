@@ -1,0 +1,131 @@
+{
+  "task": "check",
+  "source": "DeepSeek-7B/Independent/run1",
+  "suite": "Data/Test_Suite/cypress/xhr.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "xhr.cy_1",
+      "intent": {
+        "objects": [
+          "response",
+          "response.status",
+          "response.body",
+          "response.headers",
+          "headers"
+        ],
+        "goals": [
+          "verify response status code is 200"
+        ],
+        "activities": [
+          "describe XHR test",
+          "cy.request 01"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Activity 'describe XHR test' is a test description, not an action operating on the test objects.",
+          "inconsistent: Activity 'cy.request 01' is a setup action that does not explicitly verify the goal (status code 200) or assert against the test objects."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 297,
+          "output_tokens": 17,
+          "seconds": 2.152,
+          "wall_seconds": 2.158
+        },
+        {
+          "response": "{\n  \"consistent\": false,\n  \"issues\": [\n    \"Activity 'describe XHR test' is a test description, not an action operating on the test objects.\",\n    \"Activity 'cy.request 01' is a setup action that does not explicitly verify the goal (status code 200) or assert against the test objects.\"\n  ]\n}",
+          "input_tokens": 169,
+          "output_tokens": 81,
+          "seconds": 8.475,
+          "wall_seconds": 8.48
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_2",
+      "intent": {
+        "objects": [
+          "cypress",
+          "cy.request",
+          "https://jsonplaceholder.cypress.io/comments",
+          "GET",
+          "200",
+          "500",
+          "application/json; charset=utf-8"
+        ],
+        "goals": [
+          "Verify HTTP GET request to 'https://jsonplaceholder.cypress.io/comments' returns status code 200",
+          "Verify response body length is 500",
+          "Verify response headers have 'content-type' property with value 'application/json; charset=utf-8'"
+        ],
+        "activities": [
+          "describe XHR test",
+          "cy.request 02"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test activities are too vague and do not explicitly map to the specific goals (status 200, body length 500, content-type header).",
+          "inconsistent: Activity 'cy.request 02' lacks context and does not indicate the target URL, method, or assertion logic required to verify the goals.",
+          "inconsistent: Activity 'describe XHR test' is a structural setup and does not constitute an activity that assesses the Test Objects against the Test Goals."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 380,
+          "output_tokens": 17,
+          "seconds": 2.162,
+          "wall_seconds": 2.168
+        },
+        {
+          "response": "{\n\"consistent\": false,\n\"issues\": [\n\"Test activities are too vague and do not explicitly map to the specific goals (status 200, body length 500, content-type header).\",\n\"Activity 'cy.request 02' lacks context and does not indicate the target URL, method, or assertion logic required to verify the goals.\",\n\"Activity 'describe XHR test' is a structural setup and does not constitute an activity that assesses the Test Objects against the Test Goals.\"\n]\n}",
+          "input_tokens": 237,
+          "output_tokens": 113,
+          "seconds": 11.671,
+          "wall_seconds": 11.676
+        }
+      ]
+    },
+    {
+      "test_case": "xhr.cy_3",
+      "intent": {
+        "objects": [
+          "headers",
+          "content-type",
+          "status"
+        ],
+        "goals": [
+          "verify the content-type header is included in the response"
+        ],
+        "activities": []
+      },
+      "check": {
+        "passed": false,
+        "complete": false,
+        "supported": false,
+        "consistent": false,
+        "issues": [
+          "activities must contain readable, nonempty descriptions"
+        ]
+      },
+      "error": null,
+      "calls": []
+    }
+  ]
+}

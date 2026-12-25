@@ -1,0 +1,68 @@
+{
+  "test_case_id": "tc_locustfile_1",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/locust/locustfile_1.py",
+  "framework": "locust",
+  "extraction_timestamp": "2026-12-23T21:20:56.510132+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-2.5-flash",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "locustfile_1",
+      "objects": [
+        "/",
+        "/api/translate"
+      ],
+      "goals": [
+        "Verify the availability and responsiveness of the application's root path (`/`).",
+        "Verify the availability and responsiveness of the `/api/translate` endpoint when processing translation requests for a fixed English text into various randomly selected target languages (e.g., 'ig', 'ml', 'bn', 'es', 'mr', 'hi', 'fi', 'he')."
+      ],
+      "activities": [
+        "Perform a GET request to the root URL '/'",
+        "Randomly select a target language from the list of supported languages (ig, ml, bn, es, mr, hi, fi, he)",
+        "Construct a JSON payload for translation, including the text, source language 'en', and a randomly selected target language",
+        "Perform a POST request to '/api/translate' with the constructed JSON payload"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/\", \"/api/translate\"]}"
+        },
+        {
+          "response": "{\"goals\": [\"Verify the availability and responsiveness of the application's root path (`/`).\", \"Verify the availability and responsiveness of the `/api/translate` endpoint when processing translation requests for a fixed English text into various randomly selected target languages (e.g., 'ig', 'ml', 'bn', 'es', 'mr', 'hi', 'fi', 'he').\"]}"
+        },
+        {
+          "response": "{\"activities\": [\"Perform a GET request to the root URL '/'\", \"Randomly select a target language from the list of supported languages (ig, ml, bn, es, mr, hi, fi, he)\", \"Construct a JSON payload for translation, including the text, source language 'en', and a randomly selected target language\", \"Perform a POST request to '/api/translate' with the constructed JSON payload\"]}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 614,
+          "output_tokens": 10,
+          "thinking_tokens": 630,
+          "seconds": 5.097,
+          "attempts": 1,
+          "wall_seconds": 10.097
+        },
+        {
+          "input_tokens": 576,
+          "output_tokens": 79,
+          "thinking_tokens": 987,
+          "seconds": 7.065,
+          "attempts": 1,
+          "wall_seconds": 12.065
+        },
+        {
+          "input_tokens": 568,
+          "output_tokens": 85,
+          "thinking_tokens": 468,
+          "seconds": 4.372,
+          "attempts": 1,
+          "wall_seconds": 9.372
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

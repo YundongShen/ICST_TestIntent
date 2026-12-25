@@ -1,0 +1,144 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Combined/run1",
+  "suite": "Data/Test_Suite/cypress/spec.cy.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "spec.cy_1",
+      "intent": {
+        "objects": [
+          "Login page",
+          "Username input field (#username)",
+          "Password input field (#password)",
+          "Submit button (button[type=\"submit\"])",
+          "Success flash message (.flash.success)"
+        ],
+        "goals": [
+          "Verify that logging in with valid credentials displays the success message 'You logged into a secure area!'"
+        ],
+        "activities": [
+          "Navigate to the login page",
+          "Type 'tomsmith' into the username input field",
+          "Type 'SuperSecretPassword!' into the password input field",
+          "Click the submit button",
+          "Verify the success flash message contains 'You logged into a secure area!'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 407,
+          "output_tokens": 11,
+          "seconds": 1.564,
+          "wall_seconds": 1.571
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 239,
+          "output_tokens": 11,
+          "seconds": 1.518,
+          "wall_seconds": 1.523
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_2",
+      "intent": {
+        "objects": [
+          "Login page at https://the-internet.herokuapp.com/login",
+          "Username input field (#username)",
+          "Password input field (#password)",
+          "Submit button (button[type='submit'])",
+          "Error flash message element (.flash.error)"
+        ],
+        "goals": [
+          "Verify that submitting invalid credentials displays the error message 'Your username is invalid!'"
+        ],
+        "activities": [
+          "Visit the login page at https://the-internet.herokuapp.com/login",
+          "Type 'invalidUser' into the username input field",
+          "Type 'invalidPassword' into the password input field",
+          "Click the submit button",
+          "Assert that the error flash message element contains the text 'Your username is invalid!'"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 423,
+          "output_tokens": 11,
+          "seconds": 1.568,
+          "wall_seconds": 1.573
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 254,
+          "output_tokens": 11,
+          "seconds": 1.576,
+          "wall_seconds": 1.581
+        }
+      ]
+    },
+    {
+      "test_case": "spec.cy_3",
+      "intent": {
+        "objects": [
+          "Login page at https://the-internet.herokuapp.com/login",
+          "Submit button with selector button[type=\"submit\"]",
+          "Error flash message element with selector .flash.error"
+        ],
+        "goals": [
+          "Verify that the login form validates required fields upon submission",
+          "Verify that the error message indicates the username is invalid"
+        ],
+        "activities": [
+          "Navigate to the login page URL defined in baseUrl",
+          "Click the button with type submit",
+          "Assert that the element with class flash error contains the text Your username is invalid!"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 365,
+          "output_tokens": 17,
+          "seconds": 2.161,
+          "wall_seconds": 2.167
+        },
+        {
+          "response": "{\n\"consistent\": true,\n\"issues\": []\n}",
+          "input_tokens": 223,
+          "output_tokens": 15,
+          "seconds": 1.931,
+          "wall_seconds": 1.939
+        }
+      ]
+    }
+  ]
+}

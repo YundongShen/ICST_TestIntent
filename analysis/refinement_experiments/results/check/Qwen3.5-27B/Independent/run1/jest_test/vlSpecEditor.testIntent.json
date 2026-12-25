@@ -1,0 +1,56 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/jest_test/vlSpecEditor.test.js",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "vlSpecEditor.test",
+      "intent": {
+        "objects": [
+          "vlSpecEditor"
+        ],
+        "goals": [
+          "Verify that the vlSpecEditor directive sets the .vlspec element value to '{}' and the .shorthand element value to 'point.'"
+        ],
+        "activities": [
+          "Load module polestar",
+          "Provide constant vl",
+          "Mock factory uiZeroclipDirective",
+          "Mock service Spec with chart data",
+          "Create new scope",
+          "Create vl-spec-editor DOM element",
+          "Compile element with scope",
+          "Execute scope digest cycle",
+          "Assert .vlspec element value equals {}",
+          "Assert .shorthand element value equals point."
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\n  \"supported\": true,\n  \"unsupported\": []\n}",
+          "input_tokens": 533,
+          "output_tokens": 17,
+          "seconds": 2.163,
+          "wall_seconds": 2.17
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 237,
+          "output_tokens": 11,
+          "seconds": 1.5,
+          "wall_seconds": 1.506
+        }
+      ]
+    }
+  ]
+}

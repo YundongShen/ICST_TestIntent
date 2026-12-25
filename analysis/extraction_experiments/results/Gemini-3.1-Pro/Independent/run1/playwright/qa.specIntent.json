@@ -1,0 +1,232 @@
+{
+  "test_case_id": "tc_qa.spec",
+  "source_file": "/proj/test_extender/ICST_TestIntent/Data/Test_Suite/playwright/qa.spec.ts",
+  "framework": "playwright",
+  "extraction_timestamp": "2026-12-23T21:47:33.828695+00:00",
+  "extract_mode": "independent",
+  "model": "gemini-3.1-pro-preview",
+  "max_tokens": 16000,
+  "test_cases": [
+    {
+      "test_case": "qa.spec_1",
+      "objects": [
+        "/qa",
+        "body"
+      ],
+      "goals": [
+        "Verify that the QA view renders successfully by confirming the URL is '/qa' and the body element is visible."
+      ],
+      "activities": [
+        "Mock API routes",
+        "Navigate to '/qa'",
+        "Wait for the application to load",
+        "Assert that the URL is '/qa'",
+        "Assert that the body element is visible"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\n  \"objects\": [\n    \"/qa\",\n    \"body\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the QA view renders successfully by confirming the URL is '/qa' and the body element is visible.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock API routes\",\n    \"Navigate to '/qa'\",\n    \"Wait for the application to load\",\n    \"Assert that the URL is '/qa'\",\n    \"Assert that the body element is visible\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 455,
+          "output_tokens": 22,
+          "thinking_tokens": 645,
+          "seconds": 7.751,
+          "attempts": 1,
+          "wall_seconds": 12.751
+        },
+        {
+          "input_tokens": 417,
+          "output_tokens": 37,
+          "thinking_tokens": 235,
+          "seconds": 4.061,
+          "attempts": 1,
+          "wall_seconds": 9.062
+        },
+        {
+          "input_tokens": 409,
+          "output_tokens": 59,
+          "thinking_tokens": 594,
+          "seconds": 7.928,
+          "attempts": 1,
+          "wall_seconds": 12.928
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_2",
+      "objects": [
+        "[class*=\"qa\"], [class*=\"metric\"], [class*=\"card\"], [class*=\"quality\"]"
+      ],
+      "goals": [
+        "Verify that the number of elements representing QA metrics, cards, or quality gates on the QA View is greater than or equal to zero."
+      ],
+      "activities": [
+        "Mock API routes",
+        "Navigate to '/qa'",
+        "Wait for the app to load",
+        "Locate elements matching classes for QA, metrics, cards, or quality",
+        "Count the matching elements",
+        "Assert that the count is greater than or equal to 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"[class*=\\\"qa\\\"], [class*=\\\"metric\\\"], [class*=\\\"card\\\"], [class*=\\\"quality\\\"]\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the number of elements representing QA metrics, cards, or quality gates on the QA View is greater than or equal to zero.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock API routes\",\n    \"Navigate to '/qa'\",\n    \"Wait for the app to load\",\n    \"Locate elements matching classes for QA, metrics, cards, or quality\",\n    \"Count the matching elements\",\n    \"Assert that the count is greater than or equal to 0\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 493,
+          "output_tokens": 31,
+          "thinking_tokens": 558,
+          "seconds": 7.386,
+          "attempts": 1,
+          "wall_seconds": 12.386
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 42,
+          "thinking_tokens": 401,
+          "seconds": 6.54,
+          "attempts": 1,
+          "wall_seconds": 11.54
+        },
+        {
+          "input_tokens": 447,
+          "output_tokens": 79,
+          "thinking_tokens": 600,
+          "seconds": 7.911,
+          "attempts": 1,
+          "wall_seconds": 12.911
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_3",
+      "objects": [
+        "QA View",
+        "[class*=\"test\"], [class*=\"result\"], [class*=\"status\"], [class*=\"gate\"]"
+      ],
+      "goals": [
+        "Verify that the number of elements representing test results, status, or quality gates on the QA View is greater than or equal to zero."
+      ],
+      "activities": [
+        "Mock API routes",
+        "Navigate to '/qa'",
+        "Wait for the application to load",
+        "Locate elements with class names containing 'test', 'result', 'status', or 'gate'",
+        "Count the located elements",
+        "Assert that the element count is greater than or equal to 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"QA View\", \"[class*=\\\"test\\\"], [class*=\\\"result\\\"], [class*=\\\"status\\\"], [class*=\\\"gate\\\"]\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the number of elements representing test results, status, or quality gates on the QA View is greater than or equal to zero.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock API routes\",\n    \"Navigate to '/qa'\",\n    \"Wait for the application to load\",\n    \"Locate elements with class names containing 'test', 'result', 'status', or 'gate'\",\n    \"Count the located elements\",\n    \"Assert that the element count is greater than or equal to 0\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 493,
+          "output_tokens": 35,
+          "thinking_tokens": 628,
+          "seconds": 8.124,
+          "attempts": 1,
+          "wall_seconds": 13.124
+        },
+        {
+          "input_tokens": 455,
+          "output_tokens": 42,
+          "thinking_tokens": 743,
+          "seconds": 9.16,
+          "attempts": 1,
+          "wall_seconds": 14.16
+        },
+        {
+          "input_tokens": 447,
+          "output_tokens": 85,
+          "thinking_tokens": 803,
+          "seconds": 10.094,
+          "attempts": 1,
+          "wall_seconds": 15.094
+        }
+      ]
+    },
+    {
+      "test_case": "qa.spec_4",
+      "objects": [
+        "/qa",
+        "svg, canvas, [class*=\"chart\"], [class*=\"coverage\"], [class*=\"progress\"]"
+      ],
+      "goals": [
+        "Verify that the number of coverage or chart elements present on the QA View is greater than or equal to zero."
+      ],
+      "activities": [
+        "Mock API routes",
+        "Navigate to '/qa'",
+        "Wait for the application to load",
+        "Locate chart, coverage, or progress elements",
+        "Count the located elements",
+        "Assert that the count is greater than or equal to 0"
+      ],
+      "raw_responses": [
+        {
+          "response": "{\"objects\": [\"/qa\", \"svg, canvas, [class*=\\\"chart\\\"], [class*=\\\"coverage\\\"], [class*=\\\"progress\\\"]\"]}"
+        },
+        {
+          "response": "{\n  \"goals\": [\n    \"Verify that the number of coverage or chart elements present on the QA View is greater than or equal to zero.\"\n  ]\n}"
+        },
+        {
+          "response": "{\n  \"activities\": [\n    \"Mock API routes\",\n    \"Navigate to '/qa'\",\n    \"Wait for the application to load\",\n    \"Locate chart, coverage, or progress elements\",\n    \"Count the located elements\",\n    \"Assert that the count is greater than or equal to 0\"\n  ]\n}"
+        }
+      ],
+      "usage": [
+        {
+          "input_tokens": 492,
+          "output_tokens": 33,
+          "thinking_tokens": 708,
+          "seconds": 8.748,
+          "attempts": 1,
+          "wall_seconds": 13.748
+        },
+        {
+          "input_tokens": 454,
+          "output_tokens": 37,
+          "thinking_tokens": 531,
+          "seconds": 7.038,
+          "attempts": 1,
+          "wall_seconds": 12.038
+        },
+        {
+          "input_tokens": 446,
+          "output_tokens": 74,
+          "thinking_tokens": 685,
+          "seconds": 9.727,
+          "attempts": 1,
+          "wall_seconds": 14.727
+        }
+      ]
+    }
+  ],
+  "run": 1,
+  "seed": null,
+  "task": "intent"
+}

@@ -1,0 +1,150 @@
+{
+  "task": "check",
+  "source": "Qwen3.5-27B/Independent/run1",
+  "suite": "Data/Test_Suite/cucumber/Login.feature",
+  "refinement_model": "Qwen3.5-27B",
+  "max_reextract": null,
+  "test_cases": [
+    {
+      "test_case": "Login_1",
+      "intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "/profile",
+          "Welcome, admin"
+        ],
+        "goals": [
+          "Verify that logging in with correct credentials redirects to /profile",
+          "Verify that logging in with correct credentials displays Welcome, admin"
+        ],
+        "activities": [
+          "Navigate to /login",
+          "Fill in Username with admin",
+          "Fill in Password with admin123",
+          "Press Login",
+          "Verify redirection to /profile",
+          "Verify text Welcome, admin is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 309,
+          "output_tokens": 11,
+          "seconds": 1.544,
+          "wall_seconds": 1.549
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 217,
+          "output_tokens": 11,
+          "seconds": 1.526,
+          "wall_seconds": 1.531
+        }
+      ]
+    },
+    {
+      "test_case": "Login_2",
+      "intent": {
+        "objects": [
+          "/login",
+          "Username",
+          "Password",
+          "Login",
+          "Invalid credentials"
+        ],
+        "goals": [
+          "Verify that the login page displays 'Invalid credentials' when submitting the login form with username 'admin' and password 'wrongpassword'."
+        ],
+        "activities": [
+          "Navigate to /login",
+          "Fill in Username with admin",
+          "Fill in Password with wrongpassword",
+          "Press Login",
+          "Verify Invalid credentials is displayed"
+        ]
+      },
+      "check": {
+        "passed": true,
+        "complete": true,
+        "supported": true,
+        "consistent": true,
+        "issues": []
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 282,
+          "output_tokens": 11,
+          "seconds": 1.548,
+          "wall_seconds": 1.553
+        },
+        {
+          "response": "{\"consistent\": true, \"issues\": []}",
+          "input_tokens": 205,
+          "output_tokens": 11,
+          "seconds": 1.545,
+          "wall_seconds": 1.55
+        }
+      ]
+    },
+    {
+      "test_case": "Login_3",
+      "intent": {
+        "objects": [
+          "profile page",
+          "/profile",
+          "logged in",
+          "Please log in to access your profile."
+        ],
+        "goals": [
+          "Verify that visiting the /profile page without being logged in displays the message \"Please log in to access your profile.\""
+        ],
+        "activities": [
+          "Ensure the user is not logged in",
+          "Navigate to the '/profile' page",
+          "Verify the message 'Please log in to access your profile.' is displayed"
+        ]
+      },
+      "check": {
+        "passed": false,
+        "complete": true,
+        "supported": true,
+        "consistent": false,
+        "issues": [
+          "inconsistent: Test objects include 'logged in' state, but the test goal explicitly requires the user to NOT be logged in, creating a contradiction.",
+          "inconsistent: The test goal describes a negative scenario (unauthorized access), but the object list mixes the target page with a state ('logged in') that contradicts the prerequisite condition."
+        ]
+      },
+      "error": null,
+      "calls": [
+        {
+          "response": "{\"supported\": true, \"unsupported\": []}",
+          "input_tokens": 266,
+          "output_tokens": 11,
+          "seconds": 1.567,
+          "wall_seconds": 1.572
+        },
+        {
+          "response": "{\"consistent\": false, \"issues\": [\"Test objects include 'logged in' state, but the test goal explicitly requires the user to NOT be logged in, creating a contradiction.\", \"The test goal describes a negative scenario (unauthorized access), but the object list mixes the target page with a state ('logged in') that contradicts the prerequisite condition.\"]}",
+          "input_tokens": 207,
+          "output_tokens": 73,
+          "seconds": 7.809,
+          "wall_seconds": 7.814
+        }
+      ]
+    }
+  ]
+}
