@@ -27,7 +27,7 @@ class RecordingService:
         return response
 
 
-def run_suite(path, mode="independent", service=None, max_tokens=8000, framework=None):
+def run_suite(path, mode="independent", service=None, max_tokens=16000, framework=None):
     if mode not in ("independent", "combined", "chain"):
         raise ValueError("mode must be independent, combined, or chain")
     if max_tokens < 1:
@@ -74,7 +74,7 @@ def main(argv=None):
                         default=os.getenv("INFERENCE_BACKEND", "local"))
     parser.add_argument("--model")
     parser.add_argument("--framework")
-    parser.add_argument("--max-tokens", type=int, default=8000)
+    parser.add_argument("--max-tokens", type=int, default=16000)
     args = parser.parse_args(argv)
     if args.max_tokens < 1:
         parser.error("--max-tokens must be positive")

@@ -102,7 +102,7 @@ class ExtractionTests(unittest.TestCase):
                 result = ExtractLayer(mode, service=backend).process({"content": SOURCE})
                 self.assertEqual({name: result[name] for name in INTENT}, INTENT)
                 self.assertEqual(len(backend.calls), 1 if mode == "combined" else 3)
-                self.assertEqual({limit for _, limit in backend.calls}, {8000})
+                self.assertEqual({limit for _, limit in backend.calls}, {16000})
                 for prompt, _ in backend.calls:
                     self.assertIn(SOURCE, prompt)
                 if mode == "combined":
@@ -325,7 +325,7 @@ class PipelineTests(unittest.TestCase):
 
 
 class LocalInferenceTests(unittest.TestCase):
-    def _inference(self, length, context):
+    def _inference(self, length, context, reply='Plan the answer.\n</think>\n\n{"objects":["méthode"]}'):
         from model.inference_service import InferenceService
         tensor = types.SimpleNamespace(shape=(1, length))
         class Inputs(dict):
@@ -341,7 +341,7 @@ class LocalInferenceTests(unittest.TestCase):
                 self.options = kwargs
                 return Inputs(input_ids=tensor, attention_mask=None)
             def decode(self, ids, **kwargs):
-                return '{"objects":["méthode"]}'
+                return reply
         class Model:
             options = None
             def eval(self):
@@ -361,7 +361,25 @@ class LocalInferenceTests(unittest.TestCase):
         self.assertFalse(tokenizer.options["truncation"])
         self.assertFalse(tokenizer.options["add_special_tokens"])
         self.assertEqual(model.options["max_new_tokens"], 1796)
-        self.assertIn("méthode", response)
+        self.assertEqual(response, '{"objects":["méthode"]}')
+        self.assertEqual(service.last_call["thinking"], "Plan the answer.")
+        self.assertTrue(service.last_call["thinking_finished"])
+
+    def test_reply_cut_off_while_thinking_has_no_answer(self):
+        # The budget ran out before </think>: a format example in the thinking must not become the answer.
+        service, tokenizer, model = self._inference(300, 4096, reply='Format: {"objects": ["string1", "string2"]} Now')
+        with patch.dict("sys.modules", {"torch": types.SimpleNamespace(no_grad=nullcontext)}):
+            response = service.infer("source", max_tokens=16000)
+        self.assertEqual(response, "")
+        self.assertFalse(service.last_call["thinking_finished"])
+        self.assertIn("string1", service.last_call["thinking"])
+
+    def test_reply_without_thinking_is_returned_as_is(self):
+        service, tokenizer, model = self._inference(300, 4096, reply='{"objects":["a"]}')
+        with patch.dict("sys.modules", {"torch": types.SimpleNamespace(no_grad=nullcontext)}):
+            response = service.infer_no_thinking("source", max_tokens=1200)
+        self.assertEqual(response, '{"objects":["a"]}')
+        self.assertNotIn("thinking", service.last_call)
 
     def test_overlong_prompt_is_reported_before_generation(self):
         service, tokenizer, model = self._inference(4096, 4096)

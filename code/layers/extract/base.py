@@ -7,7 +7,7 @@ from layers.json_utils import parse_json, string_list
 class ElementExtractor:
     fields = ()
 
-    def __init__(self, service=None, max_tokens=8000):
+    def __init__(self, service=None, max_tokens=16000):
         self.service = service
         self.max_tokens = max_tokens
 

@@ -59,10 +59,10 @@ class MeteredService:
             record.update(getattr(self.service, "last_call", None) or {})
             record["wall_seconds"] = round(time.perf_counter() - started, 3)
 
-    def infer(self, prompt, max_tokens=8000):
+    def infer(self, prompt, max_tokens=16000):
         return self._call(self.service.infer, prompt, max_tokens)
 
-    def infer_no_thinking(self, prompt, max_tokens=8000):
+    def infer_no_thinking(self, prompt, max_tokens=16000):
         method = getattr(self.service, "infer_no_thinking", None) or self.service.infer
         return self._call(method, prompt, max_tokens)
 
@@ -112,7 +112,7 @@ def refine_suite(extraction, sources, service, mode, checks):
     from layers.extract import ExtractLayer
     from layers.intent.semantic_validator import SemanticValidator, ValidationReport
     validator = SemanticValidator(service=service)
-    extract = ExtractLayer(mode, service=service, max_tokens=8000)
+    extract = ExtractLayer(mode, service=service, max_tokens=16000)
     cases = []
     for case in extraction["test_cases"]:
         source, current = sources[case["test_case"]], intent_of(case)

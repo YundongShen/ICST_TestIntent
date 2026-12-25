@@ -36,10 +36,10 @@ in `extract_for_comparison.py`.
 | `temperature` | 0.5 | 0.5 | 0.5 | 0.5 |
 | `top_p` | 0.95 | 0.95 | 0.95 | 0.95 |
 | `top_k` | 50 | 50 | Not set | Not set |
-| Default requested output budget per call | 8000 tokens | 8000 tokens | 8000 tokens | 8000 tokens |
+| Default requested output budget per call | 16000 tokens | 16000 tokens | 16000 tokens | 16000 tokens |
 | Thinking configuration | Tokenizer chat-template default | No separate thinking configuration | Not set | Not set |
 
-The output budget defaults to 8000 tokens for Independent, Combined, and Chained
+The output budget defaults to 16000 tokens for Independent, Combined, and Chained
 Extraction. Use `--max-tokens` to change it. Local generation is also capped by
 the configured context length minus the input token count. The configured context
 lengths are 32768 tokens for Qwen and 2048 tokens for DeepSeek.

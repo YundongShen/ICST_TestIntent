@@ -5,6 +5,22 @@ import time
 from typing import Tuple
 
 
+def split_thinking(reply: str) -> Tuple[str, str, bool]:
+    """Split a reply generated with thinking on into (thinking, answer, finished).
+
+    The Qwen 3.5 chat template already opens <think> in the prompt, so the reply is the thinking, then </think>,
+    then the answer. A reply that stops before </think> (the output budget ran out while thinking) has no answer:
+    the answer is "" so that no parser picks a draft or a format example out of the unfinished thinking.
+    """
+    text = reply.strip()
+    if text.startswith("<think>"):
+        text = text[len("<think>"):]
+    thinking, closed, answer = text.partition("</think>")
+    if not closed:
+        return text.strip(), "", False
+    return thinking.strip(), answer.strip(), True
+
+
 class InferenceService:
 
 
@@ -228,8 +244,13 @@ class InferenceService:
             ).strip()
 
 
-            import re as _re
-            response = _re.sub(r'<think>[\s\S]*?</think>', '', response, flags=_re.DOTALL).strip()
+            if is_qwen and enable_thinking:
+                # Return only the answer; keep the thinking, and whether it finished, in the call record.
+                thinking, response, finished = split_thinking(response)
+                self.last_call.update(thinking=thinking, thinking_finished=finished)
+            else:
+                import re as _re
+                response = _re.sub(r'<think>[\s\S]*?</think>', '', response, flags=_re.DOTALL).strip()
 
             return response
         except Exception as e:

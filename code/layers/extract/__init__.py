@@ -8,7 +8,7 @@ from layers.extract.chain import ChainActivityExtractor, ChainGoalExtractor, Cha
 
 
 class ExtractLayer:
-    def __init__(self, extract_mode="independent", service=None, max_tokens=8000):
+    def __init__(self, extract_mode="independent", service=None, max_tokens=16000):
         if extract_mode not in ("independent", "combined", "chain"):
             raise ValueError("extract_mode must be independent, combined, or chain")
         self.extract_mode = extract_mode

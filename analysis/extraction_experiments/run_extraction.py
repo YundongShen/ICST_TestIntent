@@ -55,7 +55,7 @@ class MeteredService:
     def __getattr__(self, name):
         return getattr(self.service, name)
 
-    def infer(self, prompt, max_tokens=8000):
+    def infer(self, prompt, max_tokens=16000):
         record = {}
         self.calls.append(record)
         started = time.perf_counter()
@@ -123,7 +123,7 @@ def main(argv=None):
     parser.add_argument("--model", choices=sorted(MODELS), required=True)
     parser.add_argument("--mode", choices=sorted(WORKFLOWS), default="independent")
     parser.add_argument("--run", type=int, default=1, help="run number; local models use it as the random seed")
-    parser.add_argument("--max-tokens", type=int, default=8000)
+    parser.add_argument("--max-tokens", type=int, default=16000)
     parser.add_argument("--limit", type=int, help="only the first N suites (pilot)")
     parser.add_argument("--out", type=Path, default=Path(__file__).resolve().parent / "results")
     args = parser.parse_args(argv)

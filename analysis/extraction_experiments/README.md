@@ -17,7 +17,9 @@ Run 1 of part A and part D together give the six RQ1 configurations, extracted p
 
 - GPU: Qwen 3.5-27B runs in BF16 with Hugging Face Transformers, as in the paper (about 60 GB of GPU memory;
   one 80 GB GPU). Settings: temperature 0.5, top_p 0.95, top_k 50, chat-template default thinking,
-  8000 output tokens per call. Local runs use the run number as the random seed.
+  16000 output tokens per call (thinking included). A Qwen reply keeps only the text after `</think>` as the answer;
+  a reply that runs out of tokens before `</think>` gets an empty answer, and the thinking is kept in `usage`
+  (`thinking`, `thinking_finished`). Local runs use the run number as the random seed.
 - Weights: `Qwen/Qwen3.5-27B` in `code/model/models/Qwen3.5-27B` (or set `MODEL_PATH`);
   `deepseek-ai/deepseek-llm-7b-chat` in `code/model/models/deepseek-llm-7b-chat` (FP16, context 2048 tokens).
   A missing checkpoint is downloaded from Hugging Face on first use.

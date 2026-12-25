@@ -46,7 +46,7 @@ def get_device():
 
 def load_deepseek_model(device=None, quantize_8bit=True):
 
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoModelForCausalLM, PreTrainedTokenizerFast
     import torch
     from pathlib import Path
 
@@ -69,12 +69,10 @@ def load_deepseek_model(device=None, quantize_8bit=True):
     try:
 
 
-        try:
-            tokenizer = AutoTokenizer.from_pretrained(load_path, trust_remote_code=True)
-        except (ValueError, ImportError) as e:
-
-            print(f"[Tokenizer] First attempt failed: {e}. Trying with use_fast=False...")
-            tokenizer = AutoTokenizer.from_pretrained(load_path, trust_remote_code=True, use_fast=False)
+        # The checkpoint ships a byte-level BPE tokenizer.json but names LlamaTokenizerFast as its class.
+        # AutoTokenizer in transformers 5 then rebuilds a Llama tokenizer that drops every space and newline,
+        # so tokenizer.json is loaded as it is.
+        tokenizer = PreTrainedTokenizerFast.from_pretrained(load_path)
 
 
         if tokenizer.pad_token is None:
